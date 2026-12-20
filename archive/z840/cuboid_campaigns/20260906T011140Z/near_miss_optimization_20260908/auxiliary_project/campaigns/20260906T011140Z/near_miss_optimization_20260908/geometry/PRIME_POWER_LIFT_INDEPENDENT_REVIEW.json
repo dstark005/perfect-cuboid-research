@@ -1,0 +1,16 @@
+{
+  "status": "PASS_BOUNDED_INDEPENDENT_STATIC_REVIEW",
+  "file_sha256": {
+    "prime_power_lift.py": "f8aa9cb4fd2dae1fbc14cc73acb79d88ae8f62223180d94d7a48f7df3ba42c8e",
+    "geometry_driver.py": "6aa0fa233e4b9a349a7eb1f9722e250f1c22a62c17900b71d70103178fad5fdc",
+    "native_geometry.cpp": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0"
+  },
+  "GPU_executed": false,
+  "CPU_group_controls": "owned separately by geometry agent; not repeated here",
+  "scope": [
+    "good-reduction integral ring group and formal coordinate",
+    "section inverse and torsion cases",
+    "body polynomial derivative and necessary nonsingular p\u00b2 lift",
+    "zero-character native reject-label128 insertion"
+  ]
+}

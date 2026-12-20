@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "native_height_on_off_original",
+      "status": "PASS",
+      "requested_bound": 4,
+      "effective_bound": 3,
+      "off_records": 54,
+      "on_records": 36,
+      "within_body_records": 12
+    },
+    {
+      "name": "exact_height_on_off_original",
+      "status": "PASS",
+      "requested_bound": 4,
+      "effective_bound": 3,
+      "off_records": 162,
+      "on_records": 98,
+      "within_body_records": 46
+    },
+    {
+      "name": "domain_normalization_old_driver_and_auto_original",
+      "status": "PASS"
+    },
+    {
+      "name": "native_height_on_off_doubled",
+      "status": "PASS",
+      "requested_bound": 4,
+      "effective_bound": 1,
+      "off_records": 68,
+      "on_records": 6,
+      "within_body_records": 4
+    },
+    {
+      "name": "exact_height_on_off_doubled",
+      "status": "PASS",
+      "requested_bound": 4,
+      "effective_bound": 1,
+      "off_records": 162,
+      "on_records": 18,
+      "within_body_records": 10
+    },
+    {
+      "name": "domain_normalization_old_driver_and_auto_doubled",
+      "status": "PASS"
+    },
+    {
+      "name": "known_Euler_brick_direct_map_not_Cp_reciprocal_height",
+      "status": "PASS"
+    },
+    {
+      "name": "wrong_seed_certificate_auto_fallback_exact_count_and_bit_caps",
+      "status": "PASS"
+    },
+    {
+      "name": "negative_audit_fsync_failure_cannot_commit_COMPLETE",
+      "status": "PASS"
+    }
+  ],
+  "point_comparisons_to_original": 324,
+  "map_discriminator": "direct Euler(44,240,117), body\u00b273225 differs from master reciprocal",
+  "native_sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+  "artifacts": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/TEST_ONLY_DIRECT_dv_0l5nk",
+  "interval_credit": false,
+  "GPU_used": false
+}

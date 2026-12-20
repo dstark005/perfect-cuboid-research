@@ -1,0 +1,13 @@
+{
+ "family": "dgh2-gpu",
+ "scoring": "end-to-end parameters decided per second: GPU sieve time plus the CPU exact tests the survivors force",
+ "reference": 8.89e9,
+ "measured_utc": "2026-09-18T21:00:00Z",
+ "device": "Tesla V100, exact tests measured at 32.7 us each",
+ "rows": [
+  ["CPU-optimal 7 composites (2048, 1155, ...) - floods the exact test", 4.1e7, 7.0e-4],
+  ["11 small moduli (the CPU-evolved shape)", 4.0e7, 6.5e-4],
+  ["26 small primes (the GPU seed, reference)", 8.89e9, 8.0e-8],
+  ["34 small moduli", 2.06e10, 6.9e-10]
+ ]
+}

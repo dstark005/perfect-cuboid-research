@@ -1,0 +1,20 @@
+{
+ "X0": 25254000000001,
+ "X1": 27500000000001,
+ "next": 27500000000001,
+ "config_hash": "d4aca3f6155d53f4",
+ "config": {
+  "exe_sha": "606740877c701ed34a7b0188a78b5948d1e57d9bc347be8dd7563cfe0e0f20fc",
+  "src_sha": "b6dd0c9e8626bd2b3d013ed4e3eaa02400f97891a3a155e947941b4d37ac08f6",
+  "ver_sha": "4cf45fa6503268d2679d6629c58000510f9118f62d5a5955a91c09f09fee68c7",
+  "mode": 0,
+  "extra": null
+ },
+ "totals": {
+  "x": 1123000000000,
+  "probes": 0,
+  "cuboids": 0,
+  "secs": 149713.1947104931
+ },
+ "updated": "2026-09-02T22:33:25Z"
+}

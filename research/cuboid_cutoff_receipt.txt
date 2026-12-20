@@ -1,0 +1,138 @@
+Wed Dec 16 15:28:23 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+g++ (conda-forge gcc 16.2.0-4) 16.2.0
+Python 3.12.14
+SymPy 1.14.0
+CPU(s):                                  88
+Model name:                              Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      22
+Socket(s):                               2
+MemTotal:       297031568 kB
+MemFree:        35341912 kB
+MemAvailable:   255624004 kB
+Filesystem         1B-blocks          Used     Available Use% Mounted on
+/dev/sdb2      3778190245888 1496870842368 2089321312256  42% /
+name, memory.total [MiB]
+Quadro P600, 2048 MiB
+Tesla PG500-216, 32768 MiB
+Tesla PG500-216, 32768 MiB
+Tesla PG500-216, 32768 MiB
+No GPU calls in the timed programs.
+0605e6b22528cc235a071d78d4e8d68423755007dbe9476cd1d997c12c79cf7d  CuboidCutoffAudit.lean
+20a24bb9040960ae85b4d07666392bafdc9244211edf673642372f438149e3c6  CuboidCutoffPairs.lean
+94f608b16cc1696b1b693425fec75b4d8c366259ac7567c15a51fe6c20688138  CuboidCutoffRecovery.lean
+1efa2fdffb46d33d7e75fcc525064ae0ee4a263e61ec3452fdfc96c1337a0867  lakefile.toml
+d2949d18ba407b7b93bb5140ff135cc6fae0958d774015074617ad40db9b5638  cuboid_cutoff_linear.cpp
+c5740e7f08d85887c8e43df713ea2496e2aabf950953b8907a51c4acf7568e3b  cuboid_cutoff_replay.cpp
+97c538561edae741125ae3094db4ecce1503dcf76be1ce208700ec08be6fbef4  cuboid_cutoff_stream.cpp
+1d857912903718b567f9f52cb2ad4ebe2db79972dbe937da9a8f61493dfe86a6  cuboid_cutoff_audit.py
+9a474271f07ae87f7997dcbc31a28da98c2660457edf773e1e7be476140be84d  cuboid_cutoff_pairs.py
+15243f4f71db9a90ff99a108809fa3a55c8eab50508747bb3d6a5b68442f97b4  cuboid_cutoff_transfers.py
+27a6399c963cb294ff41b3d8961b1bcbc77f27dae92bf999690326c4a0006488  cuboid_cosine_direct.cpp
+9649fddc9fbd146693d420051cbbbc0e79c353dc4c8c991b82ade5e1509f6e0a  cuboid_cosine_exception.py
+29148f794db302d4377fdf860fa4b2f5fee80fe9e6f69d8662d240c918f3806a  cuboid_cosine_counts.py
+838d9ff9dede4263cebaf131f71e337f23db65a7e0b59c3c779028f40e2e66f4  cuboid_cosine_sieve.py
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+7194c18aa767739ba33c1db7ec42c0b07ea8f0cd1427278026445b0353411831  cuboid_cutoff_linear_100m.txt
+fad7e4d3e8b6610c3cd7f8ae63671d186da5e4681fc2ce54d94ec9b1ca84f7d9  cuboid_cutoff_replay_100m.txt
+Build and axiom report
+info: CuboidCutoffAudit.lean:70:0: 'Cuboid.CutoffAudit.last_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffAudit.lean:71:0: 'Cuboid.CutoffAudit.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffAudit.lean:72:0: 'Cuboid.CutoffAudit.scale_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffAudit.lean:73:0: 'Cuboid.CutoffAudit.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffPairs.lean:80:0: 'Cuboid.CutoffPairs.listed' depends on axioms: [propext, Quot.sound]
+info: CuboidCutoffPairs.lean:81:0: 'Cuboid.CutoffPairs.local_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffPairs.lean:82:0: 'Cuboid.CutoffPairs.three_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffPairs.lean:83:0: 'Cuboid.CutoffPairs.obstruction' depends on axioms: [propext, Quot.sound]
+info: CuboidCutoffPairs.lean:84:0: 'Cuboid.CutoffPairs.small' depends on axioms: [propext, Quot.sound]
+info: CuboidCutoffPairs.lean:85:0: 'Cuboid.CutoffPairs.p29' depends on axioms: [propext, Quot.sound]
+info: CuboidCutoffPairs.lean:86:0: 'Cuboid.CutoffPairs.p37' depends on axioms: [propext, Quot.sound]
+info: CuboidCutoffPairs.lean:87:0: 'Cuboid.CutoffPairs.p61' depends on axioms: [propext, Quot.sound]
+info: CuboidCutoffPairs.lean:88:0: 'Cuboid.CutoffPairs.numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffRecovery.lean:49:0: 'Cuboid.CutoffRecovery.from_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffRecovery.lean:50:0: 'Cuboid.CutoffRecovery.body' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffRecovery.lean:51:0: 'Cuboid.CutoffRecovery.face_and_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffRecovery.lean:52:0: 'Cuboid.CutoffRecovery.integer_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCutoffRecovery.lean:53:0: 'Cuboid.CutoffRecovery.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1980 jobs).
+Timings (alternative first-slice runs are not additive)
+cutoff_reference
+direct positive controls 98
+40000000 < B <= 40500000 workers 32 labels 159084 alternatives 20952422 after elementary tests 65282 eight-form survivors 0 wall 28.2453
+	Command being timed: "./cosine_direct 40500000 32 40000000"
+	User time (seconds): 614.09
+	System time (seconds): 0.11
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.25
+	Maximum resident set size (kbytes): 48968
+	Exit status: 0
+cutoff_stream
+direct positive controls 98
+40000000 < B <= 40500000 workers 32 labels 159084 alternatives 20952422 after elementary tests 65282 independent-e survivors 806 wall 10.042
+	Command being timed: "./cutoff_stream 40500000 32 40000000"
+	User time (seconds): 102.57
+	System time (seconds): 0.00
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.04
+	Maximum resident set size (kbytes): 7128
+	Exit status: 0
+cutoff_linear
+direct positive controls 98
+40000000 < B <= 40500000 workers 32 labels 159084 alternatives 20952422 after elementary tests 65282 linear survivors 122 wall 6.55986
+	Command being timed: "./cutoff_linear 40500000 32 40000000"
+	User time (seconds): 11.20
+	System time (seconds): 0.04
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.56
+	Maximum resident set size (kbytes): 7172
+	Exit status: 0
+cutoff_100m
+direct positive controls 98
+40500000 < B <= 100000000 workers 32 labels 18939530 alternatives 2669225695 after elementary tests 8198866 linear survivors 16891 wall 24.6951
+	Command being timed: "./cutoff_linear 100000000 32 40500000"
+	User time (seconds): 592.01
+	System time (seconds): 0.09
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.69
+	Maximum resident set size (kbytes): 7136
+	Exit status: 0
+cutoff_replay
+direct positive controls 98
+common e through 100000000 workers 32 rows 16891 survivors 8 wall 16.4135
+	Command being timed: "./cutoff_replay 100000000 32"
+	User time (seconds): 279.24
+	System time (seconds): 0.11
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.42
+	Maximum resident set size (kbytes): 96436
+	Exit status: 0
+cutoff_audit
+	Command being timed: "python -u cuboid_cutoff_audit.py"
+	User time (seconds): 2.50
+	System time (seconds): 0.06
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.57
+	Maximum resident set size (kbytes): 58772
+	Exit status: 0
+496812 cuboid_cutoff_linear_100m.txt
+   231 cuboid_cutoff_replay_100m.txt
+497043 total
+local affine truth table 256 comparisons
+normalized norm identities 98 face prime characters 284
+independent cumulative reduced ratio counts [(40000000, 12732370), (40500000, 12891454), (100000000, 31830984)]
+15353160 44848921 44848921 projective 3
+15782720 45824081 1695490997 projective 5
+49017540 50762581 1979740659 difference 1321
+57402648 57408577 172225731 sum 4049
+29911035 62732237 313661185 projective 3
+25194345 63703433 37139101439 difference 1097
+53704469 80349469 7311801679 difference 2729
+before 5 (1, 1, 1, 763099779865, -1, 1, 8585, -88887569) contents [11026427089200161]
+before 5 (88887569, 8585, 2, 2, -763099779865, 1, 2, -2) contents [1]
+55905520 88887569 763099779865 first block 5
+terminal exclusions {'projective': 3, 'difference': 3, 'sum': 1, 'first block': 1} unresolved 0
+two-face controls, prime checks by type and excess {('scale', False, False): 98, ('scale', True, False): 17, ('edge', False, False): 53, ('edge', False, True): 5, ('edge', True, False): 7, ('scale', False, True): 12}
+local signed samples by type, valuation comparison and square {('scale', -1, True): 2848, ('scale', 1, False): 2136, ('scale', 1, True): 712, ('edge', -1, True): 2848, ('edge', 1, False): 2136, ('edge', 1, True): 712, ('scale', 0, True): 320, ('scale', 0, False): 340, ('edge', 0, True): 320, ('edge', 0, False): 340}
+total local samples 12712
+empty nonzero-square pair tables through 150 [3, 5, 7, 11, 13, 19, 29, 37, 61] product 18672759105
+prime 29 ordered squares and only possible flat entry [((1, 5, 24), 1), ((1, 6, 23), 1)]
+prime 37 ordered squares and only possible flat entry [((1, 10, 27), 1), ((1, 11, 26), 1)]
+prime 61 ordered squares and only possible flat entry [((1, 4, 57), 1), ((1, 13, 48), 1), ((1, 14, 47), 1), ((1, 15, 46), 1), ((4, 16, 42), 42), ((5, 15, 42), 15), ((16, 49, 58), 16), ((20, 46, 57), 57)]
+positive rational parameter pairs, exact squared recovery 8818
+through 61 places 18 height bits of squared edges [6955, 10116, 4426] global square flags [False, False, False, False, False, False] all six lengths and all three parameters local squares
+through 997 places 168 height bits of squared edges [121614, 176892, 77391] global square flags [False, False, False, False, False, False] all six lengths and all three parameters local squares

@@ -1,0 +1,33 @@
+{"m": 74, "n": 11, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 19.3, "time": "2026-08-29T15:54:16Z"}
+{"m": 92, "n": 7, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 25.1, "time": "2026-08-29T15:54:41Z"}
+{"m": 73, "n": 24, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 20.0, "time": "2026-08-29T15:55:01Z"}
+{"m": 63, "n": 38, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 22.1, "time": "2026-08-29T15:55:40Z"}
+{"m": 47, "n": 46, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 10.1, "time": "2026-08-29T15:55:50Z"}
+{"m": 28, "n": 27, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 18.2, "time": "2026-08-29T15:56:08Z"}
+{"m": 32, "n": 25, "B": 1000000, "rows": 9, "distinct_x": 5, "nondegenerate_x": ["-9177/47977", "9177/47977"], "secs": 9.3, "time": "2026-08-29T15:56:17Z", "lifts": [{"x": "-9177/47977", "X": "19400/28577", "X_square": false}, {"x": "9177/47977", "X": "28577/19400", "X_square": false}]}
+{"m": 41, "n": 18, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 17.2, "time": "2026-08-29T15:56:34Z"}
+{"m": 47, "n": 18, "B": 1000000, "rows": 9, "distinct_x": 5, "nondegenerate_x": ["-754/329", "754/329"], "secs": 35.3, "time": "2026-08-29T15:57:10Z", "lifts": [{"x": "-754/329", "X": "-425/1083", "X_square": false}, {"x": "754/329", "X": "-1083/425", "X_square": false}]}
+{"m": 48, "n": 25, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 16.4, "time": "2026-08-29T15:57:26Z"}
+{"m": 58, "n": 9, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 22.8, "time": "2026-08-29T15:57:49Z"}
+{"m": 62, "n": 61, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 10.9, "time": "2026-08-29T15:58:00Z"}
+{"m": 83, "n": 18, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 36.0, "time": "2026-08-29T15:58:36Z"}
+{"m": 97, "n": 40, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 13.5, "time": "2026-08-29T15:58:49Z"}
+{"m": 52, "n": 21, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 20.7, "time": "2026-08-29T15:59:10Z"}
+{"m": 65, "n": 42, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 19.6, "time": "2026-08-29T15:59:30Z"}
+{"m": 94, "n": 59, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 11.6, "time": "2026-08-29T15:59:41Z"}
+{"m": 78, "n": 35, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 21.7, "time": "2026-08-29T16:00:03Z"}
+{"m": 99, "n": 28, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 28.0, "time": "2026-08-29T16:00:31Z"}
+{"m": 37, "n": 28, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 14.2, "time": "2026-08-29T16:00:45Z"}
+{"m": 58, "n": 41, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 9.2, "time": "2026-08-29T16:00:54Z"}
+{"m": 75, "n": 44, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 17.3, "time": "2026-08-29T16:01:12Z"}
+{"m": 75, "n": 74, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 17.2, "time": "2026-08-29T16:01:29Z"}
+{"m": 86, "n": 47, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 10.5, "time": "2026-08-29T16:01:39Z"}
+{"m": 92, "n": 17, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 29.9, "time": "2026-08-29T16:02:09Z"}
+{"m": 96, "n": 89, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 15.7, "time": "2026-08-29T16:02:25Z"}
+{"m": 97, "n": 68, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 15.6, "time": "2026-08-29T16:02:41Z"}
+{"m": 15, "n": 8, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 16.5, "time": "2026-08-29T16:02:57Z"}
+{"m": 24, "n": 17, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 14.3, "time": "2026-08-29T16:03:11Z"}
+{"m": 32, "n": 15, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 19.0, "time": "2026-08-29T16:03:30Z"}
+{"m": 35, "n": 4, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 26.7, "time": "2026-08-29T16:03:57Z"}
+{"m": 52, "n": 17, "B": 1000000, "rows": 9, "distinct_x": 5, "nondegenerate_x": ["-105/187", "105/187"], "secs": 22.0, "time": "2026-08-29T16:04:19Z", "lifts": [{"x": "-105/187", "X": "41/146", "X_square": false}, {"x": "105/187", "X": "146/41", "X_square": false}]}
+{"m": 53, "n": 8, "B": 1000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 24.2, "time": "2026-08-29T16:04:43Z"}

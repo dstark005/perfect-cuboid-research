@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "TEST_ONLY": true,
+  "GPU_used": false,
+  "services_called": false,
+  "remote_used": false,
+  "source_sha256": "3de3389044e9cf24b947c915e6c860a53cca26f46eace117e7bccc2ce55b45f2",
+  "test_artifact_directory": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/tests/live_audit_TEST_ONLY_e4e05bd5bc3a46c9bc233f76564a7cc8",
+  "checks": [
+    {
+      "kind": "valid",
+      "accepted": true
+    },
+    {
+      "kind": "ten_flags",
+      "accepted": false
+    },
+    {
+      "kind": "wrong_probes",
+      "accepted": false
+    },
+    {
+      "kind": "wrong_range",
+      "accepted": false
+    },
+    {
+      "kind": "mismatched_config_hash",
+      "accepted": false
+    },
+    {
+      "kind": "mismatched_exe_sha256",
+      "accepted": false
+    },
+    {
+      "kind": "mismatched_source_sha256",
+      "accepted": false
+    },
+    {
+      "kind": "immutable_backup_during_live_mutation",
+      "accepted": true,
+      "simulated_devices": 4
+    }
+  ]
+}

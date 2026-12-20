@@ -1,0 +1,94 @@
+Statement files match the pinned SHA-256.
+solution 5e2302052e74f7b7ec920746f8953c1704b81e0d7768ae00e7c165c0ad4df240
+challenge 80060a987509d3abff1a3583b7c50cda88012b8ebdff2a4f139848dfb80254b3
+effective 9f840976159e2ae089ce6363f721b4b7e8baae1444e264986b6b27713f68c758
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 151657 declarations (--verified)
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 139634 declarations (--verified)
+Checked 156738 declarations with no errors
+theorem OAI.NumberTheory.Vojta.strong_bombieri_lang :
+  forall {K : Type 0} [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.5 : Field K]
+    [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.8 : CharZero K]
+    (x._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.11 : IntermediateField.FG Top.top)
+    {X : AlgebraicGeometry.Scheme} (π : Quiver.Hom X (OAI.NumberTheory.Vojta.sp K))
+    [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.30 : AlgebraicGeometry.GeometricallyIntegral π]
+    (x._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.33 : OAI.NumberTheory.Vojta.Projective π)
+    (D :
+      Set
+        (TopCat.carrier
+          (AlgebraicGeometry.PresheafedSpace.carrier
+            (AlgebraicGeometry.SheafedSpace.toPresheafedSpace
+              (AlgebraicGeometry.LocallyRingedSpace.toSheafedSpace
+                (AlgebraicGeometry.Scheme.toLocallyRingedSpace X)))))) (hD : IsClosed D)
+    (x._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.40 : Ne D Set.univ)
+    (x._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.46 : OAI.NumberTheory.Vojta.Pair π D) {K' : Type 0}
+    [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.51 : Field K']
+    [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.54 : Algebra K K'],
+  IntermediateField.FG Top.top → (let good :
+    Set
+      (TopCat.carrier
+        (AlgebraicGeometry.PresheafedSpace.carrier
+          (AlgebraicGeometry.SheafedSpace.toPresheafedSpace
+            (AlgebraicGeometry.LocallyRingedSpace.toSheafedSpace
+              (AlgebraicGeometry.Scheme.toLocallyRingedSpace X))))) :=
+    Compl.compl (OAI.NumberTheory.Vojta.E π D);
+  let incl : Quiver.Hom (OAI.NumberTheory.Vojta.sp K') (OAI.NumberTheory.Vojta.sp K) :=
+    OAI.NumberTheory.Vojta.spMap (Algebra.algebraMap K K');
+  And
+    (Eq D EmptyCollection.emptyCollection → Set.Finite
+      (Set.ofPred
+        (fun (x : Quiver.Hom (OAI.NumberTheory.Vojta.sp K') X) =>
+        And (Eq (CategoryTheory.CategoryStruct.comp x π) incl)
+          (LE.le
+            (Set.range
+              (DFunLike.coe
+                (CategoryTheory.ConcreteCategory.hom
+                  (AlgebraicGeometry.PresheafedSpace.Hom.base
+                    (AlgebraicGeometry.LocallyRingedSpace.Hom.toHom (AlgebraicGeometry.Scheme.Hom.toLRSHom' x))))))
+            good))))
+    (forall {A : Type 0} [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.130 : CommRing A]
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.133 : Algebra.FiniteType Int A]
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.139 : Algebra A K']
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.143 : IsFractionRing A K']
+      {M : AlgebraicGeometry.Scheme} (m : Quiver.Hom M (OAI.NumberTheory.Vojta.sp A))
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.154 : AlgebraicGeometry.IsSeparated m]
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.157 : AlgebraicGeometry.LocallyOfFiniteType m]
+      [inst._@.OAI.NumberTheory.Vojta.Main.1829521257._hygCtx._hyg.160 : AlgebraicGeometry.QuasiCompact m],
+    let generic : Quiver.Hom (OAI.NumberTheory.Vojta.sp K') (OAI.NumberTheory.Vojta.sp A) :=
+      OAI.NumberTheory.Vojta.spMap (Algebra.algebraMap A K');
+    let W : AlgebraicGeometry.Scheme.Opens X := TopologicalSpace.Opens.mk (Compl.compl D) _;
+    forall (e :
+        CategoryTheory.Iso (CategoryTheory.Limits.pullback m generic)
+          (CategoryTheory.Limits.pullback (CategoryTheory.CategoryStruct.comp (AlgebraicGeometry.Scheme.Opens.ι W) π)
+            incl)),
+    Eq
+        (CategoryTheory.CategoryStruct.comp (CategoryTheory.Iso.hom e)
+          (CategoryTheory.Limits.pullback.snd
+            (CategoryTheory.CategoryStruct.comp (AlgebraicGeometry.Scheme.Opens.ι W) π) incl))
+        (CategoryTheory.Limits.pullback.snd m generic) →
+    Set.Finite
+      (Set.ofPred
+        (fun (s : OAI.NumberTheory.Vojta.sectionsOf m) =>
+        LE.le
+          (Set.range
+            (DFunLike.coe
+              (CategoryTheory.ConcreteCategory.hom
+                (AlgebraicGeometry.PresheafedSpace.Hom.base
+                  (AlgebraicGeometry.LocallyRingedSpace.Hom.toHom
+                    (AlgebraicGeometry.Scheme.Hom.toLRSHom'
+                      (CategoryTheory.CategoryStruct.comp (OAI.NumberTheory.Vojta.sectionBC s generic)
+                        (CategoryTheory.CategoryStruct.comp (CategoryTheory.Iso.hom e)
+                          (CategoryTheory.CategoryStruct.comp
+                            (CategoryTheory.Limits.pullback.fst
+                              (CategoryTheory.CategoryStruct.comp (AlgebraicGeometry.Scheme.Opens.ι W) π) incl)
+                            (AlgebraicGeometry.Scheme.Opens.ι W)))))))))) good)))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+

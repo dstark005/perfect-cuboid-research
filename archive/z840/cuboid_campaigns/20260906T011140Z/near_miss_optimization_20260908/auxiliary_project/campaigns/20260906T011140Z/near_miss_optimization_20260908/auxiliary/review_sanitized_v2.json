@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "manifest": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/sanitized_v2/build_manifest.json",
+  "manifest_sha256": "bbf737186347323b9ef7a5eb060496d0855f984e30632d30d36988210329e5d6",
+  "bundle": "409277e916a10fb2e1b5661b7ea65f962066ace9066493eaed59b058f625e35e",
+  "sanitized": true,
+  "native_groups": 16,
+  "independent_ffi_cases": 0,
+  "real_six_length_records": 2048,
+  "artifacts": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/TEST_ONLY_REVIEW_jnojsr3k",
+  "scope": "Correctness controls; elapsed values in raw CLI summaries are not benchmark results",
+  "script_sha256": "2a5858e162e5db72ef9658d822a1837d612e3a6af876c6e8e975efb4a145c1c4"
+}

@@ -1,0 +1,338 @@
+{
+  "created_utc": "2026-09-06T02:05:46.405447+00:00",
+  "campaign_id": "20260906T011140Z",
+  "GPU_used": false,
+  "services_changed": false,
+  "snapshot": {
+    "path": "/home/researcher/perfect_cuboid_1000/data/gpu_campaign/status.json",
+    "sha256": "1138d1dd41473686bcc11907f14c2e557cbfa428d92c20ce56216513144ea761",
+    "updated_at": "2026-09-06T02:05:43Z",
+    "collector_checked_at": "2026-09-06T02:05:44Z"
+  },
+  "planned_odd_inputs": 12500000000000,
+  "completed_odd_inputs": 8093316587,
+  "per_device": [
+    {
+      "id": "v100-1",
+      "name": "V100 #1",
+      "rate_odd_inputs_s": 4191991.443734155,
+      "current_rate_share_percent": 28.406635173410976,
+      "completed_odd_inputs": 2264007983,
+      "share_of_already_completed_work_percent": 27.973797375436835,
+      "utilization_percent": "100",
+      "telemetry_at": "2026-09-06T02:05:36Z",
+      "temperature_c": "43",
+      "memory_used_mib": "4310",
+      "memory_total_mib": "32768"
+    },
+    {
+      "id": "v100-2",
+      "name": "V100 #2",
+      "rate_odd_inputs_s": 4199072.0750718955,
+      "current_rate_share_percent": 28.45461640474418,
+      "completed_odd_inputs": 2270119893,
+      "share_of_already_completed_work_percent": 28.04931536530291,
+      "utilization_percent": "100",
+      "telemetry_at": "2026-09-06T02:05:36Z",
+      "temperature_c": "43",
+      "memory_used_mib": "4310",
+      "memory_total_mib": "32768"
+    },
+    {
+      "id": "v100-3",
+      "name": "V100 #3",
+      "rate_odd_inputs_s": 4251655.299528182,
+      "current_rate_share_percent": 28.810941672440986,
+      "completed_odd_inputs": 2280324553,
+      "share_of_already_completed_work_percent": 28.175402858486994,
+      "utilization_percent": "100",
+      "telemetry_at": "2026-09-06T02:05:43Z",
+      "temperature_c": "42",
+      "memory_used_mib": "4310",
+      "memory_total_mib": "32768"
+    },
+    {
+      "id": "p600",
+      "name": "Quadro P600",
+      "rate_odd_inputs_s": 238299.6424045182,
+      "current_rate_share_percent": 1.6148150812324833,
+      "completed_odd_inputs": 138941398,
+      "share_of_already_completed_work_percent": 1.7167424072249504,
+      "utilization_percent": "0",
+      "telemetry_at": "2026-09-06T02:05:37Z",
+      "temperature_c": "62",
+      "memory_used_mib": "11",
+      "memory_total_mib": "2048"
+    },
+    {
+      "id": "rtx3050",
+      "name": "RTX 3050 Laptop",
+      "rate_odd_inputs_s": 1876067.0516556227,
+      "current_rate_share_percent": 12.712991668171382,
+      "completed_odd_inputs": 1139922760,
+      "share_of_already_completed_work_percent": 14.084741993548311,
+      "utilization_percent": "100",
+      "telemetry_at": "2026-09-06T02:05:41Z",
+      "temperature_c": "84",
+      "memory_used_mib": "1087",
+      "memory_total_mib": "4096"
+    }
+  ],
+  "live_rate_model": {
+    "rate_kind": "Coordinator EMA: 75% previous estimate +25% latest completed chunk count/wall_seconds; initially seeded from planning rates.",
+    "total_rate_odd_inputs_s": 14757085.512394372,
+    "scenarios": [
+      {
+        "name": "three_v100",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3"
+        ],
+        "rate_odd_inputs_s": 12642718.818334233,
+        "throughput_factor_vs_three_v100": 1.0,
+        "throughput_increase_percent": 0.0,
+        "full_plan_seconds": 988711.3823865745,
+        "full_plan_days": 11.44341877762239,
+        "time_saved_seconds_vs_three_v100": 0.0,
+        "time_saved_hours_vs_three_v100": 0.0,
+        "duration_reduction_percent": 0.0
+      },
+      {
+        "name": "three_v100_plus_p600",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3",
+          "p600"
+        ],
+        "rate_odd_inputs_s": 12881018.46073875,
+        "throughput_factor_vs_three_v100": 1.0188487655091196,
+        "throughput_increase_percent": 1.8848765509119625,
+        "full_plan_seconds": 970420.1603390219,
+        "full_plan_days": 11.23171481873868,
+        "time_saved_seconds_vs_three_v100": 18291.222047552583,
+        "time_saved_hours_vs_three_v100": 5.080895013209051,
+        "duration_reduction_percent": 1.850006217527389
+      },
+      {
+        "name": "three_v100_plus_rtx3050",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3",
+          "rtx3050"
+        ],
+        "rate_odd_inputs_s": 14518785.869989855,
+        "throughput_factor_vs_three_v100": 1.1483911078473867,
+        "throughput_increase_percent": 14.839110784738674,
+        "full_plan_seconds": 860953.5337136792,
+        "full_plan_days": 9.964739973537954,
+        "time_saved_seconds_vs_three_v100": 127757.84867289534,
+        "time_saved_hours_vs_three_v100": 35.48829129802648,
+        "duration_reduction_percent": 12.921652460853695
+      },
+      {
+        "name": "all_five",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3",
+          "p600",
+          "rtx3050"
+        ],
+        "rate_odd_inputs_s": 14757085.512394372,
+        "throughput_factor_vs_three_v100": 1.1672398733565066,
+        "throughput_increase_percent": 16.72398733565066,
+        "full_plan_seconds": 847050.7262088668,
+        "full_plan_days": 9.803827849639662,
+        "time_saved_seconds_vs_three_v100": 141660.65617770771,
+        "time_saved_hours_vs_three_v100": 39.350182271585474,
+        "duration_reduction_percent": 14.327806749403848
+      }
+    ]
+  },
+  "pilot_40T_context": {
+    "remote_path": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/code/remote_sustained_result.json",
+    "remote_sha256": "a15d0d5f2e28b511d84ca10a82304f4f3b47abcd6222e1c0d5d2577176fd1aa8",
+    "local_path": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/audit/local_high_range_pilot.json",
+    "local_sha256": "8853355dc18557f3b987f6f05978dcb4152c6b263b59ada7a6567441911a1415",
+    "remote_sample_sizes": {
+      "v100-2": 200000000,
+      "v100-3": 200000000,
+      "v100-1": 200000000,
+      "p600": 12000000
+    },
+    "local_rtx3050_sample_size": 4000000,
+    "native_internal_rates": {
+      "v100-2": 4061706.583697374,
+      "v100-3": 4059056.3473331267,
+      "v100-1": 4062204.9506294844,
+      "p600": 226260.52851518075,
+      "rtx3050": 1898969.1445998542
+    },
+    "native_internal_scenarios": [
+      {
+        "name": "three_v100",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3"
+        ],
+        "rate_odd_inputs_s": 12182967.881659985,
+        "throughput_factor_vs_three_v100": 1.0,
+        "throughput_increase_percent": 0.0,
+        "full_plan_seconds": 1026022.5686728823,
+        "full_plan_days": 11.875261211491694,
+        "time_saved_seconds_vs_three_v100": 0.0,
+        "time_saved_hours_vs_three_v100": 0.0,
+        "duration_reduction_percent": 0.0
+      },
+      {
+        "name": "three_v100_plus_p600",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3",
+          "p600"
+        ],
+        "rate_odd_inputs_s": 12409228.410175165,
+        "throughput_factor_vs_three_v100": 1.0185718726925144,
+        "throughput_increase_percent": 1.8571872692514368,
+        "full_plan_seconds": 1007314.8455991353,
+        "full_plan_days": 11.65873663887888,
+        "time_saved_seconds_vs_three_v100": 18707.72307374701,
+        "time_saved_hours_vs_three_v100": 5.196589742707502,
+        "duration_reduction_percent": 1.8233247147715903
+      },
+      {
+        "name": "three_v100_plus_rtx3050",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3",
+          "rtx3050"
+        ],
+        "rate_odd_inputs_s": 14081937.02625984,
+        "throughput_factor_vs_three_v100": 1.155870815965831,
+        "throughput_increase_percent": 15.587081596583108,
+        "full_plan_seconds": 887661.9726881422,
+        "full_plan_days": 10.273865424631275,
+        "time_saved_seconds_vs_three_v100": 138360.59598474007,
+        "time_saved_hours_vs_three_v100": 38.43349888465002,
+        "duration_reduction_percent": 13.485141575755378
+      },
+      {
+        "name": "all_five",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3",
+          "p600",
+          "rtx3050"
+        ],
+        "rate_odd_inputs_s": 14308197.55477502,
+        "throughput_factor_vs_three_v100": 1.1744426886583454,
+        "throughput_increase_percent": 17.444268865834545,
+        "full_plan_seconds": 873625.0636844487,
+        "full_plan_days": 10.111401200051489,
+        "time_saved_seconds_vs_three_v100": 152397.50498843356,
+        "time_saved_hours_vs_three_v100": 42.33264027456488,
+        "duration_reduction_percent": 14.853231268153621
+      }
+    ],
+    "process_wall_rates": {
+      "v100-2": 3943727.5493114893,
+      "v100-3": 3938905.1169006927,
+      "v100-1": 3934321.1814512853,
+      "p600": 220386.01229787525,
+      "rtx3050": 1467809.7696132737
+    },
+    "process_wall_scenarios": [
+      {
+        "name": "three_v100",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3"
+        ],
+        "rate_odd_inputs_s": 11816953.847663468,
+        "throughput_factor_vs_three_v100": 1.0,
+        "throughput_increase_percent": 0.0,
+        "full_plan_seconds": 1057802.218840991,
+        "full_plan_days": 12.243081236585542,
+        "time_saved_seconds_vs_three_v100": 0.0,
+        "time_saved_hours_vs_three_v100": 0.0,
+        "duration_reduction_percent": 0.0
+      },
+      {
+        "name": "three_v100_plus_p600",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3",
+          "p600"
+        ],
+        "rate_odd_inputs_s": 12037339.859961342,
+        "throughput_factor_vs_three_v100": 1.0186499850248167,
+        "throughput_increase_percent": 1.864998502481674,
+        "full_plan_seconds": 1038435.4139221042,
+        "full_plan_days": 12.018928401876206,
+        "time_saved_seconds_vs_three_v100": 19366.804918886744,
+        "time_saved_hours_vs_three_v100": 5.379668033024096,
+        "duration_reduction_percent": 1.830853119225495
+      },
+      {
+        "name": "three_v100_plus_rtx3050",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3",
+          "rtx3050"
+        ],
+        "rate_odd_inputs_s": 13284763.617276741,
+        "throughput_factor_vs_three_v100": 1.1242121944906724,
+        "throughput_increase_percent": 12.421219449067245,
+        "full_plan_seconds": 940927.5437723136,
+        "full_plan_days": 10.890365089957333,
+        "time_saved_seconds_vs_three_v100": 116874.67506867729,
+        "time_saved_hours_vs_three_v100": 32.46518751907703,
+        "duration_reduction_percent": 11.048821129977792
+      },
+      {
+        "name": "all_five",
+        "devices": [
+          "v100-1",
+          "v100-2",
+          "v100-3",
+          "p600",
+          "rtx3050"
+        ],
+        "rate_odd_inputs_s": 13505149.629574616,
+        "throughput_factor_vs_three_v100": 1.1428621795154892,
+        "throughput_increase_percent": 14.286217951548918,
+        "full_plan_seconds": 925572.8624158697,
+        "full_plan_days": 10.712648870554048,
+        "time_saved_seconds_vs_three_v100": 132229.3564251212,
+        "time_saved_hours_vs_three_v100": 36.73037678475589,
+        "duration_reduction_percent": 12.500385617455201
+      }
+    ],
+    "limitation": "Remote pilots lasted about50 seconds; laptop pilot only2.7 seconds. Wall figures include startup. Internal figures exclude startup. Neither is a10-day sustained-average forecast."
+  },
+  "formulas": {
+    "rate_share": "r_i / sum(r_j)",
+    "completed_share": "completed_i / sum(completed_j)",
+    "speedup": "(R_V100 + R_added) / R_V100",
+    "duration": "12.5e12 / rate",
+    "duration_reduction": "1 - R_V100 / (R_V100 + R_added)"
+  },
+  "limitations": [
+    "Current rate shares are projected contributions if current EMA rates persist, not fixed assigned fractions.",
+    "Completed shares count accepted finished chunks and exclude in-flight work; startup and chunk boundaries affect them.",
+    "Hypothetical subset totals assume other GPU rates stay unchanged when a device is removed; no new subset experiment was run.",
+    "Duration estimates use the same full12.5trillion-input plan, not the shrinking remaining workload, and assume uninterrupted constant rates.",
+    "Utilization is reported device activity, not a percentage of theoretical arithmetic throughput.",
+    "Increasing odd edge, rare expensive inputs, laptop thermals and downtime can change the sustained rate."
+  ]
+}

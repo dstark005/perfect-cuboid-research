@@ -1,0 +1,383 @@
+m=2 rank_bounds=[0, 0] rational_points=[[0], [0, 0], [5, -20], [5, 20], [9, 0], [25, 0], [45, -180], [45, 180]]
+Euler_brick=[1008, 1100, 1155, 1492, 1533, 1595] main_ratios=[782/373, 147/73, 55/29] main_rank_bounds=[[1, 1], [2, 2], [1, 1]]
+excluded_m=2 quotient=main conductor=15 rank_bounds=[0, 0]
+excluded_m=3/2 quotient=main conductor=195 rank_bounds=[0, 0]
+excluded_m=4/3 quotient=main conductor=210 rank_bounds=[0, 0]
+excluded_m=5/3 quotient=reciprocal conductor=245616 rank_bounds=[0, 0] torsion_order=4
+excluded_m=7/3 quotient=main conductor=48720 rank_bounds=[0, 0]
+excluded_m=5/4 quotient=main conductor=1230 rank_bounds=[0, 0]
+excluded_m=9/4 quotient=main conductor=37830 rank_bounds=[0, 0]
+excluded_m=6/5 quotient=main conductor=10065 rank_bounds=[0, 0]
+excluded_m=8/5 quotient=reciprocal conductor=147725760 rank_bounds=[0, 0] torsion_order=4
+excluded_m=12/5 quotient=main conductor=46410 rank_bounds=[0, 0]
+excluded_m=7/6 quotient=main conductor=23205 rank_bounds=[0, 0]
+excluded_m=11/6 quotient=main conductor=440385 rank_bounds=[0, 0]
+excluded_m=13/6 quotient=reciprocal conductor=30593947440 rank_bounds=[0, 0] torsion_order=4
+excluded_m=9/7 quotient=main conductor=21840 rank_bounds=[0, 0]
+excluded_m=11/7 quotient=main conductor=314160 rank_bounds=[0, 0]
+excluded_m=12/7 quotient=main conductor=770070 rank_bounds=[0, 0]
+excluded_m=13/7 quotient=main conductor=2380560 rank_bounds=[0, 0]
+excluded_m=9/8 quotient=main conductor=14790 rank_bounds=[0, 0]
+excluded_m=10/9 quotient=main conductor=51585 rank_bounds=[0, 0]
+excluded_m=11/9 quotient=main conductor=266640 rank_bounds=[0, 0]
+excluded_m=13/9 quotient=reciprocal conductor=6116880 rank_bounds=[0, 0] torsion_order=4
+excluded_m=14/9 quotient=reciprocal conductor=18611474880 rank_bounds=[0, 0] torsion_order=4
+excluded_m=19/9 quotient=reciprocal conductor=38641708560 rank_bounds=[0, 0] torsion_order=4
+excluded_m=20/9 quotient=reciprocal conductor=985122570432 rank_bounds=[0, 0] torsion_order=4
+excluded_m=11/10 quotient=reciprocal conductor=3138429840 rank_bounds=[0, 0] torsion_order=4
+excluded_m=13/10 quotient=main conductor=1206465 rank_bounds=[0, 0]
+excluded_m=17/10 quotient=main conductor=694365 rank_bounds=[0, 0]
+excluded_m=19/10 quotient=reciprocal conductor=96600115920 rank_bounds=[0, 0] torsion_order=4
+excluded_m=21/10 quotient=reciprocal conductor=2279904748880 rank_bounds=[0, 0] torsion_order=4
+excluded_m=23/10 quotient=main conductor=31031715 rank_bounds=[0, 0]
+excluded_m=12/11 quotient=main conductor=402270 rank_bounds=[0, 0]
+excluded_m=13/11 quotient=main conductor=995280 rank_bounds=[0, 0]
+excluded_m=16/11 quotient=main conductor=124410 rank_bounds=[0, 0]
+excluded_m=17/11 quotient=main conductor=12880560 rank_bounds=[0, 0]
+excluded_m=18/11 quotient=main conductor=2981055 rank_bounds=[0, 0]
+excluded_m=19/11 quotient=main conductor=12088560 rank_bounds=[0, 0]
+excluded_m=20/11 quotient=reciprocal conductor=288339539136 rank_bounds=[0, 0] torsion_order=4
+excluded_m=24/11 quotient=reciprocal conductor=15249535421120 rank_bounds=[0, 0] torsion_order=4
+excluded_m=26/11 quotient=main conductor=63253905 rank_bounds=[0, 0]
+excluded_m=13/12 quotient=main conductor=122070 rank_bounds=[0, 0]
+excluded_m=17/12 quotient=reciprocal conductor=1738893360 rank_bounds=[0, 0] torsion_order=4
+excluded_m=19/12 quotient=main conductor=12492690 rank_bounds=[0, 0]
+excluded_m=23/12 quotient=main conductor=35756490 rank_bounds=[0, 0]
+excluded_m=25/12 quotient=reciprocal conductor=5462775235632 rank_bounds=[0, 0] torsion_order=4
+excluded_m=14/13 quotient=reciprocal conductor=5756861760 rank_bounds=[0, 0] torsion_order=4
+excluded_m=15/13 quotient=main conductor=4302480 rank_bounds=[0, 0]
+excluded_m=16/13 quotient=main conductor=192270 rank_bounds=[0, 0]
+excluded_m=17/13 quotient=main conductor=12146160 rank_bounds=[0, 0]
+excluded_m=18/13 quotient=main conductor=2980185 rank_bounds=[0, 0]
+excluded_m=19/13 quotient=main conductor=3141840 rank_bounds=[0, 0]
+excluded_m=20/13 quotient=reciprocal conductor=138993062208 rank_bounds=[0, 0] torsion_order=4
+excluded_m=21/13 quotient=main conductor=22648080 rank_bounds=[0, 0]
+excluded_m=22/13 quotient=reciprocal conductor=570517846080 rank_bounds=[0, 0] torsion_order=4
+excluded_m=23/13 quotient=main conductor=25044240 rank_bounds=[0, 0]
+excluded_m=25/13 quotient=reciprocal conductor=144542103888 rank_bounds=[0, 0] torsion_order=4
+excluded_m=27/13 quotient=main conductor=9806160 rank_bounds=[0, 0]
+excluded_m=28/13 quotient=reciprocal conductor=20334701999040 rank_bounds=[0, 0] torsion_order=4
+excluded_m=29/13 quotient=main conductor=63969360 rank_bounds=[0, 0]
+excluded_m=30/13 quotient=main conductor=152380605 rank_bounds=[0, 0]
+excluded_m=31/13 quotient=main conductor=120222960 rank_bounds=[0, 0]
+excluded_m=15/14 quotient=main conductor=1281945 rank_bounds=[0, 0]
+excluded_m=23/14 quotient=main conductor=2591295 rank_bounds=[0, 0]
+excluded_m=25/14 quotient=reciprocal conductor=1038610805232 rank_bounds=[0, 0] torsion_order=4
+excluded_m=29/14 quotient=main conductor=135779595 rank_bounds=[0, 0]
+excluded_m=31/14 quotient=reciprocal conductor=8479697706480 rank_bounds=[0, 0] torsion_order=4
+excluded_m=16/15 quotient=main conductor=447330 rank_bounds=[0, 0]
+excluded_m=19/15 quotient=reciprocal conductor=86285663760 rank_bounds=[0, 0] torsion_order=4
+excluded_m=22/15 quotient=main conductor=30299115 rank_bounds=[0, 0]
+excluded_m=26/15 quotient=reciprocal conductor=24817578498240 rank_bounds=[0, 0] torsion_order=4
+excluded_m=21/16 quotient=reciprocal conductor=139596888560 rank_bounds=[0, 0] torsion_order=4
+excluded_m=23/16 quotient=main conductor=9858030 rank_bounds=[0, 0]
+excluded_m=29/16 quotient=main conductor=12407070 rank_bounds=[0, 0]
+excluded_m=37/16 quotient=main conductor=5353530 rank_bounds=[0, 0]
+excluded_m=18/17 quotient=reciprocal conductor=1337019302080 rank_bounds=[0, 0] torsion_order=4
+excluded_m=19/17 quotient=main conductor=1007760 rank_bounds=[0, 0]
+excluded_m=21/17 quotient=reciprocal conductor=263335930960 rank_bounds=[0, 0] torsion_order=4
+excluded_m=22/17 quotient=main conductor=28187445 rank_bounds=[0, 0]
+excluded_m=23/17 quotient=main conductor=38380560 rank_bounds=[0, 0]
+excluded_m=25/17 quotient=reciprocal conductor=49197907248 rank_bounds=[0, 0] torsion_order=4
+excluded_m=27/17 quotient=main conductor=22843920 rank_bounds=[0, 0]
+excluded_m=29/17 quotient=main conductor=307513680 rank_bounds=[0, 0]
+excluded_m=32/17 quotient=main conductor=4687410 rank_bounds=[0, 0]
+excluded_m=33/17 quotient=main conductor=30922320 rank_bounds=[0, 0]
+excluded_m=36/17 quotient=reciprocal conductor=584146356130880 rank_bounds=[0, 0] torsion_order=4
+excluded_m=37/17 quotient=main conductor=125145840 rank_bounds=[0, 0]
+excluded_m=38/17 quotient=reciprocal conductor=317780496707520 rank_bounds=[0, 0] torsion_order=4
+excluded_m=19/18 quotient=main conductor=1444665 rank_bounds=[0, 0]
+excluded_m=23/18 quotient=main conductor=12065685 rank_bounds=[0, 0]
+excluded_m=31/18 quotient=main conductor=10874955 rank_bounds=[0, 0]
+excluded_m=20/19 quotient=main conductor=5639010 rank_bounds=[0, 0]
+excluded_m=22/19 quotient=reciprocal conductor=77512868160 rank_bounds=[0, 0] torsion_order=4
+excluded_m=23/19 quotient=main conductor=65340240 rank_bounds=[0, 0]
+excluded_m=25/19 quotient=main conductor=24728880 rank_bounds=[0, 0]
+excluded_m=26/19 quotient=reciprocal conductor=709553893440 rank_bounds=[0, 0] torsion_order=4
+excluded_m=27/19 quotient=main conductor=11431920 rank_bounds=[0, 0]
+excluded_m=28/19 quotient=main conductor=42944370 rank_bounds=[0, 0]
+excluded_m=29/19 quotient=main conductor=79476240 rank_bounds=[0, 0]
+excluded_m=30/19 quotient=main conductor=27672645 rank_bounds=[0, 0]
+excluded_m=31/19 quotient=main conductor=93438960 rank_bounds=[0, 0]
+excluded_m=32/19 quotient=reciprocal conductor=16354812077760 rank_bounds=[0, 0] torsion_order=4
+excluded_m=33/19 quotient=reciprocal conductor=2666045105360 rank_bounds=[0, 0] torsion_order=4
+excluded_m=36/19 quotient=reciprocal conductor=545557784685760 rank_bounds=[0, 0] torsion_order=4
+excluded_m=37/19 quotient=main conductor=204319920 rank_bounds=[0, 0]
+excluded_m=39/19 quotient=main conductor=1617691920 rank_bounds=[0, 0]
+excluded_m=40/19 quotient=main conductor=461639010 rank_bounds=[0, 0]
+excluded_m=42/19 quotient=reciprocal conductor=93911553250240 rank_bounds=[0, 0] torsion_order=4
+excluded_m=43/19 quotient=reciprocal conductor=4310478747120 rank_bounds=[0, 0] torsion_order=4
+excluded_m=45/19 quotient=reciprocal conductor=16875647868976 rank_bounds=[0, 0] torsion_order=4
+excluded_m=29/20 quotient=main conductor=7557690 rank_bounds=[0, 0]
+excluded_m=31/20 quotient=main conductor=236691510 rank_bounds=[0, 0]
+excluded_m=33/20 quotient=main conductor=338553930 rank_bounds=[0, 0]
+excluded_m=43/20 quotient=main conductor=467094810 rank_bounds=[0, 0]
+excluded_m=47/20 quotient=reciprocal conductor=59288716627440 rank_bounds=[0, 0] torsion_order=4
+excluded_m=22/21 quotient=main conductor=1837605 rank_bounds=[0, 0]
+excluded_m=23/21 quotient=reciprocal conductor=892843662480 rank_bounds=[0, 0] torsion_order=4
+excluded_m=25/21 quotient=reciprocal conductor=1595293876176 rank_bounds=[0, 0] torsion_order=4
+excluded_m=26/21 quotient=main conductor=71661135 rank_bounds=[0, 0]
+excluded_m=31/21 quotient=main conductor=474605040 rank_bounds=[0, 0]
+excluded_m=37/21 quotient=main conductor=326277840 rank_bounds=[0, 0]
+excluded_m=38/21 quotient=reciprocal conductor=830419599696960 rank_bounds=[0, 0] torsion_order=4
+excluded_m=40/21 quotient=main conductor=496758990 rank_bounds=[0, 0]
+excluded_m=44/21 quotient=main conductor=1641770130 rank_bounds=[0, 0]
+excluded_m=46/21 quotient=main conductor=413735385 rank_bounds=[0, 0]
+excluded_m=47/21 quotient=reciprocal conductor=80713717964880 rank_bounds=[0, 0] torsion_order=4
+excluded_m=25/22 quotient=reciprocal conductor=11366149872 rank_bounds=[0, 0] torsion_order=4
+excluded_m=29/22 quotient=reciprocal conductor=141678934320 rank_bounds=[0, 0] torsion_order=4
+excluded_m=31/22 quotient=main conductor=4608615 rank_bounds=[0, 0]
+excluded_m=35/22 quotient=reciprocal conductor=41871974306448 rank_bounds=[0, 0] torsion_order=4
+excluded_m=37/22 quotient=main conductor=667441335 rank_bounds=[0, 0]
+excluded_m=39/22 quotient=main conductor=891970365 rank_bounds=[0, 0]
+excluded_m=43/22 quotient=main conductor=1506289785 rank_bounds=[0, 0]
+excluded_m=45/22 quotient=main conductor=637950885 rank_bounds=[0, 0]
+excluded_m=51/22 quotient=main conductor=3663860145 rank_bounds=[0, 0]
+excluded_m=24/23 quotient=reciprocal conductor=15052444863040 rank_bounds=[0, 0] torsion_order=4
+excluded_m=28/23 quotient=main conductor=107810430 rank_bounds=[0, 0]
+excluded_m=30/23 quotient=main conductor=182904855 rank_bounds=[0, 0]
+excluded_m=35/23 quotient=reciprocal conductor=3568352852784 rank_bounds=[0, 0] torsion_order=4
+excluded_m=42/23 quotient=reciprocal conductor=2076254283596480 rank_bounds=[0, 0] torsion_order=4
+excluded_m=43/23 quotient=reciprocal conductor=18445593067440 rank_bounds=[0, 0] torsion_order=4
+excluded_m=47/23 quotient=main conductor=67194960 rank_bounds=[0, 0]
+excluded_m=49/23 quotient=reciprocal conductor=32557823940720 rank_bounds=[0, 0] torsion_order=4
+excluded_m=51/23 quotient=reciprocal conductor=842151565265360 rank_bounds=[0, 0] torsion_order=4
+excluded_m=52/23 quotient=main conductor=841000290 rank_bounds=[0, 0]
+excluded_m=53/23 quotient=main conductor=9277370160 rank_bounds=[0, 0]
+excluded_m=49/24 quotient=main conductor=45637410 rank_bounds=[0, 0]
+excluded_m=53/24 quotient=reciprocal conductor=2381310266245680 rank_bounds=[0, 0] torsion_order=4
+excluded_m=26/25 quotient=reciprocal conductor=652023314880 rank_bounds=[0, 0] torsion_order=4
+excluded_m=27/25 quotient=main conductor=2112240 rank_bounds=[0, 0]
+excluded_m=28/25 quotient=main conductor=15682170 rank_bounds=[0, 0]
+excluded_m=31/25 quotient=main conductor=41299440 rank_bounds=[0, 0]
+excluded_m=34/25 quotient=reciprocal conductor=1901206956480 rank_bounds=[0, 0] torsion_order=4
+excluded_m=38/25 quotient=reciprocal conductor=7872110675520 rank_bounds=[0, 0] torsion_order=4
+excluded_m=43/25 quotient=main conductor=217019280 rank_bounds=[0, 0]
+excluded_m=44/25 quotient=main conductor=369321810 rank_bounds=[0, 0]
+excluded_m=47/25 quotient=main conductor=175821360 rank_bounds=[0, 0]
+excluded_m=49/25 quotient=reciprocal conductor=18819920982480 rank_bounds=[0, 0] torsion_order=4
+excluded_m=53/25 quotient=reciprocal conductor=26366081261520 rank_bounds=[0, 0] torsion_order=4
+excluded_m=54/25 quotient=reciprocal conductor=643483218875840 rank_bounds=[0, 0] torsion_order=4
+excluded_m=57/25 quotient=main conductor=362141520 rank_bounds=[0, 0]
+excluded_m=58/25 quotient=main conductor=1584251295 rank_bounds=[0, 0]
+excluded_m=59/25 quotient=main conductor=3459387120 rank_bounds=[0, 0]
+excluded_m=27/26 quotient=main conductor=2904135 rank_bounds=[0, 0]
+excluded_m=29/26 quotient=main conductor=94364985 rank_bounds=[0, 0]
+excluded_m=33/26 quotient=main conductor=312717405 rank_bounds=[0, 0]
+excluded_m=35/26 quotient=main conductor=158286765 rank_bounds=[0, 0]
+excluded_m=37/26 quotient=reciprocal conductor=1515042569040 rank_bounds=[0, 0] torsion_order=4
+excluded_m=41/26 quotient=reciprocal conductor=54627934255440 rank_bounds=[0, 0] torsion_order=4
+excluded_m=43/26 quotient=main conductor=331132035 rank_bounds=[0, 0]
+excluded_m=45/26 quotient=main conductor=710511555 rank_bounds=[0, 0]
+excluded_m=49/26 quotient=main conductor=96602415 rank_bounds=[0, 0]
+excluded_m=53/26 quotient=main conductor=569076105 rank_bounds=[0, 0]
+excluded_m=55/26 quotient=main conductor=230220705 rank_bounds=[0, 0]
+excluded_m=57/26 quotient=main conductor=1496675505 rank_bounds=[0, 0]
+excluded_m=59/26 quotient=main conductor=8943515295 rank_bounds=[0, 0]
+excluded_m=61/26 quotient=main conductor=10617369945 rank_bounds=[0, 0]
+excluded_m=28/27 quotient=reciprocal conductor=6035848906560 rank_bounds=[0, 0] torsion_order=4
+excluded_m=29/27 quotient=main conductor=7649040 rank_bounds=[0, 0]
+excluded_m=31/27 quotient=reciprocal conductor=108778946640 rank_bounds=[0, 0] torsion_order=4
+excluded_m=32/27 quotient=reciprocal conductor=26738477586240 rank_bounds=[0, 0] torsion_order=4
+excluded_m=35/27 quotient=reciprocal conductor=908812074864 rank_bounds=[0, 0] torsion_order=4
+excluded_m=37/27 quotient=main conductor=9315120 rank_bounds=[0, 0]
+excluded_m=38/27 quotient=reciprocal conductor=3029928982080 rank_bounds=[0, 0] torsion_order=4
+excluded_m=40/27 quotient=reciprocal conductor=42281920604352 rank_bounds=[0, 0] torsion_order=4
+excluded_m=43/27 quotient=main conductor=93117360 rank_bounds=[0, 0]
+excluded_m=46/27 quotient=main conductor=272275035 rank_bounds=[0, 0]
+excluded_m=47/27 quotient=main conductor=613101840 rank_bounds=[0, 0]
+excluded_m=49/27 quotient=main conductor=109900560 rank_bounds=[0, 0]
+excluded_m=52/27 quotient=main conductor=105770730 rank_bounds=[0, 0]
+excluded_m=53/27 quotient=main conductor=292521840 rank_bounds=[0, 0]
+excluded_m=58/27 quotient=main conductor=938299785 rank_bounds=[0, 0]
+excluded_m=59/27 quotient=main conductor=256338480 rank_bounds=[0, 0]
+excluded_m=65/27 quotient=main conductor=3377240880 rank_bounds=[0, 0]
+excluded_m=29/28 quotient=main conductor=1504230 rank_bounds=[0, 0]
+excluded_m=31/28 quotient=main conductor=134047410 rank_bounds=[0, 0]
+excluded_m=33/28 quotient=main conductor=263924430 rank_bounds=[0, 0]
+excluded_m=41/28 quotient=main conductor=1269174270 rank_bounds=[0, 0]
+excluded_m=43/28 quotient=main conductor=1688095290 rank_bounds=[0, 0]
+excluded_m=45/28 quotient=main conductor=13812330 rank_bounds=[0, 0]
+excluded_m=47/28 quotient=reciprocal conductor=77099819114640 rank_bounds=[0, 0] torsion_order=4
+excluded_m=53/28 quotient=main conductor=39990090 rank_bounds=[0, 0]
+excluded_m=57/28 quotient=main conductor=7933193310 rank_bounds=[0, 0]
+excluded_m=32/29 quotient=main conductor=19795110 rank_bounds=[0, 0]
+excluded_m=37/29 quotient=reciprocal conductor=598434991440 rank_bounds=[0, 0] torsion_order=4
+excluded_m=39/29 quotient=main conductor=1816566960 rank_bounds=[0, 0]
+excluded_m=43/29 quotient=main conductor=563544240 rank_bounds=[0, 0]
+excluded_m=46/29 quotient=main conductor=502941345 rank_bounds=[0, 0]
+excluded_m=47/29 quotient=main conductor=379132080 rank_bounds=[0, 0]
+excluded_m=48/29 quotient=reciprocal conductor=5293106539138880 rank_bounds=[0, 0] torsion_order=4
+excluded_m=52/29 quotient=main conductor=184432170 rank_bounds=[0, 0]
+excluded_m=53/29 quotient=reciprocal conductor=1673564203920 rank_bounds=[0, 0] torsion_order=4
+excluded_m=54/29 quotient=main conductor=7979205 rank_bounds=[0, 0]
+excluded_m=56/29 quotient=main conductor=411738810 rank_bounds=[0, 0]
+excluded_m=57/29 quotient=reciprocal conductor=2206895593375760 rank_bounds=[0, 0] torsion_order=4
+excluded_m=59/29 quotient=main conductor=9761323440 rank_bounds=[0, 0]
+excluded_m=61/29 quotient=main conductor=968421360 rank_bounds=[0, 0]
+excluded_m=62/29 quotient=main conductor=12648080445 rank_bounds=[0, 0]
+excluded_m=63/29 quotient=reciprocal conductor=5638989560350640 rank_bounds=[0, 0] torsion_order=4
+excluded_m=65/29 quotient=reciprocal conductor=829782668015664 rank_bounds=[0, 0] torsion_order=4
+excluded_m=68/29 quotient=main conductor=20384657670 rank_bounds=[0, 0]
+excluded_m=70/29 quotient=reciprocal conductor=25446378749250624 rank_bounds=[0, 0] torsion_order=4
+excluded_m=31/30 quotient=reciprocal conductor=63112563014160 rank_bounds=[0, 0] torsion_order=4
+excluded_m=47/30 quotient=main conductor=2869125105 rank_bounds=[0, 0]
+excluded_m=59/30 quotient=main conductor=10007014485 rank_bounds=[0, 0]
+excluded_m=67/30 quotient=main conductor=19437826605 rank_bounds=[0, 0]
+excluded_m=71/30 quotient=main conductor=26200790265 rank_bounds=[0, 0]
+excluded_m=33/31 quotient=reciprocal conductor=36432859120 rank_bounds=[0, 0] torsion_order=4
+excluded_m=35/31 quotient=main conductor=626157840 rank_bounds=[0, 0]
+excluded_m=37/31 quotient=reciprocal conductor=17877613207440 rank_bounds=[0, 0] torsion_order=4
+excluded_m=38/31 quotient=reciprocal conductor=103001461442880 rank_bounds=[0, 0] torsion_order=4
+excluded_m=40/31 quotient=reciprocal conductor=102280967390784 rank_bounds=[0, 0] torsion_order=4
+excluded_m=41/31 quotient=main conductor=402957840 rank_bounds=[0, 0]
+excluded_m=43/31 quotient=reciprocal conductor=2366017010160 rank_bounds=[0, 0] torsion_order=4
+excluded_m=44/31 quotient=reciprocal conductor=5044681911360 rank_bounds=[0, 0] torsion_order=4
+excluded_m=45/31 quotient=main conductor=1477353360 rank_bounds=[0, 0]
+excluded_m=46/31 quotient=main conductor=2533955655 rank_bounds=[0, 0]
+excluded_m=47/31 quotient=reciprocal conductor=149591310960 rank_bounds=[0, 0] torsion_order=4
+excluded_m=49/31 quotient=main conductor=2135280 rank_bounds=[0, 0]
+excluded_m=53/31 quotient=reciprocal conductor=302106677112240 rank_bounds=[0, 0] torsion_order=4
+excluded_m=54/31 quotient=main conductor=704896755 rank_bounds=[0, 0]
+excluded_m=55/31 quotient=reciprocal conductor=231939573150864 rank_bounds=[0, 0] torsion_order=4
+excluded_m=57/31 quotient=main conductor=8510296080 rank_bounds=[0, 0]
+excluded_m=59/31 quotient=main conductor=6824511120 rank_bounds=[0, 0]
+excluded_m=60/31 quotient=main conductor=11193925470 rank_bounds=[0, 0]
+excluded_m=61/31 quotient=main conductor=24436107120 rank_bounds=[0, 0]
+excluded_m=63/31 quotient=main conductor=1206745680 rank_bounds=[0, 0]
+excluded_m=64/31 quotient=main conductor=982929090 rank_bounds=[0, 0]
+excluded_m=66/31 quotient=main conductor=18466392945 rank_bounds=[0, 0]
+excluded_m=67/31 quotient=main conductor=380340240 rank_bounds=[0, 0]
+excluded_m=71/31 quotient=reciprocal conductor=2747757282449520 rank_bounds=[0, 0] torsion_order=4
+excluded_m=74/31 quotient=main conductor=33335324085 rank_bounds=[0, 0]
+excluded_m=35/32 quotient=main conductor=31643430 rank_bounds=[0, 0]
+excluded_m=39/32 quotient=main conductor=98659470 rank_bounds=[0, 0]
+excluded_m=43/32 quotient=main conductor=3135990 rank_bounds=[0, 0]
+excluded_m=47/32 quotient=main conductor=360123870 rank_bounds=[0, 0]
+excluded_m=49/32 quotient=main conductor=489090 rank_bounds=[0, 0]
+excluded_m=59/32 quotient=reciprocal conductor=51969549318960 rank_bounds=[0, 0] torsion_order=4
+excluded_m=67/32 quotient=main conductor=853247010 rank_bounds=[0, 0]
+excluded_m=71/32 quotient=main conductor=3459560910 rank_bounds=[0, 0]
+excluded_m=75/32 quotient=main conductor=917761470 rank_bounds=[0, 0]
+excluded_m=34/33 quotient=main conductor=84382815 rank_bounds=[0, 0]
+excluded_m=41/33 quotient=main conductor=1109351760 rank_bounds=[0, 0]
+excluded_m=43/33 quotient=main conductor=3168456720 rank_bounds=[0, 0]
+excluded_m=46/33 quotient=reciprocal conductor=462685755829440 rank_bounds=[0, 0] torsion_order=4
+excluded_m=47/33 quotient=main conductor=1432255440 rank_bounds=[0, 0]
+excluded_m=49/33 quotient=main conductor=264430320 rank_bounds=[0, 0]
+excluded_m=50/33 quotient=reciprocal conductor=4027638501724992 rank_bounds=[0, 0] torsion_order=4
+excluded_m=52/33 quotient=main conductor=5255846310 rank_bounds=[0, 0]
+excluded_m=56/33 quotient=main conductor=61471410 rank_bounds=[0, 0]
+excluded_m=58/33 quotient=main conductor=1938992055 rank_bounds=[0, 0]
+excluded_m=59/33 quotient=reciprocal conductor=2659961954261040 rank_bounds=[0, 0] torsion_order=4
+excluded_m=61/33 quotient=main conductor=25484418960 rank_bounds=[0, 0]
+excluded_m=62/33 quotient=reciprocal conductor=10284527633392320 rank_bounds=[0, 0] torsion_order=4
+excluded_m=67/33 quotient=main conductor=8386411440 rank_bounds=[0, 0]
+excluded_m=70/33 quotient=main conductor=26361811245 rank_bounds=[0, 0]
+excluded_m=71/33 quotient=main conductor=28380477840 rank_bounds=[0, 0]
+excluded_m=73/33 quotient=main conductor=32777239440 rank_bounds=[0, 0]
+excluded_m=37/34 quotient=reciprocal conductor=11284306826160 rank_bounds=[0, 0] torsion_order=4
+excluded_m=41/34 quotient=reciprocal conductor=562392581520 rank_bounds=[0, 0] torsion_order=4
+excluded_m=47/34 quotient=main conductor=104856765 rank_bounds=[0, 0]
+excluded_m=49/34 quotient=reciprocal conductor=168417925011120 rank_bounds=[0, 0] torsion_order=4
+excluded_m=61/34 quotient=reciprocal conductor=1071246912774960 rank_bounds=[0, 0] torsion_order=4
+excluded_m=63/34 quotient=main conductor=205869405 rank_bounds=[0, 0]
+excluded_m=67/34 quotient=main conductor=21430040115 rank_bounds=[0, 0]
+excluded_m=69/34 quotient=reciprocal conductor=100500491473345040 rank_bounds=[0, 0] torsion_order=4
+excluded_m=73/34 quotient=main conductor=33583824105 rank_bounds=[0, 0]
+excluded_m=77/34 quotient=main conductor=44266066845 rank_bounds=[0, 0]
+excluded_m=36/35 quotient=main conductor=37588110 rank_bounds=[0, 0]
+excluded_m=38/35 quotient=reciprocal conductor=427418571814080 rank_bounds=[0, 0] torsion_order=4
+excluded_m=39/35 quotient=main conductor=1109493840 rank_bounds=[0, 0]
+excluded_m=41/35 quotient=main conductor=1901570160 rank_bounds=[0, 0]
+excluded_m=43/35 quotient=main conductor=1443427440 rank_bounds=[0, 0]
+excluded_m=46/35 quotient=main conductor=88753665 rank_bounds=[0, 0]
+excluded_m=47/35 quotient=main conductor=5558547120 rank_bounds=[0, 0]
+excluded_m=53/35 quotient=reciprocal conductor=23457635290320 rank_bounds=[0, 0] torsion_order=4
+excluded_m=54/35 quotient=reciprocal conductor=9805583676916160 rank_bounds=[0, 0] torsion_order=4
+excluded_m=58/35 quotient=main conductor=9963109065 rank_bounds=[0, 0]
+excluded_m=59/35 quotient=reciprocal conductor=126233070665520 rank_bounds=[0, 0] torsion_order=4
+excluded_m=61/35 quotient=reciprocal conductor=12837010826640 rank_bounds=[0, 0] torsion_order=4
+excluded_m=62/35 quotient=reciprocal conductor=2415858896834880 rank_bounds=[0, 0] torsion_order=4
+excluded_m=71/35 quotient=main conductor=19806324720 rank_bounds=[0, 0]
+excluded_m=72/35 quotient=reciprocal conductor=296561292759892160 rank_bounds=[0, 0] torsion_order=4
+excluded_m=74/35 quotient=reciprocal conductor=127532386560371520 rank_bounds=[0, 0] torsion_order=4
+excluded_m=76/35 quotient=main conductor=42375862830 rank_bounds=[0, 0]
+excluded_m=79/35 quotient=main conductor=103547745840 rank_bounds=[0, 0]
+excluded_m=81/35 quotient=main conductor=4362340080 rank_bounds=[0, 0]
+excluded_m=82/35 quotient=main conductor=20908691895 rank_bounds=[0, 0]
+excluded_m=37/36 quotient=main conductor=43188990 rank_bounds=[0, 0]
+excluded_m=47/36 quotient=main conductor=902418330 rank_bounds=[0, 0]
+excluded_m=49/36 quotient=main conductor=171577770 rank_bounds=[0, 0]
+excluded_m=59/36 quotient=reciprocal conductor=2704910888028720 rank_bounds=[0, 0] torsion_order=4
+excluded_m=61/36 quotient=main conductor=890567670 rank_bounds=[0, 0]
+excluded_m=65/36 quotient=main conductor=6306693510 rank_bounds=[0, 0]
+excluded_m=71/36 quotient=main conductor=10109859690 rank_bounds=[0, 0]
+excluded_m=79/36 quotient=main conductor=17666200410 rank_bounds=[0, 0]
+excluded_m=85/36 quotient=main conductor=334619670 rank_bounds=[0, 0]
+excluded_m=38/37 quotient=main conductor=29663085 rank_bounds=[0, 0]
+excluded_m=39/37 quotient=reciprocal conductor=4955556724240 rank_bounds=[0, 0] torsion_order=4
+excluded_m=41/37 quotient=reciprocal conductor=3654623416080 rank_bounds=[0, 0] torsion_order=4
+excluded_m=42/37 quotient=reciprocal conductor=3212503760922560 rank_bounds=[0, 0] torsion_order=4
+excluded_m=47/37 quotient=main conductor=5226599280 rank_bounds=[0, 0]
+excluded_m=53/37 quotient=main conductor=983166960 rank_bounds=[0, 0]
+excluded_m=55/37 quotient=main conductor=29206320 rank_bounds=[0, 0]
+excluded_m=58/37 quotient=reciprocal conductor=790831361584320 rank_bounds=[0, 0] torsion_order=4
+excluded_m=59/37 quotient=main conductor=559022640 rank_bounds=[0, 0]
+excluded_m=61/37 quotient=main conductor=1930005840 rank_bounds=[0, 0]
+excluded_m=62/37 quotient=main conductor=986586315 rank_bounds=[0, 0]
+excluded_m=64/37 quotient=main conductor=122536230 rank_bounds=[0, 0]
+excluded_m=65/37 quotient=reciprocal conductor=2040180058005936 rank_bounds=[0, 0] torsion_order=4
+excluded_m=66/37 quotient=reciprocal conductor=23239785615383360 rank_bounds=[0, 0] torsion_order=4
+excluded_m=67/37 quotient=main conductor=22654291920 rank_bounds=[0, 0]
+excluded_m=69/37 quotient=main conductor=6635553360 rank_bounds=[0, 0]
+excluded_m=73/37 quotient=reciprocal conductor=2279182038373680 rank_bounds=[0, 0] torsion_order=4
+excluded_m=75/37 quotient=reciprocal conductor=6647798706591952 rank_bounds=[0, 0] torsion_order=4
+excluded_m=76/37 quotient=main conductor=44272149090 rank_bounds=[0, 0]
+excluded_m=78/37 quotient=main conductor=50708311485 rank_bounds=[0, 0]
+excluded_m=79/37 quotient=reciprocal conductor=14382703071890160 rank_bounds=[0, 0] torsion_order=4
+excluded_m=81/37 quotient=reciprocal conductor=54156444096623440 rank_bounds=[0, 0] torsion_order=4
+excluded_m=82/37 quotient=main conductor=21914589585 rank_bounds=[0, 0]
+excluded_m=83/37 quotient=main conductor=69994477680 rank_bounds=[0, 0]
+excluded_m=85/37 quotient=reciprocal conductor=85640279574864 rank_bounds=[0, 0] torsion_order=4
+excluded_m=86/37 quotient=main conductor=12006744015 rank_bounds=[0, 0]
+excluded_m=87/37 quotient=main conductor=35676563280 rank_bounds=[0, 0]
+excluded_m=88/37 quotient=main conductor=1891585410 rank_bounds=[0, 0]
+excluded_m=41/38 quotient=main conductor=923115 rank_bounds=[0, 0]
+excluded_m=43/38 quotient=main conductor=40355715 rank_bounds=[0, 0]
+excluded_m=47/38 quotient=reciprocal conductor=326683040807760 rank_bounds=[0, 0] torsion_order=4
+excluded_m=49/38 quotient=main conductor=489395445 rank_bounds=[0, 0]
+excluded_m=51/38 quotient=main conductor=4534982985 rank_bounds=[0, 0]
+excluded_m=53/38 quotient=main conductor=5845982415 rank_bounds=[0, 0]
+excluded_m=59/38 quotient=main conductor=2249224845 rank_bounds=[0, 0]
+excluded_m=61/38 quotient=reciprocal conductor=312425982256080 rank_bounds=[0, 0] torsion_order=4
+excluded_m=71/38 quotient=main conductor=31467509205 rank_bounds=[0, 0]
+excluded_m=77/38 quotient=main conductor=48378345015 rank_bounds=[0, 0]
+excluded_m=79/38 quotient=main conductor=18444760815 rank_bounds=[0, 0]
+excluded_m=81/38 quotient=reciprocal conductor=432172485840005680 rank_bounds=[0, 0] torsion_order=4
+excluded_m=83/38 quotient=main conductor=2168288265 rank_bounds=[0, 0]
+excluded_m=87/38 quotient=main conductor=521447115 rank_bounds=[0, 0]
+excluded_m=89/38 quotient=main conductor=102571164555 rank_bounds=[0, 0]
+excluded_m=91/38 quotient=reciprocal conductor=27055836821629680 rank_bounds=[0, 0] torsion_order=4
+excluded_m=43/39 quotient=main conductor=1853688720 rank_bounds=[0, 0]
+excluded_m=46/39 quotient=reciprocal conductor=6449665345730880 rank_bounds=[0, 0] torsion_order=4
+excluded_m=47/39 quotient=reciprocal conductor=31269494539920 rank_bounds=[0, 0] torsion_order=4
+excluded_m=49/39 quotient=main conductor=471110640 rank_bounds=[0, 0]
+excluded_m=50/39 quotient=reciprocal conductor=7378484385839424 rank_bounds=[0, 0] torsion_order=4
+excluded_m=53/39 quotient=reciprocal conductor=296520269070480 rank_bounds=[0, 0] torsion_order=4
+excluded_m=56/39 quotient=reciprocal conductor=2725455602850240 rank_bounds=[0, 0] torsion_order=4
+excluded_m=59/39 quotient=main conductor=3222688560 rank_bounds=[0, 0]
+excluded_m=62/39 quotient=main conductor=15067640055 rank_bounds=[0, 0]
+excluded_m=67/39 quotient=main conductor=46609857840 rank_bounds=[0, 0]
+excluded_m=71/39 quotient=main conductor=7994878320 rank_bounds=[0, 0]
+excluded_m=73/39 quotient=main conductor=3713171280 rank_bounds=[0, 0]
+excluded_m=76/39 quotient=main conductor=46014225270 rank_bounds=[0, 0]
+excluded_m=83/39 quotient=main conductor=5039102640 rank_bounds=[0, 0]
+excluded_m=85/39 quotient=reciprocal conductor=83557420320247536 rank_bounds=[0, 0] torsion_order=4
+excluded_m=86/39 quotient=reciprocal conductor=59426059823981760 rank_bounds=[0, 0] torsion_order=4
+excluded_m=88/39 quotient=main conductor=7066989930 rank_bounds=[0, 0]
+excluded_m=94/39 quotient=main conductor=138870747015 rank_bounds=[0, 0]
+excluded_m=69/40 quotient=reciprocal conductor=19989890050291280 rank_bounds=[0, 0] torsion_order=4
+excluded_m=77/40 quotient=reciprocal conductor=7217704593312720 rank_bounds=[0, 0] torsion_order=4
+excluded_m=93/40 quotient=main conductor=67188036930 rank_bounds=[0, 0]
+denominator_limit=40 total=693 main_excluded=252 reciprocal_excluded=128 surviving_main_positive=285 surviving_main_unresolved=28

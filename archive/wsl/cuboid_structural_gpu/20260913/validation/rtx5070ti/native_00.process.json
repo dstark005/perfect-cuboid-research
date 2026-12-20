@@ -1,0 +1,24 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "0",
+    "/home/researcher/cuboid_structural_gpu/20260913/bin/balanced_native_t1",
+    "--factors",
+    "7:1",
+    "--lo",
+    "4",
+    "--hi",
+    "6",
+    "--audit",
+    "--candidate-log",
+    "/home/researcher/cuboid_structural_gpu/20260913/validation/rtx5070ti/VERIFIED_CANDIDATES.jsonl"
+  ],
+  "elapsed_seconds": 0.007012589999931151,
+  "returncode": 0,
+  "stderr_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/rtx5070ti/native_00.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/rtx5070ti/native_00.stdout",
+  "stdout_sha256": "d14750e2f2cb2406f093cfa4e887972b256d8a230a57a50948ca4c1280e5c272",
+  "timed_out": false
+}

@@ -1,0 +1,10 @@
+8/41 shadow (2, 2706): E23 rank 1..1 s=0 Sha2zero=True allowed w_M (MW)=[24430, 16526895] iota(Sel2) multipliers=[1]
+      (12215, 24430): M-value NOT in Im Sel4(E23) -> dies globally
+      (24430, 24430): M-value in delta_M(E23(Q))
+      (16526895, 33053790): M-value in delta_M(E23(Q))
+      (33053790, 33053790): M-value NOT in Im Sel4(E23) -> dies globally
+8/41 shadow (2, -2706): E23 rank 1..1 s=0 Sha2zero=True allowed w_M (MW)=[24430, 16526895] iota(Sel2) multipliers=[1]
+      (12215, 24430): M-value NOT in Im Sel4(E23) -> dies globally
+      (24430, 24430): M-value in delta_M(E23(Q))
+      (16526895, 33053790): M-value in delta_M(E23(Q))
+      (33053790, 33053790): M-value NOT in Im Sel4(E23) -> dies globally

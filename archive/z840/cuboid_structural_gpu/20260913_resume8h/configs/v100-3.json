@@ -1,0 +1,31 @@
+{
+  "cpus": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "deadline_epoch_ns": "1789342068668498992",
+  "gpu_uuid": "GPU-00000000-0000-0000-0000-000000000000",
+  "library": "lib/libgpu_pair_fleet.so",
+  "native": "bin/balanced_gpu_parallel",
+  "source_hashes": {
+    "bin/balanced_gpu_parallel": "07b90ee053fb299b423b54279c935162764283a53971ed391e5ba81a04861c4e",
+    "bin/balanced_native_t1": "62bd46eaa8de6ad25706140961d6a48cfefca9ad01fd59d2fb5895a450579e41",
+    "lib/libgmp.so.10": "71a072c91addce36c8abd431c35a0662f942bd373b04305f06d4878066323f87",
+    "lib/libgmpxx.so.4": "64a9219006b8cdfab00235e9eedc3dee03d439d10008cfacfc40d45288a597c5",
+    "lib/libgpu_pair_fleet.so": "e8edafda40573665d785e686d458be91fa6ab8b7cd0bee290d21972ec5ac962d",
+    "source/balanced_gpu_parallel.cpp": "72fd0394f2d207d3d583ce146b63d57a3769f17d8c3b2e350d24c3052868ceb4",
+    "source/certified_edge_counts.py": "00b794bdc707c2ecc3f05c35c091d6bda751f1c5a7cd1e189c67f18492738525",
+    "source/gpu_pair_kernel.cu": "00b1008eb67df3ac5d2b8fddc23b929b55d175570beae2abd70dd5fbc59be40e",
+    "source/gpu_pair_kernel.h": "774b61fc75f41f4748ce33495d5e69b762a65aa7f7be3281828f6619dd0eb45b",
+    "source/gpu_worker.py": "43ce258a408bf4e68995b3097a08481eaa27f9182fbc937abb2f3efffbb7bf2c"
+  },
+  "synthetic": false,
+  "threads": 8,
+  "worker_id": "v100-3"
+}

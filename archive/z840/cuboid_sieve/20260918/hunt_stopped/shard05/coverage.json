@@ -1,0 +1,17 @@
+{
+ "family": "dgh2-oddodd",
+ "started_utc": "2026-09-18T17:37:55Z",
+ "start_param": 2001,
+ "published_bound": null,
+ "note": "the only branch still open",
+ "shard": 5,
+ "shards": 68,
+ "next": 561693,
+ "params_done": 499306109,
+ "live": 133166689,
+ "beyond_bounds": 499306109,
+ "seconds": 12405.2,
+ "rate": 40249.8,
+ "live_rate": 10734.8,
+ "utc": "2026-09-18T21:04:40Z"
+}

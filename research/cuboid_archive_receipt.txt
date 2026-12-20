@@ -1,0 +1,103 @@
+Z840 Saunderson archive bridge
+Tue Dec 15 23:15:13 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SymPy 1.14.0
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+g++ (conda-forge gcc 16.2.0-4) 16.2.0
+8568b6dab8557c0ea1a1951c07a005c94c008d13567e89d371402416a5e68c0b  CuboidArchiveBridge.lean
+caec0ba6b5397f4ec45567f8b925f32dcc21c78c89450db4d0641138fb2e506c  CuboidArchiveMaps.lean
+bdfb50ad963de03a4e915dacd1893fade01e14c1a37d26c498c0e540d782ceae  cuboid_archive_maps.py
+d695bab6448b6a847d2c214c26de944273da902583ffb8af49bc41cb604c7849  cuboid_archive_check.py
+9af7fd42a683e583bad95791b33423ca29bc067dbd95229ccdc530e038fc9b18  cuboid_archive_rank.gp
+6af4fbad969f36f84bd52f7fbce8c9469f64a2a7a17cae9480474fde3c1ffa5a  cuboid_prime_patterns.cpp
+f4fb1e1c315dd6b99e189174c919e286fbfa0a3fe38526c8612299b5a439436b  lakefile.toml
+f9b0c35fd8e769d4eb860a2bd60333c44350d6b05ee66a263b016f73e352c274  cuboid_patterns.txt
+cf5d8a316225f70a6a961b7f1492ba83bc2a68365fdb9453d50e936d960c428d  trackF/code/trackF_sieve.py
+a27c9589b3d6ad00d55d8e8608871d6121f0e419ceb3257bb9ab3e98253feb73  trackF/code/trackF_fiber_setup.gp
+287d15eec60c635e004c12793db6e23f113c00a3822f69dc7545f20cec092030  trackF/data/trackF_rank1.jsonl
+4b726b1bb638ffd759ce7784b97980334a459d8a262153fd8f73502306030f4f  trackB/data/trackB_gp.tsv
+5c34b4a0f3acf953b70e8277454aef564af04bd775c1a4698dda6c84a0939e93  kroute/h2_targets_batch1.txt
+9f51046542e099526ea7328c73e062cef189d23b166aa40cd46116685cc7a613  cuboid_sieve/20260918/lab/hunt_dgh.py
+info: CuboidArchiveBridge.lean:93:0: 'Cuboid.ArchiveBridge.factor_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:94:0: 'Cuboid.ArchiveBridge.quartic_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:95:0: 'Cuboid.ArchiveBridge.plus_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:96:0: 'Cuboid.ArchiveBridge.duplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:97:0: 'Cuboid.ArchiveBridge.nonsplit_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:98:0: 'Cuboid.ArchiveBridge.three_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:99:0: 'Cuboid.ArchiveBridge.signed_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:100:0: 'Cuboid.ArchiveBridge.auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:101:0: 'Cuboid.ArchiveBridge.dual_descent_mod16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:102:0: 'Cuboid.ArchiveBridge.no_odd_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:162:0: 'Cuboid.ArchiveBridge.norm_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:163:0: 'Cuboid.ArchiveBridge.branch_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:164:0: 'Cuboid.ArchiveBridge.pattern_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:165:0: 'Cuboid.ArchiveBridge.no_higher_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:287:0: 'Cuboid.ArchiveBridge.companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:288:0: 'Cuboid.ArchiveBridge.paired_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:289:0: 'Cuboid.ArchiveBridge.dual_two_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:290:0: 'Cuboid.ArchiveBridge.dual_two_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:291:0: 'Cuboid.ArchiveBridge.only_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:319:0: 'Cuboid.ArchiveBridge.paired_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:320:0: 'Cuboid.ArchiveBridge.slope_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:337:0: 'Cuboid.ArchiveBridge.zero_single_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveBridge.lean:338:0: 'Cuboid.ArchiveBridge.odd_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:182:0: 'Cuboid.ArchiveMaps.masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:183:0: 'Cuboid.ArchiveMaps.split_uvw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:184:0: 'Cuboid.ArchiveMaps.split_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:205:0: 'Cuboid.ArchiveMaps.different_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:206:0: 'Cuboid.ArchiveMaps.descent_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:208:0: 'Cuboid.ArchiveMaps.no_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:209:0: 'Cuboid.ArchiveMaps.no_three_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:210:0: 'Cuboid.ArchiveMaps.row_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:211:0: 'Cuboid.ArchiveMaps.row_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:212:0: 'Cuboid.ArchiveMaps.kummer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:213:0: 'Cuboid.ArchiveMaps.triple_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:214:0: 'Cuboid.ArchiveMaps.triple_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:215:0: 'Cuboid.ArchiveMaps.odd_quarter_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:243:0: 'Cuboid.ArchiveMaps.possible_degree' depends on axioms: [propext, Quot.sound]
+info: CuboidArchiveMaps.lean:244:0: 'Cuboid.ArchiveMaps.quotient_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:245:0: 'Cuboid.ArchiveMaps.ratio_fourths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidArchiveMaps.lean:246:0: 'Cuboid.ArchiveMaps.no_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2297 jobs).
+Fiber [2, 1] in PQ, plus, minus order
+  rank [1, 1] torsion [2]  model [0, 744, 0, -624624, -463859200]
+  rank [0, 0] torsion [8]  model [0, -1724, 0, -2867200, 4943052800]
+  rank [0, 0] torsion [2, 2]  model [0, 1476, 0, -2073600, -3060633600]
+Fiber [4, 1] in PQ, plus, minus order
+  rank [1, 1] torsion [2]  model [0, 285576, 0, 58029080592, 1806447399077888]
+  rank [1, 1] torsion [8]  model [0, 169732, 0, 12197298176, 2070271814008832]
+  rank [0, 0] torsion [2, 2]  model [0, 317700, 0, -59927040000, -19038820608000000]
+Fiber [5, 2] in PQ, plus, minus order
+  rank [2, 2] torsion [2]  model [0, 751848, 0, 258872898576, 138387831129612800]
+  rank [1, 1] torsion [8]  model [0, -502076, 0, 353085440000, -177275725373440000]
+  rank [1, 1] torsion [2, 2]  model [0, 2189124, 0, -4187098137600, -9166077023375462400]
+  rank [0, 0] torsion [4, 2]  model [0, -7, 0, 12, 0]
+  reduction orders at 5,7 are 8,8. Affine list [[0, 0], [2, 2], [2, -2], [3, 0], [4, 0], [6, 6], [6, -6]]
+  rank [0, 0] torsion [4, 2]  model [0, 10, 0, 9, 0]
+  reduction orders at 5,7 are 8,8. Affine list [[-9, 0], [-3, 6], [-3, -6], [-1, 0], [0, 0], [3, 12], [3, -12]]
+  rank [0, 0] torsion [2, 2]  model [0, -5, 0, 4, 0]
+  reduction orders at 5,7 are 8,8. Affine list [[0, 0], [1, 0], [4, 0]]
+All rank controls passed.
+Exact quintic discriminant -281474976710656*B**2*C**2*(B - C)**4*(B + C)**2*(B**2 + 12*B*C + 4*C**2)**2*(4*B**2 + 12*B*C + C**2)**2*(25*B**2 + 293*B*C + 25*C**2)
+3,4 fiber exceptional primes [2, 3, 5, 7, 13, 19, 29, 31, 37, 101, 577, 1033, 2833]
+Euler brick control (85,132,720)
+[543049, 588579502801, 380774658001, 320221390801, 302959074001] all 31 nonempty products nonsquare
+The paired factors and rank-zero curve agree.
+Odd primes forcing a zero edge [3, 5, 7, 11, 19]
+Odd primes forcing a zero length [3, 5, 7, 11, 13, 17, 19, 29, 37]
+Missing-pattern primes with attainable nonsquare counts {3: '-', 5: '-', 7: '-', 11: '-', 13: '-', 17: '-', 19: '-', 23: '23', 29: '-', 31: '13', 37: '-', 41: '23', 43: '23', 47: '0123', 53: '01', 59: '0123', 61: '023', 67: '123', 71: '1234', 73: '1234', 79: '1234', 97: '1234', 109: '1234', 163: '1234'}
+Verified 245413 witnesses with independent modular exponentiation
+968 index SHA256 e2cf6aa4cb50389d6da30d89e8b817555f330ee922852bd66fb25b7900a9018c
+Track F in later index 482 Counter({'SIEVE_FAIL': 472, 'OK': 10})
+Failure types Counter({"AttributeError: 'NoneType' object has no attribute 'numerator'": 472})
+OK rows reporting complete eliminations 0
+Track B in later index 297
+Track K in later index 45
+Index membership only. The external proof packages were not replayed.
+All archive checks passed.
+Resultants, branch triples, degree-eight cover and split cross ratios verified.
+38 finite fields, 112600 signed triple checks.
+Sum has half, target has half (local tests) [((False, False), 28988), ((False, True), 27652), ((True, False), 27892), ((True, True), 28068)]
+Finite-field controls only. No rational cuboid inferred.

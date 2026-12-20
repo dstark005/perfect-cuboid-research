@@ -1,0 +1,28 @@
+{
+  "status": "PASS_ALTERNATIVE_SINGLE_CPU",
+  "wall_seconds": 4.122666366863996,
+  "native": {
+    "status": "COMPLETE_MODULAR_NECESSITY_SCAN",
+    "complete": true,
+    "modulus": 2305843009213693951,
+    "N": 22963,
+    "threads": 1,
+    "capacity": 100000,
+    "pairs_expected": 263638203,
+    "pairs_visited": 263638203,
+    "lookup_hit_pairs": 0,
+    "collisions_seen": 0,
+    "candidates_stored": 0,
+    "overflow": false,
+    "counts_complete": true,
+    "read_seconds": 0.00221379,
+    "setup_seconds": 0.00101863,
+    "scan_seconds": 4.07662,
+    "seconds": 4.08242,
+    "scope": "fingerprint necessity only; every collision requires full polynomial verification; incomplete counts confer no coverage",
+    "candidates": []
+  },
+  "cpu": 0,
+  "input_sha256": "6ae5177294db7a127ebf0106cd67f95c12852b783e254b79ccdc0ae58a7786c9",
+  "distinct_search_credit": 0
+}

@@ -1,0 +1,16 @@
+shard0: families 27, hits 0
+shard1: families 27, hits 0
+shard10: families 27, hits 0
+shard11: families 27, hits 0
+shard12: families 26, hits 0
+shard13: families 26, hits 0
+shard14: families 26, hits 0
+shard15: families 26, hits 0
+shard2: families 27, hits 0
+shard3: families 27, hits 0
+shard4: families 27, hits 0
+shard5: families 27, hits 0
+shard6: families 27, hits 0
+shard7: families 27, hits 0
+shard8: families 27, hits 0
+shard9: families 27, hits 0

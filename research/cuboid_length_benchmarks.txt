@@ -1,0 +1,29 @@
+length_fast.log
+h,p,power,dimension 5 23 2 168 jets seconds 0.449
+index bits 128433 construction seconds 5.507 basis max bits 1520
+Command terminated by signal 15
+wall=584.45s user=592.93s sys=0.23s rss=279080 KiB
+length_balanced.log
+h,p,power,dimension 5 23 2 168 jets seconds 0.461
+index bits 128433 construction seconds 5.526 basis max bits 1520
+remaining rescalings 40
+Command terminated by signal 15
+wall=729.60s user=737.91s sys=0.39s rss=279236 KiB
+length_pari.log
+h,p,power,dimension 5 23 2 168 jets seconds 0.458
+index bits 128433 construction seconds 5.547 basis max bits 1520
+PARI reduction
+Command terminated by signal 15
+wall=674.51s user=682.73s sys=0.41s rss=365204 KiB
+length_wt.log
+h,p,power,dimension 5 23 2 168 jets seconds 0.448
+index bits 128433 construction seconds 5.498 basis max bits 1520
+fpylll.util.ReductionError: b'infinite loop in babai'
+wall=13.11s user=21.47s sys=0.29s rss=278556 KiB
+length_relax.log
+h,p,power,dimension 5 23 2 168 jets seconds 0.453
+index bits 128433 construction seconds 5.585 basis max bits 1520
+remaining rescalings 377
+remaining rescalings 376
+fpylll.util.ReductionError: b'infinite loop in babai'
+wall=9.84s user=18.25s sys=0.28s rss=278420 KiB

@@ -1,0 +1,15 @@
+import CuboidSurvivorCount
+#check Int.gcd_eq_gcd_ab
+#check Nat.gcd_eq_gcd_ab
+#check Nat.cast_dvd_cast
+#check Int.natCast_dvd_natCast
+#check dvd_mul_gcd_of_dvd_mul
+#check Nat.dvd_mul_gcd_of_dvd_mul
+#check Nat.dvd_gcd_mul_of_dvd_mul
+#check Nat.dvd_mul_iff_gcd_div_dvd
+#check Nat.dvd_mul_iff_gcd_div_dvd
+#check Nat.dvd_mul.mp
+#check Nat.dvd_mul
+#check Nat.dvd_mul_iff
+#check Nat.dvd_mul_right
+#check Nat.pow_dvd_pow_iff

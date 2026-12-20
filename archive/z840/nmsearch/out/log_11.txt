@@ -1,0 +1,1 @@
+[5500003,6000003) near-misses=7128 double-hubs=243 pattern_violations=245 witnesses=0 287.6s

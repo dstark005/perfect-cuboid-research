@@ -1,0 +1,9 @@
+Allowed primes: [5, 13, 17, 29, 37, 41, 53, 61]
+Initial effective exponent bound: 157806801943377861024940032000000000000000000
+Local precisions: [453, 285, 257, 217, 203, 197, 184, 178], exponent bounds: [226, 142, 128, 108, 101, 98, 91, 88]
+Local precisions: [30, 20, 18, 16, 14, 14, 13, 13], exponent bounds: [14, 9, 8, 7, 6, 6, 6, 6]
+Local precisions: [19, 12, 11, 11, 11, 9, 9, 8], exponent bounds: [9, 5, 5, 5, 5, 4, 4, 3]
+Local precisions: [17, 11, 10, 8, 8, 8, 8, 8], exponent bounds: [8, 5, 4, 3, 3, 3, 3, 3]
+Local precisions: [15, 11, 9, 8, 8, 7, 7, 7], exponent bounds: [7, 5, 4, 3, 3, 3, 3, 3]
+Local precisions: [15, 11, 9, 8, 8, 7, 7, 7], exponent bounds: [7, 5, 4, 3, 3, 3, 3, 3]
+Final effective exponent bounds: [7, 5, 4, 3, 3, 3, 3, 3]

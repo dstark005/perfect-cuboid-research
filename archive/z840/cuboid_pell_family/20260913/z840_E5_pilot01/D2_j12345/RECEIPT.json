@@ -1,0 +1,38 @@
+{
+  "id": "D2_j12345",
+  "status": "COMPLETE_BOUNDED_FAMILY_SEARCH",
+  "returncode": 0,
+  "timed_out": false,
+  "wall_seconds": 6.756482763681561,
+  "cpu": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "stats": {
+    "partner_polynomials": 103337,
+    "all_pair_slots": 5339216116,
+    "pairs_joined": 5339216116,
+    "constant_identities": 0,
+    "modular_collisions": 0
+  },
+  "result": "z840_E5_pilot01/D2_j12345/RESULT.json",
+  "result_sha256": "aa58739861f935be3f1a85b128c5360f872d6656999827941df58b8b22293b3d"
+}

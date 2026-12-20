@@ -1,0 +1,25 @@
+3 mask 0
+5 mask 0
+7 mask 0
+11 mask 0
+13 mask 0
+17 mask 0
+19 mask 0
+23 mask 12
+29 mask 0
+31 mask 10
+37 mask 0
+41 mask 12
+43 mask 12
+47 mask 15
+53 mask 3
+59 mask 15
+61 mask 13
+67 mask 14
+71 mask 30
+73 mask 30
+79 mask 30
+97 mask 30
+109 mask 30
+163 mask 30
+Odd primes through 600000: 49097

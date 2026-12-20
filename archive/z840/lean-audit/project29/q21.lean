@@ -1,0 +1,15 @@
+import CuboidPowerCover
+#check Nat.pow_le_pow_iff_right
+#check Nat.pow_le_pow_iff_left
+#check Nat.mul_self_lt_mul_self
+#check Nat.mul_self_le_mul_self_iff
+#check Nat.lt_of_mul_lt_mul_left
+#check Nat.mul_pos
+#check Real.log_le_sub_one_of_pos
+#check Real.exp_pos
+#check Real.sqrt_le_iff
+#check Real.log_nonneg
+#check Real.log_mul
+#check Real.log_exp
+#check Finset.card_range
+#check Nat.div_lt_iff_lt_mul

@@ -1,0 +1,14 @@
+{
+ "family": "b4",
+ "started_utc": "2026-09-18T16:24:30Z",
+ "start_param": 420675,
+ "next": 48821027,
+ "params_done": 48400352,
+ "live": 12009110,
+ "beyond_bounds": 48400352,
+ "seconds": 1496.0,
+ "rate": 32353.1,
+ "live_rate": 8027.5,
+ "published_bound": null,
+ "utc": "2026-09-18T16:49:26Z"
+}

@@ -1,0 +1,14 @@
+{
+ "family": "hk",
+ "started_utc": "2026-09-18T16:24:30Z",
+ "start_param": 700001,
+ "next": 700036,
+ "params_done": 26951410,
+ "live": 15937486,
+ "beyond_bounds": 26951410,
+ "seconds": 1480.6,
+ "rate": 18203.5,
+ "live_rate": 10764.5,
+ "published_bound": 700000,
+ "utc": "2026-09-18T16:49:10Z"
+}

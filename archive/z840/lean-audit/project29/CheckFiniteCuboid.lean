@@ -1,0 +1,17 @@
+import GaussianHeight
+import Mathlib.Data.Int.GCD
+#check Set.Finite.of_injOn
+#check Finite.of_injective
+#check Set.Finite.bddAbove
+#check Set.finite_range
+#check Int.gcd_dvd_left
+#check Int.dvd_gcd
+#check Int.gcd_eq_gcd_ab
+#check Int.natCast_dvd_natCast
+#check Int.dvd_antisymm
+#check Int.eq_of_dvd_of_dvd_of_nonneg_of_nonneg
+#check Set.Finite.to_subtype
+#check Set.finite_coe_iff
+#check Set.Finite.image
+#check Finite.of_surjective
+#check div_eq_div_iff

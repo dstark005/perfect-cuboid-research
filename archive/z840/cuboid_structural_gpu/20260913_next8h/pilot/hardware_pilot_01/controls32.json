@@ -1,0 +1,3084 @@
+{
+  "expected": [
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 32760,
+        "A_interval_targets": 624,
+        "A_pair_slots": 195000,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 85,
+        "D_integer_square_roots": 418,
+        "D_quotients": 684,
+        "D_ratio_slots": 4275,
+        "work": 233852
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 625,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            223,
+            2
+          ],
+          [
+            227,
+            2
+          ],
+          [
+            239,
+            2
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 9221566136614642561,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 13041263896720892945,
+        "p_max_requested": 13041263896720892945,
+        "p_min": 4610783068307321281
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 1048512,
+        "A_interval_targets": 2186,
+        "A_pair_slots": 2390391,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 393,
+        "D_integer_square_roots": 5797,
+        "D_quotients": 8749,
+        "D_ratio_slots": 26840,
+        "work": 3482874
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2187,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            223,
+            1
+          ],
+          [
+            227,
+            1
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 39049078408188253,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 55223736283030217,
+        "p_max_requested": 55223736283030217,
+        "p_min": 19524539204094127
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 62,
+        "A_interval_targets": 14,
+        "A_pair_slots": 105,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 3,
+        "D_integer_square_roots": 5,
+        "D_quotients": 8,
+        "D_ratio_slots": 16,
+        "work": 219
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 15,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 15183241,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 21472345,
+        "p_max_requested": 21472345,
+        "p_min": 7591621
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 126,
+        "A_interval_targets": 24,
+        "A_pair_slots": 300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 5,
+        "D_integer_square_roots": 12,
+        "D_quotients": 20,
+        "D_ratio_slots": 35,
+        "work": 528
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 25,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 3659161081,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 5174835227,
+        "p_max_requested": 5174835227,
+        "p_min": 1829580541
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 252,
+        "A_interval_targets": 26,
+        "A_pair_slots": 351,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 7,
+        "D_integer_square_roots": 19,
+        "D_quotients": 28,
+        "D_ratio_slots": 44,
+        "work": 733
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 27,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 14457349,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 20445779,
+        "p_max_requested": 20445779,
+        "p_min": 7228675
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 508,
+        "A_interval_targets": 44,
+        "A_pair_slots": 990,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 9,
+        "D_integer_square_roots": 28,
+        "D_quotients": 48,
+        "D_ratio_slots": 84,
+        "work": 1717
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 45,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 3628794599,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 5131890536,
+        "p_max_requested": 5131890536,
+        "p_min": 1814397300
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 1020,
+        "A_interval_targets": 74,
+        "A_pair_slots": 2775,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 13,
+        "D_integer_square_roots": 37,
+        "D_quotients": 57,
+        "D_ratio_slots": 174,
+        "work": 4156
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 75,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 874539498359,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 1236785619410,
+        "p_max_requested": 1236785619410,
+        "p_min": 437269749180
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 2040,
+        "A_interval_targets": 80,
+        "A_pair_slots": 3240,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 19,
+        "D_integer_square_roots": 88,
+        "D_quotients": 139,
+        "D_ratio_slots": 214,
+        "work": 5826
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 81,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 3368562317,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 4763866514,
+        "p_max_requested": 4763866514,
+        "p_min": 1684281159
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 2044,
+        "A_interval_targets": 124,
+        "A_pair_slots": 7750,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 19,
+        "D_integer_square_roots": 55,
+        "D_quotients": 84,
+        "D_ratio_slots": 369,
+        "work": 10451
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 125,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            239,
+            2
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 209014940107801,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 295591763039052,
+        "p_max_requested": 295591763039052,
+        "p_min": 104507470053901
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 4088,
+        "A_interval_targets": 134,
+        "A_pair_slots": 9045,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 25,
+        "D_integer_square_roots": 109,
+        "D_quotients": 181,
+        "D_ratio_slots": 426,
+        "work": 14014
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 135,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 845509141567,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 1195730495114,
+        "p_max_requested": 1195730495114,
+        "p_min": 422754570784
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 8184,
+        "A_interval_targets": 224,
+        "A_pair_slots": 25200,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 37,
+        "D_integer_square_roots": 175,
+        "D_quotients": 279,
+        "D_ratio_slots": 902,
+        "work": 35007
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 225,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 203767703117647,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 288171049322590,
+        "p_max_requested": 288171049322590,
+        "p_min": 101883851558824
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 16368,
+        "A_interval_targets": 242,
+        "A_pair_slots": 29403,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 51,
+        "D_integer_square_roots": 331,
+        "D_quotients": 496,
+        "D_ratio_slots": 1052,
+        "work": 47949
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 243,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 771400770593,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 1090925431797,
+        "p_max_requested": 1090925431797,
+        "p_min": 385700385297
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 16376,
+        "A_interval_targets": 374,
+        "A_pair_slots": 70125,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 55,
+        "D_integer_square_roots": 247,
+        "D_quotients": 384,
+        "D_ratio_slots": 1944,
+        "work": 89511
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 375,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            2
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 48700481045117633,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 68872880788099198,
+        "p_max_requested": 68872880788099198,
+        "p_min": 24350240522558817
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 32752,
+        "A_interval_targets": 404,
+        "A_pair_slots": 81810,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 71,
+        "D_integer_square_roots": 499,
+        "D_quotients": 828,
+        "D_ratio_slots": 2186,
+        "work": 118556
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 405,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 193621593418843,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 273822283381216,
+        "p_max_requested": 273822283381216,
+        "p_min": 96810796709422
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 131056,
+        "A_interval_targets": 1124,
+        "A_pair_slots": 632250,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 159,
+        "D_integer_square_roots": 1132,
+        "D_quotients": 1838,
+        "D_ratio_slots": 10242,
+        "work": 777807
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 1125,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            211,
+            1
+          ],
+          [
+            229,
+            2
+          ],
+          [
+            239,
+            2
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 9214187139660412601,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 13030828419151511175,
+        "p_max_requested": 13030828419151511175,
+        "p_min": 4607093569830206301
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3162,
+        "D_quotients": 5888,
+        "D_ratio_slots": 24492,
+        "work": 2609429
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            199,
+            1
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            2
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 9208836604593591923,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 13023261619894060538,
+        "p_max_requested": 13023261619894060538,
+        "p_min": 4604418302296795962
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3138,
+        "D_quotients": 5919,
+        "D_ratio_slots": 24492,
+        "work": 2609436
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            199,
+            1
+          ],
+          [
+            227,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 9204798452933467931,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 13017550811049393759,
+        "p_max_requested": 13017550811049393759,
+        "p_min": 4602399226466733966
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 5589,
+        "D_ratio_slots": 24492,
+        "work": 2609150
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            211,
+            1
+          ],
+          [
+            227,
+            1
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            2
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 9196931688530187709,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 13006425526138280981,
+        "p_max_requested": 13006425526138280981,
+        "p_min": 4598465844265093855
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3138,
+        "D_quotients": 5416,
+        "D_ratio_slots": 24492,
+        "work": 2608933
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            211,
+            1
+          ],
+          [
+            227,
+            2
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 9192898757275053973,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 13000722100061152503,
+        "p_max_requested": 13000722100061152503,
+        "p_min": 4596449378637526987
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3138,
+        "D_quotients": 5993,
+        "D_ratio_slots": 24492,
+        "work": 2609510
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            197,
+            1
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 9192572390746409111,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 13000260548090038312,
+        "p_max_requested": 13000260548090038312,
+        "p_min": 4596286195373204556
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3158,
+        "D_quotients": 5722,
+        "D_ratio_slots": 24492,
+        "work": 2609259
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            211,
+            1
+          ],
+          [
+            223,
+            1
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 9186715135012441601,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12991977137592773882,
+        "p_max_requested": 12991977137592773882,
+        "p_min": 4593357567506220801
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 4603,
+        "D_ratio_slots": 24492,
+        "work": 2608164
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            223,
+            1
+          ],
+          [
+            229,
+            2
+          ],
+          [
+            233,
+            2
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 9178597694386346323,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12980497342967591592,
+        "p_max_requested": 12980497342967591592,
+        "p_min": 4589298847193173162
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 4957,
+        "D_ratio_slots": 24492,
+        "work": 2608518
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            223,
+            1
+          ],
+          [
+            227,
+            1
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            2
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 9174572802740564731,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12974805286615045097,
+        "p_max_requested": 12974805286615045097,
+        "p_min": 4587286401370282366
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 4810,
+        "D_ratio_slots": 24492,
+        "work": 2608371
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            223,
+            1
+          ],
+          [
+            227,
+            1
+          ],
+          [
+            229,
+            2
+          ],
+          [
+            239,
+            2
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 9172511203255584871,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12971889744663205191,
+        "p_max_requested": 12971889744663205191,
+        "p_min": 4586255601627792436
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 4836,
+        "D_ratio_slots": 24492,
+        "work": 2608397
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            223,
+            1
+          ],
+          [
+            227,
+            2
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 9168488980586930287,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12966201462814309375,
+        "p_max_requested": 12966201462814309375,
+        "p_min": 4584244490293465144
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 4714,
+        "D_ratio_slots": 24492,
+        "work": 2608275
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            223,
+            2
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            2
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 9168276352075811983,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12965900760690138671,
+        "p_max_requested": 12965900760690138671,
+        "p_min": 4584138176037905992
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 4842,
+        "D_ratio_slots": 24492,
+        "work": 2608403
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            223,
+            2
+          ],
+          [
+            227,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 9164255986424721751,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12960215105060667926,
+        "p_max_requested": 12960215105060667926,
+        "p_min": 4582127993212360876
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 5343,
+        "D_ratio_slots": 24492,
+        "work": 2608904
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            223,
+            2
+          ],
+          [
+            227,
+            1
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 9145163454985443871,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12933214188159206440,
+        "p_max_requested": 12933214188159206440,
+        "p_min": 4572581727492721936
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 5080,
+        "D_ratio_slots": 24492,
+        "work": 2608641
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            211,
+            1
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            233,
+            2
+          ],
+          [
+            239,
+            1
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 9139774636403941819,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12925593247836078094,
+        "p_max_requested": 12925593247836078094,
+        "p_min": 4569887318201970910
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 5205,
+        "D_ratio_slots": 24492,
+        "work": 2608766
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            211,
+            1
+          ],
+          [
+            227,
+            1
+          ],
+          [
+            229,
+            1
+          ],
+          [
+            239,
+            2
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 9133713889532374063,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12917022057412196667,
+        "p_max_requested": 12917022057412196667,
+        "p_min": 4566856944766187032
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3182,
+        "D_quotients": 5261,
+        "D_ratio_slots": 24492,
+        "work": 2608822
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            211,
+            1
+          ],
+          [
+            223,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            2
+          ],
+          [
+            241,
+            2
+          ],
+          [
+            251,
+            1
+          ]
+        ],
+        "m": 9129496950661035799,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12911058405268651802,
+        "p_max_requested": 12911058405268651802,
+        "p_min": 4564748475330517900
+      },
+      "hits": []
+    },
+    {
+      "alpha_bounds": [
+        -23,
+        23
+      ],
+      "audit": {
+        "A_rational_roots": [],
+        "A_templates": [],
+        "B_ratio_prime_seeds": [],
+        "D_ratio_prime_seeds": [],
+        "mixed_content_seeds": []
+      },
+      "complete": true,
+      "counts": {
+        "A_compatible_pairs": 524256,
+        "A_interval_targets": 2024,
+        "A_pair_slots": 2049300,
+        "B_integer_square_roots": 2,
+        "B_quotients": 2,
+        "B_ratio_slots": 1,
+        "B_small_complements": 1,
+        "D_band_divisors": 301,
+        "D_integer_square_roots": 3138,
+        "D_quotients": 5881,
+        "D_ratio_slots": 24492,
+        "work": 2609398
+      },
+      "coverage_type": "structural_domain",
+      "divisors": 2025,
+      "domain": {
+        "canonical_largest_exponent_one_prime": true,
+        "factors": [
+          [
+            199,
+            1
+          ],
+          [
+            227,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            239,
+            2
+          ],
+          [
+            241,
+            1
+          ],
+          [
+            251,
+            2
+          ]
+        ],
+        "m": 9128410084029455749,
+        "odd_prime_outside_m": true,
+        "p_max_after_proved_bound": 12909521343737780533,
+        "p_max_requested": 12909521343737780533,
+        "p_min": 4564205042014727875
+      },
+      "hits": []
+    }
+  ],
+  "frozen_native_sha256": "62bd46eaa8de6ad25706140961d6a48cfefca9ad01fd59d2fb5895a450579e41",
+  "jobs": [
+    {
+      "A_compatible_pairs": 32760,
+      "A_pair_slots": 195000,
+      "D": 625,
+      "canonical": true,
+      "factors": [
+        [
+          223,
+          2
+        ],
+        [
+          227,
+          2
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 13041263896720892945,
+      "lo": 4610783068307321281,
+      "m": 9221566136614642561,
+      "native_work_counter_upper_bound": 914995,
+      "odd_edge_lower": 42518641005978952279061590103203640641,
+      "odd_edge_upper": 120260877528656503665450679661921632145
+    },
+    {
+      "A_compatible_pairs": 1048512,
+      "A_pair_slots": 2390391,
+      "D": 2187,
+      "canonical": true,
+      "factors": [
+        [
+          223,
+          1
+        ],
+        [
+          227,
+          1
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 55223736283030217,
+      "lo": 19524539204094127,
+      "m": 39049078408188253,
+      "native_work_counter_upper_bound": 17220107,
+      "odd_edge_lower": 762415262264417032914098147690131,
+      "odd_edge_upper": 2156436008109157457492743823440901
+    },
+    {
+      "A_compatible_pairs": 62,
+      "A_pair_slots": 105,
+      "D": 15,
+      "canonical": true,
+      "factors": [
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 21472345,
+      "lo": 7591621,
+      "m": 15183241,
+      "native_work_counter_upper_bound": 3143,
+      "odd_edge_lower": 115265411223661,
+      "odd_edge_upper": 326019788970145
+    },
+    {
+      "A_compatible_pairs": 126,
+      "A_pair_slots": 300,
+      "D": 25,
+      "canonical": true,
+      "factors": [
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 5174835227,
+      "lo": 1829580541,
+      "m": 3659161081,
+      "native_work_counter_upper_bound": 5995,
+      "odd_edge_lower": 6694729910182124821,
+      "odd_edge_upper": 18935555663226200387
+    },
+    {
+      "A_compatible_pairs": 252,
+      "A_pair_slots": 351,
+      "D": 27,
+      "canonical": true,
+      "factors": [
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 20445779,
+      "lo": 7228675,
+      "m": 14457349,
+      "native_work_counter_upper_bound": 9587,
+      "odd_edge_lower": 104507477282575,
+      "odd_edge_upper": 295591762579871
+    },
+    {
+      "A_compatible_pairs": 508,
+      "A_pair_slots": 990,
+      "D": 45,
+      "canonical": true,
+      "factors": [
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 5131890536,
+      "lo": 1814397300,
+      "m": 3628794599,
+      "native_work_counter_upper_bound": 18328,
+      "odd_edge_lower": 6584075122680182700,
+      "odd_edge_upper": 18622576659696015064
+    },
+    {
+      "A_compatible_pairs": 1020,
+      "A_pair_slots": 2775,
+      "D": 75,
+      "canonical": true,
+      "factors": [
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 1236785619410,
+      "lo": 437269749180,
+      "m": 874539498359,
+      "native_work_counter_upper_bound": 35433,
+      "odd_edge_lower": 382409667095442951595620,
+      "odd_edge_upper": 1081617875176446493548190
+    },
+    {
+      "A_compatible_pairs": 2040,
+      "A_pair_slots": 3240,
+      "D": 81,
+      "canonical": true,
+      "factors": [
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 4763866514,
+      "lo": 1684281159,
+      "m": 3368562317,
+      "native_work_counter_upper_bound": 57490,
+      "odd_edge_lower": 5673606043440485403,
+      "odd_edge_upper": 16047381222278552938
+    },
+    {
+      "A_compatible_pairs": 2044,
+      "A_pair_slots": 7750,
+      "D": 125,
+      "canonical": true,
+      "factors": [
+        [
+          239,
+          2
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 295591763039052,
+      "lo": 104507470053901,
+      "m": 209014940107801,
+      "native_work_counter_upper_bound": 69571,
+      "odd_edge_lower": 21843622594133924060220581701,
+      "odd_edge_upper": 61783094647966759084252844652
+    },
+    {
+      "A_compatible_pairs": 4088,
+      "A_pair_slots": 9045,
+      "D": 135,
+      "canonical": true,
+      "factors": [
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 1195730495114,
+      "lo": 422754570784,
+      "m": 845509141567,
+      "native_work_counter_upper_bound": 111773,
+      "odd_edge_lower": 357442854237105378178528,
+      "odd_edge_upper": 1011001064469322027803638
+    },
+    {
+      "A_compatible_pairs": 8184,
+      "A_pair_slots": 25200,
+      "D": 225,
+      "canonical": true,
+      "factors": [
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 288171049322590,
+      "lo": 101883851558824,
+      "m": 203767703117647,
+      "native_work_counter_upper_bound": 220638,
+      "odd_edge_lower": 20760638416920865345612967128,
+      "odd_edge_upper": 58719952825466329750424745730
+    },
+    {
+      "A_compatible_pairs": 16368,
+      "A_pair_slots": 29403,
+      "D": 243,
+      "canonical": true,
+      "factors": [
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 1090925431797,
+      "lo": 385700385297,
+      "m": 771400770593,
+      "native_work_counter_upper_bound": 363575,
+      "odd_edge_lower": 297529574436122807171121,
+      "odd_edge_upper": 841540718747707064745621
+    },
+    {
+      "A_compatible_pairs": 16376,
+      "A_pair_slots": 70125,
+      "D": 375,
+      "canonical": true,
+      "factors": [
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 68872880788099198,
+      "lo": 24350240522558817,
+      "m": 48700481045117633,
+      "native_work_counter_upper_bound": 444023,
+      "odd_edge_lower": 1185868427012930954049513926320161,
+      "odd_edge_upper": 3354142425343471377364448382958334
+    },
+    {
+      "A_compatible_pairs": 32752,
+      "A_pair_slots": 81810,
+      "D": 405,
+      "canonical": true,
+      "factors": [
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 273822283381216,
+      "lo": 96810796709422,
+      "m": 193621593418843,
+      "native_work_counter_upper_bound": 721648,
+      "odd_edge_lower": 18744660719025970275410438746,
+      "odd_edge_upper": 53017906821857014835326653088
+    },
+    {
+      "A_compatible_pairs": 131056,
+      "A_pair_slots": 632250,
+      "D": 1125,
+      "canonical": true,
+      "factors": [
+        [
+          211,
+          1
+        ],
+        [
+          229,
+          2
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 13030828419151511175,
+      "lo": 4607093569830206301,
+      "m": 9214187139660412601,
+      "native_work_counter_upper_bound": 3013108,
+      "odd_edge_lower": 42450622322341667959892904510609998901,
+      "odd_edge_upper": 120068491638867278850576346033162316175
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          199,
+          1
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 13023261619894060538,
+      "lo": 4604418302296795962,
+      "m": 9208836604593591923,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42401335805051417441141743479822214926,
+      "odd_edge_upper": 119929088316479262193211343403029834574
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          199,
+          1
+        ],
+        [
+          227,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 13017550811049393759,
+      "lo": 4602399226466733966,
+      "m": 9204798452933467931,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42364157279563182323298523227569444346,
+      "odd_edge_upper": 119823931566530270390659310599018042629
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          211,
+          1
+        ],
+        [
+          227,
+          1
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 13006425526138280981,
+      "lo": 4598465844265093855,
+      "m": 9196931688530187709,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42291776241745364818229238139652428195,
+      "odd_edge_upper": 119619207075849075575989000738514662529
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          211,
+          1
+        ],
+        [
+          227,
+          2
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 13000722100061152503,
+      "lo": 4596449378637526987,
+      "m": 9192898757275053973,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42254693780754615855633888283669069351,
+      "odd_edge_upper": 119514322037330498734306862309909044419
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          197,
+          1
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 13000260548090038312,
+      "lo": 4596286195373204556,
+      "m": 9192572390746409111,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42251693579556575840297894765865109716,
+      "odd_edge_upper": 119505836186882266339401663924415860632
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          211,
+          1
+        ],
+        [
+          223,
+          1
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 12991977137592773882,
+      "lo": 4593357567506220801,
+      "m": 9186715135012441601,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42197867485933331561303766099223942401,
+      "odd_edge_upper": 119353593003659154284149155463123065082
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          223,
+          1
+        ],
+        [
+          229,
+          2
+        ],
+        [
+          233,
+          2
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 12980497342967591592,
+      "lo": 4589298847193173162,
+      "m": 9178597694386346323,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42123327817697176292037109749840983326,
+      "odd_edge_upper": 119142762984150430722231787767734916216
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          223,
+          1
+        ],
+        [
+          227,
+          1
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          2
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 12974805286615045097,
+      "lo": 4587286401370282366,
+      "m": 9174572802740564731,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42086393056393430646014550723770833546,
+      "odd_edge_upper": 119038295703432890577799100566812673907
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          223,
+          1
+        ],
+        [
+          227,
+          1
+        ],
+        [
+          229,
+          2
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 12971889744663205191,
+      "lo": 4586255601627792436,
+      "m": 9172511203255584871,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42067480886924608701683727227769835756,
+      "odd_edge_upper": 118984804010319477843351223010188265361
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          223,
+          1
+        ],
+        [
+          227,
+          2
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 12966201462814309375,
+      "lo": 4584244490293465144,
+      "m": 9168488980586930287,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42030595093571984073144225331192416328,
+      "odd_edge_upper": 118880475231883131636867609929175540625
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          223,
+          2
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 12965900760690138671,
+      "lo": 4584138176037905992,
+      "m": 9168276352075811983,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 42028645634016279167524137920421102136,
+      "odd_edge_upper": 118874961327597180224979136053193494593
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          223,
+          2
+        ],
+        [
+          227,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 12960215105060667926,
+      "lo": 4582127993212360876,
+      "m": 9164255986424721751,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 41991793892360674951658473762098613876,
+      "odd_edge_upper": 118770728861904330186761720878760258426
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          223,
+          2
+        ],
+        [
+          227,
+          1
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 12933214188159206440,
+      "lo": 4572581727492721936,
+      "m": 9145163454985443871,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 41817007309200650338095621972938454256,
+      "odd_edge_upper": 118276357749052810922781174518521729240
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          211,
+          1
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          233,
+          2
+        ],
+        [
+          239,
+          1
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 12925593247836078094,
+      "lo": 4569887318201970910,
+      "m": 9139774636403941819,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 41767740202126403444367374698770485290,
+      "odd_edge_upper": 118137009327046236097441446983116412986
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          211,
+          1
+        ],
+        [
+          227,
+          1
+        ],
+        [
+          229,
+          1
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 12917022057412196667,
+      "lo": 4566856944766187032,
+      "m": 9133713889532374063,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 41712364707918304538575029023243751016,
+      "odd_edge_upper": 117980383777181823609942558368365848021
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          211,
+          1
+        ],
+        [
+          223,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          251,
+          1
+        ]
+      ],
+      "hi": 12911058405268651802,
+      "lo": 4564748475330517900,
+      "m": 9129496950661035799,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 41673857286064575565594545689110302100,
+      "odd_edge_upper": 117871468340706692365833432953587859798
+    },
+    {
+      "A_compatible_pairs": 524256,
+      "A_pair_slots": 2049300,
+      "D": 2025,
+      "canonical": true,
+      "factors": [
+        [
+          199,
+          1
+        ],
+        [
+          227,
+          1
+        ],
+        [
+          233,
+          1
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          241,
+          1
+        ],
+        [
+          251,
+          2
+        ]
+      ],
+      "hi": 12909521343737780533,
+      "lo": 4564205042014727875,
+      "m": 9128410084029455749,
+      "native_work_counter_upper_bound": 10217958,
+      "odd_edge_lower": 41663935331105327688768011778589303375,
+      "odd_edge_upper": 117843404814169445689627377557197134217
+    }
+  ],
+  "pilot_coverage_credit": 0,
+  "reference_seconds": 1.0627532950020395,
+  "sample_indices": [
+    128,
+    0,
+    194,
+    198,
+    202,
+    206,
+    212,
+    216,
+    222,
+    228,
+    234,
+    238,
+    244,
+    250,
+    129,
+    130,
+    131,
+    134,
+    135,
+    137,
+    139,
+    143,
+    145,
+    146,
+    147,
+    148,
+    149,
+    154,
+    156,
+    157,
+    158,
+    159
+  ],
+  "sample_sha256": "cc8c2a5ce2855753a1a6174e0e51b02531cfafc6b49a9a86274c5b6b15933b22"
+}

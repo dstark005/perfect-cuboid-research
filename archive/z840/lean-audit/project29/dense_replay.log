@@ -1,0 +1,73 @@
+Fri Dec 18 10:22:54 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+f6066df46edb2949fde71eeb01f1d4c1dd092e15db80537c8e71bf8e908b9563  ./CuboidDense.lean
+a012e0a2a6e887517e3f0082aa375dc7b1fac2298867f3c18c4ba5ae4c91eea2  ./cuboid_dense.py
+436e5d5ca46776940d8b0757a2d5ec79b2949375a6d6724d6545681b3bf66788  ./cuboid_dense_check.py
+8616ae2e9ac257ae67405759acceb0eee2725ba782235d75484866ae42e06b4e  ./cuboid_dense_sieve.py
+519aecc6d01e7240d22b9bb1a3664dabe3ee2e16d4315db9b5ac4199801ecf34  ./cuboid_dense_run.sh
+5e5f1334d2a303bb8f6eb4745c8b21b10115cf20af60402987ed1e772e5d73f4  ./cuboid_length_lattice.py
+13da7e616a2e84d5223a0710a4b32b68cb02be9f25c34b1ababea415b8a2aec7  CuboidLengthLattice.lean
+d2b8026f29b4a69e987b15d4b240f8a5053275d3
+c2f22d8d72ca12d5ed372d895b9bc9252d3185c061446eee724e40297c530f10  ../length-tools/build/bin/flatter
+c67340868a1f8738694ee8f4f3a7202c894ea65c2d4cc2a30eedf9c3c598f169  ../length-tools/build/lib/libflatter.so
+'Cuboid.Dense.bounded_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Dense.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Dense.infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Dense.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Dense.sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+wall=4.02s user=3.79s sys=0.98s rss=2861112 KiB
+Archived generation log h=5
+h,p,power,dimension 5 23 2 168 jets seconds 0.444
+index bits 128433 triangular basis seconds 6.865 serialized bytes 4389571
+Input lattice of rank 168 and dimension 168
+Largest entry is 1520 bits in length.
+Lattice determinant is 2^(128433)
+Target reduction quality alpha = 0.18, rhf = 1.06437
+Reduction took 54267 milliseconds.
+Achieved reduction quality alpha = 0.139637, rhf = 1.04953
+reduction seconds 54.45
+exact vector, dimension 168 active entries 168 bits 774 fourth-power margin bits 132
+six evaluations modulo Q^m passed
+cuboid_dense_h5.txt bytes 39334 SHA256 00c4438535742d1efc130a6b72e3c1501df65d40744b5bc0c65279dcf29e90f2
+wall=63.08s user=149.97s sys=0.77s rss=275072 KiB
+Exact vector replay h=5
+h,p,power,dimension 5 23 2 168 jets seconds 0.459
+exact vector, dimension 168 active entries 168 bits 774 fourth-power margin bits 132
+six evaluations modulo Q^m passed
+cuboid_dense_h5.txt bytes 39334 SHA256 00c4438535742d1efc130a6b72e3c1501df65d40744b5bc0c65279dcf29e90f2
+wall=1.63s user=1.46s sys=0.16s rss=221268 KiB
+Archived generation log h=6
+h,p,power,dimension 6 23 2 248 jets seconds 1.124
+index bits 279339 triangular basis seconds 34.633 serialized bytes 14031486
+Input lattice of rank 248 and dimension 248
+Largest entry is 2244 bits in length.
+Lattice determinant is 2^(279339)
+Target reduction quality alpha = 0.18, rhf = 1.06437
+Reduction took 161170 milliseconds.
+Achieved reduction quality alpha = 0.144504, rhf = 1.05041
+reduction seconds 161.732
+exact vector, dimension 248 active entries 248 bits 1142 fourth-power margin bits 188
+six evaluations modulo Q^m passed
+cuboid_dense_h6.txt bytes 85531 SHA256 7239567f6c08fe11a876e2eea1f13aac79a5b083edeebfad7f524136ac8c0638
+wall=199.01s user=578.93s sys=2.58s rss=430048 KiB
+Exact vector replay h=6
+h,p,power,dimension 6 23 2 248 jets seconds 1.133
+exact vector, dimension 248 active entries 248 bits 1142 fourth-power margin bits 188
+six evaluations modulo Q^m passed
+cuboid_dense_h6.txt bytes 85531 SHA256 7239567f6c08fe11a876e2eea1f13aac79a5b083edeebfad7f524136ac8c0638
+wall=2.41s user=2.23s sys=0.18s rss=249456 KiB
+Separate series and field checks
+independent scaled series passed, h 5 terms 168 modulus bits 1520
+nonzero sign product on graph at X=2 modulo 10079 value 1675
+independent scaled series passed, h 6 terms 248 modulus bits 2244
+nonzero sign product on graph at X=2 modulo 10079 value 1131
+wall=2.58s user=2.42s sys=0.15s rss=206312 KiB
+Exhaustive modular sieve on the projected graph
+h 5 m 168 max height by mB inequality 314541806663190351519951151208535291211835305
+exclusion prime 47 total normalized rows 72 all nonzero 64 at infinity 8 zero section values 0
+h 6 m 248 max height by mB inequality 8186513658486386409543501304077708417868298069029078872
+exclusion prime 47 total normalized rows 72 all nonzero 64 at infinity 8 zero section values 0
+wall=1.15s user=0.98s sys=0.17s rss=196388 KiB

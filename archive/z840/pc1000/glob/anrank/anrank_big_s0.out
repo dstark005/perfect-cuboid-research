@@ -1,0 +1,21 @@
+[0;31m  ***   Warning: new maximum stack size = 8000000000 (7629.395 Mbytes).[0m
+t=11/45 E23 N bits 45 root number 1 start
+[0;31m  *** ellanalyticrank: Warning: increasing stack size to 16000000.[0m
+[0;31m  *** ellanalyticrank: Warning: increasing stack size to 32000000.[0m
+[0;31m  *** ellanalyticrank: Warning: increasing stack size to 64000000.[0m
+[0;31m  *** ellanalyticrank: Warning: increasing stack size to 128000000.[0m
+[0;31m  *** ellanalyticrank: Warning: increasing stack size to 256000000.[0m
+[0;31m  *** ellanalyticrank: Warning: increasing stack size to 512000000.[0m
+[0;31m  *** ellanalyticrank: Warning: increasing stack size to 1024000000.[0m
+[0;31m  *** ellanalyticrank: Warning: increasing stack size to 2048000000.[0m
+t=11/45 E23 analytic rank 0 L^(r)(1)/r!=25.235834146033269983543819591636019401 L(1)/Omega~2097152 ANRANK0
+t=53/60 E12 N bits 46 root number 1 start
+t=53/60 E12 analytic rank 0 L^(r)(1)/r!=17.931788238069553828515824245671184047 L(1)/Omega~8192 ANRANK0
+t=27/55 E23 N bits 48 root number 1 start
+[0;31m  *** ellanalyticrank: Warning: increasing stack size to 4096000000.[0m
+t=27/55 E23 analytic rank 0 L^(r)(1)/r!=1.4256025470046776902636285385066007586 L(1)/Omega~393216 ANRANK0
+t=24/37 E23 N bits 50 root number 1 start
+t=24/37 E23 analytic rank 0 L^(r)(1)/r!=1.5055403972656935975090671116738896877 L(1)/Omega~393216 ANRANK0
+t=12/47 E23 N bits 52 root number 1 start
+t=12/47 E23 analytic rank 0 L^(r)(1)/r!=5.1794032488454295957523926183395197634 L(1)/Omega~2097152 ANRANK0
+DONE

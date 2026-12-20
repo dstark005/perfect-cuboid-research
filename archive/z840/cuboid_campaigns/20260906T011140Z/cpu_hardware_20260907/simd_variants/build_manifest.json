@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "builds": [
+    {
+      "name": "avx2",
+      "arch": "broadwell",
+      "kind": "keys",
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/simd_variants/avx2_broadwell_keys",
+      "sha256": "390834682742166b71eb2d577dae1fcbf6d1db06776f737a6c5b105ea9a621ca",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-pthread",
+        "-march=broadwell",
+        "-Ibenchmarks/cpu_hardware_20260907/simd_variants/avx2",
+        "-DHARDWARE_VARIANT=\"avx2\"",
+        "benchmarks/cpu_hardware_20260907/simd_variants/key_control.cpp",
+        "-o",
+        "benchmarks/cpu_hardware_20260907/simd_variants/avx2_broadwell_keys"
+      ]
+    },
+    {
+      "name": "avx2",
+      "arch": "broadwell",
+      "kind": "driver",
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-pthread",
+        "-march=broadwell",
+        "-Ibenchmarks/cpu_hardware_20260907/simd_variants/avx2",
+        "-DHARDWARE_VARIANT=\"avx2\"",
+        "benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "benchmarks/cpu_hardware_20260907/simd_variants/avx2_broadwell_driver"
+      ]
+    },
+    {
+      "name": "avx2",
+      "arch": "tigerlake",
+      "kind": "keys",
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/simd_variants/avx2_tigerlake_keys",
+      "sha256": "52410cfa7be83452892659ff68c910825fb07aa40f059477c2458d93ffc209b0",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-pthread",
+        "-march=tigerlake",
+        "-Ibenchmarks/cpu_hardware_20260907/simd_variants/avx2",
+        "-DHARDWARE_VARIANT=\"avx2\"",
+        "benchmarks/cpu_hardware_20260907/simd_variants/key_control.cpp",
+        "-o",
+        "benchmarks/cpu_hardware_20260907/simd_variants/avx2_tigerlake_keys"
+      ]
+    },
+    {
+      "name": "avx2",
+      "arch": "tigerlake",
+      "kind": "driver",
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/simd_variants/avx2_tigerlake_driver",
+      "sha256": "2a6991efa43cd39b41721485324854da3249c297c41ec9f8cc8f3e51c4d07af6",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-pthread",
+        "-march=tigerlake",
+        "-Ibenchmarks/cpu_hardware_20260907/simd_variants/avx2",
+        "-DHARDWARE_VARIANT=\"avx2\"",
+        "benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "benchmarks/cpu_hardware_20260907/simd_variants/avx2_tigerlake_driver"
+      ]
+    },
+    {
+      "name": "avx512",
+      "arch": "tigerlake",
+      "kind": "keys",
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/simd_variants/avx512_tigerlake_keys",
+      "sha256": "3971866a1430a8bc6d117ba23a18466e1ed39d1058c479d3170a0e0d49a5992c",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-pthread",
+        "-march=tigerlake",
+        "-Ibenchmarks/cpu_hardware_20260907/simd_variants/avx512",
+        "-DHARDWARE_VARIANT=\"avx512\"",
+        "benchmarks/cpu_hardware_20260907/simd_variants/key_control.cpp",
+        "-o",
+        "benchmarks/cpu_hardware_20260907/simd_variants/avx512_tigerlake_keys"
+      ]
+    },
+    {
+      "name": "avx512",
+      "arch": "tigerlake",
+      "kind": "driver",
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/simd_variants/avx512_tigerlake_driver",
+      "sha256": "9e2f691a05fcb7dbf8db78a21fb2833c5fb85a2cf2cf2311031f3d8273e2e4ac",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-pthread",
+        "-march=tigerlake",
+        "-Ibenchmarks/cpu_hardware_20260907/simd_variants/avx512",
+        "-DHARDWARE_VARIANT=\"avx512\"",
+        "benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "benchmarks/cpu_hardware_20260907/simd_variants/avx512_tigerlake_driver"
+      ]
+    },
+    {
+      "name": "scalar",
+      "arch": "broadwell",
+      "kind": "keys",
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/simd_variants/scalar_broadwell_keys",
+      "sha256": "69990c32ad72e2f8742b0ee7d37b7e800f71bf90032eea025430a1844bdcb856",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-pthread",
+        "-march=broadwell",
+        "-Ibenchmarks/cpu_hardware_20260907/scalar_variants/baseline",
+        "-DHARDWARE_VARIANT=\"scalar\"",
+        "benchmarks/cpu_hardware_20260907/simd_variants/key_control.cpp",
+        "-o",
+        "benchmarks/cpu_hardware_20260907/simd_variants/scalar_broadwell_keys"
+      ]
+    },
+    {
+      "name": "scalar",
+      "arch": "tigerlake",
+      "kind": "keys",
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/simd_variants/scalar_tigerlake_keys",
+      "sha256": "d8d0a5008b98b741416f47919a4edad0b5020bff7f0ee891848c6d955b2fd57e",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-pthread",
+        "-march=tigerlake",
+        "-Ibenchmarks/cpu_hardware_20260907/scalar_variants/baseline",
+        "-DHARDWARE_VARIANT=\"scalar\"",
+        "benchmarks/cpu_hardware_20260907/simd_variants/key_control.cpp",
+        "-o",
+        "benchmarks/cpu_hardware_20260907/simd_variants/scalar_tigerlake_keys"
+      ]
+    }
+  ],
+  "driver_sha256": "45ba4e9d0b01f616fd2a7d9ec453304e235a7048700224e413fb2f5abdd66fbd"
+}

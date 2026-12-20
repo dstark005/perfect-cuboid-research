@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "engine_id": "math_profiles_20260907",
+  "source_manifest": "campaigns/20260906T011140Z/math_optimization_20260907/code/builds/release_prime_sm86/source/source_manifest.json",
+  "source_bundle_sha256": "9e30d2d66b59693b857361743b12b4fe9937aa1c72f1dcdfa916e8155a91708e",
+  "minimum_odd_edge": 3,
+  "exclusive_x_limit": 140737488355328,
+  "builds": [
+    {
+      "id": "laptop",
+      "executable": "campaigns/20260906T011140Z/math_optimization_20260907/code/builds/release_prime_sm86/campaign_release_prime_sm86",
+      "sha256": "0178d43d9d8a914c60cf7e0c6978cf875b3fbe83adb566a8775f3631bd9481a8",
+      "architectures": [
+        "sm_86"
+      ],
+      "default_args": [
+        "--mode",
+        "0",
+        "--body-min",
+        "9007199254740992",
+        "--cpu-threads",
+        "8",
+        "--cpu-cutoff",
+        "4097",
+        "--early-cpu",
+        "1",
+        "--lookahead",
+        "0",
+        "--overlap-metrics",
+        "0"
+      ]
+    },
+    {
+      "id": "v100",
+      "executable": "campaigns/20260906T011140Z/math_optimization_20260907/code/builds/release_tables_sm70/campaign_release_tables_sm70",
+      "sha256": "eaf4922cc12008ef1ad121c93aca27a472e4531b50dfaf377df34a42b27ebfd0",
+      "architectures": [
+        "sm_70"
+      ],
+      "default_args": [
+        "--mode",
+        "0",
+        "--body-min",
+        "9007199254740992",
+        "--cpu-threads",
+        "12",
+        "--cpu-cutoff",
+        "6144",
+        "--early-cpu",
+        "1",
+        "--lookahead",
+        "0",
+        "--overlap-metrics",
+        "0"
+      ]
+    },
+    {
+      "id": "p600",
+      "executable": "campaigns/20260906T011140Z/math_optimization_20260907/code/builds/release_prime_sm61/campaign_release_prime_sm61",
+      "sha256": "08de658838865e9ffa35d1b5e42f3fe18729a985adf840c54984c141f703b1da",
+      "architectures": [
+        "sm_61"
+      ],
+      "default_args": [
+        "--mode",
+        "0",
+        "--body-min",
+        "9007199254740992",
+        "--cpu-threads",
+        "4",
+        "--cpu-cutoff",
+        "4097",
+        "--early-cpu",
+        "1",
+        "--lookahead",
+        "0",
+        "--overlap-metrics",
+        "0"
+      ]
+    },
+    {
+      "id": "zen5_5070ti",
+      "executable": "campaigns/20260906T011140Z/math_optimization_20260907/code/builds/release_prime_sm120/campaign_release_prime_sm120",
+      "sha256": "ffb8c8a694c8b139e88d769a6d76d27800ba9edbc08a95adcd91615accffef89",
+      "architectures": [
+        "sm_120"
+      ],
+      "default_args": [
+        "--mode",
+        "0",
+        "--body-min",
+        "9007199254740992",
+        "--cpu-threads",
+        "8",
+        "--cpu-cutoff",
+        "6144",
+        "--early-cpu",
+        "1",
+        "--lookahead",
+        "0",
+        "--overlap-metrics",
+        "0"
+      ]
+    }
+  ]
+}

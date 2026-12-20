@@ -1,0 +1,11 @@
+[0;31m  ***   Warning: new stack size = 2147483648 (2048.000 Mbytes).[0m
+  factoring timed out for 137 37 O
+STILL UNRESOLVED 137 37 O (factors found: 0)
+  factoring timed out for 193 26 O
+STILL UNRESOLVED 193 26 O (factors found: 0)
+  factoring timed out for 257 31 O
+STILL UNRESOLVED 257 31 O (factors found: 0)
+  factoring timed out for 337 33 O
+STILL UNRESOLVED 337 33 O (factors found: 0)
+EXCLUDED 401 33 O r=444978997847 v=1
+DONE

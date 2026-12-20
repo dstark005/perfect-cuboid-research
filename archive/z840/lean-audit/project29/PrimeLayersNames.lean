@@ -1,0 +1,17 @@
+import Mathlib.RingTheory.Length
+#check Module.length
+#check Module.length_le_of_surjective
+#check Module.length_eq_add_of_exact
+#check Module.length_eq_finrank
+#check Module.length_quotient
+#check Module.length_top
+#check Submodule.inclusion
+#check Submodule.inclusion_injective
+#check Submodule.equivMapOfInjective
+#check Submodule.submoduleOf
+#check Submodule.submoduleOfEquivOfLe
+#check LinearMap.exact_subtype_ker_map
+#check LinearMap.exact_subtype_ker
+#check Module.length_submodule
+#check LinearEquiv.length_eq
+#check Submodule.comap_subtype_self

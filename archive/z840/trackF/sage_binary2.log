@@ -1,0 +1,12 @@
+curl: (2) no URL specified
+curl: try 'curl --help' or 'curl --manual' for more information
+-rw-rw-r-- 1 d d 9 Aug 21 10:47 /tmp/sage.tgz
+
+gzip: stdin: not in gzip format
+tar: Child returned status 1
+tar: Error is not recoverable: exiting now
+ls: cannot access '/home/researcher/sage-10.*': No such file or directory
+mv: missing destination file operand after '/home/researcher/sage'
+Try 'mv --help' for more information.
+bash: line 7: /home/researcher/sage/bin/sage: No such file or directory
+SAGE_BINARY_DONE2

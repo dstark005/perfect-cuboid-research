@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "source_sha256": "71ac39b7902d80467fc6549ca3447bd04d45822daf21cdd3176ede930fcbaf62",
+  "body_binary_sha256": "a6459bc1a5dc21934f7023bc0ac33b10c03b4e3ac9e2c52a78006ec1e0ef787d",
+  "runs": [
+    {
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "exit": 0,
+      "stdout": "{\"body_cases\":12040,\"actual_device_checks\":144480,\"all_bypasses_and_boundaries\":true}\n",
+      "stderr": "",
+      "result": {
+        "body_cases": 12040,
+        "actual_device_checks": 144480,
+        "all_bypasses_and_boundaries": true
+      }
+    },
+    {
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "exit": 0,
+      "stdout": "{\"body_cases\":12040,\"actual_device_checks\":144480,\"all_bypasses_and_boundaries\":true}\n",
+      "stderr": "",
+      "result": {
+        "body_cases": 12040,
+        "actual_device_checks": 144480,
+        "all_bypasses_and_boundaries": true
+      }
+    },
+    {
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "exit": 0,
+      "stdout": "{\"body_cases\":12040,\"actual_device_checks\":144480,\"all_bypasses_and_boundaries\":true}\n",
+      "stderr": "",
+      "result": {
+        "body_cases": 12040,
+        "actual_device_checks": 144480,
+        "all_bypasses_and_boundaries": true
+      }
+    },
+    {
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "exit": 0,
+      "stdout": "{\"body_cases\":12040,\"actual_device_checks\":144480,\"all_bypasses_and_boundaries\":true}\n",
+      "stderr": "",
+      "result": {
+        "body_cases": 12040,
+        "actual_device_checks": 144480,
+        "all_bypasses_and_boundaries": true
+      }
+    }
+  ],
+  "gpu_processes_after": ""
+}

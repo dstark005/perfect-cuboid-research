@@ -1,0 +1,220 @@
+{
+  "jobs": [
+    {
+      "label": "threshold128_window0_r0",
+      "group": "threshold128_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit128",
+      "sha256": "0c4288792aed6a787de64a1fa1f34c3b728f1a715187a9f3dd16c3869114be08",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold512_window0_r0",
+      "group": "threshold512_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit512",
+      "sha256": "17eca5212b8e548296d536e30d0b81faccadadb2cc8f23b78dc0e2dd5576b1c0",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold2048_window0_r0",
+      "group": "threshold2048_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit2048",
+      "sha256": "7888ba388f0c8b297fa91b2d74159954189e03fbeded298f8dda8769d3604d9d",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold8192_window0_r0",
+      "group": "threshold8192_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit8192",
+      "sha256": "6da95d35d52a221f78282411c65028a25b37582d7f3e483ad64d8397e6527aba",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold128_window1_r0",
+      "group": "threshold128_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit128",
+      "sha256": "0c4288792aed6a787de64a1fa1f34c3b728f1a715187a9f3dd16c3869114be08",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold512_window1_r0",
+      "group": "threshold512_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit512",
+      "sha256": "17eca5212b8e548296d536e30d0b81faccadadb2cc8f23b78dc0e2dd5576b1c0",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold2048_window1_r0",
+      "group": "threshold2048_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit2048",
+      "sha256": "7888ba388f0c8b297fa91b2d74159954189e03fbeded298f8dda8769d3604d9d",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold8192_window1_r0",
+      "group": "threshold8192_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit8192",
+      "sha256": "6da95d35d52a221f78282411c65028a25b37582d7f3e483ad64d8397e6527aba",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold8192_window0_r1",
+      "group": "threshold8192_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit8192",
+      "sha256": "6da95d35d52a221f78282411c65028a25b37582d7f3e483ad64d8397e6527aba",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold2048_window0_r1",
+      "group": "threshold2048_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit2048",
+      "sha256": "7888ba388f0c8b297fa91b2d74159954189e03fbeded298f8dda8769d3604d9d",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold512_window0_r1",
+      "group": "threshold512_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit512",
+      "sha256": "17eca5212b8e548296d536e30d0b81faccadadb2cc8f23b78dc0e2dd5576b1c0",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold128_window0_r1",
+      "group": "threshold128_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit128",
+      "sha256": "0c4288792aed6a787de64a1fa1f34c3b728f1a715187a9f3dd16c3869114be08",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold8192_window1_r1",
+      "group": "threshold8192_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit8192",
+      "sha256": "6da95d35d52a221f78282411c65028a25b37582d7f3e483ad64d8397e6527aba",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold2048_window1_r1",
+      "group": "threshold2048_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit2048",
+      "sha256": "7888ba388f0c8b297fa91b2d74159954189e03fbeded298f8dda8769d3604d9d",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold512_window1_r1",
+      "group": "threshold512_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit512",
+      "sha256": "17eca5212b8e548296d536e30d0b81faccadadb2cc8f23b78dc0e2dd5576b1c0",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold128_window1_r1",
+      "group": "threshold128_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit128",
+      "sha256": "0c4288792aed6a787de64a1fa1f34c3b728f1a715187a9f3dd16c3869114be08",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold128_window0_r2",
+      "group": "threshold128_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit128",
+      "sha256": "0c4288792aed6a787de64a1fa1f34c3b728f1a715187a9f3dd16c3869114be08",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold512_window0_r2",
+      "group": "threshold512_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit512",
+      "sha256": "17eca5212b8e548296d536e30d0b81faccadadb2cc8f23b78dc0e2dd5576b1c0",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold2048_window0_r2",
+      "group": "threshold2048_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit2048",
+      "sha256": "7888ba388f0c8b297fa91b2d74159954189e03fbeded298f8dda8769d3604d9d",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold8192_window0_r2",
+      "group": "threshold8192_window0",
+      "binary": "interval_thresholds/interval_broadwell_limit8192",
+      "sha256": "6da95d35d52a221f78282411c65028a25b37582d7f3e483ad64d8397e6527aba",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ]
+    },
+    {
+      "label": "threshold128_window1_r2",
+      "group": "threshold128_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit128",
+      "sha256": "0c4288792aed6a787de64a1fa1f34c3b728f1a715187a9f3dd16c3869114be08",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold512_window1_r2",
+      "group": "threshold512_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit512",
+      "sha256": "17eca5212b8e548296d536e30d0b81faccadadb2cc8f23b78dc0e2dd5576b1c0",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold2048_window1_r2",
+      "group": "threshold2048_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit2048",
+      "sha256": "7888ba388f0c8b297fa91b2d74159954189e03fbeded298f8dda8769d3604d9d",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    },
+    {
+      "label": "threshold8192_window1_r2",
+      "group": "threshold8192_window1",
+      "binary": "interval_thresholds/interval_broadwell_limit8192",
+      "sha256": "6da95d35d52a221f78282411c65028a25b37582d7f3e483ad64d8397e6527aba",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ]
+    }
+  ]
+}

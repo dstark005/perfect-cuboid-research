@@ -1,0 +1,19 @@
+Thu Dec 17 11:28:46 UTC 2026
+localhost.localdomain
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+0012fd9f146ec608837733d0dedd95f303e9b681c2e514f685b57b112a1c64e7  replay_cutoff.py
+e66720d020f8dbb166fa40197f7a52e049f01f35630c4e4930538b2ff33b2b0d  replay_gaussian_abc.py
+8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8  /home/researcher/.cache/cuboid-lean-audit/project29/../cuboid383/lean-4.36.0-linux/bin/nanoda_bin
+AbcInequalityRelative.lean 1f5db0c4b60c98dcf3234e2df9cbca36893712fb734c7824cb16da05e023b185
+AbcInequalityRelativeProvedB.solution.ndjson 70c71263e83d469882fc3a808d77fce90bc85d1aa380342df7e013045f2d4fd8
+Checked 155501 declarations with no errors
+theorem AbcInequalityRelativeProofB.theoremProved : AbcInequalityRelative.AllDegrees := _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+
+wall=165.26s user=531.99s sys=9.66s rss=2853596 KiB

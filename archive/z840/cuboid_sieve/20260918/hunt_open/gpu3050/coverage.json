@@ -1,0 +1,19 @@
+{
+ "family": "dgh2-gpu-3050",
+ "device": "RTX 3050 Laptop (shard 1 of 2)",
+ "started_utc": "2026-09-18T21:24:14Z",
+ "start_param": 4765537,
+ "published_bound": null,
+ "note": "GPU sieve, exact test on the CPU",
+ "next": 63914217,
+ "params_done": 268650429597639,
+ "live": 22273312,
+ "survivors": 22273312,
+ "beyond_bounds": 268650429597639,
+ "seconds": 34483.1,
+ "rate": 7847371376.7,
+ "live_rate": 645.9,
+ "gpu_seconds": 34234.4,
+ "keep_fraction": 8.290815701787266e-08,
+ "utc": "2026-09-19T06:58:57Z"
+}

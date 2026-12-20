@@ -1,0 +1,12 @@
+original Counter({0: 2674, 1: 2152, 2: 136, 3: 24}) before each step [(2374, 261), (1110, 101), (78, 8), (12, 0)]
+additional Counter({0: 45902, 1: 15390, 2: 308, 3: 50}) before each step [(29464, 139), (7645, 47), (174, 2), (24, 0)]
+pending first projection 72 Counter({4: 36, 3: 36})
+second 0 5 2 7 still open queries 468
+second 1 4 2 2 still open queries 618
+second 0 1 6 0 still open queries 656
+second 5 4 6 0 still open queries 656
+unresolved []
+raw determinant checks 66562 mod 5 2 distinct split queries 32728
+second projection 36 ratios 206 cases
+distinct GP rechecks 32790 original torsion and rank on selected model Counter({(0, 4): 32511, (1, 4): 217, (0, 2): 58, (1, 2): 4})
+all verified 32790 histogram (lower upper pairing torsion) Counter({(0, 0, 0, 4): 23867, (0, 0, 2, 4): 8066, (0, 0, 4, 4): 759, (0, 0, 6, 4): 36, (0, 0, 2, 2): 32, (0, 0, 4, 2): 17, (0, 0, 0, 2): 10, (0, 0, 8, 2): 2, (0, 0, 6, 2): 1}) seconds 77.138

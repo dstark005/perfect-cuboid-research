@@ -1,0 +1,2 @@
+ADM 51116637 129/163 17/143 2431/21027 U=1
+# [50000003,52500003) admissible=1 satisfy_U=1 violations=0 secs=2812

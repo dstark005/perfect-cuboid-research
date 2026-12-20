@@ -1,0 +1,5 @@
+h,p,power,dimension 3 23 2 56 jets seconds 0.041
+index bits 14440 construction seconds 0.11 basis max bits 507
+LLL plus verification seconds 6.206 coefficient bits 259 active entries 56
+six evaluations modulo Q^m passed
+wall=7.58s user=16.00s sys=0.21s rss=216944 KiB

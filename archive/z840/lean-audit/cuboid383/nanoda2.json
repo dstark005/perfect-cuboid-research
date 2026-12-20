@@ -1,0 +1,1 @@
+{"export_file_path":"solution.ndjson","permitted_axioms":["propext","Classical.choice","Quot.sound"],"unpermitted_axiom_hard_error":true,"num_threads":18,"nat_extension":true,"string_extension":true,"print_success_message":true,"pp_declars":["OAI.NumberTheory.Vojta.strong_bombieri_lang"],"pp_output_path":"theoremC.pp.txt"}

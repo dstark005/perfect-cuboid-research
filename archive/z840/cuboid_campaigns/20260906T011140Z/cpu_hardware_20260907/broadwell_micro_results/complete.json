@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "jobs": 6,
+  "cpu": 1,
+  "sibling": 45,
+  "one_thread": true,
+  "affinity": [
+    1
+  ],
+  "GPU_executed": false
+}

@@ -1,0 +1,45 @@
+CheckElevenFront.lean:25:19: error: unexpected token '*'; expected ']'
+CheckElevenFront.lean:25:4: error: linarith failed to find a contradiction
+case inl.h
+e c θ : ℝ
+ht : 0 ≤ θ
+hu : θ ≤ 1
+h1 : e ≤ 3
+h2 : c ≤ 2
+a✝ : -(1 / 2) + 2 * θ < -2 * 2 + e - 1 + c * θ
+⊢ False
+failed
+CheckElevenFront.lean:25:4: error: linarith failed to find a contradiction
+case inr.inl.h
+e c θ : ℝ
+ht : 0 ≤ θ
+hu : θ ≤ 1
+h1 : e ≤ 4
+h2 : c ≤ 4
+a✝ : -(1 / 2) + 2 * θ < -2 * 3 + e - 1 + c * θ
+⊢ False
+failed
+CheckElevenFront.lean:25:4: error: linarith failed to find a contradiction
+case inr.inr.inl.h
+e c θ : ℝ
+ht : 0 ≤ θ
+hu : θ ≤ 1
+h1 : e ≤ 6
+h2 : c ≤ 4
+a✝ : -(1 / 2) + 2 * θ < -2 * 4 + e - 1 + c * θ
+⊢ False
+failed
+CheckElevenFront.lean:25:4: error: linarith failed to find a contradiction
+case inr.inr.inr.h
+d e c θ : ℝ
+ht : 0 ≤ θ
+hu : θ ≤ 1
+h0 : 5 ≤ d
+h1 : e ≤ 7
+h2 : c ≤ 4
+a✝ : -(1 / 2) + 2 * θ < -2 * d + e - 1 + c * θ
+⊢ False
+failed
+CheckElevenFront.lean:72:46: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

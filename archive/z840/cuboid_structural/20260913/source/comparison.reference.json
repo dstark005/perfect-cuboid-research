@@ -1,0 +1,59 @@
+{
+  "historical_contiguous": {
+    "published_odd_frontier": "25000000000000",
+    "contiguous_odd_frontier": "65309939486392",
+    "status": "PAUSED",
+    "updated_at": "2026-09-13T01:11:31Z",
+    "source": "44,842 complete receipt intervals; SQLite/ledger audit in historical_overlap_audit.json"
+  },
+  "calendar_baseline": {
+    "odd_inputs": "20000000000000",
+    "elapsed_seconds": "427265.756",
+    "definition": "Earlier 25–65T contiguous odd-edge sweep calendar rate; exact denominator supplied by the historical receipt audit"
+  },
+  "facts": [
+    {
+      "label": "Prior 31/43 structural run · completed",
+      "value": "80,227 families · ≥304,511,776,839,973 distinct odd edges",
+      "note": "Completed predecessor certificates. These are historical context, not added to the new 61/streamed-tier counter."
+    },
+    {
+      "label": "Prior structural run number throughput",
+      "value": "≥7,605.456× the old sweep calendar rate",
+      "note": "Completed 31/43 run's certified number-throughput lower bound, with different coverage geometries. Historical result, not a forecast or a factor to multiply by the core-scaling benchmark."
+    },
+    {
+      "label": "Z840 physical-core scaling · 44 versus 24",
+      "value": "1.8225× on identical 512-call heavy workloads",
+      "note": "Two runs each: 24 cores 9.035477560s / 8.958326589s; 44 cores 4.909788157s / 4.963258788s. Every intermediate signature matched. Separate same-workload benchmark; not multiplied into the historical throughput ratio or guaranteed for the live queue."
+    },
+    {
+      "label": "Earlier 25–65T sweep",
+      "value": "20,000,000,000,000 odd inputs",
+      "note": "Contiguous odd-edge coverage; a different denominator from a family count."
+    },
+    {
+      "label": "Old + NEXT manifests within 25–65T",
+      "value": "252,632,284 inputs · 0.00126316142%",
+      "note": "Only the measured overlap of those two selected manifests, not all structural families."
+    },
+    {
+      "label": "All canonical balanced residual space",
+      "value": "609,592,252,723 inputs · 3.047961%",
+      "note": "Within 25–65T. This broader structural band is not all covered by the current selected manifest."
+    },
+    {
+      "label": "Matched cofactor-solver benchmarks",
+      "value": "106–316× on the tested family workloads",
+      "note": "Versus the old cofactor solver, NOT versus the contiguous GPU sweep; not a global throughput prediction."
+    },
+    {
+      "label": "Z840 calibration · same 64 heavy families",
+      "value": "1 worker: 29.902s · 8: 4.551s · 24: 1.858s",
+      "note": "About 16.1× at 24 workers versus one on this frozen workload. Not a guarantee for the full queue."
+    }
+  ],
+  "number_throughput_ratio_is_not_unrestricted_gpu_acceleration": true,
+  "historical_audit_source": "research/structural_launch_20260913/historical_overlap_audit.json",
+  "benchmark_scope": "Matched family/CPU workloads only; historical GPU sweep incomparable"
+}

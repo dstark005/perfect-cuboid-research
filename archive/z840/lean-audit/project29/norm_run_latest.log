@@ -1,0 +1,46 @@
+Wed Dec 16 19:16:20 UTC 2026
+localhost.localdomain
+Python 3.12.14
+2.17.3
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+33dbf137bb889682a3462c5c21dd952a5b39ce1415fa813834b2ec48d08c7084  CuboidNormDescent.lean
+740650829c703f54041d10a1da699e6a896e670b37171dc0c03e0673b3fc9a8f  CuboidDependence.lean
+9994dcf96262bcdebc96e30175adaba3b703c24fd04186414a6e5ca2a3bf6780  cuboid_norm17.gp
+5b5d3a7a5a71b9c4aed007030a008cecc205df8a194c916cbd50c07eb7984d68  cuboid_norm17_replay.py
+dda133346b707d01ae62f735768465c2bf592371ddce547be628365eecb69589  cuboid_norm_run.sh
+2e2cd780940856d3351b72752b25b0fec63caef1b004cd9b264d17139b81ab55  cuboid_norm_checks.py
+info: CuboidNormDescent.lean:201:0: 'Cuboid.NormDescent.two_signs' depends on axioms: [propext]
+info: CuboidNormDescent.lean:202:0: 'Cuboid.NormDescent.signed_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNormDescent.lean:203:0: 'Cuboid.NormDescent.smaller_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNormDescent.lean:204:0: 'Cuboid.NormDescent.rel_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNormDescent.lean:205:0: 'Cuboid.NormDescent.four_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNormDescent.lean:206:0: 'Cuboid.NormDescent.five_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNormDescent.lean:207:0: 'Cuboid.NormDescent.lower_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNormDescent.lean:208:0: 'Cuboid.NormDescent.high_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNormDescent.lean:209:0: 'Cuboid.NormDescent.canonical_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNormDescent.lean:210:0: 'Cuboid.NormDescent.odd_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNormDescent.lean:211:0: 'Cuboid.NormDescent.seed_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNormDescent.lean:212:0: 'Cuboid.NormDescent.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1946 jobs).
+disc 272 class 1 roots of unity 4 unit free index 1
+prime (e,f) at 2, ramified 17, inert 3 [[2, 2], [2, 1], [1, 4]]
+unit masks locally square at 2 [0], after multiplying by C []
+side 0 independent local classes with products at 2 4 at 17 2 admissible global masks [0, 8]
+side 1 independent local classes with products at 2 16 at 17 2 admissible global masks [0, 1, 8, 9]
+at inert 3: C^40 = 2 z(45G)/3 = 2*x^2 + 2*x + 2 square = 2*x^3 + 2*x^2 + 2*x + 2 tangent = 2*x^3 + 2*x^2 + x + 1
+quartic descent certificate passed
+wall=0.12s user=0.14s sys=0.06s rss=20068 KiB
+dyadic units modulo pi^5 768 squares 24
+side 0 dyadic classes 4 global masks [0, 8]
+side 1 dyadic classes 16 global masks [0, 1, 8, 9]
+at 3, nonrational pole and tangent contributions verified by repeated addition
+independent local replay passed
+wall=3.54s user=14.02s sys=0.17s rss=210744 KiB
+base 5 resultant 4:3 {2: 80, 5: 2}
+base 5 resultant 7:1 {2: 178, 5: 2}
+base 17 identities, discriminant and reciprocal resultant passed
+rational twist 1 orders at 3 7 11 13 [6, 6, 12, 12]
+rational twist 5 orders at 3 7 11 13 [2, 10, 12, 16]
+dyadic norm-13 cases passed
+moving-prime comparisons {5: 10199, 'with prime in quotient': 521, 'parity flipped': 249, 'other orientation': 254, 13: 2910, 17: 2792}
+wall=6.53s user=6.46s sys=0.06s rss=68844 KiB

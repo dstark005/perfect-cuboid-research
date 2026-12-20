@@ -1,0 +1,4 @@
+input=[1, 0, 2, 0] degree=8 lambda=15 face_product=60 abs_discriminant=746496000000 disc_factors=[2, 16; 3, 6; 5, 6]
+input=[1, 0, 7, 0] degree=8 lambda=21 face_product=33600 abs_discriminant=3512980316160000 disc_factors=[2, 16; 3, 6; 5, 4; 7, 6]
+input=[2, 1, 2, -1] degree=16 lambda=15 face_product=480 abs_discriminant=2282521714753536000000000000 disc_factors=[2, 44; 3, 12; 5, 12]
+input=[3, 2, 3, -2] degree=16 lambda=195 face_product=6240 abs_discriminant=53178385204239177923287842816000000000000 disc_factors=[2, 44; 3, 12; 5, 12; 13, 12]

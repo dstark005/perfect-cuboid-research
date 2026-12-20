@@ -1,0 +1,11 @@
+{"m": 87, "n": 28, "curve": "Q", "rank": [1, 1], "npts": 0, "points": null, "cond": 552242223120, "height": "-1", "secs": 1.0, "status": "none"}
+{"m": 88, "n": 43, "curve": "Q", "rank": [1, 1], "npts": 0, "points": null, "cond": 142658654160, "height": "-1", "secs": 2.9, "status": "none"}
+{"m": 88, "n": 49, "curve": "Q", "rank": [1, 1], "npts": 0, "points": null, "cond": 66780233520, "height": "-1", "secs": 1.7, "status": "none"}
+{"m": 88, "n": 59, "curve": "Q", "rank": [1, 1], "npts": 0, "points": null, "cond": 14197056720, "height": "-1", "secs": 2.4, "status": "none"}
+{"m": 88, "n": 61, "curve": "Q", "rank": [1, 1], "npts": 0, "points": null, "cond": 55020443280, "height": "-1", "secs": 2.6, "status": "none"}
+{"m": 88, "n": 85, "curve": "Q", "rank": [1, 1], "npts": 0, "points": null, "cond": 116222908560, "height": "-1", "secs": 3.4, "status": "none"}
+{"m": 89, "n": 14, "curve": "Q", "rank": [1, 1], "npts": 0, "points": null, "cond": 125006345520, "height": "-1", "secs": 1.9, "status": "none"}
+{"m": 89, "n": 20, "curve": "P", "rank": [1, 1], "npts": 0, "points": null, "cond": 293798377183290, "height": "-1", "secs": 4.8, "status": "none"}
+{"m": 89, "n": 20, "curve": "Q", "rank": [1, 1], "npts": 0, "points": null, "cond": 445585555920, "height": "-1", "secs": 3.4, "status": "none"}
+{"m": 89, "n": 48, "curve": "Q", "rank": [1, 1], "npts": 1, "points": "[[-29301237131490124737848200831681250/773138730525210702584477329, 48586837626109062272726434302016906468872061217280000/21497410266599736625441047197746528073017]]", "cond": 49071460080, "height": "55.15227206971", "secs": 1.3, "status": "FOUND"}
+{"m": 90, "n": 43, "curve": "Q", "rank": [1, 1], "npts": 0, "points": null, "cond": 641813173680, "height": "-1", "secs": 0.8, "status": "none"}

@@ -1,0 +1,138 @@
+{
+  "audited_at": "2026-09-06T01:58:42.139935+00:00",
+  "devices": [
+    {
+      "id": "v100-1",
+      "gpu_uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "engine_hash_matches": true,
+      "verifier_hash_matches": true,
+      "first_completion": {
+        "job_id": 1,
+        "x0": 25000000000001,
+        "x1": 25000504000001,
+        "count": 252000000,
+        "seconds": 60.79904905706644,
+        "probes": 0
+      },
+      "raw_evidence": {
+        "log_path": "/home/researcher/cuboid_campaigns/20260906T011140Z/work/v100-1/job-38fe7dc97b6348038c9c6663a2e807ee.jsonl",
+        "log_sha256": "b9f369ad6d7d96188018a20e60fa5ba3fce769a72c4f0723c4e329867db9a87e",
+        "summary": "searched 252000000 odd x in [25000000000001,25000504000001) in 59.303331s (4249339.75 x/s): 0 probe hits, 17044349 heavy, 78499 giant, 0 flagged for CPU [sieve 0.471569s light 5.815579s heavy 26.689496s giant 26.318806s] mode=0",
+        "raw_probe_records": 0
+      },
+      "service": {
+        "exit": 0,
+        "stdout": "MainPID=2257189\nNRestarts=0\nMemoryCurrent=50356224\nActiveState=active\nSubState=running",
+        "stderr": ""
+      },
+      "gpu": {
+        "exit": 0,
+        "stdout": "GPU-00000000-0000-0000-0000-000000000000, Tesla PG500-216, 100 %, 41, 4310 MiB, 32768 MiB, 121.90 W",
+        "stderr": ""
+      }
+    },
+    {
+      "id": "v100-2",
+      "gpu_uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "engine_hash_matches": true,
+      "verifier_hash_matches": true,
+      "first_completion": {
+        "job_id": 2,
+        "x0": 25000504000001,
+        "x1": 25001008000001,
+        "count": 252000000,
+        "seconds": 60.027980405138806,
+        "probes": 0
+      },
+      "raw_evidence": {
+        "log_path": "/home/researcher/cuboid_campaigns/20260906T011140Z/work/v100-2/job-0382fc662c914171b9a8264d9770430f.jsonl",
+        "log_sha256": "b1d3c808163c880157f913691a6cd4a62e0d90a757bbdaa710fcc91915aa0fa0",
+        "summary": "searched 252000000 odd x in [25000504000001,25001008000001) in 58.487156s (4308638.32 x/s): 0 probe hits, 17044106 heavy, 79146 giant, 0 flagged for CPU [sieve 0.471696s light 5.813451s heavy 26.727245s giant 25.466640s] mode=0",
+        "raw_probe_records": 0
+      },
+      "service": {
+        "exit": 0,
+        "stdout": "MainPID=2257200\nNRestarts=0\nMemoryCurrent=51089408\nActiveState=active\nSubState=running",
+        "stderr": ""
+      },
+      "gpu": {
+        "exit": 0,
+        "stdout": "GPU-00000000-0000-0000-0000-000000000000, Tesla PG500-216, 100 %, 42, 4310 MiB, 32768 MiB, 106.44 W",
+        "stderr": ""
+      }
+    },
+    {
+      "id": "v100-3",
+      "gpu_uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "engine_hash_matches": true,
+      "verifier_hash_matches": true,
+      "first_completion": {
+        "job_id": 4,
+        "x0": 25001034400001,
+        "x1": 25001538400001,
+        "count": 252000000,
+        "seconds": 60.38301582913846,
+        "probes": 0
+      },
+      "raw_evidence": {
+        "log_path": "/home/researcher/cuboid_campaigns/20260906T011140Z/work/v100-3/job-4b6f7edbedd144759bdc09b890ca7a6b.jsonl",
+        "log_sha256": "9f528490ff2d18446863dc33b2ff0e455a78710dd779f55e0dc286287417a716",
+        "summary": "searched 252000000 odd x in [25001034400001,25001538400001) in 58.797042s (4285929.86 x/s): 0 probe hits, 17046084 heavy, 78648 giant, 0 flagged for CPU [sieve 0.471218s light 5.815015s heavy 26.692812s giant 25.809632s] mode=0",
+        "raw_probe_records": 0
+      },
+      "service": {
+        "exit": 0,
+        "stdout": "MainPID=2257202\nNRestarts=0\nMemoryCurrent=52453376\nActiveState=active\nSubState=running",
+        "stderr": ""
+      },
+      "gpu": {
+        "exit": 0,
+        "stdout": "GPU-00000000-0000-0000-0000-000000000000, Tesla PG500-216, 100 %, 41, 4310 MiB, 32768 MiB, 96.28 W",
+        "stderr": ""
+      }
+    },
+    {
+      "id": "p600",
+      "gpu_uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "engine_hash_matches": true,
+      "verifier_hash_matches": true,
+      "first_completion": {
+        "job_id": 3,
+        "x0": 25001008000001,
+        "x1": 25001034400001,
+        "count": 13200000,
+        "seconds": 56.112284095957875,
+        "probes": 0
+      },
+      "raw_evidence": {
+        "log_path": "/home/researcher/cuboid_campaigns/20260906T011140Z/work/p600/job-d52818d8c91b49f6874b88e02cd506ce.jsonl",
+        "log_sha256": "78851a762a764d5ad1e4a4a523291d536597c40e311aac6f30d6972a634fc7ac",
+        "summary": "searched 13200000 odd x in [25001008000001,25001034400001) in 54.711206s (241266.842 x/s): 0 probe hits, 893027 heavy, 4088 giant, 0 flagged for CPU [sieve 0.544994s light 6.128910s heavy 35.755281s giant 12.281384s] mode=0",
+        "raw_probe_records": 0
+      },
+      "service": {
+        "exit": 0,
+        "stdout": "MainPID=2257204\nNRestarts=0\nMemoryCurrent=45617152\nActiveState=active\nSubState=running",
+        "stderr": ""
+      },
+      "gpu": {
+        "exit": 0,
+        "stdout": "GPU-00000000-0000-0000-0000-000000000000, Quadro P600, 100 %, 62, 361 MiB, 2048 MiB, [N/A]",
+        "stderr": ""
+      }
+    }
+  ],
+  "errors": [],
+  "ledger_backup": {
+    "path": "/home/researcher/cuboid_campaigns/20260906T011140Z/audit/launch_ledger_20260906T015842139959Z.sqlite3",
+    "sha256": "dd7cebad3540b6785ef1a3fc7f46fab5b4317c092a9181f6b37c398d0d0d303a"
+  },
+  "allocation_audit": {
+    "jobs": 16,
+    "disjoint": true,
+    "start": 25000000000001,
+    "allocated_end": 25005526866559,
+    "credited_odd_inputs": 1877219445
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,23 @@
+{
+  "primes": [
+    5,
+    13,
+    17,
+    29,
+    37
+  ],
+  "constant_upper_bound": 268690784256000000000000000,
+  "exponent_bound": 13031503036416000000000000000,
+  "lattice_exponent_bounds": [
+    4,
+    41,
+    2,
+    2,
+    2
+  ],
+  "bodies_checked": 2904,
+  "maximum_body_checked": 976460654715316720438883985700726212343878428519484908125,
+  "witnesses": [],
+  "exceptional_prime": 13,
+  "maximum_allocation_gap_checked": 1
+}

@@ -1,0 +1,4 @@
+For the prime 3 the code does not work, unless you use this repository: https://github.com/jbalakrishnan/AWS
+REF n_rational = 5  n_unresolved = 5
+REF points: ['E', 'o', 'r', 'r', 'r']
+REF expected: 7 rational, 0 unresolved

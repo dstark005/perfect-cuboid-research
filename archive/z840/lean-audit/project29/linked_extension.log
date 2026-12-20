@@ -1,0 +1,6 @@
+  ***   Warning: new maximum stack size = 536870912 (512.000 Mbytes).
+  ***   Warning: new stack size = 64000000 (61.035 Mbytes).
+exact odd-root resultants 36, exact PARI polynomial comparisons 20
+strict 2b<a lifted comparisons 336
+odd-root specializations 180, including singular fibers mod p 12
+PARI multiplication comparisons 720, of which formal 360

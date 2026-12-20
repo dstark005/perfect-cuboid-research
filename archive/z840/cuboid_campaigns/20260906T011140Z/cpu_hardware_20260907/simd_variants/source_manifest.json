@@ -1,0 +1,14 @@
+{
+  "scope": "only physical hash-key construction vectorized; same serial insertion and all search predicates",
+  "original_sha256": "844044657d8a607f2fe8d1b0b42ccaeaf40247e5badd17b9c33546a6960b5183",
+  "variants": {
+    "avx2": {
+      "campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b",
+      "campaign_hypotenuse_library.hpp": "91fe438581912902f5ebb17127d0972e741cb1daacc7d86bfc4531e6375c6067"
+    },
+    "avx512": {
+      "campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b",
+      "campaign_hypotenuse_library.hpp": "cca9eb34cfd594af5aed4e48262ed6a8d1477c4ec3ae7cd32d3117d7fd47f62d"
+    }
+  }
+}

@@ -1,0 +1,265 @@
+name = "cuboid"
+defaultTargets = ["Cuboid", "GaussianCutoff", "GaussianCoupling", "GaussianCoherence", "GaussianCritical", "GaussianSupport", "GaussianTwists", "GaussianHeight", "CuboidCongruent", "QuarticCoverCutoff", "CuboidDoubleCover", "CuboidGapCutoff", "CuboidEdgeSeparation", "CuboidSignedFaces", "CuboidProgression", "CuboidPrimeEscape", "CuboidFiniteness", "CuboidExplicitCutoff", "CuboidRotations", "CuboidCompanionSieve", "CuboidRotationWalk", "CuboidRotationForcing", "CuboidRotationRanks", "CuboidReciprocalFrame", "CuboidArchiveBridge", "CuboidArchiveMaps", "CuboidCrossMaps", "CuboidDirectPair", "CuboidLcm", "CuboidRowRanks", "CuboidJointRanks", "CuboidTwinRanks", "CuboidRankFork", "CuboidHeightGap", "CuboidPairedHalves", "CuboidPairBound", "CuboidLinkedBlocks", "CuboidCosineSieve", "CuboidMixedQuartics", "CuboidProjectionRanks", "CuboidSharedRank", "CuboidCutoffAudit", "CuboidCutoffPairs", "CuboidCutoffRecovery", "CuboidSignedResidual", "CuboidSurvivorCount", "CuboidPowerCover", "CuboidSevenCover"]
+
+[[lean_lib]]
+name = "Cuboid"
+
+[[lean_lib]]
+name = "GaussianCutoff"
+
+[[lean_lib]]
+name = "GaussianCoupling"
+
+[[lean_lib]]
+name = "GaussianCoherence"
+
+[[lean_lib]]
+name = "GaussianCritical"
+
+[[lean_lib]]
+name = "GaussianSupport"
+
+[[lean_lib]]
+name = "GaussianTwists"
+
+[[lean_lib]]
+name = "GaussianHeight"
+
+[[lean_lib]]
+name = "CuboidCongruent"
+
+[[lean_lib]]
+name = "QuarticCoverCutoff"
+
+[[lean_lib]]
+name = "CuboidDoubleCover"
+
+[[lean_lib]]
+name = "CuboidGapCutoff"
+
+[[lean_lib]]
+name = "CuboidEdgeSeparation"
+
+[[lean_lib]]
+name = "CuboidSignedFaces"
+
+[[lean_lib]]
+name = "CuboidProgression"
+
+[[lean_lib]]
+name = "CuboidPrimeEscape"
+
+[[lean_lib]]
+name = "CuboidFiniteness"
+
+[[lean_lib]]
+name = "CuboidExplicitCutoff"
+
+[[lean_lib]]
+name = "CuboidRotations"
+
+[[lean_lib]]
+name = "CuboidCompanionSieve"
+
+[[lean_lib]]
+name = "CuboidRotationWalk"
+
+[[lean_lib]]
+name = "CuboidRotationForcing"
+
+[[lean_lib]]
+name = "CuboidRotationRanks"
+
+[[lean_lib]]
+name = "CuboidReciprocalFrame"
+
+[[lean_lib]]
+name = "CuboidArchiveBridge"
+
+[[lean_lib]]
+name = "CuboidArchiveMaps"
+
+[[lean_lib]]
+name = "CuboidCrossMaps"
+
+[[lean_lib]]
+name = "CuboidDirectPair"
+
+[[lean_lib]]
+name = "CuboidLcm"
+
+[[lean_lib]]
+name = "CuboidRowRanks"
+
+[[lean_lib]]
+name = "CuboidJointRanks"
+
+[[lean_lib]]
+name = "CuboidTwinRanks"
+
+[[lean_lib]]
+name = "CuboidRankFork"
+
+[[lean_lib]]
+name = "CuboidHeightGap"
+
+[[lean_lib]]
+name = "CuboidPairedHalves"
+
+[[lean_lib]]
+name = "CuboidPairBound"
+
+[[lean_lib]]
+name = "CuboidLinkedBlocks"
+
+[[lean_lib]]
+name = "CuboidCosineSieve"
+
+[[lean_lib]]
+name = "CuboidMixedQuartics"
+
+[[lean_lib]]
+name = "CuboidProjectionRanks"
+
+[[lean_lib]]
+name = "CuboidSharedRank"
+
+[[lean_lib]]
+name = "CuboidCutoffAudit"
+
+[[lean_lib]]
+name = "CuboidCutoffPairs"
+
+[[lean_lib]]
+name = "CuboidCutoffRecovery"
+
+[[lean_lib]]
+name = "CuboidSignedResidual"
+
+[[lean_lib]]
+name = "CuboidSurvivorCount"
+
+[[lean_lib]]
+name = "CuboidPowerCover"
+
+[[lean_lib]]
+name = "CuboidSevenCover"
+
+[[lean_lib]]
+name = "CuboidDependence"
+
+[[lean_lib]]
+name = "CuboidNormDescent"
+
+[[lean_lib]]
+name = "CuboidRowCollision"
+
+[[lean_lib]]
+name = "CuboidMomentCover"
+
+[[lean_lib]]
+name = "CuboidShiftDet"
+
+[[lean_lib]]
+name = "CuboidGridCover"
+
+[[lean_lib]]
+name = "CuboidCurveCover"
+
+[[lean_lib]]
+name = "CuboidWittBound"
+
+[[lean_lib]]
+name = "CuboidTwoDependent"
+
+[[lean_lib]]
+name = "CuboidFaceGenus"
+
+[[lean_lib]]
+name = "CuboidShortLattice"
+
+[[lean_lib]]
+name = "CuboidMixedSpan"
+
+[[lean_lib]]
+name = "CuboidQuarticLine"
+
+[[lean_lib]]
+name = "CuboidPowerGrid"
+
+[[lean_lib]]
+name = "CuboidJointDet"
+
+[[lean_lib]]
+name = "CuboidOpposite"
+
+[[lean_lib]]
+name = "CuboidNextCoeff"
+
+[[lean_lib]]
+name = "CuboidWittCover"
+
+[[lean_lib]]
+name = "CuboidCommonForm"
+
+[[lean_lib]]
+name = "CuboidEleven"
+
+[[lean_lib]]
+name = "CuboidTangent"
+
+[[lean_lib]]
+name = "CuboidFlag"
+
+[[lean_lib]]
+name = "CuboidJetCount"
+
+[[lean_lib]]
+name = "CuboidLocalProduct"
+
+[[lean_lib]]
+name = "CuboidGaussianABC"
+
+[[lean_lib]]
+name = "CuboidSharedABC"
+
+[[lean_lib]]
+name = "CuboidRotationIndex"
+
+[[lean_lib]]
+name = "CuboidConicCount"
+
+[[lean_lib]]
+name = "CuboidProjectionFloor"
+
+[[lean_lib]]
+name = "CuboidIndependentFloor"
+
+[[lean_lib]]
+name = "CuboidComplement"
+
+[[lean_lib]]
+name = "CuboidQuotientGrid"
+
+[[lean_lib]]
+name = "CuboidSharedIndex"
+
+[[lean_lib]]
+name = "CuboidFullQuotient"
+
+[[lean_lib]]
+name = "CuboidNaturalLifts"
+
+[[lean_lib]]
+name = "CuboidSplitCount"
+
+[[lean_lib]]
+name = "CuboidLengthLattice"
+
+[[lean_lib]]
+name = "CuboidTail"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "5e932f97dd25535344f80f9dd8da3aab83df0fe6"

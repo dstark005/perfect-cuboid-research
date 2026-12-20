@@ -1,0 +1,29 @@
+{
+  "anchors_completed": 8,
+  "anchors_total": 8,
+  "collision_count": 6,
+  "config_sha256": "3fdbe2b5e8a2056f29bac42950f328274e25ace3148a61595a4785cae573b298",
+  "elapsed_seconds": 8.10538665112108,
+  "findings": [],
+  "last_update_utc": "2026-09-13T21:24:11.686340+00:00",
+  "message": "",
+  "native_sha256": "dd9d7adcfbe8414b2166e14a2ce7cee55c020d9609d4028c6209d3114946725c",
+  "pairs_completed": "204033",
+  "pairs_total": "204033",
+  "scope": "Finite same-point polynomial-primitive norm-power identities; all zero identities retained. Not an odd-edge interval or a search of isolated roots of other defects.",
+  "source_hashes": {
+    "campaign_common.py": "58c166eaa355ac61b1d429b58e2ba2d4d0d4eedea1b0e03afb3d89124e4b64bc",
+    "dashboard.py": "a461a7a6ef5ef427d3a67998e197cd25a96d68030a8da8ed87dcd0b8833cc9fa",
+    "norm_power_engine.py": "7be4b1358a809d9edc35e6a84f66090cb8fc05283df0055f99c6ba6723f6e815",
+    "norm_power_worker.py": "3e706c1984304365530f487655480d1aa3621da360652804af308f3b53605f80",
+    "run_campaign.py": "8fd9b6a359f7d110d92dadb02d2709d9d5bd8768fc90dd89d32026da8a5b5ae6"
+  },
+  "start_utc": "2026-09-13T21:24:03.580982+00:00",
+  "state": "COMPLETE_SPECIFIED_DOMAIN",
+  "templates_completed": 139,
+  "templates_total": 139,
+  "verified_count": 6,
+  "wall_limit_seconds": 60,
+  "worker_count": 0,
+  "workers": []
+}

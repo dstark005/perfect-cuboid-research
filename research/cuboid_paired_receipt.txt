@@ -1,0 +1,66 @@
+Wed Dec 16 03:54:30 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+Python 3.12.14
+e42664ef6a3c89cb8cd22ab704db1cab5a6f71426444313e3b28658404fa4a28  CuboidPairedHalves.lean
+61aa9821bb4a32e0837b1a26cc93daa261ca38fd4f1a4e96a061f3bb916e502f  CuboidPairBound.lean
+f61c778bb17d03ffaef93adb9614b24824cd131648472332cfb1a90ca169bf64  lakefile.toml
+05c00efda56798be5571de014af2b2d38396f39c245a7f3526369d73e7151218  cuboid_paired_halves.py
+b1f168655ab9504bd511e5c747bb5719860d51d853db9220f3976226514d428d  cuboid_paired_tate.gp
+496cad301a52ab625799750b97485ad45fae425913fc49e3a0a201c2a108a1aa  cuboid_paired_first.gp
+b79afd2aca4c091df1c4a6f8290955d084e2a2715e5f4269e919c747516ceaad  cuboid_paired_estimates.py
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+info: CuboidPairedHalves.lean:132:0: 'Cuboid.PairedHalves.cross' depends on axioms: [propext]
+info: CuboidPairedHalves.lean:133:0: 'Cuboid.PairedHalves.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairedHalves.lean:134:0: 'Cuboid.PairedHalves.r_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairedHalves.lean:135:0: 'Cuboid.PairedHalves.s_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairedHalves.lean:136:0: 'Cuboid.PairedHalves.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairedHalves.lean:137:0: 'Cuboid.PairedHalves.tri_parity' depends on axioms: [propext, Quot.sound]
+info: CuboidPairedHalves.lean:138:0: 'Cuboid.PairedHalves.part' depends on axioms: [propext, Quot.sound]
+info: CuboidPairedHalves.lean:139:0: 'Cuboid.PairedHalves.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairedHalves.lean:140:0: 'Cuboid.PairedHalves.odd_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairedHalves.lean:141:0: 'Cuboid.PairedHalves.both_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairedHalves.lean:142:0: 'Cuboid.PairedHalves.even_forced' depends on axioms: [propext, Quot.sound]
+info: CuboidPairedHalves.lean:143:0: 'Cuboid.PairedHalves.even_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairedHalves.lean:144:0: 'Cuboid.PairedHalves.square_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairedHalves.lean:145:0: 'Cuboid.PairedHalves.two_rows' depends on axioms: [propext, Quot.sound]
+info: CuboidPairBound.lean:169:0: 'Cuboid.PairBound.rank_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:170:0: 'Cuboid.PairBound.monotone_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:171:0: 'Cuboid.PairBound.raise_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:172:0: 'Cuboid.PairBound.min_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:173:0: 'Cuboid.PairBound.min_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:174:0: 'Cuboid.PairBound.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:175:0: 'Cuboid.PairBound.largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:176:0: 'Cuboid.PairBound.given_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:177:0: 'Cuboid.PairBound.other_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:178:0: 'Cuboid.PairBound.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:179:0: 'Cuboid.PairBound.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:180:0: 'Cuboid.PairBound.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:181:0: 'Cuboid.PairBound.final_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:182:0: 'Cuboid.PairBound.tate_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:183:0: 'Cuboid.PairBound.compare_squares' depends on axioms: [propext, Quot.sound]
+info: CuboidPairBound.lean:184:0: 'Cuboid.PairBound.compare_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:185:0: 'Cuboid.PairBound.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:186:0: 'Cuboid.PairBound.residual_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:187:0: 'Cuboid.PairBound.scaled_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:188:0: 'Cuboid.PairBound.fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:189:0: 'Cuboid.PairBound.ceiling_constants' depends on axioms: [propext]
+info: CuboidPairBound.lean:285:0: 'Cuboid.PairBound.Row.crude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:286:0: 'Cuboid.PairBound.Row.balanced_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:287:0: 'Cuboid.PairBound.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:288:0: 'Cuboid.PairBound.Row.concentrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:321:0: 'Cuboid.PairBound.first_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:322:0: 'Cuboid.PairBound.annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPairBound.lean:323:0: 'Cuboid.PairBound.first_norm' depends on axioms: [propext, Quot.sound]
+info: CuboidPairBound.lean:324:0: 'Cuboid.PairBound.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2317 jobs).
+two-face controls 98 halves 392 {'R': 196, 'scale greater than one': 218, 'both bits nontrivial': 360, 'first trivial': 11, 'second trivial': 24, 'S': 196}
+exact PARI doubles 392 torsion translations 1176
+  ***   Warning: new maximum stack size = 536870912 (512.000 Mbytes).
+paired Tate checks at six split primes through exponent 16
+unequal exponents 1440 equal with two nontrivial local relations 80 excluded minus-one residues 96
+exact archimedean checks 3510
+exact two-face eliminations 196
+  ***   Warning: new maximum stack size = 536870912 (512.000 Mbytes).
+first curve split Tate comparisons 1440 including 2b>a 672

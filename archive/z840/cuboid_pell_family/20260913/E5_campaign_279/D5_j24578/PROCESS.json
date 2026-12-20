@@ -1,0 +1,40 @@
+{
+  "id": "D5_j24578",
+  "cpu": "33,34,35,36,37,38,39,40,41,42,43",
+  "pid": 206732,
+  "D": 5,
+  "indices": [
+    2,
+    4,
+    5,
+    7,
+    8
+  ],
+  "started_at": "2026-09-13T18:31:27.902279+00:00",
+  "command": [
+    "taskset",
+    "-c",
+    "33,34,35,36,37,38,39,40,41,42,43",
+    "/usr/bin/python3",
+    "-B",
+    "/home/researcher/cuboid_pell_family/20260913/fingerprint_family.py",
+    "--D",
+    "5",
+    "--E",
+    "5",
+    "--unit",
+    "9,4",
+    "--indices",
+    "2,4,5,7,8",
+    "--lambda-pool",
+    "1/3,1/2,2/3,1,3/2,2,3",
+    "--max-seconds",
+    "180",
+    "--max-pairs",
+    "6000000000",
+    "--out",
+    "/home/researcher/cuboid_pell_family/20260913/E5_campaign_279/D5_j24578/RESULT.json",
+    "--threads",
+    "11"
+  ]
+}

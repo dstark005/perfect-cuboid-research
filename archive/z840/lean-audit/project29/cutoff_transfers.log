@@ -1,0 +1,3 @@
+two-face controls, prime checks by type and excess {('scale', False, False): 98, ('scale', True, False): 17, ('edge', False, False): 53, ('edge', False, True): 5, ('edge', True, False): 7, ('scale', False, True): 12}
+local signed samples by type, valuation comparison and square {('scale', -1, True): 2848, ('scale', 1, False): 2136, ('scale', 1, True): 712, ('edge', -1, True): 2848, ('edge', 1, False): 2136, ('edge', 1, True): 712, ('scale', 0, True): 320, ('scale', 0, False): 340, ('edge', 0, True): 320, ('edge', 0, False): 340}
+total local samples 12712

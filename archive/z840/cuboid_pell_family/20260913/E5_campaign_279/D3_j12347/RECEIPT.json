@@ -1,0 +1,29 @@
+{
+  "id": "D3_j12347",
+  "status": "COMPLETE_BOUNDED_FAMILY_SEARCH",
+  "returncode": 0,
+  "timed_out": false,
+  "wall_seconds": 11.25634696194902,
+  "cpu": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "stats": {
+    "partner_polynomials": 103337,
+    "all_pair_slots": 5339216116,
+    "pairs_joined": 5339216116,
+    "constant_identities": 0,
+    "modular_collisions": 0
+  },
+  "result": "E5_campaign_279/D3_j12347/RESULT.json",
+  "result_sha256": "675e438724c3a13ac493ec2429d0a3a2590b989b1a9fe72739af63ee1e53713e"
+}

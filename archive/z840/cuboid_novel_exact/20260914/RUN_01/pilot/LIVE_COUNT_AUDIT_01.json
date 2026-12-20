@@ -1,0 +1,287 @@
+{
+  "status": "PASS_INDEPENDENT_COMPLETED_RECEIPT_AND_COUNT_AUDIT",
+  "utc": "2026-09-14T03:22:38.182541+00:00",
+  "manifest_hash": "fe7ee960acf05600ead10e596ba12c02bd72369e7df5e658fce3cf4654562281",
+  "auditor_sha256": "9fb03496a38a9ab3d35be7e332342d76ddd9e6fdea1c2a3604d49851ffb283f8",
+  "completed_cofactors_audited": 55,
+  "mandatory_quadratic_count_checked": "1758665440",
+  "distinct_prime_branch_families": 55,
+  "records": [
+    {
+      "task_id": "q1009e16_q1013e16_q1021e16",
+      "receipt_sha256": "9dbd716f397989452f99cb5fa764a7f01a127658484ea0fae61e5cdc131358ab",
+      "quadratics": "34007488"
+    },
+    {
+      "task_id": "q1009e16_q1013e16_q1033e16",
+      "receipt_sha256": "bc4044d4361aa6d389ce506e4ab8dde9816c97a7aa47cca54cf09435c11e5531",
+      "quadratics": "34007488"
+    },
+    {
+      "task_id": "q1009e16_q1013e16_q1049e16",
+      "receipt_sha256": "50859d956276ff718d81312028f32506224b002f93b62dbb1c4ba8eae2ae90a6",
+      "quadratics": "34007488"
+    },
+    {
+      "task_id": "q1009e16_q1013e16_q1061e16",
+      "receipt_sha256": "824e8bbe7895b5d3302a89b60938b9a9aa03d181a7f63571a6e441d9df416dfd",
+      "quadratics": "34007488"
+    },
+    {
+      "task_id": "q1009e16_q1013e16_q1069e16",
+      "receipt_sha256": "9f1195bd1023c3bf5a70d42c429d566adae754bd42d319ff05631ed1da320139",
+      "quadratics": "34007488"
+    },
+    {
+      "task_id": "q1009e16_q1013e16_q1093e16",
+      "receipt_sha256": "69cd6818af0ed5f063ef5d5bd72a79ca7c83f02f573c692eb734e2bca355fe05",
+      "quadratics": "34007488"
+    },
+    {
+      "task_id": "q1009e16_q1013e16_q1097e16",
+      "receipt_sha256": "86e4f9349c250d31a9e329ea7a199968e45f667867332240b12984242f762745",
+      "quadratics": "34007488"
+    },
+    {
+      "task_id": "q1009e16_q1013e16_q1109e16",
+      "receipt_sha256": "80c66aaf6f7c34a5f59b0e97dbc36a9c68ab20b1594dd7c5c20577a7acb19909",
+      "quadratics": "34007488"
+    },
+    {
+      "task_id": "q1009e16_q1013e17_q1021e18",
+      "receipt_sha256": "63731a16485de584e6d787f472b41e69cf3637d05c7d3673306971f0d2e41494",
+      "quadratics": "40724704"
+    },
+    {
+      "task_id": "q1009e16_q1013e17_q1033e18",
+      "receipt_sha256": "43461539384402ec2be1699a5f3b8fc8997a370394ed765a3203e3de22eaa073",
+      "quadratics": "40724704"
+    },
+    {
+      "task_id": "q1009e16_q1013e17_q1049e18",
+      "receipt_sha256": "f11548584c0c5378ac2f4247851f20c1888715c23d517400374ca5355e66b2fa",
+      "quadratics": "40724704"
+    },
+    {
+      "task_id": "q1009e16_q1013e17_q1061e18",
+      "receipt_sha256": "912d9b50b1706dbf5fc71fe82f836e51a25c2ab6a31cc90ced604a366b8d40fa",
+      "quadratics": "40724704"
+    },
+    {
+      "task_id": "q1009e16_q1013e17_q1069e18",
+      "receipt_sha256": "c4fba1976e684b5dc323844362cf0999a583745dc4e70b3ea5dc124e7ca39dd1",
+      "quadratics": "40724704"
+    },
+    {
+      "task_id": "q1009e16_q1013e17_q1093e18",
+      "receipt_sha256": "86f32b1aaa5b9aa92bb92973ed8e5fb823a87c8ca813244c2d097b479ba467a8",
+      "quadratics": "40724704"
+    },
+    {
+      "task_id": "q1009e16_q1013e17_q1097e18",
+      "receipt_sha256": "64862a69d5a0d9bbce77d60e05bf4003ae716d7aec88d02451fc63e1e937ecb2",
+      "quadratics": "40724704"
+    },
+    {
+      "task_id": "q1009e2_q1013e2_q1021e2_q1033e2_q1049e2",
+      "receipt_sha256": "95379435d18985b0dd690739ef223290c7c6b4d8886d607693a1383ed15b4d7b",
+      "quadratics": "102972288"
+    },
+    {
+      "task_id": "q1009e2_q1013e2_q1021e2_q1033e2_q1061e2",
+      "receipt_sha256": "44fdbe8e79595a1dc290dccc0b76aeaf06b8e422190be41b670a52c84d4ca11e",
+      "quadratics": "102972288"
+    },
+    {
+      "task_id": "q1009e2_q1013e2_q1021e2_q1033e2_q1069e2",
+      "receipt_sha256": "90c4aaa6e0c95023f4cbfd849d0011b0bd179b655341bff66676b0b6bed57d51",
+      "quadratics": "102972288"
+    },
+    {
+      "task_id": "q1009e2_q1013e2_q1021e2_q1033e2_q1093e2",
+      "receipt_sha256": "265e472e73c639152e28eda95b0360fab3e9d2cd1d6a6d04b9bcc663bccc72d6",
+      "quadratics": "102972288"
+    },
+    {
+      "task_id": "q1009e2_q1013e2_q1021e2_q1033e2_q1097e2",
+      "receipt_sha256": "13f8385bef571551d8a864add77ffb52fb29ae5a073707b3fd9255e5bedd7394",
+      "quadratics": "102972288"
+    },
+    {
+      "task_id": "q1009e2_q1013e2_q1021e2_q1033e2_q1109e2",
+      "receipt_sha256": "17042e3e5fb4397a813384bcd0b27e5bda78e66950a2cc1f100cefb2d94fb532",
+      "quadratics": "102972288"
+    },
+    {
+      "task_id": "q1009e2_q1013e2_q1021e2_q1033e2_q1117e2",
+      "receipt_sha256": "c0f7374ba0fba9b17f700231e72ada8f86f32068933182765c9bd60464dfd206",
+      "quadratics": "102972288"
+    },
+    {
+      "task_id": "q1009e4_q1013e4_q1021e4_q1033e4",
+      "receipt_sha256": "fccd6dd6a2ffa10ba50ab7ecf0b6f7b0076d07eb3f1cad166366bdff9cc57f8e",
+      "quadratics": "44669504"
+    },
+    {
+      "task_id": "q1009e4_q1013e4_q1021e4_q1049e4",
+      "receipt_sha256": "37cbe2817e1e78ce830321444c02a1e88c857130e518b401d740364abdcbac9d",
+      "quadratics": "44669504"
+    },
+    {
+      "task_id": "q1009e4_q1013e4_q1021e4_q1061e4",
+      "receipt_sha256": "0d5bae781e8d791b4a2d556c6a95095eaff159af97d048a389537028a99a893f",
+      "quadratics": "44669504"
+    },
+    {
+      "task_id": "q1009e4_q1013e4_q1021e4_q1069e4",
+      "receipt_sha256": "0046368d10b8c213fbab1df1326d81c0dd87992cc36b139540fde8985d3e7481",
+      "quadratics": "44669504"
+    },
+    {
+      "task_id": "q1009e4_q1013e4_q1021e4_q1093e4",
+      "receipt_sha256": "b02006104a04e3006bfd1616bac84e9b3b08d134652fb7a5d2e1f040141ffa58",
+      "quadratics": "44669504"
+    },
+    {
+      "task_id": "q1009e4_q1013e4_q1021e4_q1097e4",
+      "receipt_sha256": "ae6af96e97e6301f5f7ab2366d74f1f364d1e7ec11ef3b2b753884921dcffcba",
+      "quadratics": "44669504"
+    },
+    {
+      "task_id": "q1009e4_q1013e4_q1021e4_q1109e4",
+      "receipt_sha256": "90891014bd25c431437aa8d2f0ff21e17c6b9bacde0a0f8bfa9ab8e8414973a5",
+      "quadratics": "44669504"
+    },
+    {
+      "task_id": "q1009e4_q1013e4_q1021e4_q1117e4",
+      "receipt_sha256": "5e41e4c25835e47cdd0c062bd405f8ef27c7fb7f17b13fba5a017d5f361993e2",
+      "quadratics": "44669504"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1021e8",
+      "receipt_sha256": "cc4816530d7c8322179fe415db32cdcf124b60d4cfd8eab76e65621addea6808",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1033e8",
+      "receipt_sha256": "10f356bdbe45becea63832e6427dda39fb4f5f370ce274f847394637001144b7",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1049e8",
+      "receipt_sha256": "9761bae82f7f851fa648e272511e0982d97f06421b6b0c8ed4b1a8bc32f1b129",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1061e8",
+      "receipt_sha256": "a1e91a83d0b257e668c29514264b76857553320bcbd0062dc81214553364fbbc",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1069e8",
+      "receipt_sha256": "1650c2c67b855b4e0ce0dd8ba37161eae5ce5de8cb29526437962faaf63dd6bb",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1093e8",
+      "receipt_sha256": "f67851f85aa45d701169c4920f73d0cc5ce23ed9da7e3187fba00d52761fa0a8",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1097e8",
+      "receipt_sha256": "e44eecc518e67fc54dfc8d4acdc6e279755ff841ae8c3d164816dd9d20a15131",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1109e8",
+      "receipt_sha256": "591b96bd17d6ca6e188dce510ce2c60dbd044d12b2614abe2f71235d618409ad",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1117e8",
+      "receipt_sha256": "8d4f8e7558ee636cc67801b64906356faaddee86f83dc17b3fe76b62a72c5ab2",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1129e8",
+      "receipt_sha256": "a2898a9b8b909184baa5fd6ba79f953eba24283d6c7dffba614bd64972efdacf",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1153e8",
+      "receipt_sha256": "55616bd9f3280f6e72afc6e31eab7e2f076c38ff374c0b5ac5575999371f3930",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1181e8",
+      "receipt_sha256": "9cde3a3dd7918b612a4360093800c311f128566fcb0db048d305861c864b277d",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e8_q1193e8",
+      "receipt_sha256": "f83ccfef620f0936695f04b8fedd04b549c44eb1a3ae6a0cb05c440a5085cfee",
+      "quadratics": "4113600"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1021e10",
+      "receipt_sha256": "a4050ae0bba0205bb549cc8f063436a5f6ba290094d7c651b4f93d0ebb2cd0d2",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1033e10",
+      "receipt_sha256": "4d0dcddb14dece853f9f528793a0ae646d59cf0d6721822d7559f09f1fc04cf0",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1049e10",
+      "receipt_sha256": "152d1f5e9fa55d1f7fc9d24ba069dc9e5f2f96d39b8bf85dd2a2f7fdc7736b62",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1061e10",
+      "receipt_sha256": "342839778e36a97f65b1e7ea524608915cc7501adeea8152766995605afce5bb",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1069e10",
+      "receipt_sha256": "3a31629d187547a276edf5c5546338481c757e9e8bf74bb05ad63a4e252fe0dd",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1093e10",
+      "receipt_sha256": "5aeb3abf7cd17bac60692da67d61ac58a38ba51e5928c77e1d223dcbb9675e04",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1097e10",
+      "receipt_sha256": "069c451db2ae88f6a26cca06cf63dcfd925365962b32e6fafc69badffb536902",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1109e10",
+      "receipt_sha256": "a655389891526ce19b82972c53b5c9175c646223c5bc7b4746b19f45511d34c5",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1117e10",
+      "receipt_sha256": "c2d69cfda9cc20453b7961d4e7d23d8e253b4a8834bd37384ac76308d3051538",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1129e10",
+      "receipt_sha256": "f52b7ad261b90e3db4b832b591f942c27d262c68a0b61c32a7b39b0aa67b6a09",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1153e10",
+      "receipt_sha256": "baa21166cb3be2e9411f45fdea90ca6388035b7d4b98b5ceac69fc981ccd493a",
+      "quadratics": "5824480"
+    },
+    {
+      "task_id": "q1009e8_q1013e9_q1181e10",
+      "receipt_sha256": "ffaed75dc45d35126e1e7bfe913a0b51fa2797039f1f19f4b09e99ce1c3bbdfe",
+      "quadratics": "5824480"
+    }
+  ],
+  "scope": "Source/receipt linkage and independently derived exact full-loop counts; NOT independent re-execution of every production quadratic. Active/unfinished tasks receive no credit."
+}

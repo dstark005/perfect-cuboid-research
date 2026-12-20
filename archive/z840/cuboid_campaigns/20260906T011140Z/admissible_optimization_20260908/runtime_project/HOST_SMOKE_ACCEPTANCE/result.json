@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "files_verified": 72,
+  "tests": [
+    {
+      "name": "gmp_selftest",
+      "returncode": 10,
+      "expected_exit": 10
+    },
+    {
+      "name": "gmp_real_euler_negative",
+      "returncode": 1,
+      "expected_exit": 1
+    },
+    {
+      "name": "paired",
+      "returncode": 0,
+      "expected_exit": 0
+    },
+    {
+      "name": "geometry",
+      "returncode": 0,
+      "expected_exit": 0
+    },
+    {
+      "name": "family_profile",
+      "returncode": 0,
+      "expected_exit": 0
+    },
+    {
+      "name": "family_actual",
+      "returncode": 0,
+      "expected_exit": 0
+    },
+    {
+      "name": "family_small",
+      "returncode": 0,
+      "expected_exit": 0
+    }
+  ],
+  "paired_caps": {
+    "P": 5,
+    "Q": 3
+  },
+  "geometry_bound": 3,
+  "family_profile": "scan",
+  "family_small_root_count": 142,
+  "coverage_credited": 0,
+  "services_changed": false,
+  "verifier_sha256": "16e597ae9c36454a5a93055b418af939ee1f4bb1ebc34356afe6cdfe0a132d10"
+}

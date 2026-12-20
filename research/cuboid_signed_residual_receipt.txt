@@ -1,0 +1,44 @@
+Wed Dec 16 15:47:16 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+g++ (conda-forge gcc 16.2.0-4) 16.2.0
+Python 3.12.14
+bb2d60e4e3aa23078631636dae615bd3135348d77d833917af2c9c2b4b60df90  CuboidSignedResidual.lean
+194cf5b17f07c5e60e76ac5ad10cbb93dba0ab5358f572d5a3aa123cf1c65e98  lakefile.toml
+7acf7d11ba14511cd37ffa4bc51eb28e7a2e14c27cd7dd0b3c026fd22f16a672  cuboid_signed_residual.py
+cabce8bd7741f38d102c40bb79ecb97ebcbf91ea03fe7ebd7c7f4f3598084cb5  cuboid_residual_control.py
+e63acfeab4ca34673a8a75458aca7bece063b0be1cb4b69041da5738c2f92bfa  cuboid_residual_differential.cpp
+d2949d18ba407b7b93bb5140ff135cc6fae0958d774015074617ad40db9b5638  cuboid_cutoff_linear.cpp
+7194c18aa767739ba33c1db7ec42c0b07ea8f0cd1427278026445b0353411831  cuboid_cutoff_linear_100m.txt
+fad7e4d3e8b6610c3cd7f8ae63671d186da5e4681fc2ce54d94ec9b1ca84f7d9  cuboid_cutoff_replay_100m.txt
+9a474271f07ae87f7997dcbc31a28da98c2660457edf773e1e7be476140be84d  cuboid_cutoff_pairs.py
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+info: CuboidSignedResidual.lean:106:0: 'Cuboid.SignedResidual.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSignedResidual.lean:107:0: 'Cuboid.SignedResidual.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSignedResidual.lean:108:0: 'Cuboid.SignedResidual.pair_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSignedResidual.lean:109:0: 'Cuboid.SignedResidual.last_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSignedResidual.lean:110:0: 'Cuboid.SignedResidual.two_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSignedResidual.lean:111:0: 'Cuboid.SignedResidual.unit_test' depends on axioms: [propext, Quot.sound]
+info: CuboidSignedResidual.lean:112:0: 'Cuboid.SignedResidual.shift_test' depends on axioms: [propext, Quot.sound]
+info: CuboidSignedResidual.lean:113:0: 'Cuboid.SignedResidual.p17' depends on axioms: [propext, Quot.sound]
+info: CuboidSignedResidual.lean:114:0: 'Cuboid.SignedResidual.p23' depends on axioms: [propext, Quot.sound]
+info: CuboidSignedResidual.lean:115:0: 'Cuboid.SignedResidual.p43' depends on axioms: [propext, Quot.sound]
+info: CuboidSignedResidual.lean:116:0: 'Cuboid.SignedResidual.p53' depends on axioms: [propext, Quot.sound]
+Build completed successfully (1981 jobs).
+integer hypotenuse shifts on two-face controls 392
+p 17 (W square, number of square t) {(False, 3): 8}
+p 23 (W square, number of square t) {(False, 0): 2, (False, 2): 6, (False, 3): 2, (False, 1): 6}
+p 43 (W square, number of square t) {(False, 3): 2, (False, 1): 6, (False, 2): 12, (False, 0): 4}
+p 53 (W square, number of square t) {(True, 1): 8, (False, 1): 8, (False, 2): 24, (True, 0): 8}
+odd primes through 159, no unit core [3, 5, 7, 11, 13, 19]
+only nonsquare W on unit cores [17, 23, 43]
+no unit core with W square and two square parameters, extra [29, 37, 53, 61]
+prime products 4796496705 16639090238115345
+exact field comparisons {'signed group sums': 21600, 'intermediate infinity': 304, 'signed unit triples': 5400, 'sum at two-torsion': 528}
+fixed places 6 through 13 partial primes 17 41 valuation pairs (3,1), (3,1) bits of W 309 multiplier 1
+all three integer tests and six length squares locally at 8 places, residual character fails at both partial primes
+fixed places 168 through 997 partial primes 1009 1033 valuation pairs (3,1), (3,1) bits of W 8801 multiplier 8
+all three integer tests and six length squares locally at 170 places, residual character fails at both partial primes
+direct positive controls 98
+archived stratified positives 204, final eight positives 8, synthetic 1200
+total pass 219 fail 1193 discrepancies 0
+direct placements tried 2564072 passing moving-prime lines 4276

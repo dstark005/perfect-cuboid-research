@@ -1,0 +1,30 @@
+model x^5 + 10*x^4 + 16*x^3 - 64*x^2 - 256*x - 256 square-norm classes 32
+place 0 starting subgroup 2 expected 2
+remaining 16
+place 2 starting subgroup 2 expected 8
+add local x -49 size 4
+add local x -44 size 8
+remaining 4
+rank upper one, global two-torsion dimension 1
+model x^5 + 12*x^4 + 30*x^3 + 92*x^2 + 9*x square-norm classes 256
+place 0 starting subgroup 1 expected 2
+add local x -9 size 2
+remaining 128
+place 2 starting subgroup 4 expected 16
+add local x -49 size 8
+add local x -39 size 16
+remaining 8
+rank upper one, global two-torsion dimension 2
+model x^5 - 48*x^4 + 936*x^3 - 9504*x^2 + 41472*x - 62208 square-norm classes 128
+place 0 starting subgroup 2 expected 2
+remaining 64
+place 2 starting subgroup 2 expected 8
+add local x -47 size 4
+add local x -44 size 8
+remaining 8
+place 3 starting subgroup 2 expected 2
+remaining 8
+place 11 starting subgroup 2 expected 4
+add local x -50 size 4
+remaining 4
+rank upper one, global two-torsion dimension 1

@@ -1,0 +1,8 @@
+original Counter({0: 2674, 1: 2152, 2: 136, 3: 24}) before each step [(2374, 261), (1110, 101), (78, 8), (12, 0)]
+additional Counter({0: 45902, 1: 15390, 2: 308, 3: 50}) before each step [(29464, 139), (7645, 47), (174, 2), (24, 0)]
+pending first projection 73 Counter({4: 36, 3: 36, None: 1})
+second 0 5 2 7 still open queries 468
+second 1 4 2 2 still open queries 618
+second 0 1 6 0 still open queries 656
+second 5 4 6 0 still open queries 656
+unresolved [(256, 16385, None)]

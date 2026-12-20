@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "profile": "paired_certified_body_subgroup",
+  "recommended_method": "paired",
+  "recommended_height_cap": "required",
+  "body_max": "required explicit positive integer; no inferred odd-edge interval",
+  "coefficient_bound": "derive from the actual supplied rank-one certificates when omitted",
+  "default_config": "paired/sample_17_16.json",
+  "default_height_certificates": "paired/sample_height_certificates.json",
+  "runtime_bundle_sha256": "e720656d2ef6ab9d39619f5dce060f2f31ceb6709c66f4563805262d1b0d12b3",
+  "independent_verifier": "explicit trusted executable path and approved SHA256 supplied per host",
+  "convenience_wrapper": "release/paired/paired_job.sh",
+  "bundled_verifier": "campaigns/20260906T011140Z/code/verify_cuboid_gmp",
+  "bundled_verifier_sha256": "16e597ae9c36454a5a93055b418af939ee1f4bb1ebc34356afe6cdfe0a132d10",
+  "full_Mordell_Weil_basis_certified": false,
+  "campaign_interval_credit": false,
+  "notifications_sent": false,
+  "services_launched": false
+}

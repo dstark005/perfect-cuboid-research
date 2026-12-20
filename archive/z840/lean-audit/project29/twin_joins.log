@@ -1,0 +1,12 @@
+independent pair-lcm count 4570 first rejected stage counts [(0, 1545), (1, 645), (2, 1749), (3, 580), (5, 13), (7, 38)]
+parity alone 1177 three nonsquare scales 4132 of which all upper ranks below 3 1189
+all three detected by full powers or nonsquare scales 4527 of which all upper ranks below 3 1293
+after scale primes 3025
+after body primes 2380
+after parity 631
+after three exact classes 51
+after cosine nonsquare 51
+after body reduction subgroups 38
+after all reduction subgroups 38
+square denominators 100 surviving labels 19 distinct B 15
+remaining square-denominator rows [(161, 289), (1320, 3721), (5280, 5329), (6240, 7921), (12319, 12769), (4896, 21025), (19873, 21025), (17160, 29929), (19199, 37249), (31920, 37249), (43680, 54289), (50160, 58081), (64001, 66049), (62839, 72361), (73920, 78961), (31679, 83521), (77280, 83521), (56033, 93025), (74256, 93025)]

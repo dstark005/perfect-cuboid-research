@@ -1,0 +1,13 @@
+inclusive denominator root 3500 primes 86 threads 24
+reduced ratios 2059033545
+raw pairs 2119809568688116740
+wheel visits before gcd 2811431
+local 134215
+slack 98176
+projected pairs 4819214400
+generation seconds 0.258282
+after 4 joins 872602
+after 8 joins 182
+after 12 joins 0
+after all 86 primes 0
+total seconds 0.299058

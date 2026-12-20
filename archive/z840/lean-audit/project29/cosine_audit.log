@@ -1,0 +1,6 @@
+explicit rotated controls {'norm factor 2': 69, 'scale > 1': 32, 'total': 196, 'norm factor 1': 127}
+excluded 1018680 1034809 3104427 prime 6337 power residue 6336 nonsquare units tested 3168
+excluded 6074068 9253157 2655656059 prime 5801 power residue 5800 nonsquare units tested 2900
+flat class only 3568 of which first lower >=3 400 first upper counts [(2, 2332), (3, 1091), (4, 141), (5, 4)]
+pure 2 bound 2874 of which first lower >=3 320 first upper counts [(2, 1862), (3, 894), (4, 116), (5, 2)]
+PARI upper 2374 of which first lower >=3 261 first upper counts [(2, 1537), (3, 733), (4, 102), (5, 2)]

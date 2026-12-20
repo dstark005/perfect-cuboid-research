@@ -1,0 +1,3 @@
+# M=10000000  angle-doubles=1786011  (0.80s)
+# GPU 3 = Tesla PG500-216 (sm_70, 32494 MiB)  shard 2/3
+Terminated

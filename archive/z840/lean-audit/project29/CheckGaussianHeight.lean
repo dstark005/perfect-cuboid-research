@@ -1,0 +1,15 @@
+import GaussianTwists
+#check EuclideanDomain.gcd_dvd_left
+#check EuclideanDomain.gcd_dvd_right
+#check EuclideanDomain.gcd_eq_gcd_ab
+#check Zsqrtd.norm_intCast
+#check Zsqrtd.intCast_re
+#check Zsqrtd.intCast_im
+#check Zsqrtd.mul_conj
+#check Zsqrtd.norm_mul
+#check Zsqrtd.norm_def
+#check Zsqrtd.norm_conj
+#check GaussianInt.norm_pos
+#check Int.natAbs_of_nonneg
+#check Int.natCast_dvd_natCast
+#check Int.prime_iff_natAbs_prime

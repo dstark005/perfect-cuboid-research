@@ -1,0 +1,46 @@
+Thu Dec 17 03:09:28 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+2963c889a453987209efcdf4fe6b950bf6774d45ed8d09b8a0719977c91b15d4  CuboidQuarticLine.lean
+bb2d60e4e3aa23078631636dae615bd3135348d77d833917af2c9c2b4b60df90  CuboidSignedResidual.lean
+b507b54271a376242fd18925b6c4542fb49455af69f2ef83fe59482452d571c3  cuboid_quartic_line.py
+4b4bec0a8cc1bf49c65697dfe2cc9bb229ec6235f5f9076cb1e7c2e3fd98c37c  cuboid_quartic_line_run.sh
+86277d2ab0e8be331815468c3f5f23c3df7c4e51c4efce10c69843fdd1f368fc  cuboid_local_cyclicity.py
+info: CuboidQuarticLine.lean:274:0: 'Cuboid.QuarticLine.twist_product' depends on axioms: [propext, Quot.sound]
+info: CuboidQuarticLine.lean:275:0: 'Cuboid.QuarticLine.conjugate_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:276:0: 'Cuboid.QuarticLine.fixed_cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:277:0: 'Cuboid.QuarticLine.conjugate_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:278:0: 'Cuboid.QuarticLine.conjugate_cosines' depends on axioms: [propext, Quot.sound]
+info: CuboidQuarticLine.lean:348:0: 'Cuboid.QuarticLine.signed_shift' depends on axioms: [propext, Quot.sound]
+info: CuboidQuarticLine.lean:349:0: 'Cuboid.QuarticLine.rational_character' depends on axioms: [propext, Quot.sound]
+info: CuboidQuarticLine.lean:350:0: 'Cuboid.QuarticLine.field_square_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:351:0: 'Cuboid.QuarticLine.generated_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:352:0: 'Cuboid.QuarticLine.generated_size' depends on axioms: [propext, Quot.sound]
+info: CuboidQuarticLine.lean:353:0: 'Cuboid.QuarticLine.half_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:354:0: 'Cuboid.QuarticLine.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:355:0: 'Cuboid.QuarticLine.kummer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:356:0: 'Cuboid.QuarticLine.odd_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:357:0: 'Cuboid.QuarticLine.quarter_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:358:0: 'Cuboid.QuarticLine.choose_signs' depends on axioms: [propext, Quot.sound]
+info: CuboidQuarticLine.lean:359:0: 'Cuboid.QuarticLine.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:360:0: 'Cuboid.QuarticLine.other_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:361:0: 'Cuboid.QuarticLine.faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:362:0: 'Cuboid.QuarticLine.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuarticLine.lean:363:0: 'Cuboid.QuarticLine.box_iff_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1982 jobs).
+field line checks {'multiple root': 194, 'two tests [False, False]': 381, 'two tests [True, False]': 412, 'two tests [True, True]': 359, 'two tests [False, True]': 324, '4 fourths': 46, '2 fourths': 31, '1 fourths': 4, '0 fourths': 4}
+first unit control without any fourth (103, (20, 39, 48), [61, 98, 90], 1, [16, 60, 17, 18], [8, 14, 15, 59, 82, 92])
+first unit control with all fourths (53, (12, 13, 22), [49, 37, 43], 45, [36, 52, 17, 9], [1, 7, 9, 17, 36, 44, 46, 52])
+integer descent checks {'primitive triples': 245452, 'both half checks': 2902, 'explicit fourths': 5}
+signed gcd checks {'allocations': 65536, 'four-gcd products': 16384}
+all quartic-line checks passed
+wall=0.91s user=0.90s sys=0.00s rss=11476 KiB
+E1 cardinalities 3 [4, 16, 64]
+E1 cardinalities 5 [8, 32, 640]
+first simultaneous noncyclic reduction (101, (56, 57, 79), (81, 61, 74), 25, [(2, 28, 11, ((65, 94), (92, 69), 10, 10, 5, (56, 64), (19, 4))), (2, 15, 55, ((54, 71), (79, 67), 5, 5, 5, (54, 71), (79, 67))), (2, 53, 32, ((21, 84), (19, 97), 5, 5, 5, (21, 84), (19, 97)))])
+joint control (401, (227, 385, 335), (227, 252, 213), 393, [(1, 196, 89, ((178, 229), (392, 214), 10, 10, 2, (0, 0), (400, 0))), (1, 86, 376, ((14, 383), (16, 291), 20, 20, 5, (204, 283), (361, 272))), (1, 239, 285, ((250, 304), (280, 315), 20, 20, 5, (99, 269), (345, 67)))]) N 229 signed X [70, 103, 56, 180] fourth X [8, 28, 63, 83, 186, 200, 201, 215, 318, 338, 373, 393]
+signed double classes [Fraction(20025, 11849), Fraction(14825, 11849)] mod 43 [12, 39]
+quadratic control (104, 672, 153, 697) face squared 474993
+rational row (61, 48, 22, 34, ((1, 35), (15, 43), 6, 6, 3, (34, 41), (19, 46))) anti-invariant points (61, 48, 49, 33, 55, ((44, 55), (2, 56), 12, 12, 3, (34, 2), (48, 23))) no fourth (43, 31, 8, [4, 35, 38, 11], [1, 6, 9, 17, 23])
+wall=3.25s user=3.24s sys=0.01s rss=11536 KiB

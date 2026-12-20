@@ -1,0 +1,84 @@
+Wed Dec 16 17:00:34 UTC 2026
+localhost.localdomain
+Python 3.12.14
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+g++ (conda-forge gcc 16.2.0-4) 16.2.0
+81a2c5df495c13284f1e41fb4ab87bcec4872aba89337261a41affe4a43ff1e3  CuboidPowerCover.lean
+d4203fa3a6db47943fa9070d84640e2b495488f2b6c820ec22edd0cd8692b474  CuboidSurvivorCount.lean
+aa02676c457e9da26b2b91e735621b0c29038014b68fd4070b04e7b0ca91a8e2  cuboid_power_21.cpp
+4acf96ab299eb666dfa9dfe387c1a83d24c68b3222d5869aed88aedbfbbaffea  cuboid_power_21_replay.py
+a08c16851075f32ca91a92b44cf18a0856254b881419c412a07cfc1539bf012c  cuboid_power_controls.py
+83d2b19499a1938dd7ab624bdf75c6e9645a053a2daece6cc27cff4c572942ac  cuboid_power_run.sh
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+29148f794db302d4377fdf860fa4b2f5fee80fe9e6f69d8662d240c918f3806a  cuboid_cosine_counts.py
+838d9ff9dede4263cebaf131f71e337f23db65a7e0b59c3c779028f40e2e66f4  cuboid_cosine_sieve.py
+N=500000 workers=32 tables=128 first=173 last=1279
+block primes and periods 173/50 181/41 191/48 211/53 233/65 239/60 241/53 263/66 269/74 281/73 283/71 293/82 307/77 313/85 317/85 331/83
+pairs=124999750000 after_block=4199154 survivors=0
+wall=0.38s user=11.94s sys=0.03s rss=4288 KiB
+p period 1303 163
+p period 1307 109
+p period 1319 165
+p period 1321 111
+p period 1327 166
+p period 1361 178
+p period 1381 169
+p period 1399 175
+p period 1423 89
+p period 1427 51
+p period 1429 173
+p period 1433 170
+p period 1447 181
+p period 1453 181
+p period 1471 184
+p period 1511 189
+p period 1523 127
+p period 1543 193
+p period 1549 185
+p period 1553 100
+p period 1559 65
+p period 1567 196
+p period 1571 131
+p period 1597 205
+p period 1621 193
+p period 1657 45
+p period 1663 52
+p period 1697 202
+p period 1721 218
+p period 1733 85
+p period 1759 110
+p period 1783 223
+p period 1787 149
+p period 1789 75
+p period 1831 229
+p period 1847 231
+post-table rejection, j n p x1 x2 residue 168286 407250 5003 1740 1267 2774
+post-table rejection, j n p x1 x2 residue 250120 431420 5011 1234 3826 3343
+independent N 500000 pairs 124999750000 post-table rejections 2 survivors 0
+wall=34.14s user=33.95s sys=0.16s rss=231400 KiB
+two-face controls 98 cubic identities 196 cosine points 196
+designated odd rows 29 small twist 16 large cross gcd 13
+H 1000 T 3 odd labels incl 1 before squarefree test 41 triangle roles 78 cap 331
+H 100003 T 10 odd labels incl 1 before squarefree test 5000 triangle roles 2896 cap 19091
+H 100000001 T 39 odd labels incl 1 before squarefree test 1156721 triangle roles 795764 cap 4813441
+H 1000000000000 T 251 odd labels incl 1 before squarefree test 1984563001 triangle roles 1263134582 cap 7937379969
+p order(E) order(G) 5 8 4
+p order(E) order(G) 11 12 6
+pure 2-Selmer dimension 1
+exact index pairs 3160 nontrivial cancellation 2132 max cancellation bits 15341
+wall=38.51s user=38.43s sys=0.05s rss=68944 KiB
+info: CuboidPowerCover.lean:198:0: 'Cuboid.PowerCover.scale_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerCover.lean:199:0: 'Cuboid.PowerCover.global_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerCover.lean:200:0: 'Cuboid.PowerCover.avoid_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerCover.lean:201:0: 'Cuboid.PowerCover.cosine_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerCover.lean:202:0: 'Cuboid.PowerCover.full_cover_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerCover.lean:203:0: 'Cuboid.PowerCover.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1943 jobs).
+Direct Lean check from source
+'Cuboid.PowerCover.scale_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PowerCover.global_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PowerCover.avoid_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PowerCover.cosine_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PowerCover.full_cover_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PowerCover.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+wall=6.02s user=9.38s sys=1.08s rss=2859096 KiB

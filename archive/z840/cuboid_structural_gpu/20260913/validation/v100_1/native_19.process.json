@@ -1,0 +1,25 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "0",
+    "/home/researcher/cuboid_structural_gpu/20260913/bin/balanced_native_t1",
+    "--factors",
+    "43:1,47:2,53:2,59:2,61:2",
+    "--lo",
+    "1728023356710442",
+    "--hi",
+    "4887588134314774",
+    "--audit",
+    "--candidate-log",
+    "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_1/VERIFIED_CANDIDATES.jsonl",
+    "--canonical"
+  ],
+  "elapsed_seconds": 0.26535981614142656,
+  "returncode": 0,
+  "stderr_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_1/native_19.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_1/native_19.stdout",
+  "stdout_sha256": "f1b6c6f33fc4c6460dd149714f20face26e5bbb7a62c2d6d20697950d75540c3",
+  "timed_out": false
+}

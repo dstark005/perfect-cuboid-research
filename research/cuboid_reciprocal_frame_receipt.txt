@@ -1,0 +1,55 @@
+Z840 reciprocal frame
+Tue Dec 15 22:39:00 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+1ed9cca8025c7dfabb9e7b199b2463ad2d783716b3bdcce2640b8fc4f59fe9fd  CuboidReciprocalFrame.lean
+ed29a2813ac80feef99af71155bed0c216f511f0e00ca56fee56b500ac536800  cuboid_reciprocal_frame.py
+966233b6dd12fddccfd7258d666282576058bfe0d790ca8d217773095cd4fd92  cuboid_reciprocal_frame.gp
+6b1a12ea59c5a8701206b9d24d1c38c98cac582ea53cb398ceaca65ebd0a77f7  cuboid_rotation_walk.py
+46dfae556604a7d5a44f62f2f5c83f186b7c8a2b5209fcc298b1c9f0d7046fd2  lakefile.toml
+info: CuboidReciprocalFrame.lean:96:0: 'Cuboid.ReciprocalFrame.row_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:97:0: 'Cuboid.ReciprocalFrame.unit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:98:0: 'Cuboid.ReciprocalFrame.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:99:0: 'Cuboid.ReciprocalFrame.pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:100:0: 'Cuboid.ReciprocalFrame.combined_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:101:0: 'Cuboid.ReciprocalFrame.reciprocal_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:200:0: 'Cuboid.ReciprocalFrame.row_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:269:0: 'Cuboid.ReciprocalFrame.square_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:270:0: 'Cuboid.ReciprocalFrame.row_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:335:0: 'Cuboid.ReciprocalFrame.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:380:0: 'Cuboid.ReciprocalFrame.opposite_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:381:0: 'Cuboid.ReciprocalFrame.equal_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:382:0: 'Cuboid.ReciprocalFrame.edge_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:383:0: 'Cuboid.ReciprocalFrame.body_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:472:0: 'Cuboid.ReciprocalFrame.extra_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:473:0: 'Cuboid.ReciprocalFrame.midpoint_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:474:0: 'Cuboid.ReciprocalFrame.symmetric_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:564:0: 'Cuboid.ReciprocalFrame.fiber_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:565:0: 'Cuboid.ReciprocalFrame.fiber_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:566:0: 'Cuboid.ReciprocalFrame.third_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidReciprocalFrame.lean:567:0: 'Cuboid.ReciprocalFrame.control_mod_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2293 jobs).
+Primitive Euler controls through longest edge 100000 by number of square numerators {1: 7, 0: 58}
+Body 1 modulo primes congruent to 1 mod 4 through 2000
+53 or 77 mod 120 20
+double hits 96
+edge 35
+equal 24
+no shared zero possible 70
+opposite 34
+primes 147
+single hits 2716
+such primes with a single hit 20
+unordered triples 477236
+edge first examples [29, 89, 101, 181, 229, 349, 401, 461]
+equal first examples [41, 137, 257, 313, 353, 409, 521, 577]
+opposite first examples [37, 61, 157, 193, 313, 349, 373, 397]
+All reciprocal identities and sharing predictions verified.
+center 25/24  1+a^2 = 1201/576  point [2/3, 35/18]  order infinite
+torsion [4, [4], [[-1, 25/12]]]  rank bounds [1, 1]
+1P gives [3/4, 4/3]
+2P gives [775/168, -425/168]
+3P gives [170396/1072797, 2752797/1430396]
+12 multiples checked

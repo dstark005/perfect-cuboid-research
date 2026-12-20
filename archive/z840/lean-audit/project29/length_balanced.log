@@ -1,0 +1,5 @@
+h,p,power,dimension 5 23 2 168 jets seconds 0.461
+index bits 128433 construction seconds 5.526 basis max bits 1520
+remaining rescalings 40
+Command terminated by signal 15
+wall=729.60s user=737.91s sys=0.39s rss=279236 KiB

@@ -1,0 +1,11 @@
+two-face controls 98 cubic identities 196 cosine points 196
+designated odd rows 29 small twist 16 large cross gcd 13
+H 1000 T 3 odd labels incl 1 before squarefree test 41 triangle roles 78 cap 331
+H 100003 T 10 odd labels incl 1 before squarefree test 5000 triangle roles 2896 cap 19091
+H 100000001 T 39 odd labels incl 1 before squarefree test 1156721 triangle roles 795764 cap 4813441
+H 1000000000000 T 251 odd labels incl 1 before squarefree test 1984563001 triangle roles 1263134582 cap 7937379969
+p order(E) order(G) 5 8 4
+p order(E) order(G) 11 12 6
+pure 2-Selmer dimension 1
+exact index pairs 3160 nontrivial cancellation 2132 max cancellation bits 15341
+wall=38.51s user=38.43s sys=0.05s rss=68944 KiB

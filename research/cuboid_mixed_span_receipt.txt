@@ -1,0 +1,29 @@
+Thu Dec 17 00:23:33 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+3b3795d6cf94ce6fa1af85d8eb1478944a142bf3a19c574234fe1d40d81c6619  CuboidMixedSpan.lean
+a5a02c9150319ac89fe97b3684b1481f2c24110e1bc5a6f117920eabc0ce582c  CuboidShortLattice.lean
+aeb3671a9193b79d77da83909fa5ea9d96dd2e1747804b57a17fc5745375aa6b  cuboid_mixed_span.py
+f3654a6c33edb320e23651215c7de0f190516bcd61202cf17d46b57132c943f4  cuboid_mixed_span_run.sh
+info: CuboidMixedSpan.lean:112:0: 'Cuboid.MixedSpan.triangle_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:113:0: 'Cuboid.MixedSpan.triangle_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:114:0: 'Cuboid.MixedSpan.mixed_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:115:0: 'Cuboid.MixedSpan.separate' depends on axioms: [propext]
+info: CuboidMixedSpan.lean:116:0: 'Cuboid.MixedSpan.row_action' depends on axioms: [propext]
+info: CuboidMixedSpan.lean:117:0: 'Cuboid.MixedSpan.kill_shift' depends on axioms: [propext]
+info: CuboidMixedSpan.lean:118:0: 'Cuboid.MixedSpan.fourth_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:119:0: 'Cuboid.MixedSpan.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:120:0: 'Cuboid.MixedSpan.no_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:121:0: 'Cuboid.MixedSpan.row_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:122:0: 'Cuboid.MixedSpan.shared_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:123:0: 'Cuboid.MixedSpan.wedge_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:124:0: 'Cuboid.MixedSpan.minor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:125:0: 'Cuboid.MixedSpan.section_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedSpan.lean:126:0: 'Cuboid.MixedSpan.multidegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1950 jobs).
+projective tests over eight finite fields {2: 590, 'zero': 20852, 'infinity': 29362, 3: 3456, 4: 17818, 5: 82266, 6: 19559}
+mixed wedge specializations 3, exact independent real Jacobians 8
+mixed coefficient limit 135200 section parameter 17850625000000
+all mixed-span checks passed
+wall=9.11s user=9.03s sys=0.07s rss=57404 KiB

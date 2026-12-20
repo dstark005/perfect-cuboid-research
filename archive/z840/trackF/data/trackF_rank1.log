@@ -1,0 +1,22 @@
+482 fibers, 0 already done, 482 to run (workers=24, nprimes=40)
+  25/482 done
+  50/482 done
+  75/482 done
+  100/482 done
+  125/482 done
+  150/482 done
+  175/482 done
+  200/482 done
+  225/482 done
+  250/482 done
+  275/482 done
+  300/482 done
+  325/482 done
+  350/482 done
+  375/482 done
+  400/482 done
+  425/482 done
+  450/482 done
+  475/482 done
+  482/482 done
+done -> data/trackF_rank1.jsonl

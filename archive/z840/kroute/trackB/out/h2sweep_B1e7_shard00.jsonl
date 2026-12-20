@@ -1,0 +1,21 @@
+{"m": 78, "n": 35, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 2107.5, "time": "2026-08-29T16:42:31Z"}
+{"m": 99, "n": 28, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 2672.1, "time": "2026-08-29T17:27:03Z"}
+{"m": 37, "n": 28, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1365.5, "time": "2026-08-29T17:49:49Z"}
+{"m": 58, "n": 41, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 912.1, "time": "2026-08-29T18:05:01Z"}
+{"m": 75, "n": 44, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1723.9, "time": "2026-08-29T18:33:45Z"}
+{"m": 75, "n": 74, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1672.4, "time": "2026-08-29T19:01:37Z"}
+{"m": 86, "n": 47, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1025.5, "time": "2026-08-29T19:18:43Z"}
+{"m": 92, "n": 17, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 2915.4, "time": "2026-08-29T20:07:18Z"}
+{"m": 96, "n": 89, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1566.1, "time": "2026-08-29T20:33:24Z"}
+{"m": 97, "n": 68, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1548.2, "time": "2026-08-29T20:59:13Z"}
+{"m": 15, "n": 8, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1634.3, "time": "2026-08-29T21:26:27Z"}
+{"m": 24, "n": 17, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1392.9, "time": "2026-08-29T21:49:40Z"}
+{"m": 32, "n": 15, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1875.2, "time": "2026-08-29T22:20:55Z"}
+{"m": 35, "n": 4, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 2575.3, "time": "2026-08-29T23:03:50Z"}
+{"m": 52, "n": 17, "B": 10000000, "rows": 9, "distinct_x": 5, "nondegenerate_x": ["-105/187", "105/187"], "secs": 2160.2, "time": "2026-08-29T23:39:50Z", "lifts": [{"x": "-105/187", "X": "41/146", "X_square": false}, {"x": "105/187", "X": "146/41", "X_square": false}]}
+{"m": 53, "n": 8, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 2347.9, "time": "2026-08-30T00:18:58Z"}
+{"m": 67, "n": 48, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1980.2, "time": "2026-08-30T00:51:58Z"}
+{"m": 70, "n": 19, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 3320.0, "time": "2026-08-30T01:47:18Z"}
+{"m": 73, "n": 14, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 2237.8, "time": "2026-08-30T02:24:36Z"}
+{"m": 73, "n": 60, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 1785.3, "time": "2026-08-30T02:54:22Z"}
+{"m": 83, "n": 8, "B": 10000000, "rows": 5, "distinct_x": 3, "nondegenerate_x": [], "secs": 2499.5, "time": "2026-08-30T03:36:01Z"}

@@ -1,0 +1,9 @@
+generic j functions 13 multiplicities [2, 2, 2, 4, 4, 4, 4, 8, 8, 8, 8, 8, 8] constants [(1728, 2)]
+shared norms on controls by (z odd, gcd > 2) {(0, True): 110, (1, True): 54, (0, False): 28, (1, False): 4}
+shared D,z,k and abscissa ratio, all 2 x 2 x 70 non-torsion
+incompatible central edges, norms 33625 30244 product square False
+shared gcds (1, 1, 29) (1, 21, 20) product of m = 2 * 3045 ^2
+row 0 D digits 15 m 609 d 58 non-torsion [70, 70]
+row 1 D digits 21 m 145 d 29 non-torsion [70, 70]
+row 2 D digits 73 m 210 d 1 non-torsion [70, 70]
+distinct global scale classes and failed sum of squared ratios, as expected

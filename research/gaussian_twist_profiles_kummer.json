@@ -1,0 +1,2001 @@
+{
+  "bound": 999,
+  "counts": {
+    "squarefree_twists": 404,
+    "profiles": 3382,
+    "duplicate_characters": 1210,
+    "two_adic_obstruction": 1228,
+    "surviving_profiles": 179,
+    "split_prime_obstruction": 528,
+    "rank_zero_obstruction": 203,
+    "kummer_obstruction": 34,
+    "surviving_twists": 93,
+    "excluded_twists": 311
+  },
+  "survivors": {
+    "15": [
+      {
+        "classes": [
+          1,
+          3,
+          5
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "21": [
+      {
+        "classes": [
+          3,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "69": [
+      {
+        "classes": [
+          3,
+          23,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          23
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "77": [
+      {
+        "classes": [
+          11,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          11,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "87": [
+      {
+        "classes": [
+          1,
+          3,
+          29
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "93": [
+      {
+        "classes": [
+          3,
+          31,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          31
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "133": [
+      {
+        "classes": [
+          19,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          19,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "141": [
+      {
+        "classes": [
+          3,
+          47,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          47
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "143": [
+      {
+        "classes": [
+          1,
+          11,
+          13
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "155": [
+      {
+        "classes": [
+          5,
+          31,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          5,
+          1,
+          31
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "159": [
+      {
+        "classes": [
+          1,
+          3,
+          53
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "161": [
+      {
+        "classes": [
+          7,
+          23,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          7,
+          1,
+          23
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          23,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          1,
+          7,
+          23
+        ],
+        "lower_even_parities": [
+          0,
+          1
+        ]
+      },
+      {
+        "classes": [
+          23,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          1,
+          23,
+          7
+        ],
+        "lower_even_parities": [
+          0,
+          1
+        ]
+      }
+    ],
+    "195": [
+      {
+        "classes": [
+          3,
+          5,
+          13
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "203": [
+      {
+        "classes": [
+          29,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          29,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "205": [
+      {
+        "classes": [
+          5,
+          41,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          5,
+          1,
+          41
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "213": [
+      {
+        "classes": [
+          3,
+          71,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          71
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "215": [
+      {
+        "classes": [
+          1,
+          43,
+          5
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "217": [
+      {
+        "classes": [
+          7,
+          31,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          7,
+          1,
+          31
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          31,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          31,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "237": [
+      {
+        "classes": [
+          3,
+          79,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          79
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "247": [
+      {
+        "classes": [
+          1,
+          19,
+          13
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "253": [
+      {
+        "classes": [
+          11,
+          23,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          11,
+          1,
+          23
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "255": [
+      {
+        "classes": [
+          1,
+          15,
+          17
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          1,
+          17,
+          15
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "259": [
+      {
+        "classes": [
+          37,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          37,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "299": [
+      {
+        "classes": [
+          13,
+          23,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          13,
+          1,
+          23
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "301": [
+      {
+        "classes": [
+          43,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          43,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "303": [
+      {
+        "classes": [
+          1,
+          3,
+          101
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "309": [
+      {
+        "classes": [
+          3,
+          103,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          103
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "319": [
+      {
+        "classes": [
+          1,
+          11,
+          29
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "329": [
+      {
+        "classes": [
+          7,
+          47,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          7,
+          1,
+          47
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          47,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          47,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "335": [
+      {
+        "classes": [
+          1,
+          67,
+          5
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "341": [
+      {
+        "classes": [
+          11,
+          31,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          11,
+          1,
+          31
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "355": [
+      {
+        "classes": [
+          5,
+          71,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          5,
+          1,
+          71
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "371": [
+      {
+        "classes": [
+          53,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          53,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "381": [
+      {
+        "classes": [
+          3,
+          127,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          127
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "395": [
+      {
+        "classes": [
+          5,
+          79,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          5,
+          1,
+          79
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "413": [
+      {
+        "classes": [
+          59,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          59,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "415": [
+      {
+        "classes": [
+          1,
+          83,
+          5
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "437": [
+      {
+        "classes": [
+          19,
+          23,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          19,
+          1,
+          23
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "447": [
+      {
+        "classes": [
+          1,
+          3,
+          149
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "453": [
+      {
+        "classes": [
+          3,
+          151,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          151
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "455": [
+      {
+        "classes": [
+          1,
+          65,
+          7
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          1,
+          7,
+          65
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "465": [
+      {
+        "classes": [
+          15,
+          31,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          15,
+          1,
+          31
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "469": [
+      {
+        "classes": [
+          67,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          67,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "483": [
+      {
+        "classes": [
+          3,
+          7,
+          23
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          23,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "501": [
+      {
+        "classes": [
+          3,
+          167,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          167
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "517": [
+      {
+        "classes": [
+          11,
+          47,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          11,
+          1,
+          47
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "519": [
+      {
+        "classes": [
+          1,
+          3,
+          173
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "535": [
+      {
+        "classes": [
+          1,
+          107,
+          5
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "551": [
+      {
+        "classes": [
+          1,
+          19,
+          29
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "573": [
+      {
+        "classes": [
+          3,
+          191,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          191
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "581": [
+      {
+        "classes": [
+          83,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          83,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "589": [
+      {
+        "classes": [
+          19,
+          31,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          19,
+          1,
+          31
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "591": [
+      {
+        "classes": [
+          1,
+          3,
+          197
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "597": [
+      {
+        "classes": [
+          3,
+          199,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          199
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "609": [
+      {
+        "classes": [
+          87,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          87,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "667": [
+      {
+        "classes": [
+          29,
+          23,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          29,
+          1,
+          23
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "669": [
+      {
+        "classes": [
+          3,
+          223,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          223
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "671": [
+      {
+        "classes": [
+          1,
+          11,
+          61
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "703": [
+      {
+        "classes": [
+          1,
+          19,
+          37
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "715": [
+      {
+        "classes": [
+          11,
+          13,
+          5
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "717": [
+      {
+        "classes": [
+          3,
+          239,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          239
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "721": [
+      {
+        "classes": [
+          7,
+          103,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          7,
+          1,
+          103
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          103,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          1,
+          7,
+          103
+        ],
+        "lower_even_parities": [
+          0,
+          1
+        ]
+      },
+      {
+        "classes": [
+          103,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          1,
+          103,
+          7
+        ],
+        "lower_even_parities": [
+          0,
+          1
+        ]
+      }
+    ],
+    "749": [
+      {
+        "classes": [
+          107,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          107,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "755": [
+      {
+        "classes": [
+          5,
+          151,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          5,
+          1,
+          151
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "763": [
+      {
+        "classes": [
+          109,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          109,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "767": [
+      {
+        "classes": [
+          1,
+          59,
+          13
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "777": [
+      {
+        "classes": [
+          111,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          111,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "781": [
+      {
+        "classes": [
+          11,
+          71,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          11,
+          1,
+          71
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "789": [
+      {
+        "classes": [
+          3,
+          263,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          263
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "791": [
+      {
+        "classes": [
+          7,
+          113,
+          1
+        ],
+        "lower_even_parities": [
+          0,
+          1
+        ]
+      },
+      {
+        "classes": [
+          7,
+          1,
+          113
+        ],
+        "lower_even_parities": [
+          0,
+          1
+        ]
+      },
+      {
+        "classes": [
+          113,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          113,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "799": [
+      {
+        "classes": [
+          17,
+          47,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          17,
+          1,
+          47
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "805": [
+      {
+        "classes": [
+          5,
+          161,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          5,
+          1,
+          161
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "807": [
+      {
+        "classes": [
+          1,
+          3,
+          269
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "813": [
+      {
+        "classes": [
+          3,
+          271,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          271
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "815": [
+      {
+        "classes": [
+          1,
+          163,
+          5
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "869": [
+      {
+        "classes": [
+          11,
+          79,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          11,
+          1,
+          79
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "871": [
+      {
+        "classes": [
+          1,
+          67,
+          13
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "879": [
+      {
+        "classes": [
+          1,
+          3,
+          293
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "889": [
+      {
+        "classes": [
+          7,
+          127,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          7,
+          1,
+          127
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          127,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          1,
+          7,
+          127
+        ],
+        "lower_even_parities": [
+          0,
+          1
+        ]
+      },
+      {
+        "classes": [
+          127,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          1,
+          127,
+          7
+        ],
+        "lower_even_parities": [
+          0,
+          1
+        ]
+      }
+    ],
+    "893": [
+      {
+        "classes": [
+          19,
+          47,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          19,
+          1,
+          47
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "897": [
+      {
+        "classes": [
+          39,
+          23,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          39,
+          1,
+          23
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "917": [
+      {
+        "classes": [
+          131,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          131,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "933": [
+      {
+        "classes": [
+          3,
+          311,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          311
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "935": [
+      {
+        "classes": [
+          1,
+          55,
+          17
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          1,
+          17,
+          55
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "939": [
+      {
+        "classes": [
+          3,
+          313,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          3,
+          1,
+          313
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "943": [
+      {
+        "classes": [
+          23,
+          41,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          23,
+          1,
+          41
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "951": [
+      {
+        "classes": [
+          1,
+          3,
+          317
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "955": [
+      {
+        "classes": [
+          5,
+          191,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          5,
+          1,
+          191
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "959": [
+      {
+        "classes": [
+          7,
+          137,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          7,
+          1,
+          137
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "973": [
+      {
+        "classes": [
+          139,
+          7,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          139,
+          1,
+          7
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "987": [
+      {
+        "classes": [
+          21,
+          47,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          21,
+          1,
+          47
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ],
+    "989": [
+      {
+        "classes": [
+          43,
+          23,
+          1
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      },
+      {
+        "classes": [
+          43,
+          1,
+          23
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      }
+    ],
+    "995": [
+      {
+        "classes": [
+          5,
+          199,
+          1
+        ],
+        "lower_even_parities": [
+          0
+        ]
+      },
+      {
+        "classes": [
+          5,
+          1,
+          199
+        ],
+        "lower_even_parities": [
+          1
+        ]
+      }
+    ]
+  }
+}

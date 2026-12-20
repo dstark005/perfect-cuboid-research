@@ -1,0 +1,344 @@
+{
+  "status": "PASS_COMPLETE_CONTIGUOUS_LEDGER_AND_REVISION_RECEIPTS",
+  "campaign_id": "20260906T011140Z",
+  "database_sha256": "b60c84d709c1bd4b522054e2a124b06a2c8a178c29a2f2ffb2a1a1b2cca0670c",
+  "region": {
+    "start_odd_inclusive": 25000000000001,
+    "end_odd_exclusive": 50000000000001,
+    "last_odd_checked": 49999999999999,
+    "reported_frontier": 50000000000000,
+    "next_odd_input": 50000000000001
+  },
+  "completed_jobs": 29573,
+  "completed_odd_inputs": 12500000000000,
+  "modular_probes": 2,
+  "verified_cuboids": 0,
+  "pending_alerts": 0,
+  "unfinished_jobs": 0,
+  "attempt_states": {
+    "complete": 29573,
+    "failed": 21,
+    "lease_expired": 30,
+    "worker_recovery": 27
+  },
+  "historical_failed_completions_credit": 0,
+  "accepted_completion_event_count": 29573,
+  "historical_receipt_attribution": {
+    "historical_revision_1": 13122,
+    "historical_revision_2": 535,
+    "historical_revision_3": 5219,
+    "current_identity": 10697
+  },
+  "all18876_archived_receipt_pins_checked": true,
+  "all_selected_attempt_receipts_match": true,
+  "all_job_attempt_counters_match_history": true,
+  "all_complete_receipts_zero_flags_and_fallbacks": true,
+  "revisions": [
+    {
+      "revision": 1,
+      "created_at": 1788748037.4993243,
+      "old_identity_sha256": "c557a84f8a99acbabe7bd9c790cb13374ae23303b5de4178fc86b916fd8e03d0",
+      "new_identity_sha256": "2ae95d4bfc01673a5d82031edf0936e4c328677c31f3b942fc2122c879d165b2",
+      "historical_receipts": 13122,
+      "protected_rows_and_queue_unchanged": true,
+      "changed_devices": [
+        "v100-1",
+        "v100-2",
+        "v100-3",
+        "p600",
+        "rtx3050"
+      ]
+    },
+    {
+      "revision": 2,
+      "created_at": 1788757696.9130769,
+      "old_identity_sha256": "2ae95d4bfc01673a5d82031edf0936e4c328677c31f3b942fc2122c879d165b2",
+      "new_identity_sha256": "477ef63927703454a789d378a1d39cce2cf29c46d7a0a48bb652553d98f23063",
+      "historical_receipts": 13657,
+      "protected_rows_and_queue_unchanged": true,
+      "changed_devices": [
+        "v100-1",
+        "v100-2",
+        "v100-3",
+        "p600",
+        "rtx3050"
+      ]
+    },
+    {
+      "revision": 3,
+      "created_at": 1788811136.1959743,
+      "old_identity_sha256": "d754aee2eda4f4ae88f57d72d54bb76ed7ff86e29b24beb3abe84d7f2dda2eae",
+      "new_identity_sha256": "adf1b14af3394fa4177e4f48f1a4c696567bbca60353303c1618eac60bbbf603",
+      "historical_receipts": 18876,
+      "protected_rows_and_queue_unchanged": true,
+      "changed_devices": [
+        "v100-1",
+        "v100-2",
+        "v100-3",
+        "p600",
+        "rtx3050",
+        "rtx5070ti"
+      ]
+    }
+  ],
+  "per_device": {
+    "p600": {
+      "jobs": 4072,
+      "odd_inputs": 89280274180,
+      "probes": 0
+    },
+    "rental-1": {
+      "jobs": 788,
+      "odd_inputs": 368062438908,
+      "probes": 0
+    },
+    "rental-2": {
+      "jobs": 790,
+      "odd_inputs": 365431166951,
+      "probes": 0
+    },
+    "rental-3": {
+      "jobs": 790,
+      "odd_inputs": 373780570974,
+      "probes": 0
+    },
+    "rental-4": {
+      "jobs": 789,
+      "odd_inputs": 362763186720,
+      "probes": 0
+    },
+    "rental-5": {
+      "jobs": 788,
+      "odd_inputs": 367474535732,
+      "probes": 0
+    },
+    "rental-6": {
+      "jobs": 786,
+      "odd_inputs": 364460066302,
+      "probes": 0
+    },
+    "rental-7": {
+      "jobs": 790,
+      "odd_inputs": 372939655384,
+      "probes": 0
+    },
+    "rental-8": {
+      "jobs": 783,
+      "odd_inputs": 361545315565,
+      "probes": 1
+    },
+    "rtx3050": {
+      "jobs": 3809,
+      "odd_inputs": 694863119230,
+      "probes": 0
+    },
+    "rtx5070ti": {
+      "jobs": 3114,
+      "odd_inputs": 3110726288555,
+      "probes": 0
+    },
+    "v100-1": {
+      "jobs": 4092,
+      "odd_inputs": 1889448790483,
+      "probes": 0
+    },
+    "v100-2": {
+      "jobs": 4091,
+      "odd_inputs": 1890449758878,
+      "probes": 1
+    },
+    "v100-3": {
+      "jobs": 4091,
+      "odd_inputs": 1888774832138,
+      "probes": 0
+    }
+  },
+  "builds": [
+    {
+      "device": "p600",
+      "exe_sha256": "08de658838865e9ffa35d1b5e42f3fe18729a985adf840c54984c141f703b1da",
+      "source_sha256": "9e30d2d66b59693b857361743b12b4fe9937aa1c72f1dcdfa916e8155a91708e",
+      "completed_jobs": 1747
+    },
+    {
+      "device": "p600",
+      "exe_sha256": "2682a10db2e283084a3b2dd395bcf2fa08b696af76338a20dcd59738572904f4",
+      "source_sha256": "8d5baa63da4cbe9ef0d73844aae52c9cb3344c185dfb08780ad80d4f54f3cefd",
+      "completed_jobs": 864
+    },
+    {
+      "device": "p600",
+      "exe_sha256": "dd37d3c7014a7a5258264265ec02c4867bc8779b8b9d2b63ecef82748b2ddb8d",
+      "source_sha256": "f14e649f03a217dbd8cebf8000fc2568d661624f9f98e84a99c39e99482d589f",
+      "completed_jobs": 108
+    },
+    {
+      "device": "p600",
+      "exe_sha256": "e504996644696ab38f415b5c25982a4be0339c79c25be8eeaab4396bc0968226",
+      "source_sha256": "71ac39b7902d80467fc6549ca3447bd04d45822daf21cdd3176ede930fcbaf62",
+      "completed_jobs": 1353
+    },
+    {
+      "device": "rental-1",
+      "exe_sha256": "a17bde012886d59e17dc26c7e688c83dcd807b86024d983bb982b87c677d4b15",
+      "source_sha256": "14a18598676b7cacbc5e174126956131e811d4e931cd59c37ce7930c1e1712cb",
+      "completed_jobs": 788
+    },
+    {
+      "device": "rental-2",
+      "exe_sha256": "a17bde012886d59e17dc26c7e688c83dcd807b86024d983bb982b87c677d4b15",
+      "source_sha256": "14a18598676b7cacbc5e174126956131e811d4e931cd59c37ce7930c1e1712cb",
+      "completed_jobs": 790
+    },
+    {
+      "device": "rental-3",
+      "exe_sha256": "a17bde012886d59e17dc26c7e688c83dcd807b86024d983bb982b87c677d4b15",
+      "source_sha256": "14a18598676b7cacbc5e174126956131e811d4e931cd59c37ce7930c1e1712cb",
+      "completed_jobs": 790
+    },
+    {
+      "device": "rental-4",
+      "exe_sha256": "a17bde012886d59e17dc26c7e688c83dcd807b86024d983bb982b87c677d4b15",
+      "source_sha256": "14a18598676b7cacbc5e174126956131e811d4e931cd59c37ce7930c1e1712cb",
+      "completed_jobs": 789
+    },
+    {
+      "device": "rental-5",
+      "exe_sha256": "a17bde012886d59e17dc26c7e688c83dcd807b86024d983bb982b87c677d4b15",
+      "source_sha256": "14a18598676b7cacbc5e174126956131e811d4e931cd59c37ce7930c1e1712cb",
+      "completed_jobs": 788
+    },
+    {
+      "device": "rental-6",
+      "exe_sha256": "a17bde012886d59e17dc26c7e688c83dcd807b86024d983bb982b87c677d4b15",
+      "source_sha256": "14a18598676b7cacbc5e174126956131e811d4e931cd59c37ce7930c1e1712cb",
+      "completed_jobs": 786
+    },
+    {
+      "device": "rental-7",
+      "exe_sha256": "a17bde012886d59e17dc26c7e688c83dcd807b86024d983bb982b87c677d4b15",
+      "source_sha256": "14a18598676b7cacbc5e174126956131e811d4e931cd59c37ce7930c1e1712cb",
+      "completed_jobs": 790
+    },
+    {
+      "device": "rental-8",
+      "exe_sha256": "a17bde012886d59e17dc26c7e688c83dcd807b86024d983bb982b87c677d4b15",
+      "source_sha256": "14a18598676b7cacbc5e174126956131e811d4e931cd59c37ce7930c1e1712cb",
+      "completed_jobs": 783
+    },
+    {
+      "device": "rtx3050",
+      "exe_sha256": "0178d43d9d8a914c60cf7e0c6978cf875b3fbe83adb566a8775f3631bd9481a8",
+      "source_sha256": "9e30d2d66b59693b857361743b12b4fe9937aa1c72f1dcdfa916e8155a91708e",
+      "completed_jobs": 1565
+    },
+    {
+      "device": "rtx3050",
+      "exe_sha256": "356376139d57edb4945b548439f2ac7b6a314c3d54af53e05c85a042eec157f3",
+      "source_sha256": "71ac39b7902d80467fc6549ca3447bd04d45822daf21cdd3176ede930fcbaf62",
+      "completed_jobs": 1362
+    },
+    {
+      "device": "rtx3050",
+      "exe_sha256": "7bd6f534ba5630e00101c117505c48171bd9117b19ce21d8c9a64a0c08655e04",
+      "source_sha256": "8d5baa63da4cbe9ef0d73844aae52c9cb3344c185dfb08780ad80d4f54f3cefd",
+      "completed_jobs": 788
+    },
+    {
+      "device": "rtx3050",
+      "exe_sha256": "d9ca55477fb331856a75576032a755d846a95596a79410dffb630fee9e8394f3",
+      "source_sha256": "f14e649f03a217dbd8cebf8000fc2568d661624f9f98e84a99c39e99482d589f",
+      "completed_jobs": 94
+    },
+    {
+      "device": "rtx5070ti",
+      "exe_sha256": "6e22b7449bee2c70639eb52c86e5bf5e1c6493a1f2d31a84f2545b928ba13b0f",
+      "source_sha256": "8d5baa63da4cbe9ef0d73844aae52c9cb3344c185dfb08780ad80d4f54f3cefd",
+      "completed_jobs": 975
+    },
+    {
+      "device": "rtx5070ti",
+      "exe_sha256": "ffb8c8a694c8b139e88d769a6d76d27800ba9edbc08a95adcd91615accffef89",
+      "source_sha256": "9e30d2d66b59693b857361743b12b4fe9937aa1c72f1dcdfa916e8155a91708e",
+      "completed_jobs": 2139
+    },
+    {
+      "device": "v100-1",
+      "exe_sha256": "54be4402cef1854626561b7d69898411aa510e7584039e927fcad30e801c6b6c",
+      "source_sha256": "71ac39b7902d80467fc6549ca3447bd04d45822daf21cdd3176ede930fcbaf62",
+      "completed_jobs": 1368
+    },
+    {
+      "device": "v100-1",
+      "exe_sha256": "dd37d3c7014a7a5258264265ec02c4867bc8779b8b9d2b63ecef82748b2ddb8d",
+      "source_sha256": "f14e649f03a217dbd8cebf8000fc2568d661624f9f98e84a99c39e99482d589f",
+      "completed_jobs": 111
+    },
+    {
+      "device": "v100-1",
+      "exe_sha256": "e11ed3e69e5fd68bd21630768ee07ff932bae45d9acab4220bb56f77ef8ea65e",
+      "source_sha256": "8d5baa63da4cbe9ef0d73844aae52c9cb3344c185dfb08780ad80d4f54f3cefd",
+      "completed_jobs": 864
+    },
+    {
+      "device": "v100-1",
+      "exe_sha256": "eaf4922cc12008ef1ad121c93aca27a472e4531b50dfaf377df34a42b27ebfd0",
+      "source_sha256": "9e30d2d66b59693b857361743b12b4fe9937aa1c72f1dcdfa916e8155a91708e",
+      "completed_jobs": 1749
+    },
+    {
+      "device": "v100-2",
+      "exe_sha256": "54be4402cef1854626561b7d69898411aa510e7584039e927fcad30e801c6b6c",
+      "source_sha256": "71ac39b7902d80467fc6549ca3447bd04d45822daf21cdd3176ede930fcbaf62",
+      "completed_jobs": 1367
+    },
+    {
+      "device": "v100-2",
+      "exe_sha256": "dd37d3c7014a7a5258264265ec02c4867bc8779b8b9d2b63ecef82748b2ddb8d",
+      "source_sha256": "f14e649f03a217dbd8cebf8000fc2568d661624f9f98e84a99c39e99482d589f",
+      "completed_jobs": 111
+    },
+    {
+      "device": "v100-2",
+      "exe_sha256": "e11ed3e69e5fd68bd21630768ee07ff932bae45d9acab4220bb56f77ef8ea65e",
+      "source_sha256": "8d5baa63da4cbe9ef0d73844aae52c9cb3344c185dfb08780ad80d4f54f3cefd",
+      "completed_jobs": 864
+    },
+    {
+      "device": "v100-2",
+      "exe_sha256": "eaf4922cc12008ef1ad121c93aca27a472e4531b50dfaf377df34a42b27ebfd0",
+      "source_sha256": "9e30d2d66b59693b857361743b12b4fe9937aa1c72f1dcdfa916e8155a91708e",
+      "completed_jobs": 1749
+    },
+    {
+      "device": "v100-3",
+      "exe_sha256": "54be4402cef1854626561b7d69898411aa510e7584039e927fcad30e801c6b6c",
+      "source_sha256": "71ac39b7902d80467fc6549ca3447bd04d45822daf21cdd3176ede930fcbaf62",
+      "completed_jobs": 1368
+    },
+    {
+      "device": "v100-3",
+      "exe_sha256": "dd37d3c7014a7a5258264265ec02c4867bc8779b8b9d2b63ecef82748b2ddb8d",
+      "source_sha256": "f14e649f03a217dbd8cebf8000fc2568d661624f9f98e84a99c39e99482d589f",
+      "completed_jobs": 111
+    },
+    {
+      "device": "v100-3",
+      "exe_sha256": "e11ed3e69e5fd68bd21630768ee07ff932bae45d9acab4220bb56f77ef8ea65e",
+      "source_sha256": "8d5baa63da4cbe9ef0d73844aae52c9cb3344c185dfb08780ad80d4f54f3cefd",
+      "completed_jobs": 864
+    },
+    {
+      "device": "v100-3",
+      "exe_sha256": "eaf4922cc12008ef1ad121c93aca27a472e4531b50dfaf377df34a42b27ebfd0",
+      "source_sha256": "9e30d2d66b59693b857361743b12b4fe9937aa1c72f1dcdfa916e8155a91708e",
+      "completed_jobs": 1748
+    }
+  ],
+  "first_completion_at_utc": "2026-09-06T01:56:48Z",
+  "last_completion_at_utc": "2026-09-09T01:16:45Z",
+  "started_at_utc": "2026-09-06T01:55:25Z",
+  "deadline_at_utc": "2026-09-16T01:55:25Z",
+  "source_live_database_modified": false,
+  "raw_log_scope": "separate availability/hash inventory; metadata alone is not raw-log reproduction"
+}

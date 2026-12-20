@@ -1,0 +1,3 @@
+/home/researcher/miniforge3/envs/sage/lib/python3.13/site-packages/sage/schemes/elliptic_curves/ell_number_field.py:303: DeprecationWarning: please use the 2-descent algorithm over QQ inside pari
+See https://github.com/sagemath/sage/issues/38461 for details.
+  t = simon_two_descent(self, verbose=verbose,

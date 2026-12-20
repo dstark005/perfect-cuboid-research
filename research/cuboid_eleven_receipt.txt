@@ -1,0 +1,50 @@
+Thu Dec 17 07:24:53 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+c98ca2b435e6c806de5ca0ccee7d78740edd9c5d2646841afaa1ce0a48714cb3  CuboidEleven.lean
+505a868460083ee30a02e65f9c403e70eae62f325a7b1f55fbe366a7d9c329c9  CuboidWittBound.lean
+4f99cea893ab59452fb7c0d302c0f804da44e690c29c184eda9b7cfa95837c95  cuboid_eleven.py
+bdaedb8711c7240fadc4de220ed11287bf2d3cdaac56e4b9f25307cd097cda2e  cuboid_eleven_run.sh
+b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a  ../vojta383.pdf
+info: CuboidEleven.lean:205:0: 'Cuboid.Eleven.node_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:206:0: 'Cuboid.Eleven.conic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:207:0: 'Cuboid.Eleven.invariant_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:208:0: 'Cuboid.Eleven.wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:209:0: 'Cuboid.Eleven.frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:210:0: 'Cuboid.Eleven.pole_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:211:0: 'Cuboid.Eleven.tensor_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:212:0: 'Cuboid.Eleven.slope_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:213:0: 'Cuboid.Eleven.restriction_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:214:0: 'Cuboid.Eleven.string_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:215:0: 'Cuboid.Eleven.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:216:0: 'Cuboid.Eleven.constants' depends on axioms: [propext]
+info: CuboidEleven.lean:217:0: 'Cuboid.Eleven.interval_parameters' does not depend on any axioms
+info: CuboidEleven.lean:218:0: 'Cuboid.Eleven.trial_power' depends on axioms: [propext]
+info: CuboidEleven.lean:219:0: 'Cuboid.Eleven.elimination11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:220:0: 'Cuboid.Eleven.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidEleven.lean:221:0: 'Cuboid.Eleven.alternate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1995 jobs).
+gmpy2 2.2.1
+RR floor(1e12*x) -93193721006
+nodes floor(1e12*x) 88596528212
+conics floor(1e12*x) 2626980368
+overlap floor(1e12*x) 4357846964
+Euler floor(1e12*x) 2387634540
+dual1 floor(1e12*x) 466351710
+dual2 floor(1e12*x) 2877513
+error floor(1e12*x) 756016268
+gap floor(1e12*x) 1162389048
+p 13 conics 32 nodes 48 incidences 192
+p 17 conics 32 nodes 48 incidences 192
+p 29 conics 32 nodes 48 incidences 192
+p 41 conics 32 nodes 48 incidences 192
+p 73 conics 32 nodes 48 incidences 192
+weight strings 115974
+leading degree 6999950000 contact loss 1562 restored bits 1901663
+R log2 3900039585000000 standard log2log2 K 4466106930525240000001 alternate 70200712530000000
+relative onset index with modified obstruction 3520530000009
+large degree cover onset indices 4242759189909240000010 66690010530000009
+degree 2^20 count without modifying obstruction 69893864040000010
+all length-eleven controls passed
+wall=0.22s user=0.21s sys=0.00s rss=14520 KiB

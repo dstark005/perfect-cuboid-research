@@ -1,0 +1,9 @@
+fiber (32,7): deg f = 8
+genus = 3
+good primes (f disc-coprime): [11, 19, 23, 41, 43, 47]
+  p=11: change_ring OK; has coleman_integrals_on_basis = True
+     matrix_of_frobenius FAILED: NotImplementedError polynomial must be monic
+  p=19: change_ring OK; has coleman_integrals_on_basis = True
+     matrix_of_frobenius FAILED: NotImplementedError polynomial must be monic
+  p=23: change_ring OK; has coleman_integrals_on_basis = True
+     matrix_of_frobenius FAILED: NotImplementedError polynomial must be monic

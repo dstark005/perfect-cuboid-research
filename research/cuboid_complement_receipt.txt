@@ -1,0 +1,57 @@
+Fri Dec 18 04:13:18 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+4c6375274b74799ecb895db9c7319b2b5a10fcf797bb4ec9b077fdae5177a0fb  CuboidComplement.lean
+5f5caf04be98431a4f88ce5fe83dfb916a0a18397cea111d466dacbbcc407edd  CuboidConicCount.lean
+210bc88c1eb60302d57692939d6d62eb56e5ef12298a9fb3f0ae0b24958f89c5  CuboidOpposite.lean
+16722009140889c05a2faa4621ddf63779c7559a655ae0d25ff4b5ab376aac82  cuboid_conic_count.py
+adebf56f9209ef56d33b7bf98d4a6b94f224c34088cd70b93bccb09971fd44b6  cuboid_opposite.py
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+44af8e0ed8e0549f9103fcd5046cd3d24822895ed13c25df193e1435af1b8984  cuboid_complement.py
+e0908426880058c66bc298fc8b5d739b6c3f2189b989ffa45fa722e44de781ff  cuboid_complement_run.sh
+info: CuboidComplement.lean:297:0: 'Cuboid.Complement.norm_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:298:0: 'Cuboid.Complement.both_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:299:0: 'Cuboid.Complement.both_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:300:0: 'Cuboid.Complement.norm_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:301:0: 'Cuboid.Complement.small_body_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:302:0: 'Cuboid.Complement.residual_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:303:0: 'Cuboid.Complement.prime_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:304:0: 'Cuboid.Complement.allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:305:0: 'Cuboid.Complement.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:306:0: 'Cuboid.Complement.small_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:307:0: 'Cuboid.Complement.signed_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:308:0: 'Cuboid.Complement.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:309:0: 'Cuboid.Complement.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:310:0: 'Cuboid.Complement.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:311:0: 'Cuboid.Complement.full_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:312:0: 'Cuboid.Complement.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:313:0: 'Cuboid.Complement.trim_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:314:0: 'Cuboid.Complement.height_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:315:0: 'Cuboid.Complement.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:316:0: 'Cuboid.Complement.label_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:317:0: 'Cuboid.Complement.root_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:318:0: 'Cuboid.Complement.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:319:0: 'Cuboid.Complement.one_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:320:0: 'Cuboid.Complement.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:321:0: 'Cuboid.Complement.side_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:322:0: 'Cuboid.Complement.common_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:323:0: 'Cuboid.Complement.linear_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:324:0: 'Cuboid.Complement.gap_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:325:0: 'Cuboid.Complement.all_low_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:326:0: 'Cuboid.Complement.two_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:327:0: 'Cuboid.Complement.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:328:0: 'Cuboid.Complement.two_high_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidComplement.lean:329:0: 'Cuboid.Complement.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2073 jobs).
+archived two-face rotations {('content', 2): 138, 'rotations': 392, ('content', 1): 58, 'nontrivial common scale': 64}
+plus directions 479 nonzero determinants 6698
+first profile 9724860 11060194000 8389526000 24961881370 8389526000
+all normalized minimum margins high, local, second, lattice, d, e, graph, entries
+32287667099/200000 57/250000 10811/1000000 69071/1000000 43083/2000000 207483/2000000 19573/500000 469574641/2000000
+cut normalized minimum margins high, local, second, lattice, d, e, graph, entries
+119364930639/200000 523/500000 16589/1000000 69939/1000000 41183/2000000 203283/2000000 32887/500000 480686221/2000000
+nonzero 10 by 10 determinants 24
+large norm allocations by residual prime count {1: 2, 2: 3}
+all complement controls passed
+wall=1.79s user=1.77s sys=0.02s rss=27944 KiB

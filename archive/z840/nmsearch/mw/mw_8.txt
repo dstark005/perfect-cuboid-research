@@ -1,0 +1,5 @@
+moduli q_z with 27<=s<=29: 23; with computed generators: 23
+nontrivial points generated (|k_i|<=3, all torsion translates): 24
+pairs tested against the exact cuboid equation: 48
+PERFECT CUBOIDS FOUND: 0
+largest n_b*n_z product encountered (proxy for the a-scale reached): 1,435,055,376,715,736,825,485,147,545,902,351,857,653,245,688,053,711,821,370,911,822,366,411,195,866,207,757,210,224,608,217,886,952,677,287,535,355,305,146,044,442,160,759,265,850,452,429,624,633,252,281,105,127,093

@@ -1,0 +1,346 @@
+{
+  "jobs": [
+    {
+      "label": "fixed_case0_baseline_r0",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case0.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case0"
+    },
+    {
+      "label": "fixed_case0_combined_no_inner_clocks_r0",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case0.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case0"
+    },
+    {
+      "label": "fixed_case1_baseline_r0",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case1.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case1"
+    },
+    {
+      "label": "fixed_case1_combined_no_inner_clocks_r0",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case1.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case1"
+    },
+    {
+      "label": "fixed_case2_baseline_r0",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case2.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case2"
+    },
+    {
+      "label": "fixed_case2_combined_no_inner_clocks_r0",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case2.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case2"
+    },
+    {
+      "label": "fixed_case3_baseline_r0",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case3.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case3"
+    },
+    {
+      "label": "fixed_case3_combined_no_inner_clocks_r0",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case3.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case3"
+    },
+    {
+      "label": "interval65536_0_r0",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ],
+      "group": "interval65536_0"
+    },
+    {
+      "label": "interval65536_1_r0",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ],
+      "group": "interval65536_1"
+    },
+    {
+      "label": "fixed_case0_baseline_r1",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case0.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case0"
+    },
+    {
+      "label": "fixed_case0_combined_no_inner_clocks_r1",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case0.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case0"
+    },
+    {
+      "label": "fixed_case1_baseline_r1",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case1.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case1"
+    },
+    {
+      "label": "fixed_case1_combined_no_inner_clocks_r1",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case1.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case1"
+    },
+    {
+      "label": "fixed_case2_baseline_r1",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case2.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case2"
+    },
+    {
+      "label": "fixed_case2_combined_no_inner_clocks_r1",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case2.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case2"
+    },
+    {
+      "label": "fixed_case3_baseline_r1",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case3.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case3"
+    },
+    {
+      "label": "fixed_case3_combined_no_inner_clocks_r1",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case3.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case3"
+    },
+    {
+      "label": "interval65536_0_r1",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ],
+      "group": "interval65536_0"
+    },
+    {
+      "label": "interval65536_1_r1",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ],
+      "group": "interval65536_1"
+    },
+    {
+      "label": "fixed_case0_baseline_r2",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case0.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case0"
+    },
+    {
+      "label": "fixed_case0_combined_no_inner_clocks_r2",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case0.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case0"
+    },
+    {
+      "label": "fixed_case1_baseline_r2",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case1.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case1"
+    },
+    {
+      "label": "fixed_case1_combined_no_inner_clocks_r2",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case1.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case1"
+    },
+    {
+      "label": "fixed_case2_baseline_r2",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case2.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case2"
+    },
+    {
+      "label": "fixed_case2_combined_no_inner_clocks_r2",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case2.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case2"
+    },
+    {
+      "label": "fixed_case3_baseline_r2",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case3.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case3"
+    },
+    {
+      "label": "fixed_case3_combined_no_inner_clocks_r2",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed_case3.txt",
+        "--repeat",
+        "12"
+      ],
+      "group": "fixed_case3"
+    },
+    {
+      "label": "interval65536_0_r2",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/interval65536_0.txt"
+      ],
+      "group": "interval65536_0"
+    },
+    {
+      "label": "interval65536_1_r2",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/interval65536_1.txt"
+      ],
+      "group": "interval65536_1"
+    }
+  ]
+}

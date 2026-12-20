@@ -1,0 +1,16 @@
+odd m in [3,3000] (full): 1499 values; quadratics screened 21,910,776; survivors solved exactly 403,834; integer roots 200,320; A=1 triples 61; wall 2s on 1 workers
+  prime-square roots with p not | m: small regime 0, large regime (A=1) 0; lemma violations 0
+CERTIFICATE: no primitive perfect cuboid has odd edge m*p for any odd m in [3,3000] and any prime p not | m (all p)
+range 3..3000 wall 2.53 s maxrss 23592 KB
+odd m in [999001,999999] (full): 500 values; quadratics screened 622,482,222; survivors solved exactly 1,431,130; integer roots 348,430; A=1 triples 27; wall 25s on 1 workers
+  prime-square roots with p not | m: small regime 0, large regime (A=1) 0; lemma violations 0
+CERTIFICATE: no primitive perfect cuboid has odd edge m*p for any odd m in [999001,999999] and any prime p not | m (all p)
+range 999001..999999 wall 25.33 s maxrss 38812 KB
+odd m in [4849845,4849845] (full): 1 values; quadratics screened 13,061,096,424; survivors solved exactly 8,492,703; integer roots 172,562; A=1 triples 12; wall 302s on 1 workers
+  prime-square roots with p not | m: small regime 0, large regime (A=1) 0; lemma violations 0
+CERTIFICATE: no primitive perfect cuboid has odd edge m*p for any odd m in [4849845,4849845] and any prime p not | m (all p)
+range 4849845..4849845 wall 301.84 s maxrss 419288 KB
+odd m in [9999001,9999999] (full): 500 values; quadratics screened 2,985,522,954; survivors solved exactly 3,780,444; integer roots 534,360; A=1 triples 21; wall 73s on 1 workers
+  prime-square roots with p not | m: small regime 0, large regime (A=1) 0; lemma violations 0
+CERTIFICATE: no primitive perfect cuboid has odd edge m*p for any odd m in [9999001,9999999] and any prime p not | m (all p)
+range 9999001..9999999 wall 73.15 s maxrss 117972 KB

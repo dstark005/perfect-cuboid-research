@@ -1,0 +1,7 @@
+{
+  "automatic_jobs": false,
+  "format": 1,
+  "purpose": "isolated trusted auxiliary runtime; zero interval coverage credit",
+  "snapshot_date": "2026-09-08",
+  "source_project": "perfect_cuboid_1000"
+}

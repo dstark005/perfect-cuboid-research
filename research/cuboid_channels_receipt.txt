@@ -1,0 +1,54 @@
+Fri Dec 18 11:08:32 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+5096487d13959132ff3923867ae4c899000bdf9865bde8b0bd013bd8d70d9304  lakefile.toml
+e538d9458a496673f52a00caee154b456a7f0129f767fcc6bd4eeae4d51c647e  CuboidChannels.lean
+0dfc9e4f5448a13bf69349fae5dea5ea665153f4e497cda73e3dbc1f3ef1f250  cuboid_channels.py
+b9135b77c838913519c568f866f73e43c7fc3da7cf276779f15176b42e5b349f  cuboid_channels_run.sh
+67af58a933ad46b9b405ca39f7d5b46facf02e27e38fa18c1c3d7a29895853a9  CuboidTail.lean
+efe4c369b17e9ba3face9056ec52b4fb4508232b1feb13a0dd1189e8af291401  CuboidTangent.lean
+b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a  ../vojta383.pdf
+47d56e1f0a0617c25cd487c3ff65c396322de645acef45dca0a4ba64bdb17a92  ../vojta383.txt
+lakefile.toml: OK
+CuboidTail.lean: OK
+../vojta383.pdf: OK
+../vojta383.txt: OK
+'Cuboid.Channels.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.reexpand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.cut_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.cut_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.split' depends on axioms: [propext]
+'Cuboid.Channels.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.whole_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Channels.indices' does not depend on any axioms
+'Cuboid.Channels.ceilings' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean wall=10.68s user=15.90s sys=1.16s peak=2941016 KiB
+marker occurrences=143928 live over integers=59312 mixed live=49744
+word (3 common,1 final): total quota 2 error=-3; separate quotas 1,1 error=0
+p=101 D=5 v=2 stack ranks=(1, 1, 4) common cuts=(1, 1) mixed cuts=(4, 1) idle vertical 1 vs 2
+p=101 D=6 v=3 stack ranks=(2, 2, 5) common cuts=(4, 4) mixed cuts=(10, 4) idle vertical 1 vs 3
+p=131 D=5 v=2 stack ranks=(1, 1, 4) common cuts=(1, 1) mixed cuts=(4, 1) idle vertical 1 vs 2
+p=131 D=6 v=3 stack ranks=(2, 2, 5) common cuts=(4, 4) mixed cuts=(10, 4) idle vertical 1 vs 3
+p=193 D=5 v=2 stack ranks=(1, 1, 4) common cuts=(1, 1) mixed cuts=(4, 1) idle vertical 1 vs 2
+p=193 D=6 v=3 stack ranks=(2, 2, 5) common cuts=(4, 4) mixed cuts=(10, 4) idle vertical 1 vs 3
+b=108000000 n0=4926 log2(1/t)=277344000064, previous=3328128001545, proposed=1664064000777, offset=0
+b=575000000 n0=881 log2(1/t)=313662500064, previous=3763950001545, proposed=1881975000777, offset=0
+b=10500000 n0=2000003000 log2(1/t)=10500016852500064, previous=126000202230001545, proposed=63000101115000777, offset=0
+b=1024 n0=10 log2(1/t)=112704, previous=1353225, proposed=676617, offset=0
+b=10500000 n0=2286 log2(1/t)=13104000064, previous=157248001592, proposed=78624000824, offset=47
+b=1950000 n0=12308 log2(1/t)=12205050064, previous=146460601592, proposed=73230300824, offset=47
+all channel checks passed
+Sage wall=8.40s user=16.98s sys=0.19s peak=201524 KiB
+10290 CuboidChannels.lean
+ 6146 cuboid_channels.py
+ 1146 cuboid_channels_run.sh
+17582 total

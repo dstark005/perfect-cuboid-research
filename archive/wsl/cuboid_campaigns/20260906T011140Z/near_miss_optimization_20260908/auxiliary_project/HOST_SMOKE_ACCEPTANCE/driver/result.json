@@ -1,0 +1,81 @@
+{
+  "status": "COMPLETE_STATED_COEFFICIENT_SEARCH",
+  "cosets": [
+    {
+      "offset": "identity",
+      "input_sha256": "e2f1e3735d4eb59fc9c4f98cb551c6afeabdae5b6a9e02258fdcd0ba75dd8bea",
+      "native_process_seconds": 0.007760139997117221,
+      "native_returncode": 0,
+      "native_summary": {
+        "type": "summary",
+        "status": "SIEVE_COMPLETE",
+        "coefficient_count": 13,
+        "coset_count": 13,
+        "kernel_dimension": 0,
+        "compatible_extensions": 8855,
+        "one_block_removed": 0,
+        "native_seconds": 0.000736155,
+        "pointwise_fallback": false,
+        "fallback_stage": 0,
+        "basis": [
+          1659840,
+          778560,
+          160
+        ],
+        "stage_counts": [
+          56,
+          797,
+          583,
+          237,
+          153,
+          49,
+          31,
+          13
+        ]
+      },
+      "coefficients_seen": 13
+    },
+    {
+      "offset": "order_four",
+      "input_sha256": "d7b03fc32c5259477b96a4b8cee6befdfa0e3a444852c0c44f9737060625fa52",
+      "native_process_seconds": 0.007873894996009767,
+      "native_returncode": 0,
+      "native_summary": {
+        "type": "summary",
+        "status": "SIEVE_COMPLETE",
+        "coefficient_count": 3,
+        "coset_count": 3,
+        "kernel_dimension": 0,
+        "compatible_extensions": 8607,
+        "one_block_removed": 0,
+        "native_seconds": 0.00067023,
+        "pointwise_fallback": false,
+        "fallback_stage": 0,
+        "basis": [
+          1659840,
+          778560,
+          160
+        ],
+        "stage_counts": [
+          56,
+          795,
+          581,
+          225,
+          151,
+          33,
+          11,
+          3
+        ]
+      },
+      "coefficients_seen": 3
+    }
+  ],
+  "verified_cuboids": 0,
+  "pending_reconstruction": 0,
+  "exact_rejections": 14,
+  "boundaries": 2,
+  "total_seconds": 0.0881206949998159,
+  "exact_reconstruction_seconds": 0.01734988600946963,
+  "complete_physical_edge_interval": false,
+  "full_mordell_weil_basis_claimed": false
+}

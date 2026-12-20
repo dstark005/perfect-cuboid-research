@@ -1,0 +1,87 @@
+options 32186 elapsed 21.800648066971917
+True 0 open 8189 queries 7865 elapsed 21.93
+True 1 open 4504 queries 4231 elapsed 58.9
+True 2 open 2689 queries 2499 elapsed 80.83
+True 3 open 1674 queries 1539 elapsed 95.15
+True 4 open 1111 queries 1012 elapsed 105.05
+True 5 open 746 queries 667 elapsed 112.55
+True 6 open 568 queries 496 elapsed 117.95
+True 7 open 435 queries 369 elapsed 122.57
+True 8 open 339 queries 267 elapsed 126.38
+True 9 open 287 queries 210 elapsed 129.66
+True 10 open 248 queries 159 elapsed 132.51
+True 11 open 229 queries 119 elapsed 135.2
+True 12 open 215 queries 91 elapsed 137.1
+True 13 open 199 queries 55 elapsed 138.91
+True 14 open 196 queries 38 elapsed 140.61
+True 15 open 191 queries 21 elapsed 142.22
+True 16 open 189 queries 15 elapsed 143.69
+True 17 open 188 queries 7 elapsed 145.28
+True 18 open 188 queries 7 elapsed 146.71
+True 19 open 188 queries 5 elapsed 148.04
+True 20 open 186 queries 4 elapsed 149.51
+True 21 open 186 queries 4 elapsed 150.48
+True 22 open 186 queries 4 elapsed 151.72
+True 23 open 184 queries 1 elapsed 152.67
+True 24 open 184 queries 0 elapsed 153.04
+False 0 open 184 queries 177 elapsed 153.04
+False 1 open 138 queries 132 elapsed 154.26
+False 2 open 131 queries 125 elapsed 155.17
+False 3 open 127 queries 118 elapsed 156.1
+False 4 open 102 queries 96 elapsed 156.99
+False 5 open 95 queries 90 elapsed 157.93
+False 6 open 91 queries 85 elapsed 158.82
+False 7 open 74 queries 67 elapsed 159.75
+False 8 open 72 queries 65 elapsed 160.7
+False 9 open 69 queries 62 elapsed 161.6
+False 10 open 59 queries 52 elapsed 162.48
+False 11 open 54 queries 47 elapsed 163.4
+False 12 open 52 queries 43 elapsed 164.31
+False 13 open 47 queries 37 elapsed 165.17
+False 14 open 42 queries 33 elapsed 166.04
+False 15 open 41 queries 30 elapsed 166.99
+False 16 open 39 queries 28 elapsed 167.96
+False 17 open 39 queries 28 elapsed 169.03
+False 18 open 37 queries 25 elapsed 170.01
+False 19 open 32 queries 20 elapsed 171.02
+False 20 open 31 queries 19 elapsed 172.22
+False 21 open 31 queries 18 elapsed 173.06
+False 22 open 29 queries 16 elapsed 174.15
+False 23 open 29 queries 16 elapsed 175.12
+False 24 open 28 queries 13 elapsed 176.22
+False 25 open 27 queries 11 elapsed 177.39
+False 26 open 27 queries 10 elapsed 178.22
+False 27 open 27 queries 9 elapsed 179.25
+False 28 open 27 queries 9 elapsed 180.57
+Traceback (most recent call last):
+  File "/home/researcher/.cache/cuboid-lean-audit/project29/cuboid_mixed_complement.py", line 67, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/researcher/.cache/cuboid-lean-audit/project29/cuboid_mixed_complement.py", line 59, in main
+    for sub in pool.map(task,[ks[j:j+5] for j in range(0,len(ks),5)]):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/miniforge3/envs/sage106/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/miniforge3/envs/sage106/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/miniforge3/envs/sage106/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/miniforge3/envs/sage106/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/researcher/miniforge3/envs/sage106/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/.cache/cuboid-lean-audit/project29/cuboid_mixed_complement.py", line 57, in task
+    if not direct:return batch(sub)
+                         ^^^^^^^^^^
+  File "/home/researcher/.cache/cuboid-lean-audit/project29/cuboid_mixed_isogeny.py", line 23, in batch
+    if any("Warning: new" not in s for s in p.stderr.splitlines() if s.strip()):raise ValueError(p.stderr[:1000])
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError:   ***   Warning: new maximum stack size = 536870912 (512.000 Mbytes).
+  ***   Warning: new stack size = 33554432 (32.000 Mbytes).
+  *** ellrank: Warning: increasing stack size to 67108864.
+  *** ellrank: Warning: increasing stack size to 134217728.
+

@@ -1,0 +1,37 @@
+Thu Dec 17 00:14:21 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+2.17.3
+69172dd5abdadcb6beee5a4c36d6051c169e894f46487de00c6e0468bc12c8f1  CuboidGridCover.lean
+dee9d189dc4fb123592ad99c643c0a707f3b78b0538416edacd5269917b61d80  CuboidShiftDet.lean
+0a7256edaa29525f03ebf1d481d69bb66ec7c414702073bdf4515163703736a7  CuboidMomentCover.lean
+3609349af89c9c94981e95eff6135489382c25840603a920af6df6ef8200a28a  cuboid_grid_checks.py
+297d9bb8f31b1f11458dba0db8d76821be6c6b7161437bd4d80b3defe57ed7f8  cuboid_grid_run.sh
+f575496b98af1a3d1d830f91861e21e3bcd0d091bd132ad905b30c2909a45f23  cuboid_moment_checks.py
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+info: CuboidGridCover.lean:272:0: 'Cuboid.GridCover.choose_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:273:0: 'Cuboid.GridCover.group_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:275:0: 'Cuboid.GridCover.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:276:0: 'Cuboid.GridCover.divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:277:0: 'Cuboid.GridCover.det_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:278:0: 'Cuboid.GridCover.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:279:0: 'Cuboid.GridCover.det_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:280:0: 'Cuboid.GridCover.final_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:281:0: 'Cuboid.GridCover.minor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:282:0: 'Cuboid.GridCover.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:283:0: 'Cuboid.GridCover.group_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:284:0: 'Cuboid.GridCover.diameter_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:285:0: 'Cuboid.GridCover.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:286:0: 'Cuboid.GridCover.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGridCover.lean:287:0: 'Cuboid.GridCover.ceiling_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1988 jobs).
+base exponent 248/437 gain over 41/72 61/31464
+nonzero 16-column determinants 64 exact column transformations 128
+prime-specific minimum-weight group checks 64
+simultaneous rational coefficient denominators 21
+two-stage leading-coefficient samples 972
+small primitive pairs in unique-divisor range 1482 cell sides 5
+archived two-face rows {'short edge parameter': 79, 'short shared parameter': 19, 'also small shared label': 10}
+all grid checks passed
+wall=2.58s user=2.64s sys=0.16s rss=67040 KiB

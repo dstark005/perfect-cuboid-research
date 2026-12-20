@@ -1,0 +1,4 @@
+# M=1000000  angle-doubles=178600  (0.07s)
+# GPU 1 = Tesla PG500-216 (sm_70, 32494 MiB)  shard 0/3
+# m in [2,577351): scanned 577349000000 slots in 117.06s (4.93e+09/s); bucket matches 103284
+# wrote p1e6_0.txt (178600 angle-doubles + 103284 partners)

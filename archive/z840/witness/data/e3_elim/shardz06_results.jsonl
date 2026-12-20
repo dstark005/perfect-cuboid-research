@@ -1,0 +1,4 @@
+{"m": 72, "n": 47, "wall_s": 4.1, "status": "elim_rank0", "L1": "2.60812270559383722895424824101", "note": "L(E3,1)!=0 => analytic rank 0 => GZK algebraic rank 0 => C18 torsion degeneracy => ELIMINATED"}
+{"m": 72, "n": 55, "wall_s": 9.1, "status": "elim_rank0", "L1": "1.37352645001834378010729445128", "note": "L(E3,1)!=0 => analytic rank 0 => GZK algebraic rank 0 => C18 torsion degeneracy => ELIMINATED"}
+{"m": 73, "n": 32, "wall_s": 7.5, "status": "elim_rank0", "L1": "4.87494082397923361179804076444", "note": "L(E3,1)!=0 => analytic rank 0 => GZK algebraic rank 0 => C18 torsion degeneracy => ELIMINATED"}
+{"m": 76, "n": 5, "wall_s": 1.7, "status": "elim_rank0", "L1": "2.22784345155306186833471275277", "note": "L(E3,1)!=0 => analytic rank 0 => GZK algebraic rank 0 => C18 torsion degeneracy => ELIMINATED"}

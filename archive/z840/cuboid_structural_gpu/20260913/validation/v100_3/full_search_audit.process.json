@@ -1,0 +1,23 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "0,2",
+    "/home/researcher/cuboid_structural_gpu/20260913/bin/balanced_gpu_parallel",
+    "--threads",
+    "2",
+    "--gpu",
+    "--audit",
+    "--batch-file",
+    "/home/researcher/cuboid_structural_gpu/20260913/plans/validation23.batch",
+    "--candidate-log",
+    "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_3/VERIFIED_CANDIDATES.jsonl"
+  ],
+  "elapsed_seconds": 0.36573757184669375,
+  "returncode": 0,
+  "stderr_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_3/full_search_audit.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_3/full_search_audit.stdout",
+  "stdout_sha256": "f99882e797a46195c7ce8b76dcf1050a10cf43b52a659aadf61e8607aae9a19a",
+  "timed_out": false
+}

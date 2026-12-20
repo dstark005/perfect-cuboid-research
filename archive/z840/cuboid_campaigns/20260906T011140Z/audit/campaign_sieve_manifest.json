@@ -1,0 +1,159 @@
+{
+  "created_utc": "2026-09-06T01:36:29.678829+00:00",
+  "source": "campaign_sieve.cu",
+  "source_sha256": "71ac39b7902d80467fc6549ca3447bd04d45822daf21cdd3176ede930fcbaf62",
+  "retained_source_sha256": "371ecf66e8f8484f7b02bb912fdd6eabfff7021c6513dcfe075e0fbd5526d183",
+  "compiler": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Tue_May_27_02:21:03_PDT_2025\nCuda compilation tools, release 12.9, V12.9.86\nBuild cuda_12.9.r12.9/compiler.36037853_0\n",
+  "flags": [
+    "-O3",
+    "-std=c++17",
+    "-DMAXS_L=128",
+    "-DNT=128",
+    "-DCAPM_D=4096u",
+    "-DNTH=256",
+    "-DGSPLIT=16u",
+    "-DNB2D=128u",
+    "-DDIRECT_M=512u"
+  ],
+  "builds": [
+    {
+      "target": "P600",
+      "sm": 61,
+      "binary": "campaign_sieve_sm61",
+      "sha256": "e504996644696ab38f415b5c25982a4be0339c79c25be8eeaab4396bc0968226",
+      "bytes": 1450744,
+      "compile_exit": 0,
+      "command": [
+        "/usr/local/cuda/bin/nvcc",
+        "-O3",
+        "-std=c++17",
+        "-DMAXS_L=128",
+        "-DNT=128",
+        "-DCAPM_D=4096u",
+        "-DNTH=256",
+        "-DGSPLIT=16u",
+        "-DNB2D=128u",
+        "-DDIRECT_M=512u",
+        "-arch=sm_61",
+        "campaign_sieve.cu",
+        "-o",
+        "campaign_sieve_sm61"
+      ],
+      "log": "build_sm61.out"
+    },
+    {
+      "target": "V100",
+      "sm": 70,
+      "binary": "campaign_sieve_sm70",
+      "sha256": "54be4402cef1854626561b7d69898411aa510e7584039e927fcad30e801c6b6c",
+      "bytes": 1381112,
+      "compile_exit": 0,
+      "command": [
+        "/usr/local/cuda/bin/nvcc",
+        "-O3",
+        "-std=c++17",
+        "-DMAXS_L=128",
+        "-DNT=128",
+        "-DCAPM_D=4096u",
+        "-DNTH=256",
+        "-DGSPLIT=16u",
+        "-DNB2D=128u",
+        "-DDIRECT_M=512u",
+        "-arch=sm_70",
+        "campaign_sieve.cu",
+        "-o",
+        "campaign_sieve_sm70"
+      ],
+      "log": "build_sm70.out"
+    },
+    {
+      "target": "RTX3050",
+      "sm": 86,
+      "binary": "campaign_sieve_sm86",
+      "sha256": "356376139d57edb4945b548439f2ac7b6a314c3d54af53e05c85a042eec157f3",
+      "bytes": 1368824,
+      "compile_exit": 0,
+      "command": [
+        "/usr/local/cuda/bin/nvcc",
+        "-O3",
+        "-std=c++17",
+        "-DMAXS_L=128",
+        "-DNT=128",
+        "-DCAPM_D=4096u",
+        "-DNTH=256",
+        "-DGSPLIT=16u",
+        "-DNB2D=128u",
+        "-DDIRECT_M=512u",
+        "-arch=sm_86",
+        "campaign_sieve.cu",
+        "-o",
+        "campaign_sieve_sm86"
+      ],
+      "log": "build_sm86.out"
+    }
+  ],
+  "campaign_body_min": 9007199254740992,
+  "body_gate_default": 0,
+  "body_gate_role": "target hash insertion only; all edge arrays retained; mode1/mode2/plant/dump bypass",
+  "body_gate_dependency": {
+    "project": "YoYo perfect cuboid",
+    "completion": "2018-10-17",
+    "reported_exhaustive_body_diagonal_upper_bound": 9007199254740992,
+    "primary_url": "https://www.rechenkraft.net/yoyo/all_news.php"
+  },
+  "limits": {
+    "x_upper_exclusive": 140737488355328,
+    "max_range_endpoint_inclusive": 140737488355328,
+    "first_x_exceeding_current_giant_arena": 100179964819935,
+    "giant_leg_capacity": 262144,
+    "internal_odd_batch": 1048576,
+    "probe_capacity_per_internal_batch": 1048576,
+    "flag_capacity_per_internal_batch": 8192
+  },
+  "recommended_initial_external_odd_counts": {
+    "V100": 1000000000,
+    "P600": 10000000,
+    "RTX3050": 100000000
+  },
+  "validation_file": "campaign_sieve_validation.json",
+  "validation_sha256": "f91edde4f66ebbb7cea6ba612c46e5cab7e022ce5a8b5c89800dbe95c7a79779",
+  "local_validation_summary": [
+    {
+      "start": 25000000000001,
+      "name": "retained",
+      "median_seconds": 1.144006
+    },
+    {
+      "start": 25000000000001,
+      "name": "campaign_unrestricted",
+      "median_seconds": 1.139027
+    },
+    {
+      "start": 25000000000001,
+      "name": "campaign_body_min",
+      "median_seconds": 1.049353
+    },
+    {
+      "start": 29000000000001,
+      "name": "retained",
+      "median_seconds": 1.082399
+    },
+    {
+      "start": 29000000000001,
+      "name": "campaign_unrestricted",
+      "median_seconds": 1.078718
+    },
+    {
+      "start": 29000000000001,
+      "name": "campaign_body_min",
+      "median_seconds": 0.991216
+    }
+  ],
+  "notes": [
+    "External chunk sizes affect checkpoint/restart latency, not the fixed internal1,048,576-odd batch or arena sizes.",
+    "Final per-device external chunk size should use observed remote throughput; targetapproximately1\u20135minutes per chunk.",
+    "Remote native compilation is preferred to avoid host libc/runtime mismatch.",
+    "Every P is only a candidate; independently verify all four integer square equations with arbitrary precision before announcing a cuboid.",
+    "Nonzero native exit or unresolved F means incomplete; preserve stdout records even on error."
+  ]
+}

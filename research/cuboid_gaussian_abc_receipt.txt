@@ -1,0 +1,54 @@
+Thu Dec 17 11:45:22 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+736bd330c55f8045b3ed05c9728416d5c6179b35ac702e19f61fcaac6e66a17d  CuboidGaussianABC.lean
+4fc4d5c595265b438ec44addee20412f94d4d01caea2d4fbfe1a486e9d35ecc9  GaussianTwists.lean
+a5a02c9150319ac89fe97b3684b1481f2c24110e1bc5a6f117920eabc0ce582c  CuboidShortLattice.lean
+33dbf137bb889682a3462c5c21dd952a5b39ce1415fa813834b2ec48d08c7084  CuboidNormDescent.lean
+740650829c703f54041d10a1da699e6a896e670b37171dc0c03e0673b3fc9a8f  CuboidDependence.lean
+fde7bf91d8a595f13520c8e225a03b69b0c8ef64e164b4e95c3349c35bee11c8  cuboid_gaussian_abc.py
+7328485462202be6657517c5bff4bb31e7b537955631d44762ff78a075fb9f10  cuboid_gaussian_abc_run.sh
+e66720d020f8dbb166fa40197f7a52e049f01f35630c4e4930538b2ff33b2b0d  replay_gaussian_abc.py
+e55ae20c33022484c16bc28ac1e888e7e29e8e2d51f84168cd4a34c0687fe483  gaussian_abc_replay.txt
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+b92a49c19e24b2102be50fa5110f6dfd3bd843e457ee1098e24772dd65076b29  lakefile.toml
+info: CuboidGaussianABC.lean:276:0: 'Cuboid.GaussianABC.no_cyclic_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:278:0: 'Cuboid.GaussianABC.six_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:279:0: 'Cuboid.GaussianABC.radical_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:280:0: 'Cuboid.GaussianABC.norm_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:281:0: 'Cuboid.GaussianABC.norm_identities' depends on axioms: [propext, Quot.sound]
+info: CuboidGaussianABC.lean:282:0: 'Cuboid.GaussianABC.split_content' depends on axioms: [propext, Quot.sound]
+info: CuboidGaussianABC.lean:283:0: 'Cuboid.GaussianABC.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:284:0: 'Cuboid.GaussianABC.fourfold' depends on axioms: [propext]
+info: CuboidGaussianABC.lean:285:0: 'Cuboid.GaussianABC.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:286:0: 'Cuboid.GaussianABC.slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:287:0: 'Cuboid.GaussianABC.dependent_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:288:0: 'Cuboid.GaussianABC.parity_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:289:0: 'Cuboid.GaussianABC.large_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:290:0: 'Cuboid.GaussianABC.point_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:291:0: 'Cuboid.GaussianABC.index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:292:0: 'Cuboid.GaussianABC.index_largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:293:0: 'Cuboid.GaussianABC.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:294:0: 'Cuboid.GaussianABC.allowed_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:295:0: 'Cuboid.GaussianABC.short_pair_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:296:0: 'Cuboid.GaussianABC.mixed_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:297:0: 'Cuboid.GaussianABC.odd_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:298:0: 'Cuboid.GaussianABC.change_parity' depends on axioms: [propext, Quot.sound]
+info: CuboidGaussianABC.lean:299:0: 'Cuboid.GaussianABC.parity_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:300:0: 'Cuboid.GaussianABC.dependent_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:301:0: 'Cuboid.GaussianABC.mixed_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:302:0: 'Cuboid.GaussianABC.short_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:303:0: 'Cuboid.GaussianABC.coefficient_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:304:0: 'Cuboid.GaussianABC.exclude_two_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidGaussianABC.lean:305:0: 'Cuboid.GaussianABC.shortest_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1966 jobs).
+coprime Gaussian charts by scale {1: 6192, 2: 2944}
+two-face controls only 98 {'single face radicals': 196, 'two face radicals': 98, 'nontrivial (y,z)': 35, 'mixed': 1763, 'odd-odd': 585, 'nontrivial (x,D)': 16, 'zero': 4}
+parameter 3 tower index 327682 lower coefficient 99971/500000 > 19/100
+parameter 4 tower index 393218 lower coefficient 49991/150000 > 8/25
+parameter 9 tower index 720898 lower coefficient 699929/1100000 > 31/50
+parameter 54 tower index 3670018 lower coefficient 371401/400000 > 463/500
+all Gaussian abc controls passed
+wall=3.12s user=13.53s sys=0.25s rss=206392 KiB

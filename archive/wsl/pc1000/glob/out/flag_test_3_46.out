@@ -1,0 +1,5 @@
+3/46 shadow (2, 5934): E23 rank 0..2 s=0 Sha2zero=False allowed w_M (known MW (possibly incomplete))=[595, 3530730] iota(Sel2) multipliers=[1, 21, 69, 86, 161, 1806, 5934, 13846]
+      (595, 595): M-value in delta_M(E23(Q))
+      (1190, 595): M-value NOT in Im Sel4(E23) -> dies globally
+      (1765365, 1765365): M-value NOT in Im Sel4(E23) -> dies globally
+      (3530730, 1765365): M-value in delta_M(E23(Q))

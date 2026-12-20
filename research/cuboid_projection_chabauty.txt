@@ -1,0 +1,14 @@
+p 7 order 30 i 14 u x^2 + 4*x + 6 h 2*x + 5 du/p 2*x + 5 direction 0 3
+points 8 annihilator zeros [(0 : 1 : 0)]
+Jacobian order 60 index 1
+remaining discs [('(0 : 1 : 0)', (0, 0)), ('(1 : 5 : 1)', (19, 0)), ('(1 : 2 : 1)', (11, 0))]
+p 11 order 34 i 15 u x^2 + 10*x + 10 h 4 du/p 4*x + 3 direction 5 6
+points 12 annihilator zeros []
+Jacobian order 136 index 2
+remaining discs [('(8 : 7 : 1)', (22, 1)), ('(8 : 4 : 1)', (12, 1))]
+p 7 order 24 i 10 u x^2 + 3*x + 2 h 6*x du/p 2*x + 1 direction 5 1
+points 8 annihilator zeros []
+eight distinct rational lifts account for all discs
+p 5 order 38 i 18 u x^2 + x + 3 h 2 du/p 2*x + 1 direction 2 4
+points 7 annihilator zeros []
+third curve plus conic leaves only infinity and (4,+/-16)

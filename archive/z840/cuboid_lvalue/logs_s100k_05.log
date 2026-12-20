@@ -1,0 +1,3 @@
+[congsearch] s_05: 20 fibers, A=100000, 0 already done, 20 to do
+[congsearch] (24,17) ok primes=[11, 19] kept 135097408/2026443816 (cut 15.0x) 2035.2s (1/20)
+[congsearch] (35,4) ok primes=[11, 19] kept 135097408/2026443816 (cut 15.0x) 2100.8s (2/20)

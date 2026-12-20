@@ -1,0 +1,588 @@
+{
+  "status": "PASS",
+  "selftest": {
+    "status": "SELFTEST_PASSED",
+    "perfect_cuboid": false,
+    "arithmetic_checks": 28
+  },
+  "selftest_exit": 10,
+  "malformed_controls": 12,
+  "exact_python_comparisons": 58,
+  "leading_zero_normalization": true,
+  "cases": [
+    {
+      "bits": 3,
+      "square_flags": null,
+      "exit": 1
+    },
+    {
+      "bits": 1,
+      "square_flags": null,
+      "exit": 1
+    },
+    {
+      "bits": 3,
+      "square_flags": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 8,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 8,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 8,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 8,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 8,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 8,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 141,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 673,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 3330,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 143,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 674,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 3332,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 10,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 143,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 674,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 3332,
+      "square_flags": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 63,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 63,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 63,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 63,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 94,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 94,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 94,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 94,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 95,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 95,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 95,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 95,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 128,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 128,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 128,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 128,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 129,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 129,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 129,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 129,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 257,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 257,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 257,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 257,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 1025,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 1025,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 1025,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    },
+    {
+      "bits": 1025,
+      "square_flags": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "exit": 1
+    }
+  ],
+  "known_perfect_cuboid_positive_control_available": false,
+  "note": "Positive arithmetic tests and near-brick/large rejection tests; no synthetic result is presented as a cuboid.",
+  "source_sha256": "75245f0a873db9e6842ad6e501c2f71fdeac847f54dd5365b9b62e91d0c523a3",
+  "binary_sha256": "16e597ae9c36454a5a93055b418af939ee1f4bb1ebc34356afe6cdfe0a132d10"
+}

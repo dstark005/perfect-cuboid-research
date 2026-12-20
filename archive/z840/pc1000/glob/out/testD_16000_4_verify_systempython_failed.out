@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/researcher/pc1000/glob/bodydiag/testD_verify.py", line 6, in <module>
+    from sympy import isprime
+ModuleNotFoundError: No module named 'sympy'

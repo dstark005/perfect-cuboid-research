@@ -1,0 +1,22 @@
+{
+  "arm": "tail_full",
+  "at": "2026-09-11T00:23:36.151207+00:00",
+  "completed_arms": [
+    "mse_25",
+    "mse_50",
+    "mse_full",
+    "tail_full"
+  ],
+  "coverage_credit": false,
+  "epoch": 45,
+  "output_directory": "/home/researcher/cuboid_training/near_miss_fleet_20260910/models/fleet_run_001",
+  "phase": "COMPLETE",
+  "run_sha256": "cef96c227a7c2ae88767436d8efce98bf9c49b8293d9a37114e403fe1ac76028",
+  "seed": 31415,
+  "status": "COMPLETE",
+  "training_rows": 10152836,
+  "training_wall_seconds": 12318.629650239367,
+  "validation_macro_top5_mean": 22.12866753469247,
+  "validation_mse": 3.7424686468457375,
+  "width": 64
+}

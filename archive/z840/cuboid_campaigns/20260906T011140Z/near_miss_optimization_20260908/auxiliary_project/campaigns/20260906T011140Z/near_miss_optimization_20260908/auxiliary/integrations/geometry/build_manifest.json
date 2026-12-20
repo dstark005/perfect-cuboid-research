@@ -1,0 +1,59 @@
+{
+  "status": "COMPILED",
+  "cpu_only": true,
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "builds": [
+    {
+      "source": "native_geometry.cpp",
+      "source_sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+      "binary": "native_geometry",
+      "binary_sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/math_optimization_20260907/geometry/native_geometry.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/math_optimization_20260907/geometry/native_geometry.building"
+      ]
+    },
+    {
+      "source": "legacy_row_wheel.cpp",
+      "source_sha256": "ea21a15bc5f755e14499cffeef4f72156f9fad1490622b36c7f68da85ab5414f",
+      "binary": "legacy_row_wheel",
+      "binary_sha256": "d089ba5d5a803248b3c509cc38817fc9b98fa1837b3e90f0733ffdfa5bd7e594",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/math_optimization_20260907/geometry/legacy_row_wheel.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/math_optimization_20260907/geometry/legacy_row_wheel.building"
+      ]
+    },
+    {
+      "source": "legacy_affine_cpu.cpp",
+      "source_sha256": "baa0f687532b21cd35f270c77259686bbadde2b0f068cd134d83cf74ed8d2484",
+      "binary": "legacy_affine_cpu",
+      "binary_sha256": "6de45fd3bef8812497241f15bac04235e0ded23d157da06215f1d1bf48f6d185",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/math_optimization_20260907/geometry/legacy_affine_cpu.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/math_optimization_20260907/geometry/legacy_affine_cpu.building"
+      ]
+    }
+  ],
+  "geometry_tables_sha256": "15d2a3bd5f315cf3a36bb82a5a2db8cb4622cf0337be39d6424d2c8382df11ef",
+  "auxiliary_bridge_sha256": "cfdbd84dbc5446caf501cd4b40d4fb2d23693f0d3798751d3c08c401aadf357f",
+  "auxiliary_library_sha256": "0e20147cfb5d41e8723db92830ebcbea3fcb9c3df9ec07a2e955514f8bdc8a50",
+  "auxiliary_bundle_sha256": "409277e916a10fb2e1b5661b7ea65f962066ace9066493eaed59b058f625e35e"
+}

@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "cpu_model": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+  "requested_affinity": [
+    0
+  ],
+  "coordination_lock": "/tmp/cuboid-nearmiss-impl-20260908-cpu.lock",
+  "exclusive_lock_used": true,
+  "comparison": {
+    "peschmann_large": {
+      "direct": {
+        "nanoseconds_per_check": 10474.650035511364,
+        "search_thread_cpu_seconds": 0.294966145,
+        "setup_thread_cpu_seconds": 0.003508325,
+        "setup_seconds": 0.003536822,
+        "total_seconds": 0.295046281,
+        "process_seconds": 0.2983530960045755,
+        "direct_over_mode_speedup": 1.0
+      },
+      "gcd": {
+        "nanoseconds_per_check": 35373.638245738635,
+        "search_thread_cpu_seconds": 0.996121653,
+        "setup_thread_cpu_seconds": 0.003629618,
+        "setup_seconds": 0.003567489,
+        "total_seconds": 0.991857721,
+        "process_seconds": 0.9942844440229237,
+        "direct_over_mode_speedup": 0.2961145800933614
+      },
+      "p2": {
+        "nanoseconds_per_check": 10816.665198863637,
+        "search_thread_cpu_seconds": 0.304597292,
+        "setup_thread_cpu_seconds": 0.004224671,
+        "setup_seconds": 0.004118353,
+        "total_seconds": 0.307659372,
+        "process_seconds": 0.31028631795197725,
+        "direct_over_mode_speedup": 0.9683807202067969
+      },
+      "combined": {
+        "nanoseconds_per_check": 34655.17357954545,
+        "search_thread_cpu_seconds": 0.975889688,
+        "setup_thread_cpu_seconds": 0.00423288,
+        "setup_seconds": 0.00414434,
+        "total_seconds": 0.956850169,
+        "process_seconds": 0.9602580140344799,
+        "direct_over_mode_speedup": 0.30225357294686367
+      }
+    },
+    "rathbun_body_failure": {
+      "direct": {
+        "nanoseconds_per_check": 749.4462864925987,
+        "search_thread_cpu_seconds": 0.291624539,
+        "setup_thread_cpu_seconds": 0.000511484,
+        "setup_seconds": 0.000516214,
+        "total_seconds": 0.293651418,
+        "process_seconds": 0.2952969840262085,
+        "direct_over_mode_speedup": 1.0
+      },
+      "gcd": {
+        "nanoseconds_per_check": 1141.5764108758224,
+        "search_thread_cpu_seconds": 0.444210213,
+        "setup_thread_cpu_seconds": 0.000534225,
+        "setup_seconds": 0.000539222,
+        "total_seconds": 0.447321607,
+        "process_seconds": 0.45049159100744873,
+        "direct_over_mode_speedup": 0.6565012025061207
+      },
+      "p2": {
+        "nanoseconds_per_check": 881.8845034950658,
+        "search_thread_cpu_seconds": 0.343158898,
+        "setup_thread_cpu_seconds": 0.000979786,
+        "setup_seconds": 0.000987137,
+        "total_seconds": 0.346139931,
+        "process_seconds": 0.34941793500911444,
+        "direct_over_mode_speedup": 0.8498236260217854
+      },
+      "combined": {
+        "nanoseconds_per_check": 1250.764167865954,
+        "search_thread_cpu_seconds": 0.486697353,
+        "setup_thread_cpu_seconds": 0.000949539,
+        "setup_seconds": 0.00095742,
+        "total_seconds": 0.49195075,
+        "process_seconds": 0.49377293698489666,
+        "direct_over_mode_speedup": 0.5991907233569852
+      }
+    },
+    "rathbun_edge_failure": {
+      "direct": {
+        "nanoseconds_per_check": 807.3067682291667,
+        "search_thread_cpu_seconds": 0.310005799,
+        "setup_thread_cpu_seconds": 0.00057146,
+        "setup_seconds": 0.000578071,
+        "total_seconds": 0.316262044,
+        "process_seconds": 0.31925167300505564,
+        "direct_over_mode_speedup": 1.0
+      },
+      "gcd": {
+        "nanoseconds_per_check": 1168.0459973958334,
+        "search_thread_cpu_seconds": 0.448529663,
+        "setup_thread_cpu_seconds": 0.00056263,
+        "setup_seconds": 0.000569128,
+        "total_seconds": 0.452629178,
+        "process_seconds": 0.45586672000354156,
+        "direct_over_mode_speedup": 0.691160082761349
+      },
+      "p2": {
+        "nanoseconds_per_check": 853.0004791666667,
+        "search_thread_cpu_seconds": 0.327552184,
+        "setup_thread_cpu_seconds": 0.000924226,
+        "setup_seconds": 0.000932844,
+        "total_seconds": 0.330968087,
+        "process_seconds": 0.33447921101469547,
+        "direct_over_mode_speedup": 0.946431787491913
+      },
+      "combined": {
+        "nanoseconds_per_check": 1192.1248229166667,
+        "search_thread_cpu_seconds": 0.457775932,
+        "setup_thread_cpu_seconds": 0.000950725,
+        "setup_seconds": 0.000959536,
+        "total_seconds": 0.463248241,
+        "process_seconds": 0.46610065596178174,
+        "direct_over_mode_speedup": 0.6771998642340157
+      }
+    },
+    "rathbun_face_failure": {
+      "direct": {
+        "nanoseconds_per_check": 808.552417272809,
+        "search_thread_cpu_seconds": 0.288129271,
+        "setup_thread_cpu_seconds": 0.00051106,
+        "setup_seconds": 0.000519551,
+        "total_seconds": 0.290870672,
+        "process_seconds": 0.29370370897231624,
+        "direct_over_mode_speedup": 1.0
+      },
+      "gcd": {
+        "nanoseconds_per_check": 1033.0152293238148,
+        "search_thread_cpu_seconds": 0.368117043,
+        "setup_thread_cpu_seconds": 0.000502851,
+        "setup_seconds": 0.000507853,
+        "total_seconds": 0.3739521,
+        "process_seconds": 0.3770642849849537,
+        "direct_over_mode_speedup": 0.7827110330232658
+      },
+      "p2": {
+        "nanoseconds_per_check": 855.5661144037356,
+        "search_thread_cpu_seconds": 0.304882696,
+        "setup_thread_cpu_seconds": 0.000982853,
+        "setup_seconds": 0.000993358,
+        "total_seconds": 0.308182095,
+        "process_seconds": 0.3113281679688953,
+        "direct_over_mode_speedup": 0.9450496036022984
+      },
+      "combined": {
+        "nanoseconds_per_check": 1155.5366800242457,
+        "search_thread_cpu_seconds": 0.411777807,
+        "setup_thread_cpu_seconds": 0.001018982,
+        "setup_seconds": 0.00102867,
+        "total_seconds": 0.416325757,
+        "process_seconds": 0.41963186499197036,
+        "direct_over_mode_speedup": 0.6997202522864473
+      }
+    }
+  },
+  "selection": {
+    "strip": false,
+    "prime_bound": 0,
+    "reason": "Every tested post-construction optimization was slower than direct GMP with the same validation."
+  }
+}

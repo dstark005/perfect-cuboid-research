@@ -1,0 +1,13 @@
+default(parisize,"2G");
+cls4w(m)={my(f=factor(abs(numerator(m)*denominator(m))), w=1, c=sign(m)); for(i=1,#f~, my(e=valuation(m,f[i,1])%4); if(e%2, c*=f[i,1]); if(e>=2, w*=f[i,1])); [c,w]};
+Mval(E,P,u)={my(k=1+2*u,X,Y); if(P==[0], return(0)); X=P[1]; Y=P[2]; if(X==0, return(4*u^2)); if(Y==k*X, return(0)); (Y-k*X)^2/X};
+mimage(t)={my(a,b,u,E,R,T,G,pts,S=[],Q=[0,0]); a=(1-t^2)/(1+t^2); b=2*t/(1+t^2); u=a*b; E=ellinit([0,1+4*u^2,0,4*u^2,0]); R=ellrank(E,2); T=elltors(E);
+  G=concat(R[4],T[3]); pts=[[0]];
+  for(i=1,#G, my(new=[]); for(j=1,#pts, for(c=0,3, new=concat(new,[elladd(E,pts[j],ellmul(E,G[i],c))]))); pts=new);
+  for(j=1,#pts, my(P=pts[j],m); m=Mval(E,P,u); if(P==[0], m=1); if(m==0, m=Mval(E,elladd(E,P,Q),u)/Mval(E,Q,u)); S=concat(S,[cls4w(m)]));
+  S=Set(S); print("t=",t," E23 rank ",R[1],"..",R[2]," s=",R[3]," tors ",T[2]," Sha2zero=",(R[1]==R[2]&&R[3]==0)," delta_M image: ",S)};
+mimage_with_points(t,extra)={my(a,b,u,E,T,G,pts,S=[],Q=[0,0]); a=(1-t^2)/(1+t^2); b=2*t/(1+t^2); u=a*b; E=ellinit([0,1+4*u^2,0,4*u^2,0]); T=elltors(E);
+  G=concat(extra,T[3]); pts=[[0]];
+  for(i=1,#G, my(new=[]); for(j=1,#pts, for(c=0,3, new=concat(new,[elladd(E,pts[j],ellmul(E,G[i],c))]))); pts=new);
+  for(j=1,#pts, my(P=pts[j],m); m=Mval(E,P,u); if(P==[0], m=1); if(m==0, m=Mval(E,elladd(E,P,Q),u)/Mval(E,Q,u)); S=concat(S,[cls4w(m)]));
+  S=Set(S); print("t=",t," supplied free generators=",#extra," tors ",T[2]," delta_M image: ",S)};

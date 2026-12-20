@@ -1,0 +1,71 @@
+Z840 rotations | 2026-12-15 UTC
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+info: CuboidRotations.lean:266:0: 'Cuboid.Rotations.reverse_row' depends on axioms: [propext, Quot.sound]
+info: CuboidRotations.lean:267:0: 'Cuboid.Rotations.reverse_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:268:0: 'Cuboid.Rotations.path_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:269:0: 'Cuboid.Rotations.three_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:270:0: 'Cuboid.Rotations.four_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:271:0: 'Cuboid.Rotations.binary_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:272:0: 'Cuboid.Rotations.two_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:273:0: 'Cuboid.Rotations.second_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:274:0: 'Cuboid.Rotations.second_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:275:0: 'Cuboid.Rotations.degenerate_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:276:0: 'Cuboid.Rotations.content_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:277:0: 'Cuboid.Rotations.no_two_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:278:0: 'Cuboid.Rotations.no_square_companions_mod83' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotations.lean:279:0: 'Cuboid.Rotations.cutoff_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2282 jobs).
+e9d580bbaa4c5fb46c8e58daba7f204849826f55c5fc2dac46eaf3f51176b2ac  cuboid_rotation_scan.cpp
+0c8c7586cd3b35ee73e34acfbd5b6fbec8e15415c35bb01a7b06e8a1d14f3e82  cuboid_rotation_audit.py
+fede32cd40461c2422ac703a8a33c180b34b3cabdc8252eb3754b21aaedf4df9  CuboidRotations.lean
+6aa4f2c692d12aa0f34bdd445e417545829a2e360602f222d143b1ba3e435c7b  lakefile.toml
+
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+g++ -std=c++17 -O3 -fopenmp cuboid_rotation_scan.cpp -o rot
+OMP_NUM_THREADS=24 ./rot 100000000
+inclusive cofactor 100000000
+admissible cofactors 7618316
+label pairs 1695747221
+zero-gap triples 162617733033
+positive-gap pair rotations 435657468
+multisplit pair rotations 9257240
+largest gap tested 1822825
+positive-gap triples 25266836552
+square discriminants 389505218
+nonzero-edge roots 395822066
+control brick 44 117 240 recovered 1
+perfect witnesses 0
+218.77 seconds 4690944 KB
+
+Python integer audit of branch counts plus primitive Euler brick checks
+5 {'admissible cofactors': 2, 'label pairs': 3, 'zero-gap triples': 3, 'positive-gap pair rotations': 0, 'multisplit pair rotations': 0, 'largest gap tested': 0, 'positive-gap triples': 0, 'square discriminants': 2, 'nonzero-edge roots': 2, 'perfect witnesses': 0}
+All counts agree with the C++ scan.
+1280 {'admissible cofactors': 156, 'label pairs': 2824, 'zero-gap triples': 27828, 'positive-gap pair rotations': 448, 'multisplit pair rotations': 0, 'largest gap tested': 17, 'positive-gap triples': 2892, 'square discriminants': 1344, 'nonzero-edge roots': 1364, 'perfect witnesses': 0}
+All counts agree with the C++ scan.
+10000 {'admissible cofactors': 1074, 'label pairs': 36384, 'zero-gap triples': 595680, 'positive-gap pair rotations': 5884, 'multisplit pair rotations': 48, 'largest gap tested': 113, 'positive-gap triples': 63736, 'square discriminants': 14996, 'nonzero-edge roots': 15312, 'perfect witnesses': 0}
+All counts agree with the C++ scan.
+distinct primitive Euler bricks 1624 companion maps 6496 degenerate images 1593 nonincreasing images 1612
+mod 991, first generator 0 squared body 730 second steps [901, 636, 836]
+mod 991, first generator 1 squared body 34 second steps [537, 839, 75]
+mod 991, first generator 2 squared body 257 second steps [665, 299, 703]
+mod 991, first generator 3 squared body 671 second steps [636, 724, 198]
+
+Undefined behavior sanitizer scan through 100000
+inclusive cofactor 100000
+admissible cofactors 9623
+label pairs 580489
+zero-gap triples 15943773
+positive-gap pair rotations 117484
+multisplit pair rotations 1616
+largest gap tested 533
+positive-gap triples 2021720
+square discriminants 203870
+nonzero-edge roots 208322
+control brick 44 117 240 recovered 1
+perfect witnesses 0
+
+PARI/GP | conductor, rank, torsion, reduction orders at 3 and 7
+80
+[0, 0, 0, []]
+[4, [2, 2], [[-4, 0], [0, 0]]]
+[4, 4]

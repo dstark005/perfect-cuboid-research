@@ -1,0 +1,16 @@
+/home/researcher/.cache/cuboid-lean-audit/project29/HeightBudgetTrace.lean
+uncaught exception: unknown module prefix 'HeightBudgetTrace'
+
+No directory 'HeightBudgetTrace' or file 'HeightBudgetTrace.olean' in the search path entries:
+/home/researcher/.cache/cuboid-lean-audit/mathlib29/.lake/packages/Cli/.lake/build/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/mathlib29/.lake/packages/batteries/.lake/build/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/mathlib29/.lake/packages/Qq/.lake/build/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/mathlib29/.lake/packages/aesop/.lake/build/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/mathlib29/.lake/packages/proofwidgets/.lake/build/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/mathlib29/.lake/packages/importGraph/.lake/build/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/mathlib29/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/mathlib29/.lake/packages/plausible/.lake/build/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/mathlib29/.lake/build/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/project29/.lake/build/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/lean-4.29.1-linux/lib/lean
+/home/researcher/.cache/cuboid-lean-audit/lean-4.29.1-linux/lib/lean

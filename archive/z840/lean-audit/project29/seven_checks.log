@@ -1,0 +1,4 @@
+admissible odd-prime valuation patterns 1981
+two-face checks {'orders': 196, 'smaller first': 96, 'smaller second': 100, 'lambda two': 127, 'shared points': 196}
+four-form controls 900 {'pairs': 6920, 'extra 2': 1663, 'full': 6810, 'det comparisons': 1994, 'two': 109, 'three': 1}
+wall=1.15s user=1.10s sys=0.05s rss=52532 KiB

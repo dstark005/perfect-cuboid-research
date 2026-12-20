@@ -1,0 +1,48 @@
+{
+  "status": "COMPLETE_STATED_COEFFICIENT_SEARCH_WITH_BODY_BOUND",
+  "engine": "exact",
+  "native_executed": false,
+  "SymPy_imported": false,
+  "requested_bound": 1000000,
+  "effective_bound": 3,
+  "body_max": "5000000000000000000000000000",
+  "height_pruning": {
+    "mode": "auto",
+    "requested_bound": 1000000,
+    "effective_bound": 3,
+    "body_max": "5000000000000000000000000000",
+    "full_basis_claimed": false,
+    "complete_supplied_subgroup_within_body_bound": true,
+    "certificate_file_sha256": "8ffd2a4677e73526e52145e6f732d166b053e1ed22b68a816e594d6f1a7d111d",
+    "certificate": {
+      "coefficient_abs_max": 3,
+      "coefficient_sum_squares_max": 15,
+      "body_max": "5000000000000000000000000000",
+      "integer_inequality": {
+        "sum_squares_multiplier": 11644,
+        "right_side": 180224
+      },
+      "formula": "direct Euler z(P)^2=x(2P); q=2hhat/log2 <= (6ceil_log2H+Cbits)/12",
+      "offsets_verified_torsion": [
+        null,
+        [
+          "21252",
+          "11199804"
+        ]
+      ],
+      "actual_candidate_height_certificate": false,
+      "full_basis_claimed": false
+    },
+    "seconds": 0.003919376991689205
+  },
+  "coefficient_count": 98,
+  "processed": 98,
+  "exact_rejections": 44,
+  "outside_body_bound": 52,
+  "boundaries": 2,
+  "verified_cuboids": 0,
+  "pending_reconstruction": 0,
+  "campaign_interval_credit": false,
+  "full_mordell_weil_basis_claimed": false,
+  "total_seconds": 0.023571301018819213
+}

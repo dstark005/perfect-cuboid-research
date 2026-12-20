@@ -1,0 +1,76 @@
+Thu Dec 17 13:35:40 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+7a0b8a32b30dd2b60e7ab99e45ac9a1557b58e2681a8eb66afb147b330baf01e  lakefile.toml
+45ca02dd0fdec8b06a7e748df05a344221aee60cd0d3d01299b80e17f2e8832c  CuboidRotationIndex.lean
+93daff51e71ba4d5e7f526b38566d35ee2a5abb6930c3ad9babe6224ac552944  cuboid_rotation_index.py
+cf6d604352813b683ba6b60f7dded89785213ebce59e527614283298b0a33464  cuboid_rotation_index_run.sh
+dec93c5938b022b5f9333c1eb91cd331ce3261ad2601e66454abb7b440626a29  cuboid_shared_abc_receipt.txt
+CuboidSharedABC.lean: OK
+CuboidMixedSpan.lean: OK
+cuboid_shared_abc.py: OK
+cuboid_shared_abc_run.sh: OK
+cuboid_gaussian_abc_receipt.txt: OK
+CuboidGaussianABC.lean: OK
+GaussianTwists.lean: OK
+CuboidShortLattice.lean: OK
+CuboidNormDescent.lean: OK
+CuboidDependence.lean: OK
+cuboid_gaussian_abc.py: OK
+cuboid_gaussian_abc_run.sh: OK
+replay_gaussian_abc.py: OK
+gaussian_abc_replay.txt: OK
+cuboid_joint_controls_500000.txt: OK
+../cuboid383/aac/AbcInequalityRelative.lean: OK
+../cuboid383/aac/AbcInequalityRelativeProvedB.solution.ndjson: OK
+info: CuboidGaussianABC.lean:276:0: 'Cuboid.GaussianABC.no_cyclic_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:205:0: 'Cuboid.SharedABC.pair_abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:207:0: 'Cuboid.SharedABC.sum_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:210:0: 'Cuboid.SharedABC.bounds_144' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:254:0: 'Cuboid.RotationIndex.all_local_classes' does not depend on any axioms
+info: CuboidRotationIndex.lean:255:0: 'Cuboid.RotationIndex.two_places' does not depend on any axioms
+info: CuboidRotationIndex.lean:257:0: 'Cuboid.RotationIndex.matrix_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:258:0: 'Cuboid.RotationIndex.q41' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:259:0: 'Cuboid.RotationIndex.large_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:261:0: 'Cuboid.RotationIndex.height_floors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:262:0: 'Cuboid.RotationIndex.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:263:0: 'Cuboid.RotationIndex.cyclic_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:264:0: 'Cuboid.RotationIndex.cyclic_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:265:0: 'Cuboid.RotationIndex.box_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:266:0: 'Cuboid.RotationIndex.vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:267:0: 'Cuboid.RotationIndex.finite_cases' does not depend on any axioms
+info: CuboidRotationIndex.lean:268:0: 'Cuboid.RotationIndex.index_from_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:269:0: 'Cuboid.RotationIndex.two_halves_force_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:270:0: 'Cuboid.RotationIndex.sum_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:271:0: 'Cuboid.RotationIndex.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:272:0: 'Cuboid.RotationIndex.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:273:0: 'Cuboid.RotationIndex.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:274:0: 'Cuboid.RotationIndex.q21' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationIndex.lean:275:0: 'Cuboid.RotationIndex.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1968 jobs).
+coprime Gaussian charts by scale {1: 6192, 2: 2944}
+two-face controls only 98 {'single face radicals': 196, 'two face radicals': 98, 'nontrivial (y,z)': 35, 'mixed': 1763, 'odd-odd': 585, 'nontrivial (x,D)': 16, 'zero': 4}
+parameter 3 tower index 327682 lower coefficient 99971/500000 > 19/100
+parameter 4 tower index 393218 lower coefficient 49991/150000 > 8/25
+parameter 9 tower index 720898 lower coefficient 699929/1100000 > 31/50
+parameter 54 tower index 3670018 lower coefficient 371401/400000 > 463/500
+all Gaussian abc controls passed
+wall=3.16s user=13.63s sys=0.19s rss=208024 KiB
+modified twists on archived incomplete boxes {'fourth powers at Gaussian places': 74, 'cancellations at Gaussian places': 74, 'real': 98, 'strict gain': 17, 'complex': 98}
+local signed configurations {'ramified class': 3264, 'even class': 1424, 'extra face order': 16}
+q 38 tower index 2490370 lower log N / log D 24147/18050000 > 1/1000
+q 144 tower index 9437186 lower log N / log D 24191609/194400000 > 31/250
+q 1024 tower index 67108866 lower log N / log D 3160576643/19660800000 > 4/25
+all shared abc controls passed
+wall=7.27s user=17.67s sys=0.27s rss=210016 KiB
+signed matrices with strict cost below 10 {'index 2': 160, 'index 1': 120, 'index 4': 40}
+minimum costs for small Smith data [((1, 1), 2), ((2, 1), 4), ((3, 1), 10), ((4, 1), 10), ((4, 2), 8), ((5, 1), 10)]
+every good prime below 500 has a shift 91 disjoint witness shifts [(3, ['U']), (17, ['O'])]
+archive diagnostics {'two-face controls': 98, 'max basis prime': 71, 'test directions': 949, 'max witness prime': 83} cosine indices above trigger {4: 11, 2: 62}
+q 21 tower input 1376258 log growth floor 242837/300000
+q 41 tower input 2686978 log growth floor 3699719/4100000
+q 144 tower input 9437186 log growth floor 6999499/7200000
+all rotation index controls passed
+wall=3.54s user=13.97s sys=0.23s rss=224664 KiB

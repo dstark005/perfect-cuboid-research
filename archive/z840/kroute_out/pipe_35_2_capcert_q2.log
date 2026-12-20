@@ -1,0 +1,20 @@
+  z c=1 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=549755813889 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=274877906945 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=824633720833 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=128414061801 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=678169875689 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=403291968745 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=953047782633 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=146463845143 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=696219659031 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=421341752087 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=971097565975 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=274877906943 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=824633720831 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=549755813887 depth 40: root (peeled from L=37) states ['2'] -> OK
+  z c=1099511627775 depth 40: root (peeled from L=37) states ['2'] -> OK
+  inf c=0 depth 40: cusp x=inf states ['4'] -> OK
+  z c=0 depth 40: cusp x=0 states ['7/2'] -> OK
+(35,2) q=2: 18 capped cylinders, 0 NOT certified; ORD=12; source 2bc2be6b18fb7ea5
+CAPCERT (all-order): ALL CAPPED CYLINDERS CERTIFIED

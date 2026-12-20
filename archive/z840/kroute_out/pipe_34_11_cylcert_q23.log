@@ -1,0 +1,16 @@
+  ~20000/281258 cylinders, 0 uncertified [27s]
+  ~40000/281258 cylinders, 0 uncertified [53s]
+  ~60000/281258 cylinders, 0 uncertified [78s]
+  ~80000/281258 cylinders, 0 uncertified [104s]
+  ~100000/281258 cylinders, 0 uncertified [129s]
+  ~120000/281258 cylinders, 0 uncertified [155s]
+  ~140000/281258 cylinders, 0 uncertified [180s]
+  ~160000/281258 cylinders, 0 uncertified [206s]
+  ~180000/281258 cylinders, 0 uncertified [231s]
+  ~200000/281258 cylinders, 0 uncertified [257s]
+  ~220000/281258 cylinders, 0 uncertified [283s]
+  ~240000/281258 cylinders, 0 uncertified [308s]
+  ~260000/281258 cylinders, 0 uncertified [334s]
+  ~280000/281258 cylinders, 0 uncertified [360s]
+(34,11) q=23: 281258 accepted cylinders (of 281258 recorded), 0 NOT certified (361s), ORD=10, source 7ca0a6a26b860ffa
+CERTIFICATE (all-order): ALL ACCEPTED CYLINDERS CERTIFIED

@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "files_verified": 72,
+  "tests": [
+    {
+      "name": "gmp_selftest",
+      "returncode": 10,
+      "expected_exit": 10
+    },
+    {
+      "name": "gmp_real_euler_negative",
+      "returncode": 1,
+      "expected_exit": 1
+    },
+    {
+      "name": "paired",
+      "returncode": 0,
+      "expected_exit": 0
+    },
+    {
+      "name": "geometry",
+      "returncode": 0,
+      "expected_exit": 0
+    },
+    {
+      "name": "family_profile",
+      "returncode": 0,
+      "expected_exit": 0
+    },
+    {
+      "name": "family_actual",
+      "returncode": 0,
+      "expected_exit": 0
+    },
+    {
+      "name": "family_small",
+      "returncode": 0,
+      "expected_exit": 0
+    }
+  ],
+  "paired_caps": {
+    "P": 5,
+    "Q": 3
+  },
+  "geometry_bound": 3,
+  "family_profile": "scan",
+  "family_small_root_count": 142,
+  "coverage_credited": 0,
+  "services_changed": false,
+  "verifier_sha256": "16e597ae9c36454a5a93055b418af939ee1f4bb1ebc34356afe6cdfe0a132d10",
+  "artifacts": "/home/researcher/cuboid_campaigns/20260906T011140Z/admissible_optimization_20260908/runtime_project/HOST_SMOKE_ACCEPTANCE",
+  "project_root": "/home/researcher/cuboid_campaigns/20260906T011140Z/admissible_optimization_20260908/runtime_project",
+  "geometry_wrapper": "/home/researcher/cuboid_campaigns/20260906T011140Z/admissible_optimization_20260908/runtime_project/campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/geometry_job.sh",
+  "paired_wrapper": "/home/researcher/cuboid_campaigns/20260906T011140Z/admissible_optimization_20260908/runtime_project/campaigns/20260906T011140Z/admissible_optimization_20260908/release/paired/paired_job.sh",
+  "family_wrapper": "/home/researcher/cuboid_campaigns/20260906T011140Z/admissible_optimization_20260908/runtime_project/campaigns/20260906T011140Z/admissible_optimization_20260908/cofactor/family_job.sh"
+}

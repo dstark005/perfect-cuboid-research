@@ -1,0 +1,38 @@
+Thu Dec 17 06:26:28 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+e06d66a70018ef24f55fa70b7f40a0022a4113e0fc5df3d46d0c08bebbac161c  CuboidWittCover.lean
+505a868460083ee30a02e65f9c403e70eae62f325a7b1f55fbe366a7d9c329c9  CuboidWittBound.lean
+8fea30af65e63fd4b66a376e8ef00ca7ab7a22083ad037683a0f2f0d9df3b8d4  CuboidCurveCover.lean
+7993e0ec93772c0cd793b20d7c14c0505ec28d86945053ed2b4b51374df3ab16  cuboid_curve_cover.py
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+1c3ba3ef8f410cde21f5812dc8ec13e50cfc0a4aa8369583fe1347ef1acd52f9  cuboid_witt_cover.py
+1cb76a40f6941058f222deefb75809ae6b2a5fb00ad02bb44ebd4e62718f7be2  cuboid_witt_cover_run.sh
+b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a  ../vojta383.pdf
+info: CuboidWittCover.lean:177:0: 'Cuboid.WittCover.compact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittCover.lean:178:0: 'Cuboid.WittCover.compact_params' does not depend on any axioms
+info: CuboidWittCover.lean:179:0: 'Cuboid.WittCover.compact_count' depends on axioms: [propext, Quot.sound]
+info: CuboidWittCover.lean:180:0: 'Cuboid.WittCover.compact_target' depends on axioms: [propext, Quot.sound]
+info: CuboidWittCover.lean:181:0: 'Cuboid.WittCover.parameters' does not depend on any axioms
+info: CuboidWittCover.lean:182:0: 'Cuboid.WittCover.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittCover.lean:183:0: 'Cuboid.WittCover.large_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittCover.lean:184:0: 'Cuboid.WittCover.root_reaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittCover.lean:185:0: 'Cuboid.WittCover.height_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittCover.lean:186:0: 'Cuboid.WittCover.monomial' depends on axioms: [propext]
+info: CuboidWittCover.lean:187:0: 'Cuboid.WittCover.array_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittCover.lean:188:0: 'Cuboid.WittCover.interval_count' depends on axioms: [propext, Quot.sound]
+Build completed successfully (1996 jobs).
+log2(B) 77023970485862400 log2(log2(K)) 385119852429312000 coefficient margin in bits 9326592000
+fixed degree 281474976710656 lattice dimension 39614081257132591009237041153 record exponent 3/8796093022208
+smaller lattice dimension 33153 record exponent 29/512
+recovered all 3 at height 7 for -x^3 + y^2 degree cap 2 prime 43
+recovered all 2 at height 7 for x^5 + y^3 - 1 degree cap 2 prime 43
+recovered all 3 at height 7 for -x^5 + y^2 degree cap 3 prime 43
+recovered all 3 at height 7 for -x^6 + y degree cap 3 prime 43
+recovered all 3 at height 7 for -y^5 + x degree cap 2 prime 43
+recovered all 6 at height 7 for -x^3 - 2*x^2 + y^2 degree cap 2 prime 43
+tests {'floor tests': 72, 'lattices': 268, 'swapped': 3, 'degree gap at least two': 183, 'prefix rational points': 20, 'two-face ratio recoveries': 12}
+all relative Witt cover checks passed
+wall=2.41s user=12.89s sys=0.18s rss=210948 KiB

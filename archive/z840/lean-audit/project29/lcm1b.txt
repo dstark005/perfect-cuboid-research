@@ -1,0 +1,8 @@
+Tue Dec 15 23:47:27 UTC 2026
+c2bf02c5379e21ef3ce5d5fba49ed785d61e0a4331bde68c2d5edbf1027002a4  cuboid_lcm.cpp
+inclusive 100000001 1000000000 threads 40
+groups 64220153 row legs 838991928 cosine legs 4360675688
+cartesian pairs 343350010080 root trials 5122111032 inner squares 4190920 integral ratios 0 square ratios 0
+setup seconds 15.2304 total seconds 97.2858
+peak KiB 1006144 elapsed 97.37
+Tue Dec 15 23:49:04 UTC 2026

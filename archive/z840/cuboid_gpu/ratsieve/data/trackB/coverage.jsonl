@@ -1,0 +1,162 @@
+{"m":78,"n":35,"B":30000000,"hits":0,"rate":"1.77e+12 pairs/s","secs":509,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T16:19:35Z"}
+{"m":35,"n":4,"B":30000000,"hits":0,"rate":"1.46e+12 pairs/s","secs":619,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T16:21:25Z"}
+{"m":99,"n":28,"B":30000000,"hits":0,"rate":"1.63e+12 pairs/s","secs":553,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T16:28:48Z"}
+{"m":52,"n":17,"B":30000000,"hits":0,"rate":"1.43e+12 pairs/s","secs":632,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T16:31:57Z"}
+{"m":37,"n":28,"B":30000000,"hits":0,"rate":"1.14e+12 pairs/s","secs":788,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T16:41:56Z"}
+{"m":53,"n":8,"B":30000000,"hits":0,"rate":"1.09e+12 pairs/s","secs":823,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T16:45:40Z"}
+{"m":58,"n":41,"B":30000000,"hits":0,"rate":"7.37e+11 pairs/s","secs":1223,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T17:02:19Z"}
+{"m":67,"n":48,"B":30000000,"hits":0,"rate":"6.49e+11 pairs/s","secs":1388,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T17:08:48Z"}
+{"m":75,"n":44,"B":30000000,"hits":0,"rate":"9.03e+11 pairs/s","secs":997,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T17:18:56Z"}
+{"m":35,"n":22,"B":30000000,"hits":0,"rate":"1.4e+12 pairs/s","secs":646,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T17:22:45Z"}
+{"m":70,"n":19,"B":30000000,"hits":0,"rate":"9.5e+11 pairs/s","secs":948,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T17:24:36Z"}
+{"m":75,"n":74,"B":30000000,"hits":0,"rate":"1.84e+12 pairs/s","secs":490,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T17:27:06Z"}
+{"m":63,"n":20,"B":30000000,"hits":0,"rate":"1.88e+12 pairs/s","secs":480,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T17:30:45Z"}
+{"m":73,"n":14,"B":30000000,"hits":0,"rate":"1.94e+12 pairs/s","secs":464,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T17:32:20Z"}
+{"m":64,"n":7,"B":30000000,"hits":0,"rate":"1.71e+12 pairs/s","secs":528,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T17:39:33Z"}
+{"m":86,"n":47,"B":30000000,"hits":0,"rate":"1.17e+12 pairs/s","secs":768,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T17:39:54Z"}
+{"m":73,"n":60,"B":30000000,"hits":0,"rate":"1.58e+12 pairs/s","secs":571,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T17:41:51Z"}
+{"m":92,"n":17,"B":30000000,"hits":0,"rate":"1.75e+12 pairs/s","secs":515,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T17:48:29Z"}
+{"m":83,"n":8,"B":30000000,"hits":0,"rate":"1.65e+12 pairs/s","secs":548,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T17:50:59Z"}
+{"m":72,"n":23,"B":30000000,"hits":0,"rate":"1.23e+12 pairs/s","secs":731,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T17:51:44Z"}
+{"m":96,"n":89,"B":30000000,"hits":0,"rate":"1.83e+12 pairs/s","secs":493,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T17:56:42Z"}
+{"m":78,"n":7,"B":30000000,"hits":0,"rate":"1.67e+12 pairs/s","secs":541,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T18:00:45Z"}
+{"m":87,"n":8,"B":30000000,"hits":0,"rate":"1.44e+12 pairs/s","secs":624,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T18:01:23Z"}
+{"m":97,"n":68,"B":30000000,"hits":0,"rate":"1.08e+12 pairs/s","secs":832,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T18:10:34Z"}
+{"m":84,"n":37,"B":30000000,"hits":0,"rate":"9.82e+11 pairs/s","secs":917,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T18:16:02Z"}
+{"m":89,"n":58,"B":30000000,"hits":0,"rate":"8.19e+11 pairs/s","secs":1100,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T18:19:43Z"}
+{"m":15,"n":8,"B":30000000,"hits":0,"rate":"1.3e+12 pairs/s","secs":694,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T18:22:08Z"}
+{"m":88,"n":61,"B":30000000,"hits":0,"rate":"1.86e+12 pairs/s","secs":485,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T18:24:07Z"}
+{"m":94,"n":29,"B":30000000,"hits":0,"rate":"1.57e+12 pairs/s","secs":572,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T18:29:15Z"}
+{"m":24,"n":17,"B":30000000,"hits":0,"rate":"1.63e+12 pairs/s","secs":552,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T18:31:20Z"}
+{"m":25,"n":4,"B":30000000,"hits":0,"rate":"1.76e+12 pairs/s","secs":512,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T18:32:39Z"}
+{"m":32,"n":15,"B":30000000,"hits":0,"rate":"9.38e+11 pairs/s","secs":960,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T18:47:20Z"}
+{"m":38,"n":23,"B":30000000,"hits":0,"rate":"1.02e+12 pairs/s","secs":883,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T18:47:22Z"}
+{"m":97,"n":20,"B":30000000,"hits":0,"rate":"8.16e+11 pairs/s","secs":1105,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T18:47:40Z"}
+{"m":17,"n":16,"B":30000000,"hits":0,"rate":"1.88e+12 pairs/s","secs":479,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T18:56:00Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":39,"n":20,"B":30000000,"hits":0,"rate":"1.73e+12 pairs/s","secs":522,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T18:56:04Z"}
+{"m":99,"n":56,"B":30000000,"hits":0,"rate":"1.44e+12 pairs/s","secs":627,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T18:58:07Z"}
+{"m":40,"n":11,"B":30000000,"hits":0,"rate":"1.38e+12 pairs/s","secs":654,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T19:06:58Z"}
+{"m":22,"n":1,"B":30000000,"hits":0,"rate":"1.21e+12 pairs/s","secs":745,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T19:08:25Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":73,"n":52,"B":30000000,"hits":0,"rate":"1.21e+12 pairs/s","secs":743,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T19:11:25Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":43,"n":8,"B":30000000,"hits":0,"rate":"1.24e+12 pairs/s","secs":725,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T19:19:03Z"}
+{"m":22,"n":13,"B":30000000,"hits":0,"rate":"1.16e+12 pairs/s","secs":779,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T19:21:24Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":75,"n":62,"B":30000000,"hits":0,"rate":"1.25e+12 pairs/s","secs":722,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T19:23:27Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":44,"n":27,"B":30000000,"hits":0,"rate":"1.85e+12 pairs/s","secs":487,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T19:27:10Z"}
+{"m":23,"n":22,"B":30000000,"hits":0,"rate":"1.79e+12 pairs/s","secs":504,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T19:29:48Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":76,"n":65,"B":30000000,"hits":0,"rate":"1.2e+12 pairs/s","secs":751,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T19:35:58Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":44,"n":35,"B":30000000,"hits":0,"rate":"1.34e+12 pairs/s","secs":670,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T19:38:20Z"}
+{"m":25,"n":14,"B":30000000,"hits":0,"rate":"1.02e+12 pairs/s","secs":888,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T19:44:36Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":34,"n":15,"B":10000000,"hits":0,"rate":"1.04e+11 pairs/s","secs":958,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T19:45:20Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":48,"n":17,"B":30000000,"hits":0,"rate":"1.29e+12 pairs/s","secs":698,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T19:49:58Z"}
+{"m":26,"n":25,"B":30000000,"hits":0,"rate":"1.77e+12 pairs/s","secs":510,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T19:53:06Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":76,"n":69,"B":30000000,"hits":0,"rate":"8.47e+11 pairs/s","secs":1064,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T19:53:42Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":39,"n":28,"B":10000000,"hits":0,"rate":"1.11e+11 pairs/s","secs":902,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T20:00:22Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":27,"n":22,"B":30000000,"hits":0,"rate":"1.53e+12 pairs/s","secs":587,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T20:02:53Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":48,"n":29,"B":30000000,"hits":0,"rate":"1.08e+12 pairs/s","secs":831,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T20:03:49Z"}
+{"m":76,"n":71,"B":30000000,"hits":0,"rate":"1.31e+12 pairs/s","secs":688,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T20:05:10Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":46,"n":43,"B":10000000,"hits":0,"rate":"1.23e+11 pairs/s","secs":817,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T20:13:59Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":29,"n":18,"B":30000000,"hits":0,"rate":"1.02e+12 pairs/s","secs":879,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T20:17:32Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":51,"n":26,"B":30000000,"hits":0,"rate":"9.77e+11 pairs/s","secs":922,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T20:19:11Z"}
+{"m":77,"n":20,"B":30000000,"hits":0,"rate":"9.8e+11 pairs/s","secs":918,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T20:20:28Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":29,"n":24,"B":30000000,"hits":0,"rate":"1.34e+12 pairs/s","secs":672,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T20:28:44Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":55,"n":8,"B":30000000,"hits":0,"rate":"1.04e+12 pairs/s","secs":868,"host":"localhost.localdomain","gpu":0,"time":"2026-08-29T20:33:39Z"}
+{"m":58,"n":11,"B":10000000,"hits":0,"rate":"8.19e+10 pairs/s","secs":1222,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T20:34:21Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":77,"n":54,"B":30000000,"hits":0,"rate":"1.01e+12 pairs/s","secs":897,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T20:35:25Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":34,"n":21,"B":30000000,"hits":0,"rate":"9.6e+11 pairs/s","secs":939,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T20:44:23Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":77,"n":64,"B":30000000,"hits":0,"rate":"1.17e+12 pairs/s","secs":771,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T20:48:16Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":65,"n":34,"B":10000000,"hits":0,"rate":"9.34e+10 pairs/s","secs":1071,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T20:52:12Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":36,"n":17,"B":30000000,"hits":0,"rate":"9.41e+11 pairs/s","secs":957,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T21:00:20Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":79,"n":24,"B":30000000,"hits":0,"rate":"1.18e+12 pairs/s","secs":766,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T21:01:02Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":67,"n":66,"B":10000000,"hits":0,"rate":"9.02e+10 pairs/s","secs":1110,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T21:10:42Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":79,"n":58,"B":30000000,"hits":0,"rate":"9.45e+11 pairs/s","secs":953,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T21:16:55Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":38,"n":27,"B":30000000,"hits":0,"rate":"7.55e+11 pairs/s","secs":1192,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T21:20:12Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":69,"n":38,"B":10000000,"hits":0,"rate":"7.78e+10 pairs/s","secs":1285,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T21:32:07Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":82,"n":77,"B":30000000,"hits":0,"rate":"8.93e+11 pairs/s","secs":1009,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T21:33:44Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":40,"n":1,"B":30000000,"hits":0,"rate":"9.79e+11 pairs/s","secs":920,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T21:35:32Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":73,"n":40,"B":10000000,"hits":0,"rate":"1.27e+11 pairs/s","secs":786,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T21:45:13Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":83,"n":12,"B":30000000,"hits":0,"rate":"1.11e+12 pairs/s","secs":811,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T21:47:15Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":42,"n":29,"B":30000000,"hits":0,"rate":"1e+12 pairs/s","secs":901,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T21:50:33Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":79,"n":60,"B":10000000,"hits":0,"rate":"1.08e+11 pairs/s","secs":929,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T22:00:42Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":43,"n":36,"B":30000000,"hits":0,"rate":"9.9e+11 pairs/s","secs":910,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T22:05:43Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":83,"n":28,"B":30000000,"hits":0,"rate":"7.63e+11 pairs/s","secs":1180,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T22:06:55Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":84,"n":83,"B":10000000,"hits":0,"rate":"1.22e+11 pairs/s","secs":822,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T22:14:24Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":43,"n":42,"B":30000000,"hits":0,"rate":"1.14e+12 pairs/s","secs":790,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T22:18:53Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":83,"n":36,"B":30000000,"hits":0,"rate":"1.03e+12 pairs/s","secs":876,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T22:21:31Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":91,"n":72,"B":10000000,"hits":0,"rate":"8.89e+10 pairs/s","secs":1126,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T22:33:10Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":44,"n":29,"B":30000000,"hits":0,"rate":"8.63e+11 pairs/s","secs":1043,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T22:36:16Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":83,"n":48,"B":30000000,"hits":0,"rate":"9.95e+11 pairs/s","secs":906,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T22:36:37Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":47,"n":28,"B":30000000,"hits":0,"rate":"9.58e+11 pairs/s","secs":941,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T22:51:57Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":91,"n":80,"B":10000000,"hits":0,"rate":"8.09e+10 pairs/s","secs":1237,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T22:53:47Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":83,"n":50,"B":30000000,"hits":0,"rate":"8.25e+11 pairs/s","secs":1091,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T22:54:48Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":47,"n":38,"B":30000000,"hits":0,"rate":"9.85e+11 pairs/s","secs":915,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T23:07:12Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":83,"n":58,"B":30000000,"hits":0,"rate":"1.13e+12 pairs/s","secs":796,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T23:08:04Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":91,"n":88,"B":10000000,"hits":0,"rate":"9.45e+10 pairs/s","secs":1059,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T23:11:26Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":49,"n":48,"B":30000000,"hits":0,"rate":"1.19e+12 pairs/s","secs":759,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T23:19:51Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":83,"n":66,"B":30000000,"hits":0,"rate":"1e+12 pairs/s","secs":900,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T23:23:04Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":92,"n":21,"B":10000000,"hits":0,"rate":"1.25e+11 pairs/s","secs":803,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T23:24:49Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":52,"n":49,"B":30000000,"hits":0,"rate":"9.22e+11 pairs/s","secs":976,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T23:36:07Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":83,"n":70,"B":30000000,"hits":0,"rate":"9.32e+11 pairs/s","secs":966,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T23:39:10Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":92,"n":85,"B":10000000,"hits":0,"rate":"9.55e+10 pairs/s","secs":1048,"host":"localhost.localdomain","gpu":3,"time":"2026-08-29T23:42:17Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":53,"n":30,"B":30000000,"hits":0,"rate":"1.29e+12 pairs/s","secs":699,"host":"localhost.localdomain","gpu":1,"time":"2026-08-29T23:47:46Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":83,"n":80,"B":30000000,"hits":0,"rate":"1.17e+12 pairs/s","secs":768,"host":"localhost.localdomain","gpu":2,"time":"2026-08-29T23:51:58Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":94,"n":71,"B":10000000,"hits":0,"rate":"8.91e+10 pairs/s","secs":1123,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T00:01:00Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":53,"n":52,"B":30000000,"hits":0,"rate":"7.72e+11 pairs/s","secs":1166,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T00:07:12Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":84,"n":47,"B":30000000,"hits":0,"rate":"8.04e+11 pairs/s","secs":1120,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T00:10:38Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":55,"n":24,"B":30000000,"hits":0,"rate":"1.38e+12 pairs/s","secs":655,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T00:18:07Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":95,"n":18,"B":10000000,"hits":0,"rate":"8.74e+10 pairs/s","secs":1146,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T00:20:06Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":84,"n":59,"B":30000000,"hits":0,"rate":"1.5e+12 pairs/s","secs":602,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T00:20:40Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":55,"n":28,"B":30000000,"hits":0,"rate":"1.04e+12 pairs/s","secs":867,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T00:32:34Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":50,"n":29,"B":10000000,"hits":0,"rate":"1.23e+11 pairs/s","secs":812,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T00:33:38Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":85,"n":54,"B":30000000,"hits":0,"rate":"7.91e+11 pairs/s","secs":1139,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T00:39:39Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":71,"n":12,"B":10000000,"hits":0,"rate":"1.19e+11 pairs/s","secs":838,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T00:47:36Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":56,"n":43,"B":30000000,"hits":0,"rate":"7.07e+11 pairs/s","secs":1274,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T00:53:48Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":86,"n":7,"B":30000000,"hits":0,"rate":"9.24e+11 pairs/s","secs":974,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T00:55:53Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":59,"n":28,"B":30000000,"hits":0,"rate":"1.5e+12 pairs/s","secs":600,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T01:03:48Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":78,"n":19,"B":10000000,"hits":0,"rate":"9.81e+10 pairs/s","secs":1020,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T01:04:36Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":86,"n":61,"B":30000000,"hits":0,"rate":"1.27e+12 pairs/s","secs":712,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T01:07:45Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":59,"n":36,"B":30000000,"hits":0,"rate":"6.99e+11 pairs/s","secs":1289,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T01:25:17Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":95,"n":26,"B":10000000,"hits":0,"rate":"7.81e+10 pairs/s","secs":1280,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T01:25:56Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":87,"n":26,"B":30000000,"hits":0,"rate":"7.57e+11 pairs/s","secs":1190,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T01:27:35Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":59,"n":56,"B":30000000,"hits":0,"rate":"1.1e+12 pairs/s","secs":817,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T01:38:54Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":88,"n":43,"B":30000000,"hits":0,"rate":"1.21e+12 pairs/s","secs":743,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T01:39:58Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":65,"n":12,"B":10000000,"hits":0,"rate":"1.02e+11 pairs/s","secs":985,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T01:42:21Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":61,"n":12,"B":30000000,"hits":0,"rate":"1.43e+12 pairs/s","secs":628,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T01:49:22Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":88,"n":53,"B":30000000,"hits":0,"rate":"1.05e+12 pairs/s","secs":854,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T01:54:12Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":73,"n":50,"B":10000000,"hits":0,"rate":"1.16e+11 pairs/s","secs":862,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T01:56:43Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":61,"n":32,"B":30000000,"hits":0,"rate":"7.3e+11 pairs/s","secs":1234,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T02:09:56Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":86,"n":5,"B":10000000,"hits":0,"rate":"1.15e+11 pairs/s","secs":869,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T02:11:12Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":88,"n":59,"B":30000000,"hits":0,"rate":"7.79e+11 pairs/s","secs":1156,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T02:13:28Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":61,"n":40,"B":30000000,"hits":0,"rate":"1.3e+12 pairs/s","secs":695,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T02:21:31Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":88,"n":73,"B":30000000,"hits":0,"rate":"1.23e+12 pairs/s","secs":734,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T02:25:42Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":52,"n":25,"B":10000000,"hits":0,"rate":"1.12e+11 pairs/s","secs":897,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T02:26:09Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":61,"n":54,"B":30000000,"hits":0,"rate":"1.1e+12 pairs/s","secs":823,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T02:35:14Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":88,"n":85,"B":30000000,"hits":0,"rate":"8.01e+11 pairs/s","secs":1125,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T02:44:27Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":85,"n":66,"B":10000000,"hits":0,"rate":"8.35e+10 pairs/s","secs":1199,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T02:46:08Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":61,"n":56,"B":30000000,"hits":0,"rate":"8.13e+11 pairs/s","secs":1108,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T02:53:42Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":100,"n":89,"B":10000000,"hits":0,"rate":"1.14e+11 pairs/s","secs":874,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T03:00:42Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":89,"n":48,"B":30000000,"hits":0,"rate":"8.82e+11 pairs/s","secs":1022,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T03:01:29Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":63,"n":52,"B":30000000,"hits":0,"rate":"7.58e+11 pairs/s","secs":1189,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T03:13:31Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":90,"n":43,"B":30000000,"hits":0,"rate":"1.02e+12 pairs/s","secs":885,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T03:16:14Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":64,"n":27,"B":30000000,"hits":0,"rate":"1.87e+12 pairs/s","secs":481,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T03:21:32Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":91,"n":74,"B":30000000,"hits":0,"rate":"1.06e+12 pairs/s","secs":846,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T03:30:20Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":64,"n":39,"B":30000000,"hits":0,"rate":"8.97e+11 pairs/s","secs":1004,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T03:38:16Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":92,"n":19,"B":30000000,"hits":0,"rate":"6.08e+11 pairs/s","secs":1480,"host":"localhost.localdomain","gpu":2,"time":"2026-08-30T03:55:00Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":64,"n":49,"B":30000000,"hits":0,"rate":"7.43e+11 pairs/s","secs":1212,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T03:58:28Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":65,"n":24,"B":30000000,"hits":0,"rate":"8.45e+11 pairs/s","secs":1066,"host":"localhost.localdomain","gpu":1,"time":"2026-08-30T04:16:14Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":34,"n":15,"B":30000000,"hits":0,"rate":"1.05e+11 pairs/s","secs":8565,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T05:25:07Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":39,"n":28,"B":30000000,"hits":0,"rate":"1.12e+11 pairs/s","secs":8023,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T07:38:50Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":46,"n":43,"B":30000000,"hits":0,"rate":"1.24e+11 pairs/s","secs":7277,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T09:40:07Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":58,"n":11,"B":30000000,"hits":0,"rate":"8.24e+10 pairs/s","secs":10917,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T12:42:04Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":65,"n":34,"B":30000000,"hits":0,"rate":"9.41e+10 pairs/s","secs":9569,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T15:21:34Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":67,"n":66,"B":30000000,"hits":0,"rate":"9.07e+10 pairs/s","secs":9919,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T18:06:53Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":69,"n":38,"B":30000000,"hits":0,"rate":"7.82e+10 pairs/s","secs":11508,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T21:18:41Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":73,"n":40,"B":30000000,"hits":0,"rate":"1.28e+11 pairs/s","secs":7011,"host":"localhost.localdomain","gpu":3,"time":"2026-08-30T23:15:32Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":79,"n":60,"B":30000000,"hits":0,"rate":"1.08e+11 pairs/s","secs":8305,"host":"localhost.localdomain","gpu":3,"time":"2026-08-31T01:33:57Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":84,"n":83,"B":30000000,"hits":0,"rate":"1.23e+11 pairs/s","secs":7345,"host":"localhost.localdomain","gpu":3,"time":"2026-08-31T03:36:22Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":91,"n":72,"B":30000000,"hits":0,"rate":"8.95e+10 pairs/s","secs":10053,"host":"localhost.localdomain","gpu":3,"time":"2026-08-31T06:23:55Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":91,"n":80,"B":30000000,"hits":0,"rate":"8.14e+10 pairs/s","secs":11055,"host":"localhost.localdomain","gpu":3,"time":"2026-08-31T09:28:10Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":91,"n":88,"B":30000000,"hits":0,"rate":"9.53e+10 pairs/s","secs":9447,"host":"localhost.localdomain","gpu":3,"time":"2026-08-31T12:05:37Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":92,"n":21,"B":30000000,"hits":0,"rate":"1.25e+11 pairs/s","secs":7173,"host":"localhost.localdomain","gpu":3,"time":"2026-08-31T14:05:10Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":92,"n":85,"B":30000000,"hits":0,"rate":"","secs":5331,"host":"localhost.localdomain","gpu":3,"time":"2026-08-31T15:34:01Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":94,"n":71,"B":30000000,"hits":0,"rate":"","secs":5,"host":"localhost.localdomain","gpu":3,"time":"2026-08-31T15:34:06Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}
+{"m":95,"n":18,"B":30000000,"hits":0,"rate":"","secs":3,"host":"localhost.localdomain","gpu":3,"time":"2026-08-31T15:34:09Z","frontier":"258 = 968 - 710 (NEW_Eliminations_96"}

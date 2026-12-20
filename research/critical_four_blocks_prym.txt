@@ -1,0 +1,8 @@
+Square-norm S-unit classes: 512
+Place 0, local image 2, surviving classes 256
+Place 2, local image 16, surviving classes 16
+Place 11, local image 4, surviving classes 4
+Place 17, local image 4, surviving classes 2
+Survivors: [[Mod(1, x^2 + x - 4), Mod(1, x^3 - 4*x + 4)], [Mod(2*x - 3, x^2 + x - 4), Mod(-1, x^3 - 4*x + 4)]]
+Orders of the reduced Jacobians at 3, 5 and 7: [10, 16, 36]
+Rank zero and rational Jacobian of order two.

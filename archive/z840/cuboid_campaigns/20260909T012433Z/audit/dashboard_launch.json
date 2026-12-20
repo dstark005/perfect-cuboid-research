@@ -1,0 +1,50 @@
+{
+  "campaign_id": "20260909T012433Z",
+  "title": "Perfect Cuboid 50T-75T Campaign Dashboard",
+  "executable": "cmd.exe",
+  "arguments": [
+    "/k",
+    "title Perfect Cuboid 50T-75T Campaign Dashboard & wsl.exe -d PerfectCuboid --cd /home/researcher/perfect_cuboid_1000 --exec /home/researcher/perfect_cuboid_1000/gpu_job.sh --status /home/researcher/perfect_cuboid_1000/data/gpu_campaign/status.json --loop --compact --color always --width 106"
+  ],
+  "snapshot": "\\\\wsl.localhost\\PerfectCuboid\\home\\researcher\\perfect_cuboid_1000\\data\\gpu_campaign\\status.json",
+  "launched": true,
+  "windows_command_pid": 28744,
+  "status": "VISIBLE_WINDOW_AND_DASHBOARD_VERIFIED",
+  "checked_at": "2026-09-09T01:31:42.404508+00:00",
+  "snapshot_updated_at": "2026-09-09T01:31:43Z",
+  "snapshot_status": "running",
+  "snapshot_age_seconds": -1.602731,
+  "services_changed": false,
+  "windows_processes": [
+    {
+      "Id": 28744,
+      "ProcessName": "cmd",
+      "MainWindowHandle": 0,
+      "MainWindowTitle": ""
+    },
+    {
+      "Id": 8656,
+      "ProcessName": "WindowsTerminal",
+      "MainWindowHandle": 1051256,
+      "MainWindowTitle": "Perfect Cuboid 50T-75T Campaign Dashboard  - wsl.exe  -d PerfectCuboid --cd /home/researcher/perfect_cuboid_1000 --exec /home/researcher/perfect_cuboid_1000/gpu_job.sh --status /home/researcher/perfect_cuboid_1000/data/gpu_campaign/status.json --loop --compact --color always --width 106 "
+    }
+  ],
+  "linux_dashboard_processes": [
+    {
+      "pid": 242657,
+      "command": [
+        "python3",
+        "/home/researcher/perfect_cuboid_1000/gpu_job.py",
+        "--status",
+        "/home/researcher/perfect_cuboid_1000/data/gpu_campaign/status.json",
+        "--loop",
+        "--compact",
+        "--color",
+        "always",
+        "--width",
+        "106"
+      ]
+    }
+  ],
+  "verified_at": "2026-09-09T01:32:11.277606+00:00"
+}

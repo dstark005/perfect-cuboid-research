@@ -1,0 +1,22 @@
+(44,17) {'killed': 7, 'hopeless_rank2': 2, 'undecided': 3} -> A'-eligible: False
+(63,8) {'killed': 3, 'hopeless_rank2': 1, 'qc': 2, 'undecided': 2} -> A'-eligible: False
+(80,1) {'qc': 6, 'hopeless_rank2': 2, 'killed': 5, 'undecided': 3} -> A'-eligible: False
+(91,12) {'hopeless_rank2': 1, 'undecided': 1, 'killed': 5, 'qc': 2} -> A'-eligible: False
+(27,22) {'hopeless_rank2': 1, 'undecided': 1, 'killed': 1} -> A'-eligible: False
+(43,42) {'hopeless_rank2': 1, 'undecided': 2} -> A'-eligible: False
+(58,11) {'hopeless_rank2': 3, 'undecided': 4, 'killed': 11} -> A'-eligible: False
+(64,27) {'hopeless_rank2': 2, 'killed': 1, 'qc': 2, 'undecided': 1} -> A'-eligible: False
+(68,67) {'hopeless_rank2': 3, 'undecided': 5, 'qc': 4} -> A'-eligible: False
+(75,62) {'undecided': 5, 'killed': 3, 'hopeless_rank2': 1} -> A'-eligible: False
+(82,77) {'hopeless_rank2': 1, 'undecided': 3, 'killed': 1, 'qc': 1} -> A'-eligible: False
+(84,59) {'undecided': 2, 'hopeless_rank2': 4, 'qc': 2} -> A'-eligible: False
+(89,48) {'undecided': 6, 'hopeless_rank2': 3, 'killed': 3, 'qc': 4} -> A'-eligible: False
+(92,85) {'killed': 11, 'hopeless_rank2': 3, 'qc': 3, 'undecided': 7} -> A'-eligible: False
+(99,28) {'hopeless_rank2': 4, 'killed': 4, 'undecided': 1} -> A'-eligible: False
+(48,17) {'killed': 5, 'hopeless_rank2': 2, 'undecided': 1} -> A'-eligible: False
+(67,44) {'undecided': 1, 'hopeless_rank2': 2, 'killed': 1} -> A'-eligible: False
+(84,65) {'killed': 7, 'hopeless_rank2': 1, 'undecided': 8, 'qc': 8} -> A'-eligible: False
+(97,68) {'killed': 4, 'undecided': 9, 'hopeless_rank2': 3} -> A'-eligible: False
+(62,61) {'undecided': 4, 'qc': 6, 'killed': 2} -> A'-eligible: False
+(89,58) {'hopeless_rank2': 3, 'qc': 17, 'killed': 11, 'undecided': 5} -> A'-eligible: False
+(100,89) {'qc': 4, 'hopeless_rank2': 2, 'undecided': 4, 'killed': 2} -> A'-eligible: False

@@ -1,0 +1,1 @@
+[57500003,60000000) admissible=0 satisfy_U=0 VIOLATIONS=0 3609s

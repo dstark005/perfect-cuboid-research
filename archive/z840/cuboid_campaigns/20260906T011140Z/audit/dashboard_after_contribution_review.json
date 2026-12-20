@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "controls": [
+    "progress and ETA use fresh running devices only",
+    "stale collector invalidates rates, preserves reported coverage",
+    "missing snapshot never becomes zero or completed coverage",
+    "expected but missing device remains visible",
+    "future clocks and failed devices cannot inflate ETA rate",
+    "integer counters stay exact beyond binary64 precision",
+    "finished plan and over-count reporting",
+    "plain, ANSI, ASCII and narrow/wide rendering",
+    "missing, malformed, oversized and unsupported snapshots",
+    "shell wrapper works from another directory and emits valid JSON"
+  ],
+  "GPU_used": false,
+  "remote_used": false
+}

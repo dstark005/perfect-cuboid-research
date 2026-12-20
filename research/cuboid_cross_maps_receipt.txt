@@ -1,0 +1,38 @@
+Tue Dec 15 23:35:34 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SymPy 1.14.0
+caec0ba6b5397f4ec45567f8b925f32dcc21c78c89450db4d0641138fb2e506c  CuboidArchiveMaps.lean
+50092c89a5a0d80bde8461cdb1ff86f85cc67564953b2b8609f75b45517964ca  CuboidCrossMaps.lean
+02f9b33a66a8abf33668a1b043dc364a67f7714f967d0717f8baeca151d5a68a  CuboidDirectPair.lean
+2d52e2c379f78c587ee1cf91b5e2f48ef58749971e5caf2ad9cf63b0e17d8e13  lakefile.toml
+c0663063a3fda16c25e1e2c4a021b667b2b44875a947a6099dc48b60d4a4c8ae  cuboid_cross_maps.py
+info: CuboidCrossMaps.lean:70:0: 'Cuboid.CrossMaps.uw_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCrossMaps.lean:71:0: 'Cuboid.CrossMaps.uw_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCrossMaps.lean:72:0: 'Cuboid.CrossMaps.success_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCrossMaps.lean:73:0: 'Cuboid.CrossMaps.genus_two_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCrossMaps.lean:74:0: 'Cuboid.CrossMaps.pole_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCrossMaps.lean:75:0: 'Cuboid.CrossMaps.split_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCrossMaps.lean:76:0: 'Cuboid.CrossMaps.progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCrossMaps.lean:77:0: 'Cuboid.CrossMaps.avg_fourths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCrossMaps.lean:78:0: 'Cuboid.CrossMaps.uv_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:60:0: 'Cuboid.DirectPair.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:61:0: 'Cuboid.DirectPair.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:62:0: 'Cuboid.DirectPair.three_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:63:0: 'Cuboid.DirectPair.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:64:0: 'Cuboid.DirectPair.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:65:0: 'Cuboid.DirectPair.four_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:66:0: 'Cuboid.DirectPair.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:67:0: 'Cuboid.DirectPair.opposite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:68:0: 'Cuboid.DirectPair.small_torsion' depends on axioms: [propext, Quot.sound]
+info: CuboidDirectPair.lean:113:0: 'Cuboid.DirectPair.exact_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:114:0: 'Cuboid.DirectPair.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:115:0: 'Cuboid.DirectPair.gaussian_product' depends on axioms: [propext, Quot.sound]
+info: CuboidDirectPair.lean:156:0: 'Cuboid.DirectPair.cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:157:0: 'Cuboid.DirectPair.half_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:158:0: 'Cuboid.DirectPair.divisor_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:159:0: 'Cuboid.DirectPair.divisor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2301 jobs).
+UW Jacobian, shift and both genus-two quotient root triples verified.
+12722 positive parameter controls, both neighboring denominators excluded.
+The controls use abstract successful ratios and assume no perfect cuboid.

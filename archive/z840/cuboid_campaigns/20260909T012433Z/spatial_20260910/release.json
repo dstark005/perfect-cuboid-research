@@ -1,0 +1,33 @@
+{
+  "campaign_id": "20260909T012433Z",
+  "host_id": "z840",
+  "planned_windows": 504,
+  "planned_odd_inputs": 129024,
+  "files": [
+    {
+      "path": "code/spatial_worker.py",
+      "sha256": "e70207272411028fca5680c6ea1230efcaba3aafd6747d8f972ed6b47b07c130"
+    },
+    {
+      "path": "code/make_plan.py",
+      "sha256": "724e66d2125e959051745c8f426d0d27e7b44559bcca597a694b18ecbbb26e80"
+    },
+    {
+      "path": "audit/protocol.json",
+      "sha256": "e24dc8d3d5e9260a81cdd58c58678667321ddafa29879ff9a6f3cfdcede59829"
+    },
+    {
+      "path": "data/plan.json",
+      "sha256": "7026c5539e7e47d63e4828af2ec9c3221dfd214b4cb569b76fae2b86f2ad6005"
+    },
+    {
+      "path": "code/check_release.py",
+      "sha256": "669330f35af8eeb424871924b4d70426dbb40103cd3d7aa56dc415695e799e29"
+    },
+    {
+      "path": "/home/researcher/cuboid_campaigns/20260909T012433Z/near_miss_telemetry_20260909/code/matson_math.py",
+      "sha256": "cd2e30b55bbecca1febb94617a3dc7500beeeece44a00c09c6e519f2e6dab742"
+    }
+  ],
+  "coverage_credit": false
+}

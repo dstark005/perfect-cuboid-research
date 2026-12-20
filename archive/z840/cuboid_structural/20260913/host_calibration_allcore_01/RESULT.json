@@ -1,0 +1,41 @@
+{
+  "status": "EXACT_INTERMEDIATE_MATCH_PASS",
+  "runs": [
+    {
+      "workers": 24,
+      "jobs": 512,
+      "elapsed_seconds": 9.035477560013533,
+      "endpoint_pair_slots": 1061700096,
+      "result_sha256": "affe2a081a89c04ac08ce92bad95190231e7a1213aef2efd00662b1143f0a550"
+    },
+    {
+      "workers": 44,
+      "jobs": 512,
+      "elapsed_seconds": 4.909788157325238,
+      "endpoint_pair_slots": 1061700096,
+      "result_sha256": "affe2a081a89c04ac08ce92bad95190231e7a1213aef2efd00662b1143f0a550"
+    },
+    {
+      "workers": 44,
+      "jobs": 512,
+      "elapsed_seconds": 4.963258787989616,
+      "endpoint_pair_slots": 1061700096,
+      "result_sha256": "affe2a081a89c04ac08ce92bad95190231e7a1213aef2efd00662b1143f0a550"
+    },
+    {
+      "workers": 24,
+      "jobs": 512,
+      "elapsed_seconds": 8.958326588850468,
+      "endpoint_pair_slots": 1061700096,
+      "result_sha256": "affe2a081a89c04ac08ce92bad95190231e7a1213aef2efd00662b1143f0a550"
+    }
+  ],
+  "median_seconds": {
+    "24": 8.996902074432,
+    "44": 4.936523472657427
+  },
+  "speedup_44_over_24": 1.822517835530273,
+  "native_sha256": "62bd46eaa8de6ad25706140961d6a48cfefca9ad01fd59d2fb5895a450579e41",
+  "plan_sha256": "9963f385a386d2da316fe1cb43e79f6ce17ed9b7c8c64ebcd715c7d073a4ec0c",
+  "scope": "Repeated same 64 divisor-rich families, 512 invocations per run; isolated physical cores; no coverage credit"
+}

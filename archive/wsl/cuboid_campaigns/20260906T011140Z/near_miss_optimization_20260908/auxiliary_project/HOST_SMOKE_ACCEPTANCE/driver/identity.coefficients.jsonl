@@ -1,0 +1,15 @@
+{"type":"scope","format":1,"bound":24,"one_block":false,"prime_tables":8}
+{"type":"coefficient","n":0,"m":0}
+{"type":"coefficient","n":0,"m":20}
+{"type":"coefficient","n":6,"m":5}
+{"type":"coefficient","n":6,"m":10}
+{"type":"coefficient","n":24,"m":6}
+{"type":"coefficient","n":-24,"m":-6}
+{"type":"coefficient","n":-6,"m":-10}
+{"type":"coefficient","n":-6,"m":-5}
+{"type":"coefficient","n":0,"m":-20}
+{"type":"coefficient","n":18,"m":-4}
+{"type":"coefficient","n":21,"m":-20}
+{"type":"coefficient","n":-21,"m":20}
+{"type":"coefficient","n":-18,"m":4}
+{"type":"summary","status":"SIEVE_COMPLETE","coefficient_count":13,"coset_count":13,"kernel_dimension":0,"compatible_extensions":8855,"one_block_removed":0,"native_seconds":0.000736155,"pointwise_fallback":false,"fallback_stage":0,"basis":[1659840,778560,160],"stage_counts":[56,797,583,237,153,49,31,13]}

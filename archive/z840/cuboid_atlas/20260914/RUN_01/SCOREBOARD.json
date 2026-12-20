@@ -1,0 +1,283 @@
+{
+ "distinct_test_objects": 26505,
+ "rows": {
+  "random (expected)": {
+   "1e-05": {
+    "recall": 1e-05,
+    "lift": 1.0
+   },
+   "0.0001": {
+    "recall": 0.0001,
+    "lift": 1.0
+   },
+   "0.001": {
+    "recall": 0.001,
+    "lift": 1.0
+   },
+   "0.01": {
+    "recall": 0.01,
+    "lift": 1.0
+   },
+   "0.1": {
+    "recall": 0.1,
+    "lift": 1.0
+   }
+  },
+  "exact primitive filter, then random": {
+   "1e-05": {
+    "recall": 0.00011,
+    "lift": 11.3
+   },
+   "0.0001": {
+    "recall": 0.0003,
+    "lift": 3.0
+   },
+   "0.001": {
+    "recall": 0.00468,
+    "lift": 4.7
+   },
+   "0.01": {
+    "recall": 0.05399,
+    "lift": 5.4
+   },
+   "0.1": {
+    "recall": 0.53081,
+    "lift": 5.3
+   }
+  },
+  "exact primitive filter, then closest sizes": {
+   "1e-05": {
+    "recall": 0.0,
+    "lift": 0.0
+   },
+   "0.0001": {
+    "recall": 0.00955,
+    "lift": 95.5
+   },
+   "0.001": {
+    "recall": 0.07414,
+    "lift": 74.1
+   },
+   "0.01": {
+    "recall": 0.38031,
+    "lift": 38.0
+   },
+   "0.1": {
+    "recall": 0.99589,
+    "lift": 10.0
+   }
+  },
+  "gradient boosting on pair allocation features (trained x<2^32)": {
+   "1e-05": {
+    "recall": 0.17095,
+    "lift": 17094.9
+   },
+   "0.0001": {
+    "recall": 0.31756,
+    "lift": 3175.6
+   },
+   "0.001": {
+    "recall": 0.52239,
+    "lift": 522.4
+   },
+   "0.01": {
+    "recall": 0.85414,
+    "lift": 85.4
+   },
+   "0.1": {
+    "recall": 0.9997,
+    "lift": 10.0
+   }
+  },
+  "[Euler brick only] gradient boosting": {
+   "1e-05": {
+    "recall": 0.35803,
+    "lift": 35803.1
+   },
+   "0.0001": {
+    "recall": 0.57121,
+    "lift": 5712.1
+   },
+   "0.001": {
+    "recall": 0.76871,
+    "lift": 768.7
+   },
+   "0.01": {
+    "recall": 0.93208,
+    "lift": 93.2
+   },
+   "0.1": {
+    "recall": 0.99992,
+    "lift": 10.0
+   }
+  },
+  "[Euler brick only] exact primitive filter, then closest sizes": {
+   "1e-05": {
+    "recall": 0.0,
+    "lift": 0.0
+   },
+   "0.0001": {
+    "recall": 0.00292,
+    "lift": 29.2
+   },
+   "0.001": {
+    "recall": 0.04339,
+    "lift": 43.4
+   },
+   "0.01": {
+    "recall": 0.30755,
+    "lift": 30.8
+   },
+   "0.1": {
+    "recall": 0.99416,
+    "lift": 9.9
+   }
+  },
+  "[face cuboid only] gradient boosting": {
+   "1e-05": {
+    "recall": 0.01136,
+    "lift": 1136.0
+   },
+   "0.0001": {
+    "recall": 0.11035,
+    "lift": 1103.5
+   },
+   "0.001": {
+    "recall": 0.34403,
+    "lift": 344.0
+   },
+   "0.01": {
+    "recall": 0.77624,
+    "lift": 77.6
+   },
+   "0.1": {
+    "recall": 0.99928,
+    "lift": 10.0
+   }
+  },
+  "[face cuboid only] exact primitive filter, then closest sizes": {
+   "1e-05": {
+    "recall": 0.0,
+    "lift": 0.0
+   },
+   "0.0001": {
+    "recall": 0.00415,
+    "lift": 41.5
+   },
+   "0.001": {
+    "recall": 0.03949,
+    "lift": 39.5
+   },
+   "0.01": {
+    "recall": 0.29571,
+    "lift": 29.6
+   },
+   "0.1": {
+    "recall": 0.99585,
+    "lift": 10.0
+   }
+  },
+  "neural net on V100 (residual MLP, trained x<2^31)": {
+   "1e-05": {
+    "recall": 0.0761,
+    "lift": 7609.9
+   },
+   "0.0001": {
+    "recall": 0.0761,
+    "lift": 761.0
+   },
+   "0.001": {
+    "recall": 0.45169,
+    "lift": 451.7
+   },
+   "0.01": {
+    "recall": 0.88327,
+    "lift": 88.3
+   },
+   "0.1": {
+    "recall": 0.99917,
+    "lift": 10.0
+   }
+  },
+  "[Euler brick only] neural net": {
+   "1e-05": {
+    "recall": 0.15127,
+    "lift": 15127.2
+   },
+   "0.0001": {
+    "recall": 0.15127,
+    "lift": 1512.7
+   },
+   "0.001": {
+    "recall": 0.72816,
+    "lift": 728.2
+   },
+   "0.01": {
+    "recall": 0.95895,
+    "lift": 95.9
+   },
+   "0.1": {
+    "recall": 0.99975,
+    "lift": 10.0
+   }
+  },
+  "[face cuboid only] neural net": {
+   "1e-05": {
+    "recall": 0.01172,
+    "lift": 1172.0
+   },
+   "0.0001": {
+    "recall": 0.01172,
+    "lift": 117.2
+   },
+   "0.001": {
+    "recall": 0.18752,
+    "lift": 187.5
+   },
+   "0.01": {
+    "recall": 0.78687,
+    "lift": 78.7
+   },
+   "0.1": {
+    "recall": 0.99838,
+    "lift": 10.0
+   }
+  },
+  "oracle (upper bound)": {
+   "1e-05": {
+    "recall": 1.0,
+    "lift": 100000.0
+   },
+   "0.0001": {
+    "recall": 1.0,
+    "lift": 10000.0
+   },
+   "0.001": {
+    "recall": 1.0,
+    "lift": 1000.0
+   },
+   "0.01": {
+    "recall": 1.0,
+    "lift": 100.0
+   },
+   "0.1": {
+    "recall": 1.0,
+    "lift": 10.0
+   }
+  }
+ },
+ "source": "data/pair_scoreboard_newonly_big.json (6.2M weighted negatives)",
+ "baseline_fitness": {
+  "val_2p31": {
+   "random": 0.0037,
+   "primitive then closest sizes": 0.11906924373350808,
+   "gradient boosting (train x<2^31)": 0.41120480840928986
+  },
+  "test_1e11": {
+   "random": 0.0037,
+   "primitive then closest sizes": 0.09139265129576023,
+   "gradient boosting (train x<2^31)": 0.3214836140634174
+  }
+ },
+ "note": "Budgets of 0.001% and 0.01% are noisy for every method: single sampled negatives can represent >1e11 pairs. Compare methods at 0.1% and 1%."
+}

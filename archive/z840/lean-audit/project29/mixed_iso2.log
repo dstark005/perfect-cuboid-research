@@ -1,0 +1,9 @@
+allocations {4: 2374, 3: 2374, None: 238} rows 2374 target curves 65925
+pure histogram {0: 2807, 1: 9715, 2: 16671, 3: 16867, 4: 12305, 5: 5626, 6: 1571, 7: 316, 8: 42, 9: 4, 10: 1}
+at start 3722 allocations open 160 labels open 78
+stage 0 known 876 labels 12 allocations 24 tests 1 elapsed 0.04
+stage 1 known 877 labels 12 allocations 24 tests 1 elapsed 0.37
+stage 2 known 878 labels 12 allocations 24 tests 1 elapsed 0.96
+stage 3 known 879 labels 12 allocations 24 tests 1 elapsed 1.45
+stage 4 known 880 labels 12 allocations 24 tests 0 elapsed 1.85
+[(0, 67), (2, 657), (4, 148), (6, 8)]

@@ -1,0 +1,10 @@
+38/49 shadow (2, 36366): E23 rank 1..1 s=2 Sha2zero=False allowed w_M (known MW (possibly incomplete))=[26915, 978790890] iota(Sel2) multipliers=[1, 6, 19, 114, 154, 231, 319, 406, 609, 1914, 2926, 4389, 6061, 7714, 11571, 36366]
+      (26915, 26915): M-value in delta_M(E23(Q))
+      (126885, 126885): M-value lies in known-MW x Sel2; rank-one generator missing -> MW-vs-Sha UNRESOLVED
+      (4237190, 2118595): M-value lies in known-MW x Sel2; rank-one generator missing -> MW-vs-Sha UNRESOLVED
+      (978790890, 489395445): M-value in delta_M(E23(Q))
+38/49 shadow (2, -36366): E23 rank 1..1 s=2 Sha2zero=False allowed w_M (known MW (possibly incomplete))=[26915, 978790890] iota(Sel2) multipliers=[1, 6, 19, 114, 154, 231, 319, 406, 609, 1914, 2926, 4389, 6061, 7714, 11571, 36366]
+      (26915, 26915): M-value in delta_M(E23(Q))
+      (126885, 126885): M-value lies in known-MW x Sel2; rank-one generator missing -> MW-vs-Sha UNRESOLVED
+      (4237190, 2118595): M-value lies in known-MW x Sel2; rank-one generator missing -> MW-vs-Sha UNRESOLVED
+      (978790890, 489395445): M-value in delta_M(E23(Q))

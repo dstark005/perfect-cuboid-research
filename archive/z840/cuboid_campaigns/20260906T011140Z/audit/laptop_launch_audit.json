@@ -1,0 +1,37 @@
+{
+  "audited_at": "2026-09-06T01:58:42.917387+00:00",
+  "devices": [
+    {
+      "id": "rtx3050",
+      "gpu_uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "engine_hash_matches": true,
+      "verifier_hash_matches": true,
+      "first_completion": {
+        "job_id": 5,
+        "x0": 25001538400001,
+        "x1": 25001760400001,
+        "count": 111000000,
+        "seconds": 55.051180430993554,
+        "probes": 0
+      },
+      "raw_evidence": {
+        "log_path": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/work/rtx3050/job-0a97f7c8602e4715b38e323c13d7c169.jsonl",
+        "log_sha256": "0fac2e9baa6d3ab141eb0a57c9b1bbe49a48843bb5c260c6ece38de4889981fe",
+        "summary": "searched 111000000 odd x in [25001538400001,25001760400001) in 53.999062s (2055591.25 x/s): 0 probe hits, 7509512 heavy, 34702 giant, 0 flagged for CPU [sieve 0.706026s light 7.490714s heavy 28.001153s giant 17.768580s] mode=0",
+        "raw_probe_records": 0
+      },
+      "service": {
+        "exit": 0,
+        "stdout": "MainPID=956583\nNRestarts=0\nMemoryCurrent=125767680\nActiveState=active\nSubState=running",
+        "stderr": ""
+      },
+      "gpu": {
+        "exit": 0,
+        "stdout": "GPU-00000000-0000-0000-0000-000000000000, NVIDIA GeForce RTX 3050 Laptop GPU, 100 %, 83, 1087 MiB, 4096 MiB, 51.73 W",
+        "stderr": ""
+      }
+    }
+  ],
+  "errors": [],
+  "status": "PASS"
+}

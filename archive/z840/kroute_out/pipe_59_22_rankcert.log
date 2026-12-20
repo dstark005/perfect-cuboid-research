@@ -1,0 +1,11 @@
+/home/researcher/miniforge3/envs/sage106/lib/python3.12/site-packages/sage/schemes/elliptic_curves/ell_number_field.py:2202: DeprecationWarning: Use E.rank(algorithm="pari") instead, as this script has been ported over to pari.
+See https://github.com/sagemath/sage/issues/35621 for details.
+  lower, upper, gens = self.simon_two_descent(**kwds)
+/home/researcher/miniforge3/envs/sage106/lib/python3.12/site-packages/sage/schemes/elliptic_curves/ell_number_field.py:303: DeprecationWarning: please use the 2-descent algorithm over QQ inside pari
+See https://github.com/sagemath/sage/issues/38461 for details.
+  t = simon_two_descent(self, verbose=verbose,
+Traceback (most recent call last):
+  File "/home/researcher/kroute/h2_rankcert.py", line 35, in <module>
+    gj = json.load(open(f"{OUT}/h2_gen_{m}_{n}_{name}.json")); P = E(QQ(gj["P"][0]), QQ(gj["P"][1]))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/researcher/kroute_out/h2_gen_59_22_E1.json'

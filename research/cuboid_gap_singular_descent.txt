@@ -1,0 +1,4 @@
+p=2 dimension=5 witnesses=[('torsion', 0), ('torsion', 1), ('torsion', 2), ('point', -117), ('point', -102)]
+p=5 dimension=4 witnesses=[('torsion', 0), ('torsion', 1), ('torsion', 2), ('point', -117)]
+global dimension=3; rational two-torsion dimension=3; rank=0
+good reduction Jacobian orders=[8, 64, 104]; rational torsion order=8

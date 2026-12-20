@@ -1,0 +1,47 @@
+{
+  "run_id": "preflight_current_20260907",
+  "python_path": "/usr/bin/python3",
+  "review_script": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/gpu_review.py",
+  "output_dir": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/preflight/preflight_current_20260907",
+  "max_device_seconds": 900,
+  "devices": [
+    {
+      "tag": "v100-1",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "baseline_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/code/campaign_sieve_sm70",
+      "candidate_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/bin/candidate_current_sm70",
+      "count": 8000000
+    },
+    {
+      "tag": "v100-2",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "baseline_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/code/campaign_sieve_sm70",
+      "candidate_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/bin/candidate_current_sm70",
+      "count": 8000000
+    },
+    {
+      "tag": "v100-3",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "baseline_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/code/campaign_sieve_sm70",
+      "candidate_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/bin/candidate_current_sm70",
+      "count": 8000000
+    },
+    {
+      "tag": "p600",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "baseline_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/code/campaign_sieve_sm61",
+      "candidate_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/bin/candidate_current_sm61",
+      "count": 4000000
+    }
+  ],
+  "future_capacity": {
+    "device_tag": "v100-1",
+    "candidate_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/bin/candidate_quadrillion_sm70",
+    "count": 8000000,
+    "starts": [
+      125000000000001,
+      500000000000001,
+      999999984000001
+    ]
+  }
+}

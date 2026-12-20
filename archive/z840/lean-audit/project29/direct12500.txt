@@ -1,0 +1,14 @@
+inclusive denominator root 12500 primes 86 threads 32
+reduced ratios 88646286853
+raw pairs 3929082086367857178378
+wheel visits before gcd 120661515
+local 5735620
+slack 4189374
+projected pairs 8775425161251
+generation seconds 3.2525
+after 4 joins 1579902736
+after 8 joins 359680
+after 12 joins 6
+after all 86 primes 0
+total seconds 18.059
+wall 18.13, peak memory KiB 1390176

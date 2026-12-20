@@ -1,0 +1,4 @@
+* -text
+*.pdf binary
+*.lean linguist-language=Lean
+archive/** linguist-vendored

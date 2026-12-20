@@ -1,0 +1,13 @@
+import CuboidLengthLattice
+import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+import Mathlib.LinearAlgebra.Dimension.Constructions
+#check Submodule.span_induction
+#check Submodule.finrank_le
+#check Submodule.finrank_lt_finrank_of_lt
+#check Module.finrank_pi
+#check Submodule.eq_of_le_of_finrank_le
+#check Submodule.span_mono
+#check Cuboid.Tangent.LowFactor
+#check Cuboid.WittBound.Plane
+#check Cuboid.Explicit.tower
+#check Cuboid.WittBound.tower

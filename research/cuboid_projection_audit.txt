@@ -1,0 +1,31 @@
+index partition {'single pole': 40, 'one even plus three units': 8, 'opposite units': 4, 'reciprocal': 2, 'same twist': 4, 'leg': 4, 'quadratic': 4, 'square': 2, 'fourth': 2}
+0145 reciprocal -1 R**2 a*b*(a**2 + 1)**2/(a*b + 1)**2
+2367 reciprocal -4 4*R**2 (a - 1)*(a + 1)*(a**2 + 1)**2*(b - 1)*(b + 1)/(a*b + 1)**2
+0246 same twist (R - 1)*(R + 1) 2*R**2 (a + 1)*(a**2 + 1)**2*(b + 1)/(a*b + 1)**2
+0347 same twist (R - 1)*(R + 1) 2*R**2 (a - 1)*(a**2 + 1)**2*(b - 1)/(a*b + 1)**2
+1256 same twist (R - 1)*(R + 1) 2*R**2 a*b*(a + 1)*(a**2 + 1)**2*(b + 1)/(a*b + 1)**2
+1357 same twist (R - 1)*(R + 1) 2*R**2 a*b*(a - 1)*(a**2 + 1)**2*(b - 1)/(a*b + 1)**2
+0125 leg -1 -R a*b*(a + 1)*(a**2 + 1)/(a*b + 1)
+0135 leg -1 R -a*b*(a - 1)*(a**2 + 1)/(a*b + 1)
+1456 leg -(R + 1)*(R**2 + 1) -R*(R**2 + 1) a*b*(a**2 + 1)**3*(b + 1)/(a*b + 1)**3
+1457 leg (R - 1)*(R**2 + 1) R*(R**2 + 1) -a*b*(a**2 + 1)**3*(b - 1)/(a*b + 1)**3
+0156 quadratic R*(R - 1) -R - 1 a*b*(a**2 + 1)**2*(b + 1)/(a*b + 1)**2
+0157 quadratic R*(R + 1) R - 1 -a*b*(a**2 + 1)**2*(b - 1)/(a*b + 1)**2
+1245 quadratic R*(R + 1) R - 1 a*b*(a + 1)*(a**2 + 1)**2/(a*b + 1)**2
+1345 quadratic R*(R - 1) -R - 1 -a*b*(a - 1)*(a**2 + 1)**2/(a*b + 1)**2
+1235 square 2*R R - 1 -a*b*(a - 1)*(a + 1)*(a**2 + 1)/(a*b + 1)
+1567 square -(R - 1)*(R**2 + 1) (R + 1)*(R**2 + 1) -a*b*(a**2 + 1)**3*(b - 1)*(b + 1)/(a*b + 1)**3
+1257 fourth -(R - 1)**2 2*R -a*b*(a + 1)*(a**2 + 1)**2*(b - 1)/(a*b + 1)**2
+1356 fourth -(R + 1)**2 -2*R -a*b*(a - 1)*(a**2 + 1)**2*(b + 1)/(a*b + 1)**2
+four 0125 -a**3*b + a**2 - 2*a*b + a - b a**3*b + a**2 + a - b
+opposite -(a + 1)**2*(a**2 - 2*a - 1)/(2*a + 1)**2
+alternate R a**2
+four 1235 -2*a**3*b + a**3 - a**2*b - 2*a*b - a + b 2*a**3*b + a**3 - a**2*b + 2*a*b - a + b
+opposite -(a - 1)**2*(a + 1)*(3*a - 1)/(a**2 + 2*a - 1)**2
+alternate R 2*a**2/(a**2 - 2*a - 1)
+four 1257 -2*a**2*b**2 + a**2*b - a**2 - a*b**2 - a - b**2 + b (2*a*b - a + b)*(a*b + a - b + 1)
+four same side -a**3*b - 2*a**2*b - a**2 - a - b
+resultants [2, 2, 4, 16, 2, 6]
+resultants [2, 2, 4, 16, 2, 6]
+resultants [16, 16, 4, 4, 128, 4, 4, 4, 12, 4]
+controls by (x mod 2, equal depth) {(0, False): 124, (1, False): 52, (1, True): 6, (0, True): 14} cubic comparisons 13720

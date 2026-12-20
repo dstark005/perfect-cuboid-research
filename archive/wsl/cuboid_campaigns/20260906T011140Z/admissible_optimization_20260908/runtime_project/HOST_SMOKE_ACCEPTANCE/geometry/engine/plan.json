@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "scope": {
+    "fiber": [
+      22,
+      1
+    ],
+    "face": [
+      483,
+      44,
+      485
+    ],
+    "generators": [
+      [
+        "-10164",
+        "4319700"
+      ],
+      [
+        "1636404/25",
+        "4537748292/125"
+      ]
+    ],
+    "scope": "supplied rank-two subgroup; full Mordell-Weil saturation is not certified"
+  },
+  "options": {
+    "config": null,
+    "output_dir": "/home/researcher/cuboid_campaigns/20260906T011140Z/admissible_optimization_20260908/runtime_project/HOST_SMOKE_ACCEPTANCE/geometry/engine",
+    "binary": "/home/researcher/cuboid_campaigns/20260906T011140Z/admissible_optimization_20260908/runtime_project/campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/native_geometry",
+    "generator_mode": "original",
+    "torsion": "both",
+    "images": "cyclic",
+    "prime_policy": "legacy",
+    "prime_count": 32,
+    "order": "cyclic-first",
+    "one_block": 0,
+    "prime_power_lift": "off",
+    "lift_prime": 13,
+    "lift_position": "first",
+    "bound": 1000000,
+    "body_max": 5000000000000000000000000000,
+    "height_cap": "auto",
+    "height_certificate": "/home/researcher/cuboid_campaigns/20260906T011140Z/admissible_optimization_20260908/runtime_project/campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/direct_height_original.json",
+    "engine": "auto",
+    "exact_threshold": 256,
+    "state_cap": 100000,
+    "point_cap": 100000,
+    "branch_cap": 100000,
+    "native_timeout": 60,
+    "reconstruct": "bounded",
+    "max_reconstructions": 1000,
+    "max_reconstruction_bits": 65536,
+    "reconstruction_seconds": 30,
+    "audit_states": false
+  },
+  "live_manifest_sha256": "222e908e773330dcaa95bdd79d82472a6c15057fd4df457d0e26c65424e9a03e",
+  "effective_positive_generators": [
+    [
+      "5376756/625",
+      "-73172272404/15625"
+    ],
+    [
+      "1636404/25",
+      "4537748292/125"
+    ]
+  ],
+  "torsion_offsets": [
+    "identity",
+    "order_four"
+  ],
+  "height_pruning": {
+    "mode": "auto",
+    "requested_bound": 1000000,
+    "effective_bound": 3,
+    "body_max": "5000000000000000000000000000",
+    "full_basis_claimed": false,
+    "complete_supplied_subgroup_within_body_bound": true,
+    "certificate_file_sha256": "8ffd2a4677e73526e52145e6f732d166b053e1ed22b68a816e594d6f1a7d111d",
+    "certificate": {
+      "coefficient_abs_max": 3,
+      "coefficient_sum_squares_max": 15,
+      "body_max": "5000000000000000000000000000",
+      "integer_inequality": {
+        "sum_squares_multiplier": 11644,
+        "right_side": 180224
+      },
+      "formula": "direct Euler z(P)^2=x(2P); q=2hhat/log2 <= (6ceil_log2H+Cbits)/12",
+      "offsets_verified_torsion": [
+        null,
+        [
+          "21252",
+          "11199804"
+        ]
+      ],
+      "actual_candidate_height_certificate": false,
+      "full_basis_claimed": false
+    },
+    "seconds": 0.0011485439899843186
+  },
+  "source_pins": {
+    "geometry_driver.py": "078f0f9c2f5b77dacd6dbe2b29f5c5b618d42a98c92814c26abdb320308bf99b",
+    "direct_height.py": "5f309e771f6aa88bcd00ace06decc5e37be401c16b5ed36c90264f44db52edc8",
+    "direct_tiny.py": "06baec1bd2fae777b434e7478ae11e424c1fd1e9ff2854a8873feb0ad5eaf2db",
+    "paired_models.py": "5ff29c6dc1aae2d117931b598d1c976b40cb82d8e18d05b80df33685913c9cdb",
+    "height_certificate.py": "30e2f4b5883c51aaa0c60b71c1da069980ac5d660b3423a01e144ab6ddc8baa0",
+    "gram_height_certificate.py": "a3b18c168003826e3f5e18afc119429f8d5002de79a408c82be85d91e326921b"
+  },
+  "native_binary_pin_retained": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+  "modular_tables": "not needed: all four original integer-square conditions checked directly",
+  "meaning": "same supplied direct-map subgroup/offset box and body predicate; no interval credit"
+}

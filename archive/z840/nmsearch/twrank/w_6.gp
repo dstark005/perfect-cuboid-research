@@ -1,0 +1,1 @@
+f=fileopen("/home/researcher/nmsearch/twrank/t_6.txt","w");forstep(s=33,37,2,forstep(r=1,s-1,2,if(gcd(r,s)==1,A=s^2+r^2;C=s^2-r^2;E=ellinit([0,C^2+A^2,0,C^2*A^2,0]);v=ellrank(E);t=elltors(E)[1];filewrite(f,Str(r," ",s," ",v[1]," ",v[2]," ",t)))));fileclose(f);quit

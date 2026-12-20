@@ -1,0 +1,122 @@
+Wed Dec 16 13:08:26 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+Python 3.12.14
+SymPy 1.14.0
+g++ (conda-forge gcc 16.2.0-4) 16.2.0
+c75fcc7356a7f47aa1391bbc245dda863733b1f907ea2564c7566b680e2e95fb  CuboidCosineSieve.lean
+51f3136ddec92ca5d895f18b9558862ecca633e87c5526970720f277f7b8a5b6  lakefile.toml
+efba38d6707a48e59d10b4e6f3c5f01c2cfcd321c6ad38a532804c1057300ec4  cuboid_cosine_audit.py
+200fe7efe3508d8c2325327ccc1fc3ea7fac67c41a1e91a5c8784ce7caef0193  cuboid_cosine_characters.py
+29148f794db302d4377fdf860fa4b2f5fee80fe9e6f69d8662d240c918f3806a  cuboid_cosine_counts.py
+5908d757c45d93f8fa55e635adcd81a748713e553f1a3fce9e13f8ff3f47055d  cuboid_cosine_crt.py
+26bb6156b135cf6402176efb51e7cdabaf959b43efc41222ffc3a459d05a72f4  cuboid_cosine_eight.py
+9649fddc9fbd146693d420051cbbbc0e79c353dc4c8c991b82ade5e1509f6e0a  cuboid_cosine_exception.py
+97d537ed33af9632bc1daf17fea0832e8bce7d3c3a7948dcc5a641fd82fcf0cd  cuboid_cosine_full.py
+24afebf2c9df8dc5cacdb8a6f0c64dae1c8e5cab6c2f664cbd3f21f0975f00fd  cuboid_cosine_halves.py
+838d9ff9dede4263cebaf131f71e337f23db65a7e0b59c3c779028f40e2e66f4  cuboid_cosine_sieve.py
+27a6399c963cb294ff41b3d8961b1bcbc77f27dae92bf999690326c4a0006488  cuboid_cosine_direct.cpp
+688154ce6466a14faca5a7a6affcf3d979c9ed60a1493754c6d13b4bddd44edc  cosine_direct
+cb87b0df94bdbfd0221c2295eb24bb2a8b56c91c702de9e7b6fb276b11c3b886  cuboid_twin_join.py
+53c228b10e2fc21ad591c3b15502c2063de4e0eeb5ecffba9d578f7fb223a84e  cuboid_rank_fork_join.py
+c442e060503bbd12674b7efa6d3a28744f0b5875e6294a42a075a4e8bd5bd418  cuboid_twin_ranks_100000.txt
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+4f01c42f3004842bf714692256ade8593dbad9023fe67b64d3983a210cb59848  cuboid_joint_ranks_100000.txt
+08cd8343f209c60e9d0afd02865cfe1254505a3adb525a82f09cdeb4c27da753  cuboid_cosine_ranks.txt
+32070f1d4fd829ea53d19800f51c8e7340b3503a56b4635e8b90e46076668251  cuboid_cosine_labels.txt
+749bf7a5c667d90681e959a419492440baa5ad1ca73a9c9d365f23d86ad8bb97  cuboid_cosine_halves.txt
+a877adde995649022fceb4b8d6e8814816cb63219014291880dbca869b4c60ad  cuboid_cosine_full_100000.txt
+50cf78215e9af895c80a070e5fbf3515228f9cb7aa523f5bcdd743a5e230b616  cuboid_cosine_full_1000000.txt
+fd75b4041c0d36aa0f83132c08e4cb7c79ad33d27a29a11e314974ba61cc7ea2  cuboid_cosine_eight_1000000.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  cuboid_cosine_direct_1000000.txt
+81938f485003b54d910c479f1ee7bea4a31234d76e1794d8e155cf8687f47591  cuboid_cosine_direct_10000000.txt
+9ce8bf81781619ada6cab46db553c9f79df6f6c5339713884cf71d1d2f62d5a0  cuboid_cosine_direct_40000000.txt
+info: CuboidCosineSieve.lean:247:0: 'Cuboid.CosineSieve.linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:248:0: 'Cuboid.CosineSieve.direct_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:249:0: 'Cuboid.CosineSieve.direct_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:250:0: 'Cuboid.CosineSieve.first_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:251:0: 'Cuboid.CosineSieve.second_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:252:0: 'Cuboid.CosineSieve.class_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:253:0: 'Cuboid.CosineSieve.inverse_content' depends on axioms: [propext, Quot.sound]
+info: CuboidCosineSieve.lean:254:0: 'Cuboid.CosineSieve.content_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:255:0: 'Cuboid.CosineSieve.rotated_norm' depends on axioms: [propext, Quot.sound]
+info: CuboidCosineSieve.lean:256:0: 'Cuboid.CosineSieve.row_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:257:0: 'Cuboid.CosineSieve.pair_rotation' depends on axioms: [propext, Quot.sound]
+info: CuboidCosineSieve.lean:258:0: 'Cuboid.CosineSieve.simple_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:259:0: 'Cuboid.CosineSieve.twist_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:260:0: 'Cuboid.CosineSieve.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:261:0: 'Cuboid.CosineSieve.split_halves' depends on axioms: [propext]
+info: CuboidCosineSieve.lean:262:0: 'Cuboid.CosineSieve.incompatible_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:263:0: 'Cuboid.CosineSieve.same_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:264:0: 'Cuboid.CosineSieve.chord_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:265:0: 'Cuboid.CosineSieve.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:266:0: 'Cuboid.CosineSieve.at_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:267:0: 'Cuboid.CosineSieve.projective_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:268:0: 'Cuboid.CosineSieve.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:269:0: 'Cuboid.CosineSieve.at_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:270:0: 'Cuboid.CosineSieve.at_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:271:0: 'Cuboid.CosineSieve.gp_prime' depends on axioms: [propext, Quot.sound]
+info: CuboidCosineSieve.lean:272:0: 'Cuboid.CosineSieve.gp_middle' depends on axioms: [propext, Quot.sound]
+info: CuboidCosineSieve.lean:273:0: 'Cuboid.CosineSieve.gp_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCosineSieve.lean:274:0: 'Cuboid.CosineSieve.gp_depth' depends on axioms: [propext, Quot.sound]
+info: CuboidCosineSieve.lean:275:0: 'Cuboid.CosineSieve.mandatory_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2321 jobs).
+Python class sieve, auxiliary rank comparisons, and the two linked halves
+nonflat controls missing opposite face {'tested': 98, 'dyadic': 98, 'rank two required': 11}
+rejected by dyadic / A / B / special / small / kept [(0, 85727), (1, 29364), (2, 11764), (3, 21271), (4, 5566), (5, 3797)]
+classes 3797 distinct m including controls 3860 local seconds 1.621
+local 10000 prior 273 survive 273 off-flat 7 odd difference 7 classes 280 by role [('o', 129), ('l', 144), ('h', 37)]
+local 100000 prior 3568 survive 3568 off-flat 213 odd difference 213 classes 3797 by role [('o', 1673), ('l', 1895), ('h', 392)]
+by old E1 upper [(2, 2332), (3, 1091), (4, 141), (5, 4)] kept [(2, 2332), (3, 1091), (4, 141), (5, 4)]
+old E1 lower >=3 prior 400 kept 400
+prior three-nonunit join [('prior', 38), ('after linked', 38), ('labels', 38), ('exact classes', 0)]
+monsky 10000 prior 273 survive 212 off-flat 4 odd difference 4 classes 215 by role [('o', 90), ('l', 122), ('h', 34)]
+monsky 100000 prior 3568 survive 2899 off-flat 165 odd difference 165 classes 3051 by role [('o', 1257), ('l', 1640), ('h', 374)]
+by old E1 upper [(2, 2332), (3, 1091), (4, 141), (5, 4)] kept [(2, 1877), (3, 903), (4, 117), (5, 2)]
+old E1 lower >=3 prior 400 kept 324
+prior three-nonunit join [('prior', 38), ('after linked', 38), ('labels', 19), ('exact classes', 0)]
+pari 10000 prior 273 survive 177 off-flat 2 odd difference 2 classes 179 by role [('o', 78), ('l', 99), ('h', 26)]
+pari 100000 prior 3568 survive 2403 off-flat 82 odd difference 82 classes 2461 by role [('o', 1086), ('l', 1313), ('h', 296)]
+by old E1 upper [(2, 2332), (3, 1091), (4, 141), (5, 4)] kept [(2, 1556), (3, 741), (4, 104), (5, 2)]
+old E1 lower >=3 prior 400 kept 263
+prior three-nonunit join [('prior', 38), ('after linked', 38), ('labels', 13), ('exact classes', 0)]
+total seconds 23.639
+two-face positive controls 98
+before rank test {'small': 229} after rank test {'small': 87}
+reconciled archived rows 31838 through 100000
+{'labels': 31838, 'off flat': 1294, 'small': 1293, 'pass': 1} [(0, 852575), (1, 286752), (2, 102483), (3, 127079), (4, 26210), (5, 33132)] seconds 14.97
+{'labels': 50000, 'off flat': 2172, 'small': 2170, 'pass': 1, 'M': 1} 26.4
+{'labels': 100000, 'off flat': 4627, 'small': 4617, 'pass': 6, 'M': 4} 61.9
+{'labels': 150000, 'off flat': 7200, 'small': 7186, 'pass': 10, 'M': 4} 102.7
+{'labels': 200000, 'off flat': 9914, 'small': 9892, 'pass': 17, 'M': 5} 145.6
+{'labels': 250000, 'off flat': 12597, 'small': 12566, 'pass': 25, 'M': 6} 189.0
+{'labels': 300000, 'off flat': 15270, 'small': 15216, 'pass': 42, 'M': 12} 234.1
+reconciled archived rows 31838 through 1000000
+{'labels': 318278, 'off flat': 16187, 'small': 16130, 'pass': 43, 'M': 14} [(0, 12818759), (1, 4693663), (2, 1573567), (3, 1708504), (4, 293565), (5, 334465)] seconds 250.04
+eight-form controls 98
+{'checked': 43, 'passed': 0}
+Independent integer method. First interval before adding optional lower endpoint. Second interval uses archived source.
+direct positive controls 98
+B <= 1000000 workers 24 labels 318278 alternatives 21104245 after elementary tests 76050 eight-form survivors 0 wall 11.3928
+direct positive controls 98
+1000000 < B <= 10000000 workers 32 labels 2864880 alternatives 281519360 after elementary tests 951217 eight-form survivors 2 wall 115.272
+direct positive controls 98
+10000000 < B <= 40000000 workers 32 labels 9549212 alternatives 1170391314 after elementary tests 3740493 eight-form survivors 3 wall 837.597
+1615068 27880693 2425620291 eight 13
+15452472 15494497 650768874 eight 1049
+18370200 32082409 962472270 pole 7121
+B through 100000 cumulative 31838 increment 31838
+B through 1000000 cumulative 318278 increment 286440
+B through 10000000 cumulative 3183158 increment 2864880
+B through 40000000 cumulative 12732370 increment 9549212
+explicit rotated controls {'norm factor 2': 69, 'scale > 1': 32, 'total': 196, 'norm factor 1': 127}
+excluded 1018680 1034809 3104427 prime 6337 power residue 6336 nonsquare units tested 3168
+excluded 6074068 9253157 2655656059 prime 5801 power residue 5800 nonsquare units tested 2900
+flat class only 3568 of which first lower >=3 400 first upper counts [(2, 2332), (3, 1091), (4, 141), (5, 4)]
+pure 2 bound 2874 of which first lower >=3 320 first upper counts [(2, 1862), (3, 894), (4, 116), (5, 2)]
+PARI upper 2374 of which first lower >=3 261 first upper counts [(2, 1537), (3, 733), (4, 102), (5, 2)]
+separate half classes {'numerator link': 624, 'denominator link': 546, 'plus': 588, 'shared': 32, 'minus split': 558, 'ordered cases': 196}
+flat rows by number of possible ordered factors [(2, 458), (4, 816), (8, 585), (16, 342), (32, 145), (64, 22), (128, 6)]
+largest fixed prime 101 places 26 new mismatch prime 103 bits of B 3093 bits of scale 43261
+largest fixed prime 997 places 168 new mismatch prime 1009 bits of B 33166 bits of scale 464239

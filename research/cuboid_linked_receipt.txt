@@ -1,0 +1,83 @@
+Wed Dec 16 04:54:56 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+Python 3.12.14
+SymPy 1.14.0
+d6de85d0fdfa6554288fe4957384deba6d1925924e74131054ec945c6e8c205f  CuboidLinkedBlocks.lean
+779403504031931843946388c3d93cfcbce9a8bfae8ed07ed8784f631b395603  lakefile.toml
+0fa2754e2d167cb1919fc9896d046481d492ff5c399734249d8057d3ad4d6616  cuboid_linked_local.gp
+7a7e9b50c2fda1886f0c21d0070ed89059cf91db26e6c277b9f06293bd26c9f3  cuboid_linked_extension.gp
+83d0e950bce8b74e108e8395c470abece9f3d562bf294877d9707233ee3a0e76  cuboid_linked_certificates.py
+cb87b0df94bdbfd0221c2295eb24bb2a8b56c91c702de9e7b6fb276b11c3b886  cuboid_twin_join.py
+53c228b10e2fc21ad591c3b15502c2063de4e0eeb5ecffba9d578f7fb223a84e  cuboid_rank_fork_join.py
+c442e060503bbd12674b7efa6d3a28744f0b5875e6294a42a075a4e8bd5bd418  cuboid_twin_ranks_100000.txt
+7fab354b3b4029e7379469ba0326cafd4693e1c56547f06b1e6b38ef3f8f5ef5  replay_linked_abc.py
+0012fd9f146ec608837733d0dedd95f303e9b681c2e514f685b57b112a1c64e7  replay_cutoff.py
+info: CuboidLinkedBlocks.lean:265:0: 'Cuboid.LinkedBlocks.short_model' depends on axioms: [propext, Quot.sound]
+info: CuboidLinkedBlocks.lean:266:0: 'Cuboid.LinkedBlocks.simple_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:267:0: 'Cuboid.LinkedBlocks.recurrence_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:268:0: 'Cuboid.LinkedBlocks.recurrence_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:269:0: 'Cuboid.LinkedBlocks.dominant_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:270:0: 'Cuboid.LinkedBlocks.scaled_conductor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:271:0: 'Cuboid.LinkedBlocks.large_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:272:0: 'Cuboid.LinkedBlocks.last_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:273:0: 'Cuboid.LinkedBlocks.forced_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:274:0: 'Cuboid.LinkedBlocks.two_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:275:0: 'Cuboid.LinkedBlocks.lower_unshared' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:276:0: 'Cuboid.LinkedBlocks.odd_on_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:277:0: 'Cuboid.LinkedBlocks.unequal_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:278:0: 'Cuboid.LinkedBlocks.determinant_eq' depends on axioms: [propext, Quot.sound]
+info: CuboidLinkedBlocks.lean:279:0: 'Cuboid.LinkedBlocks.det_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:280:0: 'Cuboid.LinkedBlocks.determinant_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:281:0: 'Cuboid.LinkedBlocks.not_four_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:282:0: 'Cuboid.LinkedBlocks.opposite_parameter' depends on axioms: [propext, Quot.sound]
+info: CuboidLinkedBlocks.lean:283:0: 'Cuboid.LinkedBlocks.parameterization' depends on axioms: [propext, Quot.sound]
+info: CuboidLinkedBlocks.lean:284:0: 'Cuboid.LinkedBlocks.shared_trace' depends on axioms: [propext, Quot.sound]
+info: CuboidLinkedBlocks.lean:285:0: 'Cuboid.LinkedBlocks.first_order' depends on axioms: [propext, Quot.sound]
+info: CuboidLinkedBlocks.lean:286:0: 'Cuboid.LinkedBlocks.cross_cancel' depends on axioms: [propext, Quot.sound]
+info: CuboidLinkedBlocks.lean:287:0: 'Cuboid.LinkedBlocks.shared_eliminate' depends on axioms: [propext, Quot.sound]
+info: CuboidLinkedBlocks.lean:288:0: 'Cuboid.LinkedBlocks.fractions' depends on axioms: [propext, Quot.sound]
+info: CuboidLinkedBlocks.lean:289:0: 'Cuboid.LinkedBlocks.quarter_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:290:0: 'Cuboid.LinkedBlocks.no_sign_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:291:0: 'Cuboid.LinkedBlocks.no_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:292:0: 'Cuboid.LinkedBlocks.excluded_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:293:0: 'Cuboid.LinkedBlocks.radical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:294:0: 'Cuboid.LinkedBlocks.exponent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:295:0: 'Cuboid.LinkedBlocks.conductor_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:296:0: 'Cuboid.LinkedBlocks.cap_rad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:297:0: 'Cuboid.LinkedBlocks.cap_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:298:0: 'Cuboid.LinkedBlocks.log_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:299:0: 'Cuboid.LinkedBlocks.small_sig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLinkedBlocks.lean:300:0: 'Cuboid.LinkedBlocks.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2319 jobs).
+  ***   Warning: new maximum stack size = 536870912 (512.000 Mbytes).
+split primes 5 13 17 29 37 41 73 97, exponents 1..10
+unequal reduction checks 720, shared two-row comparisons 490, including extra face valuation 80
+unshared three-row comparisons with all eight face signs 3120, rows 9360
+deeper edge, two-row exact depth checks 680
+  ***   Warning: new maximum stack size = 536870912 (512.000 Mbytes).
+  ***   Warning: new stack size = 64000000 (61.035 Mbytes).
+exact odd-root resultants 36, exact PARI polynomial comparisons 20
+strict 2b<a lifted comparisons 336
+odd-root specializations 180, including singular fibers mod p 12
+PARI multiplication comparisons 720, of which formal 360
+unshared 41 3 (5, 2, 5, 2, 1, 4) delta 50 linear coefficient 0 norm bits 2896
+unshared 73 7 (3, 2, 1, 0, 0, 3) delta 6 linear coefficient 0 norm bits 367
+unshared resultant controls {'checked': 11, 'zero entry': 3, 'needed third polynomial': 0}
+two-row resultants with a local root, one per prime 31 including primes 5 mod 8 18
+shared resultant controls {'checked': 270, 'zero coefficient': 90, 'nonreal quotient': 180}
+prior individual labels by first rank upper bound [(2, 2332), (3, 1091), (4, 141), (5, 4)]
+saved three-nonunit-scale join {'input': 4570, 'unequal test alone': 1578, 'previous survivors': 38, 'new eliminations': 0, 'still open before body': 38}
+AbcInequalityRationals.lean 3272d992967acfe7799c9d401e6b77ae1fe6ff5dc43827cfd61ddfb9d7e8f1af
+AbcInequalityRationalsProved.solution.ndjson ff171433d3f76546656ddf368168fb4e3dfb924f64850b4b9a9d4ae53bb7b24d
+Checked 135570 declarations with no errors
+theorem w072955.w765667 : AbcInequalityRationals.Statement := _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+

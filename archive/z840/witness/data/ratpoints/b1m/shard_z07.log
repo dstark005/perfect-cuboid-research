@@ -1,0 +1,5 @@
+/home/researcher/witness/code/ratpoints_sweep.py:2: SyntaxWarning: invalid escape sequence '\ '
+  """ratpoints_sweep.py -- direct exact intersection engine (PRODUCTION).
+[shardz07] B=1000000 fibers=52 skip=0 timeout=1800s
+[shardz07] (79,68) ok nP=3 nQ=15 inter=0 sp_only=0 maxh=(1,346609) wall=217.45s cpu=217.45s (1/52)
+[shardz07] (79,76) ok nP=3 nQ=3 inter=0 sp_only=0 maxh=(1,1) wall=208.15s cpu=208.15s (2/52)

@@ -1,0 +1,3620 @@
+{
+  "addendum_sha256": "a535019ebed90edcef4055dd40c9445dc6d45a5afc87fe63fbf373b0d97dd8ec",
+  "baseline_models": {
+    "complexity_ridge": {
+      "alpha": 0.1,
+      "coefficients": [
+        -0.18188969813285255,
+        1.272393408215411,
+        0.19437862541832615,
+        -0.027881118832437546,
+        -97.4237269524343,
+        103.54778681694984,
+        -1.5416282072385008
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "intercept": 6.750103591359489,
+      "kind": "ridge",
+      "validation_mse": 4.370611255530709
+    },
+    "constant": {
+      "kind": "constant",
+      "value": 6.750103591359489
+    },
+    "full_ridge": {
+      "alpha": 0.1,
+      "coefficients": [
+        0.11967280167278205,
+        5.165072286737022,
+        -0.5095089533473476,
+        0.1196163461343418,
+        -209.3804021301231,
+        193.41348791232383,
+        20.65909436890895,
+        0.19638007311090386,
+        -0.1643905903100977,
+        -0.058086118513094295,
+        -0.43310143622079217,
+        -0.05208662756248262,
+        -0.5404633408318033,
+        -0.19125851662885796,
+        -1.723896412384771,
+        -0.24468149920036128,
+        -1.8583174956670765,
+        -0.5137158188379941,
+        -1.2998844306357518,
+        -0.7468519931020691,
+        -0.5938743509756859,
+        -0.4632747411378515,
+        -0.18661008356523995,
+        -0.19953561896677904,
+        -0.04552819934301208,
+        -0.0602139412831688,
+        -0.0058183057532786644,
+        -0.015134140554294432,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.12006538141956671,
+        -0.04181980917901032,
+        -0.024870533003021188,
+        -0.007239693928828526,
+        -0.00011768091637162691,
+        -0.0010745522751626777,
+        0.0022477441508721987,
+        0.002331344274304266,
+        0.004278627429939769,
+        0.005953245118865965,
+        0.005691890297815872,
+        0.004512704428147011,
+        0.0038363703399311587
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "intercept": 6.750103591359489,
+      "kind": "ridge",
+      "validation_mse": 4.070198858249495
+    }
+  },
+  "family_encoding": "SHA256 of canonical normalized a:b:c, without source namespace; undefined family is empty bytes.",
+  "feature_names": [
+    "log2_x",
+    "distinct_primes",
+    "exponent_sum",
+    "max_exponent",
+    "log2_tau_x_squared",
+    "log2_partners_plus1",
+    "log2_pairs_plus1",
+    "prime_log_entropy",
+    "factor_log2_00",
+    "factor_exponent_00",
+    "factor_log2_01",
+    "factor_exponent_01",
+    "factor_log2_02",
+    "factor_exponent_02",
+    "factor_log2_03",
+    "factor_exponent_03",
+    "factor_log2_04",
+    "factor_exponent_04",
+    "factor_log2_05",
+    "factor_exponent_05",
+    "factor_log2_06",
+    "factor_exponent_06",
+    "factor_log2_07",
+    "factor_exponent_07",
+    "factor_log2_08",
+    "factor_exponent_08",
+    "factor_log2_09",
+    "factor_exponent_09",
+    "factor_log2_10",
+    "factor_exponent_10",
+    "factor_log2_11",
+    "factor_exponent_11",
+    "factor_log2_12",
+    "factor_exponent_12",
+    "x_residue_3",
+    "x_residue_5",
+    "x_residue_7",
+    "x_residue_11",
+    "x_residue_13",
+    "x_residue_17",
+    "x_residue_19",
+    "x_residue_23",
+    "x_residue_29",
+    "x_residue_31",
+    "x_residue_37",
+    "x_residue_41",
+    "x_residue_43"
+  ],
+  "fraction": 1.0,
+  "historical_reused_test_metrics": {
+    "complexity_ridge": {
+      "macro_top5_mean_closeness_bits": 19.874518536086637,
+      "mae": 1.3467662543194863,
+      "mse_difference_vs_comparison": 0.11642467840223188,
+      "paired_cohort_bootstrap": {
+        "cohorts": 58,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          0.08800618112515583,
+          0.14786498785716085
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          -0.04710777692808146,
+          0.011212983407681228
+        ],
+        "mean_closeness_difference": -0.018360522226591205,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.111689141350404,
+          "selected_count": 477,
+          "thresholds": {
+            "20bits": {
+              "hits": 470,
+              "recall": 0.45498547918683446,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 49,
+              "recall": 1.0,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 477,
+              "recall": 0.08151059466848941,
+              "total_available": 5852
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 19.86178569012677,
+          "selected_count": 2383,
+          "thresholds": {
+            "20bits": {
+              "hits": 975,
+              "recall": 0.9438528557599225,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 49,
+              "recall": 1.0,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 2383,
+              "recall": 0.4072112098427888,
+              "total_available": 5852
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.119359737343887,
+          "selected_count": 9532,
+          "thresholds": {
+            "20bits": {
+              "hits": 1032,
+              "recall": 0.9990319457889641,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 49,
+              "recall": 1.0,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 5611,
+              "recall": 0.9588174982911825,
+              "total_available": 5852
+            }
+          }
+        }
+      },
+      "rmse": 1.8709154347722197,
+      "rows": 47658
+    },
+    "constant": {
+      "macro_top5_mean_closeness_bits": 4.66464637483616,
+      "mae": 5.421123911166915,
+      "mse_difference_vs_comparison": 34.81487020825132,
+      "paired_cohort_bootstrap": {
+        "cohorts": 58,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          34.51388659132925,
+          35.141647115094884
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          -15.157474712666566,
+          -14.705109515284876
+        ],
+        "mean_closeness_difference": -14.923670403715695,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 4.372849616128617,
+          "selected_count": 477,
+          "thresholds": {
+            "20bits": {
+              "hits": 9,
+              "recall": 0.008712487899322363,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 1,
+              "recall": 0.02040816326530612,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 51,
+              "recall": 0.008714969241285031,
+              "total_available": 5852
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 4.534249024600319,
+          "selected_count": 2383,
+          "thresholds": {
+            "20bits": {
+              "hits": 52,
+              "recall": 0.05033881897386254,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 4,
+              "recall": 0.08163265306122448,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 277,
+              "recall": 0.047334244702665756,
+              "total_available": 5852
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 4.588054525230672,
+          "selected_count": 9532,
+          "thresholds": {
+            "20bits": {
+              "hits": 194,
+              "recall": 0.18780251694094868,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 9,
+              "recall": 0.1836734693877551,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 1120,
+              "recall": 0.19138755980861244,
+              "total_available": 5852
+            }
+          }
+        }
+      },
+      "rmse": 6.18051535827863,
+      "rows": 47658
+    },
+    "full_ridge": {
+      "macro_top5_mean_closeness_bits": 19.886870852030473,
+      "mae": 1.275168332494665,
+      "mse_difference_vs_comparison": 0.0,
+      "paired_cohort_bootstrap": {
+        "cohorts": 58,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean_closeness_difference": 0.0,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.127485979313793,
+          "selected_count": 477,
+          "thresholds": {
+            "20bits": {
+              "hits": 468,
+              "recall": 0.4530493707647628,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 49,
+              "recall": 1.0,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 477,
+              "recall": 0.08151059466848941,
+              "total_available": 5852
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 19.871254092118903,
+          "selected_count": 2383,
+          "thresholds": {
+            "20bits": {
+              "hits": 977,
+              "recall": 0.9457889641819942,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 49,
+              "recall": 1.0,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 2383,
+              "recall": 0.4072112098427888,
+              "total_available": 5852
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.12467372275123,
+          "selected_count": 9532,
+          "thresholds": {
+            "20bits": {
+              "hits": 1032,
+              "recall": 0.9990319457889641,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 49,
+              "recall": 1.0,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 5613,
+              "recall": 0.9591592617908408,
+              "total_available": 5852
+            }
+          }
+        }
+      },
+      "rmse": 1.8395379543968893,
+      "rows": 47658
+    },
+    "neural_ensemble": {
+      "macro_top5_mean_closeness_bits": 19.89670361373149,
+      "mae": 2.289843603149945,
+      "mse_difference_vs_comparison": 8.196642901781543,
+      "paired_cohort_bootstrap": {
+        "cohorts": 58,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          7.786511168627457,
+          8.618717149403796
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          -0.011554531614252189,
+          0.032285751928444004
+        ],
+        "mean_closeness_difference": 0.010265174063243924,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.11774426294585,
+          "selected_count": 477,
+          "thresholds": {
+            "20bits": {
+              "hits": 467,
+              "recall": 0.452081316553727,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 49,
+              "recall": 1.0,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 477,
+              "recall": 0.08151059466848941,
+              "total_available": 5852
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 19.870597200466754,
+          "selected_count": 2383,
+          "thresholds": {
+            "20bits": {
+              "hits": 978,
+              "recall": 0.9467570183930301,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 49,
+              "recall": 1.0,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 2383,
+              "recall": 0.4072112098427888,
+              "total_available": 5852
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.132493950391472,
+          "selected_count": 9532,
+          "thresholds": {
+            "20bits": {
+              "hits": 1032,
+              "recall": 0.9990319457889641,
+              "total_available": 1033
+            },
+            "30bits": {
+              "hits": 49,
+              "recall": 1.0,
+              "total_available": 49
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": null,
+              "total_available": 0
+            },
+            "training80percentile": {
+              "hits": 5614,
+              "recall": 0.9593301435406698,
+              "total_available": 5852
+            }
+          }
+        }
+      },
+      "rmse": 3.403019657223307,
+      "rows": 47658
+    }
+  },
+  "loss": "mse",
+  "matched_legacy_test_metrics": {
+    "complexity_ridge": {
+      "macro_top5_mean_closeness_bits": 20.202331069388944,
+      "mae": 1.3056545658449825,
+      "mse_difference_vs_comparison": 0.11343628186709229,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          0.1107343169402961,
+          0.1162145357703358
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          -0.08457388944013551,
+          -0.07674359084098192
+        ],
+        "mean_closeness_difference": -0.08079957228487802,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.515172099956263,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 57967,
+              "recall": 0.389851368619275,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6303,
+              "recall": 0.9481046931407943,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 83,
+              "recall": 0.9651162790697675,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 58958,
+              "recall": 0.076387287356024,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 20.219139750596124,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 134207,
+              "recall": 0.9025960051113054,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6610,
+              "recall": 0.9942839951865222,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 85,
+              "recall": 0.9883720930232558,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 294706,
+              "recall": 0.38182760452431236,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.53468780245071,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 148355,
+              "recall": 0.9977469903826753,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6648,
+              "recall": 1.0,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 86,
+              "recall": 1.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 728832,
+              "recall": 0.9442908412474249,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 1.8970857573516604,
+      "rows": 5895732
+    },
+    "constant": {
+      "macro_top5_mean_closeness_bits": 4.840670149184403,
+      "mae": 5.478831180553343,
+      "mse_difference_vs_comparison": 35.934983192867264,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          35.901098503085684,
+          35.96805101554393
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          -15.57679658558474,
+          -15.53792467144229
+        ],
+        "mean_closeness_difference": -15.557983597142643,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 4.851810141166076,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 1500,
+              "recall": 0.010088102764140157,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 78,
+              "recall": 0.011732851985559567,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": 0.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 7773,
+              "recall": 0.010070870528484252,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 4.840918708154346,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 7384,
+              "recall": 0.049660367206940614,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 340,
+              "recall": 0.05114320096269555,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 3,
+              "recall": 0.03488372093023256,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 38539,
+              "recall": 0.04993197984012023,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 4.840275792899009,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 29741,
+              "recall": 0.20002017620552828,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 1396,
+              "recall": 0.20998796630565583,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 15,
+              "recall": 0.1744186046511628,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 154476,
+              "recall": 0.20014251843022426,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 6.278573188372238,
+      "rows": 5895732
+    },
+    "frozen_previous_combined": {
+      "macro_top5_mean_closeness_bits": 20.327453050192922,
+      "mae": 1.3857700269487474,
+      "mse_difference_vs_comparison": 0.20929937660477155,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          0.2076445105551345,
+          0.21113074831672415
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          0.010454923165937147,
+          0.015062622630883576
+        ],
+        "mean_closeness_difference": 0.012703632509447282,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.603944874476642,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 58462,
+              "recall": 0.39318044253144124,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6307,
+              "recall": 0.9487063778580024,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 79,
+              "recall": 0.9186046511627907,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 58958,
+              "recall": 0.076387287356024,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 20.330636826079807,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 135889,
+              "recall": 0.9139081310108279,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6617,
+              "recall": 0.9953369434416366,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 85,
+              "recall": 0.9883720930232558,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 294778,
+              "recall": 0.3819208893150046,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.540870363686778,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 148325,
+              "recall": 0.9975452283273926,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6647,
+              "recall": 0.9998495788206979,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 86,
+              "recall": 1.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 730347,
+              "recall": 0.9462537087182411,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 1.922185596003728,
+      "rows": 5895732
+    },
+    "frozen_previous_combined_plus_matson": {
+      "macro_top5_mean_closeness_bits": 20.326921223962007,
+      "mae": 1.360935158040017,
+      "mse_difference_vs_comparison": 0.13078220839838567,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          0.12931049010558862,
+          0.13257315301570619
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          0.009363226236125611,
+          0.014015988328077917
+        ],
+        "mean_closeness_difference": 0.011777662998229934,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.590144479485808,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 58413,
+              "recall": 0.392850897841146,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6307,
+              "recall": 0.9487063778580024,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 79,
+              "recall": 0.9186046511627907,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 58958,
+              "recall": 0.076387287356024,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 20.32955879478114,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 135881,
+              "recall": 0.9138543277960858,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6617,
+              "recall": 0.9953369434416366,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 85,
+              "recall": 0.9883720930232558,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 294779,
+              "recall": 0.38192218493709756,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.533653866536104,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 148293,
+              "recall": 0.9973300154684243,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6647,
+              "recall": 0.9998495788206979,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 86,
+              "recall": 1.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 729381,
+              "recall": 0.9450021377764534,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 1.9016519916319632,
+      "rows": 5895732
+    },
+    "frozen_previous_spatial": {
+      "macro_top5_mean_closeness_bits": 20.31509925344833,
+      "mae": 1.2747117808649602,
+      "mse_difference_vs_comparison": 0.0,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean_closeness_difference": 0.0,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.60735143018511,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 58477,
+              "recall": 0.39328132355908263,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6308,
+              "recall": 0.9488567990373045,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 79,
+              "recall": 0.9186046511627907,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 58958,
+              "recall": 0.076387287356024,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 20.314699779673344,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 135666,
+              "recall": 0.9124083663998924,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6618,
+              "recall": 0.9954873646209387,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 85,
+              "recall": 0.9883720930232558,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 294769,
+              "recall": 0.38190922871616806,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.532112305456712,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 148297,
+              "recall": 0.9973569170757953,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6648,
+              "recall": 1.0,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 86,
+              "recall": 1.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 728927,
+              "recall": 0.944413925346255,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 1.8669488715225797,
+      "rows": 5895732
+    },
+    "frozen_previous_spatial_plus_matson": {
+      "macro_top5_mean_closeness_bits": 20.31218822817917,
+      "mae": 1.3084908194539306,
+      "mse_difference_vs_comparison": 0.0810018711867945,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          0.07987704115588012,
+          0.08224125569290353
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          -0.00396767690840424,
+          -0.00023764364059120698
+        ],
+        "mean_closeness_difference": -0.0022257811535684544,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.585300477360803,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 58376,
+              "recall": 0.3926020579729639,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6301,
+              "recall": 0.9478038507821901,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 79,
+              "recall": 0.9186046511627907,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 58958,
+              "recall": 0.076387287356024,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 20.31353931028568,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 135614,
+              "recall": 0.9120586455040689,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6614,
+              "recall": 0.9948856799037304,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 85,
+              "recall": 0.9883720930232558,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 294775,
+              "recall": 0.38191700244872573,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.534279035902388,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 148308,
+              "recall": 0.9974308964960656,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6648,
+              "recall": 1.0,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 86,
+              "recall": 1.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 729247,
+              "recall": 0.9448285244159983,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 1.8885179268585794,
+      "rows": 5895732
+    },
+    "full_ridge": {
+      "macro_top5_mean_closeness_bits": 20.31990829615949,
+      "mae": 1.3218971139889981,
+      "mse_difference_vs_comparison": 0.10911435611893375,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          0.10729636107494935,
+          0.1109381662607929
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          0.0014764246646116772,
+          0.006712192203220755
+        ],
+        "mean_closeness_difference": 0.004040493479653957,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.575747347221938,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 58350,
+              "recall": 0.3924271975250521,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6301,
+              "recall": 0.9478038507821901,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 80,
+              "recall": 0.9302325581395349,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 58958,
+              "recall": 0.076387287356024,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 20.31655046081592,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 135669,
+              "recall": 0.9124285426054207,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6616,
+              "recall": 0.9951865222623345,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 85,
+              "recall": 0.9883720930232558,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 294774,
+              "recall": 0.3819157068266328,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.54150570914752,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 148321,
+              "recall": 0.9975183267200215,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6647,
+              "recall": 0.9998495788206979,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 86,
+              "recall": 1.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 730161,
+              "recall": 0.9460127230089528,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 1.8959463191236092,
+      "rows": 5895732
+    },
+    "neural_ensemble": {
+      "macro_top5_mean_closeness_bits": 20.336298817706393,
+      "mae": 2.8531668268654915,
+      "mse_difference_vs_comparison": 15.518611170457618,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          15.48619726248427,
+          15.550478437257674
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          0.021429583185709013,
+          0.026241459882092606
+        ],
+        "mean_closeness_difference": 0.023764276180641388,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.623455962440335,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 58591,
+              "recall": 0.3940480193691573,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6311,
+              "recall": 0.9493080625752106,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 79,
+              "recall": 0.9186046511627907,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 58958,
+              "recall": 0.076387287356024,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 20.340624563679864,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 136042,
+              "recall": 0.9149371174927702,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6617,
+              "recall": 0.9953369434416366,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 85,
+              "recall": 0.9883720930232558,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 294785,
+              "recall": 0.38192995866965523,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 13.385576325604623,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 148189,
+              "recall": 0.9966305736767772,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6645,
+              "recall": 0.9995487364620939,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 86,
+              "recall": 1.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 706891,
+              "recall": 0.9158635969060545,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 4.3593702824303735,
+      "rows": 5895732
+    }
+  },
+  "matson_diagnostics": [
+    {
+      "actual": 25.10149357076649,
+      "id": "matson_printed_small",
+      "interpretation": "Selected whole-input Matson diagnostic; not a random or independent population sample.",
+      "predicted": 13.008734701408448,
+      "x": "25025"
+    },
+    {
+      "actual": 74.18836202114127,
+      "id": "matson_printed_large",
+      "interpretation": "Selected whole-input Matson diagnostic; not a random or independent population sample.",
+      "predicted": 29.83978205253685,
+      "x": "117348114345"
+    }
+  ],
+  "neural_model": {
+    "kind": "neural_ensemble",
+    "members": [
+      {
+        "best_epoch": 100,
+        "epochs_run": 100,
+        "hit_epoch_cap": true,
+        "seconds": 1100.9888635799289,
+        "seed": 1729,
+        "sha256": "fe72dca26029681f09417bd86d74c64e42c7932e7bb8e79d650a5f2082025511",
+        "validation_macro_top5_mean": 22.131662360839485,
+        "validation_mse": 3.5400148250933263,
+        "weights": "mlp_w64_seed1729.pt",
+        "width": 64
+      },
+      {
+        "best_epoch": 94,
+        "epochs_run": 100,
+        "hit_epoch_cap": true,
+        "seconds": 1108.79794597812,
+        "seed": 2718,
+        "sha256": "522c364308dec7d64cea9554bcdd6def1f2181c67637e78636065b1981f8a108",
+        "validation_macro_top5_mean": 22.131117203166173,
+        "validation_mse": 3.521121460644524,
+        "weights": "mlp_w64_seed2718.pt",
+        "width": 64
+      },
+      {
+        "best_epoch": 96,
+        "epochs_run": 100,
+        "hit_epoch_cap": true,
+        "seconds": 1099.3100276920013,
+        "seed": 31415,
+        "sha256": "aa1eab2d4868669b4ecc139dcf39072193547368179a9ecb72f7b51384bbcdec",
+        "validation_macro_top5_mean": 22.131247467692248,
+        "validation_mse": 3.5719088106239836,
+        "weights": "mlp_w64_seed31415.pt",
+        "width": 64
+      }
+    ],
+    "validation_macro_top5_mean": 22.131342343899302,
+    "validation_mse": 3.5443483654539443,
+    "width": 64
+  },
+  "normalizer": {
+    "active": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "mean": [
+      52.84263416874552,
+      3.93748672784629,
+      4.225008362195549,
+      1.272458946446096,
+      6.4300513850428125,
+      5.466233772277709,
+      9.724803090486983,
+      1.6080968861119063,
+      5.544099834629458,
+      1.233166378340003,
+      11.97440475957222,
+      1.0437438366974514,
+      14.631387960672026,
+      0.8966764557213374,
+      12.104517540975516,
+      0.6325561646026787,
+      5.82781951076981,
+      0.3011948582642325,
+      1.7565237220101209,
+      0.09553301166294814,
+      0.3248826984358707,
+      0.01946697454780123,
+      0.03651110471872516,
+      0.002475958441562535,
+      0.002409572544318656,
+      0.00018733681899323493,
+      8.540228058978445e-05,
+      7.387098540742703e-06,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3417910132123154,
+      0.4011674660206493,
+      0.42838725421789725,
+      0.4525607775927311,
+      0.45956281256834935,
+      0.46928505621798966,
+      0.47198497764576547,
+      0.47671295952578885,
+      0.48142524655989555,
+      0.4824058331316215,
+      0.4854548283423716,
+      0.4867086370625972,
+      0.48739094967990826
+    ],
+    "scale": [
+      2.9202343118276404,
+      1.1851777136878292,
+      1.494609896823928,
+      0.6459926592054068,
+      2.0199222120837885,
+      1.9836173698749795,
+      4.172304190498889,
+      0.400039763382472,
+      5.813868565841813,
+      0.6184111736835205,
+      9.575700371150752,
+      0.23872004676813485,
+      10.198946179626835,
+      0.3335919179122222,
+      11.432202879261816,
+      0.4856828165032644,
+      9.697628506709913,
+      0.4594686192933484,
+      5.705411053889762,
+      0.29412192683118177,
+      2.40272673724098,
+      0.13821140209204513,
+      0.7577875769255217,
+      0.04970925474320337,
+      0.18098813397492491,
+      0.013700208118796008,
+      0.03216974001330037,
+      0.0027179116931051917,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.2702950472756369,
+      0.2823982707600333,
+      0.28582621820516735,
+      0.2883839138200261,
+      0.28886203496912577,
+      0.28890223541259547,
+      0.28919513850102657,
+      0.2891144167360435,
+      0.28919232930367444,
+      0.28931521783657105,
+      0.2891448388818359,
+      0.2892335087385281,
+      0.289165693237742
+    ],
+    "target_mean": 6.750103591359489,
+    "target_scale": 6.4933810153604
+  },
+  "paired_vs_previous_combined": {
+    "complexity_ridge": {
+      "cohorts": 6091,
+      "confidence": 0.95,
+      "iterations": 500,
+      "mse_difference_interval": [
+        -0.09882557203967442,
+        -0.09311433532111892
+      ]
+    },
+    "constant": {
+      "cohorts": 6091,
+      "confidence": 0.95,
+      "iterations": 500,
+      "mse_difference_interval": [
+        35.691436678385536,
+        35.75866000548463
+      ]
+    },
+    "full_ridge": {
+      "cohorts": 6091,
+      "confidence": 0.95,
+      "iterations": 500,
+      "mse_difference_interval": [
+        -0.1015791258516714,
+        -0.09869173891835575
+      ]
+    },
+    "neural_ensemble": {
+      "cohorts": 6091,
+      "confidence": 0.95,
+      "iterations": 500,
+      "mse_difference_interval": [
+        15.276694122951485,
+        15.34067323111428
+      ]
+    }
+  },
+  "per_band_test_metrics": {
+    "10": {
+      "complexity_ridge": {
+        "macro_top5_mean_closeness_bits": 20.434932649077286,
+        "mae": 1.3129231219824709,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.883723197128,
+            "selected_count": 14793,
+            "thresholds": {
+              "20bits": {
+                "hits": 14535,
+                "recall": 0.36109109880008944,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 1890,
+                "recall": 0.9459459459459459,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 21,
+                "recall": 0.9545454545454546,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 14793,
+                "recall": 0.07389701474643329,
+                "total_available": 200184
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 20.434932649077286,
+            "selected_count": 73961,
+            "thresholds": {
+              "20bits": {
+                "hits": 35746,
+                "recall": 0.8880331900727896,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 1989,
+                "recall": 0.9954954954954955,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 22,
+                "recall": 1.0,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 73906,
+                "recall": 0.3691903448827079,
+                "total_available": 200184
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 14.657242665360194,
+            "selected_count": 295844,
+            "thresholds": {
+              "20bits": {
+                "hits": 40110,
+                "recall": 0.9964474697538072,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 1998,
+                "recall": 1.0,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 22,
+                "recall": 1.0,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 184679,
+                "recall": 0.9225462574431523,
+                "total_available": 200184
+              }
+            }
+          }
+        },
+        "rmse": 1.9130559656947932,
+        "rows": 1479216
+      },
+      "constant": {
+        "macro_top5_mean_closeness_bits": 4.934850422791756,
+        "mae": 5.512591087993891,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 4.8805454378182604,
+            "selected_count": 14793,
+            "thresholds": {
+              "20bits": {
+                "hits": 390,
+                "recall": 0.009688718853253174,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 26,
+                "recall": 0.013013013013013013,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 0,
+                "recall": 0.0,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 1970,
+                "recall": 0.009840946329376973,
+                "total_available": 200184
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 4.934850422791756,
+            "selected_count": 73961,
+            "thresholds": {
+              "20bits": {
+                "hits": 2007,
+                "recall": 0.0498596377909721,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 103,
+                "recall": 0.05155155155155155,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 2,
+                "recall": 0.09090909090909091,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 9949,
+                "recall": 0.04969927666546777,
+                "total_available": 200184
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 4.935263421658982,
+            "selected_count": 295844,
+            "thresholds": {
+              "20bits": {
+                "hits": 8001,
+                "recall": 0.19876779370481704,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 416,
+                "recall": 0.2082082082082082,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 7,
+                "recall": 0.3181818181818182,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 39976,
+                "recall": 0.19969627942293092,
+                "total_available": 200184
+              }
+            }
+          }
+        },
+        "rmse": 6.335099901704046,
+        "rows": 1479216
+      },
+      "full_ridge": {
+        "macro_top5_mean_closeness_bits": 20.590300083555217,
+        "mae": 1.34269345425369,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.977199989326397,
+            "selected_count": 14793,
+            "thresholds": {
+              "20bits": {
+                "hits": 14672,
+                "recall": 0.3644945718331553,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 1899,
+                "recall": 0.9504504504504504,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 21,
+                "recall": 0.9545454545454546,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 14793,
+                "recall": 0.07389701474643329,
+                "total_available": 200184
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 20.590300083555217,
+            "selected_count": 73961,
+            "thresholds": {
+              "20bits": {
+                "hits": 36352,
+                "recall": 0.9030879685986137,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 1987,
+                "recall": 0.9944944944944945,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 22,
+                "recall": 1.0,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 73961,
+                "recall": 0.36946509211525397,
+                "total_available": 200184
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 14.7175458071317,
+            "selected_count": 295844,
+            "thresholds": {
+              "20bits": {
+                "hits": 40135,
+                "recall": 0.9970685414751695,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 1997,
+                "recall": 0.9994994994994995,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 22,
+                "recall": 1.0,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 187118,
+                "recall": 0.9347300483555129,
+                "total_available": 200184
+              }
+            }
+          }
+        },
+        "rmse": 1.9224012447843117,
+        "rows": 1479216
+      },
+      "neural_ensemble": {
+        "macro_top5_mean_closeness_bits": 20.60762341462539,
+        "mae": 3.1578629640409943,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 26.023525341296995,
+            "selected_count": 14793,
+            "thresholds": {
+              "20bits": {
+                "hits": 14724,
+                "recall": 0.36578640101358906,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 1905,
+                "recall": 0.9534534534534534,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 21,
+                "recall": 0.9545454545454546,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 14793,
+                "recall": 0.07389701474643329,
+                "total_available": 200184
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 20.60762341462539,
+            "selected_count": 73961,
+            "thresholds": {
+              "20bits": {
+                "hits": 36385,
+                "recall": 0.9039077832708121,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 1987,
+                "recall": 0.9944944944944945,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 22,
+                "recall": 1.0,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 73960,
+                "recall": 0.36946009671102586,
+                "total_available": 200184
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 12.749558480877306,
+            "selected_count": 295844,
+            "thresholds": {
+              "20bits": {
+                "hits": 40040,
+                "recall": 0.9947084689339925,
+                "total_available": 40253
+              },
+              "30bits": {
+                "hits": 1996,
+                "recall": 0.998998998998999,
+                "total_available": 1998
+              },
+              "40bits": {
+                "hits": 22,
+                "recall": 1.0,
+                "total_available": 22
+              },
+              "training80percentile": {
+                "hits": 175730,
+                "recall": 0.8778423850057947,
+                "total_available": 200184
+              }
+            }
+          }
+        },
+        "rmse": 4.876766759934814,
+        "rows": 1479216
+      }
+    },
+    "7": {
+      "complexity_ridge": {
+        "macro_top5_mean_closeness_bits": 19.94315769967888,
+        "mae": 1.3227292034822937,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.088241169906155,
+            "selected_count": 14666,
+            "thresholds": {
+              "20bits": {
+                "hits": 14448,
+                "recall": 0.43197990791125995,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 1201,
+                "recall": 0.9471608832807571,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 15,
+                "recall": 0.9375,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 14666,
+                "recall": 0.0799668485995169,
+                "total_available": 183401
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 19.94315769967888,
+            "selected_count": 73326,
+            "thresholds": {
+              "20bits": {
+                "hits": 30875,
+                "recall": 0.9231298212043294,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 1260,
+                "recall": 0.9936908517350158,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 15,
+                "recall": 0.9375,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 73318,
+                "recall": 0.39976881260189423,
+                "total_available": 183401
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 14.276169019717615,
+            "selected_count": 293301,
+            "thresholds": {
+              "20bits": {
+                "hits": 33392,
+                "recall": 0.9983854571548167,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 1268,
+                "recall": 1.0,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 16,
+                "recall": 1.0,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 175951,
+                "recall": 0.9593786293422609,
+                "total_available": 183401
+              }
+            }
+          }
+        },
+        "rmse": 1.8783019011615412,
+        "rows": 1466504
+      },
+      "constant": {
+        "macro_top5_mean_closeness_bits": 4.717004713592432,
+        "mae": 5.436218277632494,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 4.758603333334424,
+            "selected_count": 14666,
+            "thresholds": {
+              "20bits": {
+                "hits": 340,
+                "recall": 0.010165640136339174,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 10,
+                "recall": 0.007886435331230283,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 0,
+                "recall": 0.0,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 1897,
+                "recall": 0.010343455052044427,
+                "total_available": 183401
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 4.717004713592432,
+            "selected_count": 73326,
+            "thresholds": {
+              "20bits": {
+                "hits": 1651,
+                "recall": 0.04936315254439993,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 60,
+                "recall": 0.0473186119873817,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 1,
+                "recall": 0.0625,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 9267,
+                "recall": 0.05052862307184803,
+                "total_available": 183401
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 4.70434011781835,
+            "selected_count": 293301,
+            "thresholds": {
+              "20bits": {
+                "hits": 6672,
+                "recall": 0.19948573820486754,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 287,
+                "recall": 0.22634069400630916,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 3,
+                "recall": 0.1875,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 36693,
+                "recall": 0.20006979242206968,
+                "total_available": 183401
+              }
+            }
+          }
+        },
+        "rmse": 6.207661263356689,
+        "rows": 1466504
+      },
+      "full_ridge": {
+        "macro_top5_mean_closeness_bits": 19.994832429414696,
+        "mae": 1.2931985823108465,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.125437153817654,
+            "selected_count": 14666,
+            "thresholds": {
+              "20bits": {
+                "hits": 14515,
+                "recall": 0.4339831369969503,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 1193,
+                "recall": 0.9408517350157729,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 14,
+                "recall": 0.875,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 14666,
+                "recall": 0.0799668485995169,
+                "total_available": 183401
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 19.994832429414696,
+            "selected_count": 73326,
+            "thresholds": {
+              "20bits": {
+                "hits": 31103,
+                "recall": 0.9299467798839921,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 1259,
+                "recall": 0.9929022082018928,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 15,
+                "recall": 0.9375,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 73323,
+                "recall": 0.3997960752667652,
+                "total_available": 183401
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 14.268394459994846,
+            "selected_count": 293301,
+            "thresholds": {
+              "20bits": {
+                "hits": 33394,
+                "recall": 0.9984452550379717,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 1268,
+                "recall": 1.0,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 16,
+                "recall": 1.0,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 175858,
+                "recall": 0.958871543775661,
+                "total_available": 183401
+              }
+            }
+          }
+        },
+        "rmse": 1.8607488243177217,
+        "rows": 1466504
+      },
+      "neural_ensemble": {
+        "macro_top5_mean_closeness_bits": 20.00011165670502,
+        "mae": 2.4625446396411967,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.140062294109867,
+            "selected_count": 14666,
+            "thresholds": {
+              "20bits": {
+                "hits": 14533,
+                "recall": 0.4345213179453447,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 1195,
+                "recall": 0.942429022082019,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 14,
+                "recall": 0.875,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 14666,
+                "recall": 0.0799668485995169,
+                "total_available": 183401
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 20.00011165670502,
+            "selected_count": 73326,
+            "thresholds": {
+              "20bits": {
+                "hits": 31121,
+                "recall": 0.9304849608323865,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 1259,
+                "recall": 0.9929022082018928,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 15,
+                "recall": 0.9375,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 73325,
+                "recall": 0.39980698033271356,
+                "total_available": 183401
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 14.277702114401478,
+            "selected_count": 293301,
+            "thresholds": {
+              "20bits": {
+                "hits": 33394,
+                "recall": 0.9984452550379717,
+                "total_available": 33446
+              },
+              "30bits": {
+                "hits": 1268,
+                "recall": 1.0,
+                "total_available": 1268
+              },
+              "40bits": {
+                "hits": 16,
+                "recall": 1.0,
+                "total_available": 16
+              },
+              "training80percentile": {
+                "hits": 175977,
+                "recall": 0.95952039519959,
+                "total_available": 183401
+              }
+            }
+          }
+        },
+        "rmse": 3.644690217022635,
+        "rows": 1466504
+      }
+    },
+    "8": {
+      "complexity_ridge": {
+        "macro_top5_mean_closeness_bits": 20.13628311019515,
+        "mae": 1.292079671906127,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.419141655284953,
+            "selected_count": 14732,
+            "thresholds": {
+              "20bits": {
+                "hits": 14447,
+                "recall": 0.3973103789670535,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 1512,
+                "recall": 0.9491525423728814,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 14732,
+                "recall": 0.07692548691974309,
+                "total_available": 191510
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 20.13628311019515,
+            "selected_count": 73659,
+            "thresholds": {
+              "20bits": {
+                "hits": 32745,
+                "recall": 0.9005280237610692,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 1586,
+                "recall": 0.9956057752667922,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 73640,
+                "recall": 0.3845230014098481,
+                "total_available": 191510
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 14.512845450403702,
+            "selected_count": 294636,
+            "thresholds": {
+              "20bits": {
+                "hits": 36297,
+                "recall": 0.9982124195588802,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 1593,
+                "recall": 1.0,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 181955,
+                "recall": 0.9501070440185891,
+                "total_available": 191510
+              }
+            }
+          }
+        },
+        "rmse": 1.8933144260492125,
+        "rows": 1473179
+      },
+      "constant": {
+        "macro_top5_mean_closeness_bits": 4.816892647215183,
+        "mae": 5.471775389885313,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 4.8570710195512685,
+            "selected_count": 14732,
+            "thresholds": {
+              "20bits": {
+                "hits": 373,
+                "recall": 0.010257961608272373,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 24,
+                "recall": 0.015065913370998116,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 0,
+                "recall": 0.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 1946,
+                "recall": 0.010161349276800168,
+                "total_available": 191510
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 4.816892647215183,
+            "selected_count": 73659,
+            "thresholds": {
+              "20bits": {
+                "hits": 1803,
+                "recall": 0.04958473131290908,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 96,
+                "recall": 0.060263653483992465,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 0,
+                "recall": 0.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 9552,
+                "recall": 0.049877291003080776,
+                "total_available": 191510
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 4.824283915916447,
+            "selected_count": 294636,
+            "thresholds": {
+              "20bits": {
+                "hits": 7327,
+                "recall": 0.20150156757054066,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 349,
+                "recall": 0.21908349026993096,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 2,
+                "recall": 0.08333333333333333,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 38452,
+                "recall": 0.20078324891650567,
+                "total_available": 191510
+              }
+            }
+          }
+        },
+        "rmse": 6.266378579711776,
+        "rows": 1473179
+      },
+      "full_ridge": {
+        "macro_top5_mean_closeness_bits": 20.260186364070325,
+        "mae": 1.318152162646182,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.50402777108972,
+            "selected_count": 14732,
+            "thresholds": {
+              "20bits": {
+                "hits": 14569,
+                "recall": 0.4006655299488477,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 1508,
+                "recall": 0.9466415568110483,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 14732,
+                "recall": 0.07692548691974309,
+                "total_available": 191510
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 20.260186364070325,
+            "selected_count": 73659,
+            "thresholds": {
+              "20bits": {
+                "hits": 33264,
+                "recall": 0.9148011660524724,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 1588,
+                "recall": 0.9968612680477087,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 73655,
+                "recall": 0.3846013263014986,
+                "total_available": 191510
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 14.504755986535374,
+            "selected_count": 294636,
+            "thresholds": {
+              "20bits": {
+                "hits": 36271,
+                "recall": 0.9974973873824322,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 1593,
+                "recall": 1.0,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 181614,
+                "recall": 0.9483264581483996,
+                "total_available": 191510
+              }
+            }
+          }
+        },
+        "rmse": 1.8911451455099533,
+        "rows": 1473179
+      },
+      "neural_ensemble": {
+        "macro_top5_mean_closeness_bits": 20.28012093665792,
+        "mae": 2.772587004355944,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.53920825682325,
+            "selected_count": 14732,
+            "thresholds": {
+              "20bits": {
+                "hits": 14621,
+                "recall": 0.4020955943017436,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 1506,
+                "recall": 0.9453860640301318,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 14732,
+                "recall": 0.07692548691974309,
+                "total_available": 191510
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 20.28012093665792,
+            "selected_count": 73659,
+            "thresholds": {
+              "20bits": {
+                "hits": 33378,
+                "recall": 0.917936307133821,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 1587,
+                "recall": 0.9962335216572504,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 73658,
+                "recall": 0.38461699127982873,
+                "total_available": 191510
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 13.812631271831346,
+            "selected_count": 294636,
+            "thresholds": {
+              "20bits": {
+                "hits": 36272,
+                "recall": 0.9975248886199879,
+                "total_available": 36362
+              },
+              "30bits": {
+                "hits": 1591,
+                "recall": 0.9987445072190835,
+                "total_available": 1593
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 178414,
+                "recall": 0.931617147929612,
+                "total_available": 191510
+              }
+            }
+          }
+        },
+        "rmse": 4.180657698623973,
+        "rows": 1473179
+      }
+    },
+    "9": {
+      "complexity_ridge": {
+        "macro_top5_mean_closeness_bits": 20.294950818604455,
+        "mae": 1.2949603707320676,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.635797253149157,
+            "selected_count": 14769,
+            "thresholds": {
+              "20bits": {
+                "hits": 14509,
+                "recall": 0.3755986435061741,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 1701,
+                "recall": 0.9508105086640581,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 23,
+                "recall": 0.9583333333333334,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 14769,
+                "recall": 0.075070526342542,
+                "total_available": 196735
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 20.294950818604455,
+            "selected_count": 73842,
+            "thresholds": {
+              "20bits": {
+                "hits": 34503,
+                "recall": 0.8931890548551606,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 1781,
+                "recall": 0.9955282280603689,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 73811,
+                "recall": 0.3751798104048593,
+                "total_available": 196735
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 14.590028248629775,
+            "selected_count": 295367,
+            "thresholds": {
+              "20bits": {
+                "hits": 38508,
+                "recall": 0.9968676383028294,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 1789,
+                "recall": 1.0,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 183248,
+                "recall": 0.9314458535593565,
+                "total_available": 196735
+              }
+            }
+          }
+        },
+        "rmse": 1.9033305713019724,
+        "rows": 1476833
+      },
+      "constant": {
+        "macro_top5_mean_closeness_bits": 4.893932813138239,
+        "mae": 5.494369999079892,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 4.910099997488404,
+            "selected_count": 14769,
+            "thresholds": {
+              "20bits": {
+                "hits": 397,
+                "recall": 0.010277252841129722,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 18,
+                "recall": 0.010061486864169928,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 0,
+                "recall": 0.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 1960,
+                "recall": 0.009962640099626401,
+                "total_available": 196735
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 4.893932813138239,
+            "selected_count": 73842,
+            "thresholds": {
+              "20bits": {
+                "hits": 1922,
+                "recall": 0.049755365140179655,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 81,
+                "recall": 0.045276690888764674,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 0,
+                "recall": 0.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 9776,
+                "recall": 0.04969120898670801,
+                "total_available": 196735
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 4.895976703385772,
+            "selected_count": 295367,
+            "thresholds": {
+              "20bits": {
+                "hits": 7742,
+                "recall": 0.2004193740454063,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 344,
+                "recall": 0.19228619340413639,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 3,
+                "recall": 0.125,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 39355,
+                "recall": 0.20004066383714134,
+                "total_available": 196735
+              }
+            }
+          }
+        },
+        "rmse": 6.303820573353819,
+        "rows": 1476833
+      },
+      "full_ridge": {
+        "macro_top5_mean_closeness_bits": 20.434314307597713,
+        "mae": 1.3333007160979817,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.726132250105195,
+            "selected_count": 14769,
+            "thresholds": {
+              "20bits": {
+                "hits": 14645,
+                "recall": 0.37911931450464675,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 1697,
+                "recall": 0.9485746226942426,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 20,
+                "recall": 0.8333333333333334,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 14769,
+                "recall": 0.075070526342542,
+                "total_available": 196735
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 20.434314307597713,
+            "selected_count": 73842,
+            "thresholds": {
+              "20bits": {
+                "hits": 35008,
+                "recall": 0.9062621346656657,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 1783,
+                "recall": 0.9966461710452766,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 73839,
+                "recall": 0.37532213383485397,
+                "total_available": 196735
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 14.623230904766956,
+            "selected_count": 295367,
+            "thresholds": {
+              "20bits": {
+                "hits": 38519,
+                "recall": 0.9971523984571177,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 1789,
+                "recall": 1.0,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 184718,
+                "recall": 0.9389178336340763,
+                "total_available": 196735
+              }
+            }
+          }
+        },
+        "rmse": 1.908631528043426,
+        "rows": 1476833
+      },
+      "neural_ensemble": {
+        "macro_top5_mean_closeness_bits": 20.457339262837237,
+        "mae": 3.0162496542060104,
+        "ranking": {
+          "0.01": {
+            "mean_closeness_bits": 25.766838232451114,
+            "selected_count": 14769,
+            "thresholds": {
+              "20bits": {
+                "hits": 14693,
+                "recall": 0.3803619042688136,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 1704,
+                "recall": 0.9524874231414198,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 20,
+                "recall": 0.8333333333333334,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 14769,
+                "recall": 0.075070526342542,
+                "total_available": 196735
+              }
+            }
+          },
+          "0.05": {
+            "mean_closeness_bits": 20.457339262837237,
+            "selected_count": 73842,
+            "thresholds": {
+              "20bits": {
+                "hits": 35110,
+                "recall": 0.9089026379145202,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 1783,
+                "recall": 0.9966461710452766,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 73842,
+                "recall": 0.375337382773782,
+                "total_available": 196735
+              }
+            }
+          },
+          "0.2": {
+            "mean_closeness_bits": 12.99614302269684,
+            "selected_count": 295367,
+            "thresholds": {
+              "20bits": {
+                "hits": 38467,
+                "recall": 0.995806259545937,
+                "total_available": 38629
+              },
+              "30bits": {
+                "hits": 1789,
+                "recall": 1.0,
+                "total_available": 1789
+              },
+              "40bits": {
+                "hits": 24,
+                "recall": 1.0,
+                "total_available": 24
+              },
+              "training80percentile": {
+                "hits": 175826,
+                "recall": 0.8937199786514854,
+                "total_available": 196735
+              }
+            }
+          }
+        },
+        "rmse": 4.628220192290541,
+        "rows": 1476833
+      }
+    }
+  },
+  "protocol_sha256": "0afe34c881732a35885a23af91ad675d4be5ad509df553525b33b12e271c8994",
+  "test_metrics": {
+    "complexity_ridge": {
+      "macro_top5_mean_closeness_bits": 20.202331069388944,
+      "mae": 1.3056545658449825,
+      "mse_difference_vs_comparison": 0.00432192574815859,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          0.0017218413693093865,
+          0.006835606603090173
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          -0.08827128391070185,
+          -0.08133390936327207
+        ],
+        "mean_closeness_difference": -0.08484006576453197,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.515172099956263,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 57967,
+              "recall": 0.389851368619275,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6303,
+              "recall": 0.9481046931407943,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 83,
+              "recall": 0.9651162790697675,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 58958,
+              "recall": 0.076387287356024,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 20.219139750596124,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 134207,
+              "recall": 0.9025960051113054,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6610,
+              "recall": 0.9942839951865222,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 85,
+              "recall": 0.9883720930232558,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 294706,
+              "recall": 0.38182760452431236,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.53468780245071,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 148355,
+              "recall": 0.9977469903826753,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6648,
+              "recall": 1.0,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 86,
+              "recall": 1.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 728832,
+              "recall": 0.9442908412474249,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 1.8970857573516604,
+      "rows": 5895732
+    },
+    "constant": {
+      "macro_top5_mean_closeness_bits": 4.840670149184403,
+      "mae": 5.478831180553343,
+      "mse_difference_vs_comparison": 35.82586883674832,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          35.79211104429938,
+          35.85834751284207
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          -15.58093900438863,
+          -15.54178439026272
+        ],
+        "mean_closeness_difference": -15.5620240906223,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 4.851810141166076,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 1500,
+              "recall": 0.010088102764140157,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 78,
+              "recall": 0.011732851985559567,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 0,
+              "recall": 0.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 7773,
+              "recall": 0.010070870528484252,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 4.840918708154346,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 7384,
+              "recall": 0.049660367206940614,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 340,
+              "recall": 0.05114320096269555,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 3,
+              "recall": 0.03488372093023256,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 38539,
+              "recall": 0.04993197984012023,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 4.840275792899009,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 29741,
+              "recall": 0.20002017620552828,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 1396,
+              "recall": 0.20998796630565583,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 15,
+              "recall": 0.1744186046511628,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 154476,
+              "recall": 0.20014251843022426,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 6.278573188372238,
+      "rows": 5895732
+    },
+    "full_ridge": {
+      "macro_top5_mean_closeness_bits": 20.31990829615949,
+      "mae": 1.3218971139889981,
+      "mse_difference_vs_comparison": 0.0,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean_closeness_difference": 0.0,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.575747347221938,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 58350,
+              "recall": 0.3924271975250521,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6301,
+              "recall": 0.9478038507821901,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 80,
+              "recall": 0.9302325581395349,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 58958,
+              "recall": 0.076387287356024,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 20.31655046081592,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 135669,
+              "recall": 0.9124285426054207,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6616,
+              "recall": 0.9951865222623345,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 85,
+              "recall": 0.9883720930232558,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 294774,
+              "recall": 0.3819157068266328,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 14.54150570914752,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 148321,
+              "recall": 0.9975183267200215,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6647,
+              "recall": 0.9998495788206979,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 86,
+              "recall": 1.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 730161,
+              "recall": 0.9460127230089528,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 1.8959463191236092,
+      "rows": 5895732
+    },
+    "neural_ensemble": {
+      "macro_top5_mean_closeness_bits": 20.336298817706393,
+      "mae": 2.8531668268654915,
+      "mse_difference_vs_comparison": 15.409496814338707,
+      "paired_cohort_bootstrap": {
+        "cohorts": 6091,
+        "confidence": 0.95,
+        "iterations": 500,
+        "mse_difference_interval": [
+          15.376464148344878,
+          15.441520207751973
+        ]
+      },
+      "paired_cohort_local_top5": {
+        "confidence": 0.95,
+        "interval": [
+          0.017439034874333934,
+          0.022218989441003124
+        ],
+        "mean_closeness_difference": 0.019723782700987433,
+        "policy": "Select top5% separately within each held-out cohort; this interval is not a global top5% cutoff interval."
+      },
+      "ranking": {
+        "0.01": {
+          "mean_closeness_bits": 25.623455962440335,
+          "selected_count": 58958,
+          "thresholds": {
+            "20bits": {
+              "hits": 58591,
+              "recall": 0.3940480193691573,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6311,
+              "recall": 0.9493080625752106,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 79,
+              "recall": 0.9186046511627907,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 58958,
+              "recall": 0.076387287356024,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.05": {
+          "mean_closeness_bits": 20.340624563679864,
+          "selected_count": 294787,
+          "thresholds": {
+            "20bits": {
+              "hits": 136042,
+              "recall": 0.9149371174927702,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6617,
+              "recall": 0.9953369434416366,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 85,
+              "recall": 0.9883720930232558,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 294785,
+              "recall": 0.38192995866965523,
+              "total_available": 771830
+            }
+          }
+        },
+        "0.2": {
+          "mean_closeness_bits": 13.385576325604623,
+          "selected_count": 1179147,
+          "thresholds": {
+            "20bits": {
+              "hits": 148189,
+              "recall": 0.9966305736767772,
+              "total_available": 148690
+            },
+            "30bits": {
+              "hits": 6645,
+              "recall": 0.9995487364620939,
+              "total_available": 6648
+            },
+            "40bits": {
+              "hits": 86,
+              "recall": 1.0,
+              "total_available": 86
+            },
+            "training80percentile": {
+              "hits": 706891,
+              "recall": 0.9158635969060545,
+              "total_available": 771830
+            }
+          }
+        }
+      },
+      "rmse": 4.3593702824303735,
+      "rows": 5895732
+    }
+  },
+  "thirteen_factor_metrics": {
+    "status": "NO13FACTOR_TEST_CASES"
+  },
+  "training_families": {
+    "dtype": "|S64",
+    "path": "training_families.npy",
+    "sha256": "7ee451c72ee7a3f0ab8c983d37e2c935330546c97ea08523cb1a524c9bb620b2",
+    "shape": [
+      10055433
+    ]
+  },
+  "training_indices": {
+    "dtype": "int64",
+    "path": "training_indices.npy",
+    "sha256": "a6ca191fd55c6d8cdf089f51313481cac35c898cc2249eaa75cc1c8df8c25d4c",
+    "shape": [
+      10152836
+    ]
+  },
+  "trials": [
+    {
+      "kind": "neural_ensemble",
+      "members": [
+        {
+          "best_epoch": 99,
+          "epochs_run": 100,
+          "hit_epoch_cap": true,
+          "seconds": 1097.002152463887,
+          "seed": 1729,
+          "sha256": "b32f2ad92aa1fef7f8042dce82c86b7b95585661268d5fd66e560f748f55a25b",
+          "validation_macro_top5_mean": 22.131740258075773,
+          "validation_mse": 3.6851137078850718,
+          "weights": "mlp_w32_seed1729.pt",
+          "width": 32
+        },
+        {
+          "best_epoch": 100,
+          "epochs_run": 100,
+          "hit_epoch_cap": true,
+          "seconds": 1097.767606670037,
+          "seed": 2718,
+          "sha256": "7ae94d9e1285a3fb5d528cbde9325b3abc946ca8032147a5e6ca5a8509f2de31",
+          "validation_macro_top5_mean": 22.13060669901201,
+          "validation_mse": 3.667421795986825,
+          "weights": "mlp_w32_seed2718.pt",
+          "width": 32
+        },
+        {
+          "best_epoch": 96,
+          "epochs_run": 100,
+          "hit_epoch_cap": true,
+          "seconds": 1102.942306813784,
+          "seed": 31415,
+          "sha256": "fc42120358bbebc8af86febce0b70f7ce218476ce38fa8d06b8a1fc672a6e30b",
+          "validation_macro_top5_mean": 22.130522617369046,
+          "validation_mse": 3.6936247877236186,
+          "weights": "mlp_w32_seed31415.pt",
+          "width": 32
+        }
+      ],
+      "validation_macro_top5_mean": 22.13095652481894,
+      "validation_mse": 3.682053430531839,
+      "width": 32
+    },
+    {
+      "kind": "neural_ensemble",
+      "members": [
+        {
+          "best_epoch": 100,
+          "epochs_run": 100,
+          "hit_epoch_cap": true,
+          "seconds": 1100.9888635799289,
+          "seed": 1729,
+          "sha256": "fe72dca26029681f09417bd86d74c64e42c7932e7bb8e79d650a5f2082025511",
+          "validation_macro_top5_mean": 22.131662360839485,
+          "validation_mse": 3.5400148250933263,
+          "weights": "mlp_w64_seed1729.pt",
+          "width": 64
+        },
+        {
+          "best_epoch": 94,
+          "epochs_run": 100,
+          "hit_epoch_cap": true,
+          "seconds": 1108.79794597812,
+          "seed": 2718,
+          "sha256": "522c364308dec7d64cea9554bcdd6def1f2181c67637e78636065b1981f8a108",
+          "validation_macro_top5_mean": 22.131117203166173,
+          "validation_mse": 3.521121460644524,
+          "weights": "mlp_w64_seed2718.pt",
+          "width": 64
+        },
+        {
+          "best_epoch": 96,
+          "epochs_run": 100,
+          "hit_epoch_cap": true,
+          "seconds": 1099.3100276920013,
+          "seed": 31415,
+          "sha256": "aa1eab2d4868669b4ecc139dcf39072193547368179a9ecb72f7b51384bbcdec",
+          "validation_macro_top5_mean": 22.131247467692248,
+          "validation_mse": 3.5719088106239836,
+          "weights": "mlp_w64_seed31415.pt",
+          "width": 64
+        }
+      ],
+      "validation_macro_top5_mean": 22.131342343899302,
+      "validation_mse": 3.5443483654539443,
+      "width": 64
+    }
+  ]
+}

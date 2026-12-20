@@ -1,0 +1,5 @@
+structural counts {'even square-denominator rows': 159139, 'A divisible by 16': 79561, 'F split': 4306, 'two odd primes in A': 4306, 'class test': 2905, 'four parameter classes': 411}
+B upper 1000000000000 structural seconds 2.665
+prior coverage 0 new rows 411
+upper rank >=3 206 then >=2 150
+unresolved 150 first [(111397440, 221920609, 1, 3, 0, 2, 1, 3), (820103760, 1159879249, 1, 3, 1, 3, 1, 1), (1247840160, 1764084001, 1, 3, 0, 4, 1, 3), (968958816, 2271952225, 1, 3, 1, 3, 1, 3)] total seconds 32.101

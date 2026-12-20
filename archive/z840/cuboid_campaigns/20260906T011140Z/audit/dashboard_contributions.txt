@@ -1,0 +1,37 @@
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ PERFECT CUBOID GPU CAMPAIGN                                                                            │
+│ 20260906T011140Z  |  RUNNING                                                                           │
+│ 2026-09-06T02:07:52Z  |  LIVE SNAPSHOT: age 13s                                                        │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Campaign completed     [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]    0.0789%                               │
+│ Odd inputs: 9,863,980,283 / 12,500,000,000,000                                                         │
+│ Above-bound completed  [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]    0.0789%                               │
+│ Odd inputs above Matson: 9,863,980,283 / 12,500,000,000,000                                            │
+│ Published odd-edge bound (Matson): 25,000,000,000,000                                                  │
+│ Contiguous frontier: 25,019,727,960,566  (+0.078912% above Matson)                                     │
+│ Furthest completed odd edge: 25,019,727,960,565                                                        │
+│ Frontier meaning: All odd inputs from campaign start through this even upper bound are complete; gaps  │
+│ Planned interval: 25,000,000,000,001 .. 49,999,999,999,999                                             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Modular probes: 0  |  Verified cuboids: 0                                                              │
+│ Fresh active rate: 14.77M odd inputs/s  (5 devices)                                                    │
+│ Elapsed: 12m 27s  |  ETA at current rate: 9d 18h 51m                                                   │
+│ Work-budget deadline: 2026-09-16T01:55:25Z  |  ETA is a rate estimate.                                 │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ HOST / DEVICE                   STATE             ODD/s  TEMP     VRAM MiB      AGE                    │
+│ Z840/p600 Quadro P600           RUNNING         237.81k   63C      11/2048      15s                    │
+│   GPU [█░░░░░░░░░]  10% | Now 1.6% | Done 1.7% | Plan 0.0013%                                          │
+│ Laptop/rtx3050 RTX 3050 Laptop  RUNNING           1.86M   84C    1087/4096      13s                    │
+│   GPU [██████████] 100% | Now 12.6% | Done 13.8% | Plan 0.0109%                                        │
+│ Z840/v100-1 V100 #1             RUNNING           4.21M   42C   4310/32768      17s                    │
+│   GPU [██████████] 100% | Now 28.5% | Done 28.1% | Plan 0.0221%                                        │
+│ Z840/v100-2 V100 #2             RUNNING           4.22M   44C   4310/32768      17s                    │
+│   GPU [██████████] 100% | Now 28.5% | Done 28.1% | Plan 0.0222%                                        │
+│ Z840/v100-3 V100 #3             RUNNING           4.25M   42C   4310/32768      19s                    │
+│   GPU [██████████] 100% | Now 28.7% | Done 28.3% | Plan 0.0223%                                        │
+│ Now = share of active throughput; Done = share of completed work.                                      │
+│ Plan = this GPU's completed work / entire planned search.                                              │
+│ * Rate excluded from total/ETA: stale, unavailable, or device not running.                             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Coverage uses completed odd inputs; no pair-count estimate. Local snapshot only.                       │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────┘

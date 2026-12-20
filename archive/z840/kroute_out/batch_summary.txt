@@ -1,0 +1,29 @@
+14:20:27 (34,11) START
+15:35:57 (34,11) 2026-08-29T15:35:57Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-29T15:35:57Z PIPELINE (34,11) p=13: SOME STEP FAILED  | 2026-08-29T15:35:47Z QC FAILED: AssertionError: E1: no non-torsion point found
+15:35:57 (35,2) START
+16:18:51 (35,2) 2026-08-29T16:18:51Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-29T16:18:51Z PIPELINE (35,2) p=13: SOME STEP FAILED  | 2026-08-29T16:18:42Z QC FAILED: AssertionError: E1: no non-torsion point found
+16:18:51 (42,13) START
+18:05:06 (42,13) 2026-08-29T18:05:06Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-29T18:05:06Z PIPELINE (42,13) p=17: SOME STEP FAILED  | 2026-08-29T18:04:53Z QC FAILED: AssertionError: E1: no non-torsion point found
+18:05:06 (43,10) START
+20:00:06 (43,10) 2026-08-29T20:00:06Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-29T20:00:06Z PIPELINE (43,10) p=13: SOME STEP FAILED  | 2026-08-29T19:59:56Z QC FAILED: AssertionError: E1: no non-torsion point found
+20:00:06 (44,37) START
+23:54:40 (44,37) 2026-08-29T23:54:40Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-29T23:54:40Z PIPELINE (44,37) p=13: SOME STEP FAILED  | 2026-08-29T23:54:29Z QC FAILED: AssertionError: E1: no non-torsion point found
+23:54:40 (47,10) START
+02:25:14 (47,10) 2026-08-30T02:25:14Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-30T02:25:14Z PIPELINE (47,10) p=11: SOME STEP FAILED  | 2026-08-30T02:25:03Z QC FAILED: AssertionError: E1: no non-torsion point found
+02:25:14 (51,32) START
+13:29:00 (51,32) 2026-08-30T13:29:00Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-30T13:29:00Z PIPELINE (51,32) p=11: SOME STEP FAILED  | 2026-08-30T13:28:49Z QC FAILED: AssertionError: E1: no non-torsion point found
+13:29:00 (52,9) START
+16:09:54 (52,9) 2026-08-30T16:09:54Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-30T16:09:54Z PIPELINE (52,9) p=11: SOME STEP FAILED  | 2026-08-30T16:09:44Z QC FAILED: AssertionError: E1: no non-torsion point found
+16:09:54 (57,14) START
+03:00:18 (57,14) 2026-08-31T03:00:18Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-31T03:00:18Z PIPELINE (57,14) p=11: SOME STEP FAILED  | 2026-08-31T02:59:55Z QC FAILED: AssertionError: E1: no non-torsion point found
+03:00:18 (59,22) START
+03:35:44 (59,22) 2026-08-31T03:35:44Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-31T03:35:44Z PIPELINE (59,22) p=19: SOME STEP FAILED  | 2026-08-31T03:35:29Z QC FAILED: AssertionError: E1: no non-torsion point found
+03:35:44 (60,49) START
+10:55:48 (60,49) 2026-08-31T10:55:48Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-31T10:55:48Z PIPELINE (60,49) p=13: SOME STEP FAILED  | 2026-08-31T10:55:35Z QC FAILED: AssertionError: E1: no non-torsion point found
+10:55:48 (61,14) START
+20:08:20 (61,14) 2026-08-31T20:08:20Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-08-31T20:08:20Z PIPELINE (61,14) p=11: SOME STEP FAILED  | 2026-08-31T20:08:04Z QC FAILED: AssertionError: E1: no non-torsion point found
+20:08:20 (62,13) START
+01:31:03 (62,13) 2026-09-01T01:31:03Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-09-01T01:31:03Z PIPELINE (62,13) p=11: SOME STEP FAILED  | 2026-09-01T01:30:47Z QC FAILED: AssertionError: E1: no non-torsion point found
+01:31:03 (62,17) START
+20:31:43 (62,17) 2026-09-01T20:31:43Z artifact: VERDICT: INCOMPLETE: ['qc_run', 'coverage', 'completeness', 'rank_certificate', 'cosets', 'sieve'] 2026-09-01T20:31:43Z PIPELINE (62,17) p=11: SOME STEP FAILED  | 2026-09-01T20:31:28Z QC FAILED: AssertionError: E1: no non-torsion point found
+20:31:43 (62,53) START

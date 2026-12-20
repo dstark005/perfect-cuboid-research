@@ -1,0 +1,111 @@
+{
+  "status": "REVIEWED_STAGED_DEFAULTS_UNCHANGED",
+  "source_bundle_sha256": "027ac004fb5d0424b67798d87cafe3e133776140c6a105947d08258a8404872d",
+  "files": [
+    {
+      "path": "geometry_driver.py",
+      "sha256": "078f0f9c2f5b77dacd6dbe2b29f5c5b618d42a98c92814c26abdb320308bf99b",
+      "bytes": 13247
+    },
+    {
+      "path": "geometry_tables.py",
+      "sha256": "fe593805480bef96c47f9f3195e9606d8ef646091d101a5dd539b8b82f5e19d1",
+      "bytes": 11608
+    },
+    {
+      "path": "prime_power_lift.py",
+      "sha256": "f8aa9cb4fd2dae1fbc14cc73acb79d88ae8f62223180d94d7a48f7df3ba42c8e",
+      "bytes": 7860
+    },
+    {
+      "path": "direct_height.py",
+      "sha256": "5f309e771f6aa88bcd00ace06decc5e37be401c16b5ed36c90264f44db52edc8",
+      "bytes": 3598
+    },
+    {
+      "path": "direct_tiny.py",
+      "sha256": "06baec1bd2fae777b434e7478ae11e424c1fd1e9ff2854a8873feb0ad5eaf2db",
+      "bytes": 8275
+    },
+    {
+      "path": "paired_models.py",
+      "sha256": "5ff29c6dc1aae2d117931b598d1c976b40cb82d8e18d05b80df33685913c9cdb",
+      "bytes": 8333
+    },
+    {
+      "path": "height_certificate.py",
+      "sha256": "30e2f4b5883c51aaa0c60b71c1da069980ac5d660b3423a01e144ab6ddc8baa0",
+      "bytes": 8006
+    },
+    {
+      "path": "gram_height_certificate.py",
+      "sha256": "a3b18c168003826e3f5e18afc119429f8d5002de79a408c82be85d91e326921b",
+      "bytes": 7416
+    },
+    {
+      "path": "geometry_job.sh",
+      "sha256": "bd0caf1a9d18e3d8004651e7451c16aa810523ef751b4fb601b0d1b06855581e",
+      "bytes": 348
+    },
+    {
+      "path": "native_geometry.cpp",
+      "sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+      "bytes": 19041
+    },
+    {
+      "path": "native_geometry",
+      "sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+      "bytes": 129648
+    },
+    {
+      "path": "build_manifest.json",
+      "sha256": "f2ae79688e3aad4b05e124357a10809e133c73caa0b545c74ccddc9065122870",
+      "bytes": 3069
+    },
+    {
+      "path": "build_direct_certificates.py",
+      "sha256": "cea68f48b2ccd7f688c755195d17a26adaaeca5eca69c4e15d34030f99c5e518",
+      "bytes": 2163
+    },
+    {
+      "path": "direct_height_original.json",
+      "sha256": "8ffd2a4677e73526e52145e6f732d166b053e1ed22b68a816e594d6f1a7d111d",
+      "bytes": 11933
+    },
+    {
+      "path": "direct_height_doubled.json",
+      "sha256": "d51a91bcc943881b60de64bbbf72fe6df79b2a8edb9ebe08576649cb91f3418b",
+      "bytes": 41610
+    },
+    {
+      "path": "certificate_manifest.json",
+      "sha256": "c721ebd191c9f1c19afb14c145be1a73235a9471e3d7008c5de6de93986b12bd",
+      "bytes": 2202
+    },
+    {
+      "path": "review_direct.py",
+      "sha256": "8d437a44729a75fc6cb6b683d9c7403c4c5b10d5e4a21289ad386612015a118e",
+      "bytes": 8012
+    },
+    {
+      "path": "DIRECT_REVIEW.json",
+      "sha256": "d9305823fcd6b70ed9929500dea3ecde787d66d32b40eb350bd90ed0f1cecfd9",
+      "bytes": 1880
+    },
+    {
+      "path": "README.md",
+      "sha256": "07d046080cb27301e49d76107dc0649f1be879371700a1f5c77ba48ce47c2721",
+      "bytes": 7441
+    }
+  ],
+  "upstream": "campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry",
+  "unchanged_native_sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+  "default_engine": "native",
+  "default_height_cap": "off",
+  "default_body_max": 0,
+  "exact_path_with_prebuilt_certificate": "Python standard library only; no native or SymPy execution",
+  "native_or_certificate_build_dependency": "SymPy",
+  "full_basis_claimed": false,
+  "campaign_interval_credit": false,
+  "GPU_used": false
+}

@@ -1,0 +1,164 @@
+Wed Dec 16 14:30:22 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+Python 3.12.14
+Sage 10.6 SymPy 1.14.0
+Z840 project29. Run lake build, python on audit/three/chabauty/links and gp -q -f < file.gp on jac/fixed. Exact inputs and logs follow.
+40e5ff1c129b494b08ff3570e72099478d712692ff6b52df33bcfbfb8eedb131  CuboidProjectionRanks.lean
+b13b02b480aca3d033d1dde2e0c70127121eccbbcd4ab10804e2bb0b76635455  CuboidMixedQuartics.lean
+f2444f0246feeabd53d6efc763628cba5f5690a16bc27ccbb4a178641f2aab7d  lakefile.toml
+179b4e39e33054d5c1db7163d3530b299c1d587defca41560b9bd24efa2122c8  cuboid_projection_audit.py
+12dada8763bfede829e7af466af2d7114f9b05388cd4b336f3abed82ade9559e  cuboid_projection_chabauty.py
+900ecd2d91b92861705365f099005b281568eb0e0910d4832e57eac97935ddce  cuboid_projection_links.py
+4d2651ee14d6ac057a0a6d22795a59f2845714fcc837ecc9885cbef79bf7447c  cuboid_projection_three.py
+5e8b8883a73260e1c641fb3bc2ee79aa6c4f91b9a066692320b9d7d30773bae5  cuboid_projection_fixed.gp
+8b6c689d98c3c8e773f67be4987045932a06bbcafaa94b8f719997b59fa3aee5  cuboid_projection_jac.gp
+70220045afee4eeffb53c0a5735c12de88c2d2572b5ceebee1adef43a7e4c2cb  cuboid_projection_three.txt
+e1109f9440bbca847cf23dcf4b49ea76d4c885fd665effc86779180b88cc77ff  cuboid_projection_jac.txt
+fa8f1e0eece1090fbf6146f2dc694443fac9980aacef3d951c1691d16492b983  cuboid_projection_chabauty.txt
+ae43d211e54e913f81b6c76b0b1c9761f9c2b66b33e1ebeeb6dcf6fa28b9604c  cuboid_projection_fixed.txt
+33fcf40a3b8bc104bc688b07cf48dd62f4fe093ac01f1659dcd8431a30e45d41  cuboid_projection_audit.txt
+9c2560f8f60cd5d7f59da4b6faccb2195aa2956eed9a845bfd803457f7b0b792  cuboid_projection_links.txt
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+8b223501fe9d925e18f2dc0ee4a9d561c5630ca8aaa00c4fa06064403b25c312  cuboid_mixed_curves.py
+info: CuboidProjectionRanks.lean:41:0: 'Cuboid.ProjectionRanks.shared_norms' depends on axioms: [propext, Quot.sound]
+info: CuboidProjectionRanks.lean:42:0: 'Cuboid.ProjectionRanks.shared_body_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:43:0: 'Cuboid.ProjectionRanks.shared_abscissa_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:198:0: 'Cuboid.ProjectionRanks.order_four_same_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:199:0: 'Cuboid.ProjectionRanks.genus_two_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:200:0: 'Cuboid.ProjectionRanks.third_mod_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:201:0: 'Cuboid.ProjectionRanks.double_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:202:0: 'Cuboid.ProjectionRanks.double_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:203:0: 'Cuboid.ProjectionRanks.three_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:204:0: 'Cuboid.ProjectionRanks.eight_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:205:0: 'Cuboid.ProjectionRanks.three_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:206:0: 'Cuboid.ProjectionRanks.parametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:207:0: 'Cuboid.ProjectionRanks.genus_two_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:208:0: 'Cuboid.ProjectionRanks.genus_two_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:209:0: 'Cuboid.ProjectionRanks.order_four_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionRanks.lean:210:0: 'Cuboid.ProjectionRanks.order_four_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2325 jobs).
+
+audit
+index partition {'single pole': 40, 'one even plus three units': 8, 'opposite units': 4, 'reciprocal': 2, 'same twist': 4, 'leg': 4, 'quadratic': 4, 'square': 2, 'fourth': 2}
+0145 reciprocal -1 R**2 a*b*(a**2 + 1)**2/(a*b + 1)**2
+2367 reciprocal -4 4*R**2 (a - 1)*(a + 1)*(a**2 + 1)**2*(b - 1)*(b + 1)/(a*b + 1)**2
+0246 same twist (R - 1)*(R + 1) 2*R**2 (a + 1)*(a**2 + 1)**2*(b + 1)/(a*b + 1)**2
+0347 same twist (R - 1)*(R + 1) 2*R**2 (a - 1)*(a**2 + 1)**2*(b - 1)/(a*b + 1)**2
+1256 same twist (R - 1)*(R + 1) 2*R**2 a*b*(a + 1)*(a**2 + 1)**2*(b + 1)/(a*b + 1)**2
+1357 same twist (R - 1)*(R + 1) 2*R**2 a*b*(a - 1)*(a**2 + 1)**2*(b - 1)/(a*b + 1)**2
+0125 leg -1 -R a*b*(a + 1)*(a**2 + 1)/(a*b + 1)
+0135 leg -1 R -a*b*(a - 1)*(a**2 + 1)/(a*b + 1)
+1456 leg -(R + 1)*(R**2 + 1) -R*(R**2 + 1) a*b*(a**2 + 1)**3*(b + 1)/(a*b + 1)**3
+1457 leg (R - 1)*(R**2 + 1) R*(R**2 + 1) -a*b*(a**2 + 1)**3*(b - 1)/(a*b + 1)**3
+0156 quadratic R*(R - 1) -R - 1 a*b*(a**2 + 1)**2*(b + 1)/(a*b + 1)**2
+0157 quadratic R*(R + 1) R - 1 -a*b*(a**2 + 1)**2*(b - 1)/(a*b + 1)**2
+1245 quadratic R*(R + 1) R - 1 a*b*(a + 1)*(a**2 + 1)**2/(a*b + 1)**2
+1345 quadratic R*(R - 1) -R - 1 -a*b*(a - 1)*(a**2 + 1)**2/(a*b + 1)**2
+1235 square 2*R R - 1 -a*b*(a - 1)*(a + 1)*(a**2 + 1)/(a*b + 1)
+1567 square -(R - 1)*(R**2 + 1) (R + 1)*(R**2 + 1) -a*b*(a**2 + 1)**3*(b - 1)*(b + 1)/(a*b + 1)**3
+1257 fourth -(R - 1)**2 2*R -a*b*(a + 1)*(a**2 + 1)**2*(b - 1)/(a*b + 1)**2
+1356 fourth -(R + 1)**2 -2*R -a*b*(a - 1)*(a**2 + 1)**2*(b + 1)/(a*b + 1)**2
+four 0125 -a**3*b + a**2 - 2*a*b + a - b a**3*b + a**2 + a - b
+opposite -(a + 1)**2*(a**2 - 2*a - 1)/(2*a + 1)**2
+alternate R a**2
+four 1235 -2*a**3*b + a**3 - a**2*b - 2*a*b - a + b 2*a**3*b + a**3 - a**2*b + 2*a*b - a + b
+opposite -(a - 1)**2*(a + 1)*(3*a - 1)/(a**2 + 2*a - 1)**2
+alternate R 2*a**2/(a**2 - 2*a - 1)
+four 1257 -2*a**2*b**2 + a**2*b - a**2 - a*b**2 - a - b**2 + b (2*a*b - a + b)*(a*b + a - b + 1)
+four same side -a**3*b - 2*a**2*b - a**2 - a - b
+resultants [2, 2, 4, 16, 2, 6]
+resultants [2, 2, 4, 16, 2, 6]
+resultants [16, 16, 4, 4, 128, 4, 4, 4, 12, 4]
+controls by (x mod 2, equal depth) {(0, False): 124, (1, False): 52, (1, True): 6, (0, True): 14} cubic comparisons 13720
+
+fixed
+x^3 + 2*x^2 - 3*x upper 0 torsion 8 affine [[-3, 0], [-1, 2], [-1, -2], [0, 0], [1, 0], [3, 6], [3, -6]]
+-x^3 - x^2 + 2*x + 2 upper 0 torsion 2 affine [[-1, 0]]
+x^3 + x^2 - 2*x - 2 upper 0 torsion 2 affine [[-1, 0]]
+-x^4 + 2*x^3 - 2*x^2 + 1 upper 0 torsion 3 affine [[0, 1], [0, -1], [1, 0]]
+-3*x^4 - 4*x^3 - 2*x^2 + 1 upper 0 torsion 3 affine [[0, 1], [0, -1], [-1, 0]]
+-7*x^4 - 12*x^3 - 6*x^2 - 4*x + 1 upper 0 torsion 4 affine [[-1, 2], [-1, -2], [0, 1], [0, -1]]
+-3*x^4 + 4*x^3 + 6*x^2 + 4*x + 1 upper 0 torsion 2 affine [[0, 1], [0, -1]]
+
+jac
+model x^5 + 10*x^4 + 16*x^3 - 64*x^2 - 256*x - 256 square-norm classes 32
+place 0 starting subgroup 2 expected 2
+remaining 16
+place 2 starting subgroup 2 expected 8
+add local x -49 size 4
+add local x -44 size 8
+remaining 4
+rank upper one, global two-torsion dimension 1
+model x^5 + 12*x^4 + 30*x^3 + 92*x^2 + 9*x square-norm classes 256
+place 0 starting subgroup 1 expected 2
+add local x -9 size 2
+remaining 128
+place 2 starting subgroup 4 expected 16
+add local x -49 size 8
+add local x -39 size 16
+remaining 8
+rank upper one, global two-torsion dimension 2
+model x^5 - 48*x^4 + 936*x^3 - 9504*x^2 + 41472*x - 62208 square-norm classes 128
+place 0 starting subgroup 2 expected 2
+remaining 64
+place 2 starting subgroup 2 expected 8
+add local x -47 size 4
+add local x -44 size 8
+remaining 8
+place 3 starting subgroup 2 expected 2
+remaining 8
+place 11 starting subgroup 2 expected 4
+add local x -50 size 4
+remaining 4
+rank upper one, global two-torsion dimension 1
+
+chabauty
+p 7 order 30 i 14 u x^2 + 4*x + 6 h 2*x + 5 du/p 2*x + 5 direction 0 3
+points 8 annihilator zeros [(0 : 1 : 0)]
+Jacobian order 60 index 1
+remaining discs [('(0 : 1 : 0)', (0, 0)), ('(1 : 5 : 1)', (19, 0)), ('(1 : 2 : 1)', (11, 0))]
+p 11 order 34 i 15 u x^2 + 10*x + 10 h 4 du/p 4*x + 3 direction 5 6
+points 12 annihilator zeros []
+Jacobian order 136 index 2
+remaining discs [('(8 : 7 : 1)', (22, 1)), ('(8 : 4 : 1)', (12, 1))]
+p 7 order 24 i 10 u x^2 + 3*x + 2 h 6*x du/p 2*x + 1 direction 5 1
+points 8 annihilator zeros []
+eight distinct rational lifts account for all discs
+p 5 order 38 i 18 u x^2 + x + 3 h 2 du/p 2*x + 1 direction 2 4
+points 7 annihilator zeros []
+third curve plus conic leaves only infinity and (4,+/-16)
+
+three
+rational d 3 rank [0, 0, 0, []] torsion [2, [2], [[0, 0]]]
+rational d -1 rank [0, 0, 0, []] torsion [2, [2], [[0, 0]]]
+base 1 c -2*w - 2 B -56*w - 96
+first isogeny image contained in [1, w + 3, -2*w - 3, -3*w - 5]
+dual excluded w + 1 valuation at tie {11}
+dual excluded 5*w + 9 valuation at tie {11}
+dual isogeny image contained in [1, 2*w + 3] rank upper 1
+H = 34 P; z(H)/5 mod 25 (3, 13)
+base 1 p 5 unit residues {1} zero possible True pole possible False
+linear mod 25 (7, 11) quadratic mod 5 (3, 0) T leading mod 5 (3, 4)
+base -3 c 6*w - 18 B -216*w
+first isogeny image contained in [1, w + 3, -2*w - 3, -3*w - 5]
+dual excluded w + 1 valuation at tie {11}
+dual excluded 5*w + 9 valuation at tie {11}
+dual isogeny image contained in [1, 2*w + 3] rank upper 1
+H = 3 P; z(H)/5 mod 25 (4, 13)
+base -3 p 5 unit residues {2} zero possible False pole possible False
+linear mod 25 (24, 5) quadratic mod 5 (1, 3) T leading mod 5 (0, 1)
+base -3 p 13 unit residues {10} zero possible False pole possible False
+w = 9 mod 13, reduced P (9 : 9 : 1) order 5
+
+links
+generic j functions 13 multiplicities [2, 2, 2, 4, 4, 4, 4, 8, 8, 8, 8, 8, 8] constants [(1728, 2)]
+shared norms on controls by (z odd, gcd > 2) {(0, True): 110, (1, True): 54, (0, False): 28, (1, False): 4}
+shared D,z,k and abscissa ratio, all 2 x 2 x 70 non-torsion
+incompatible central edges, norms 33625 30244 product square False
+shared gcds (1, 1, 29) (1, 21, 20) product of m = 2 * 3045 ^2
+row 0 D digits 15 m 609 d 58 non-torsion [70, 70]
+row 1 D digits 21 m 145 d 29 non-torsion [70, 70]
+row 2 D digits 73 m 210 d 1 non-torsion [70, 70]
+distinct global scale classes and failed sum of squared ratios, as expected

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-B",
+    "/home/researcher/cuboid_structural_gpu/20260913/source/test_gpu_pair_oracle.py",
+    "--run-gpu",
+    "--library",
+    "/home/researcher/cuboid_structural_gpu/20260913/lib/libgpu_pair_fleet.so",
+    "--device",
+    "0"
+  ],
+  "elapsed_seconds": 0.5762300870001127,
+  "returncode": 0,
+  "stderr_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/rtx5070ti/kernel_oracle.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/rtx5070ti/kernel_oracle.stdout",
+  "stdout_sha256": "cf49fad5c788c27505ecc11870951bffa0a7d5c106f9414dd1d4dfab8ec520d3",
+  "timed_out": false
+}

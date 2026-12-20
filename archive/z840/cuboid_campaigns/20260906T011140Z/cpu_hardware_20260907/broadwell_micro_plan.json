@@ -1,0 +1,52 @@
+{
+  "jobs": [
+    {
+      "label": "matchedkeys_avx2_r0",
+      "binary": "simd_variants/matched_keys/avx2_broadwell_keys",
+      "sha256": "c09faaeec39b2676afe4c75bc600b18ed1bd9021161836bf6704e1b112a971d9",
+      "args": [
+        "10000"
+      ]
+    },
+    {
+      "label": "matchedkeys_scalar_r0",
+      "binary": "simd_variants/matched_keys/scalar_broadwell_keys",
+      "sha256": "53a37739054279f6b8a41d58b2a2320a802c92364b52b2ae28dc74488617209b",
+      "args": [
+        "10000"
+      ]
+    },
+    {
+      "label": "matchedkeys_scalar_r1",
+      "binary": "simd_variants/matched_keys/scalar_broadwell_keys",
+      "sha256": "53a37739054279f6b8a41d58b2a2320a802c92364b52b2ae28dc74488617209b",
+      "args": [
+        "10000"
+      ]
+    },
+    {
+      "label": "matchedkeys_avx2_r1",
+      "binary": "simd_variants/matched_keys/avx2_broadwell_keys",
+      "sha256": "c09faaeec39b2676afe4c75bc600b18ed1bd9021161836bf6704e1b112a971d9",
+      "args": [
+        "10000"
+      ]
+    },
+    {
+      "label": "matchedkeys_avx2_r2",
+      "binary": "simd_variants/matched_keys/avx2_broadwell_keys",
+      "sha256": "c09faaeec39b2676afe4c75bc600b18ed1bd9021161836bf6704e1b112a971d9",
+      "args": [
+        "10000"
+      ]
+    },
+    {
+      "label": "matchedkeys_scalar_r2",
+      "binary": "simd_variants/matched_keys/scalar_broadwell_keys",
+      "sha256": "53a37739054279f6b8a41d58b2a2320a802c92364b52b2ae28dc74488617209b",
+      "args": [
+        "10000"
+      ]
+    }
+  ]
+}

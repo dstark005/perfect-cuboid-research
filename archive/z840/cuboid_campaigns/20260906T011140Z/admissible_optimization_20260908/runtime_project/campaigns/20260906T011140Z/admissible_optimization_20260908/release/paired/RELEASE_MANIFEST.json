@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "status": "READY_FOR_TRUSTED_HOST_PACKAGING",
+  "release_bundle_sha256": "bd4321158c3c9774a48c5f29697b90c7a6f3e2993c7393c8fe1cb109c66d2421",
+  "frozen_runtime_bundle_sha256": "e720656d2ef6ab9d39619f5dce060f2f31ceb6709c66f4563805262d1b0d12b3",
+  "files": [
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/paired/launch.py",
+      "sha256": "255fe7ec19ee4c4c03be04b914031eb08df129af4a44dad8732c097ed5bba4ec",
+      "bytes": 17818,
+      "mode": "0o644",
+      "role": "release"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/paired/witness_adapter.py",
+      "sha256": "6d9b97f1070dc140a1b1a26735231fb2a8f78684a0377548656a93ad522c7890",
+      "bytes": 9150,
+      "mode": "0o644",
+      "role": "release"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/paired/paired_job.sh",
+      "sha256": "5cffbcbaba50435b5fd27d15c9b698664ff8a437a591dd75a43acb74fa939da9",
+      "bytes": 634,
+      "mode": "0o755",
+      "role": "release"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/paired/review.py",
+      "sha256": "0bb1eedaf10777219fd7d89c9cef08a777bc21e272a1214172bf9ff1afda0230",
+      "bytes": 10108,
+      "mode": "0o644",
+      "role": "release"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/paired/README.md",
+      "sha256": "ddcb8ba0b546d6a47899aece5ddff8ac956391c2b67347e17d80bfb094698a2e",
+      "bytes": 7764,
+      "mode": "0o644",
+      "role": "release"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/paired/profile.json",
+      "sha256": "7d08a44324a741be9b81f295ecf6094a2eddde32cfce36a7d83a5667d40c2663",
+      "bytes": 1014,
+      "mode": "0o644",
+      "role": "release"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/paired/make_manifest.py",
+      "sha256": "28fb6cc17818ec6b346bb78677f28f5f903871c97085b395c4f19844bc289b61",
+      "bytes": 2950,
+      "mode": "0o644",
+      "role": "release"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/paired_search.py",
+      "sha256": "56bbf73ea63410c13baa48431a34e8ef3cb8fb7cce7ae1879a9d98e79271d006",
+      "bytes": 17369,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/paired_core.py",
+      "sha256": "0ecc6260c2b49d282ac82ac51219fc38f8b3154c30fef9b64d4f0e802828e42f",
+      "bytes": 14426,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/paired_ec.py",
+      "sha256": "feae18d91ceb9cb67adb3b2dda8eed796c9932713e793d68d1e800fd773c4d41",
+      "bytes": 4729,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/paired_models.py",
+      "sha256": "5ff29c6dc1aae2d117931b598d1c976b40cb82d8e18d05b80df33685913c9cdb",
+      "bytes": 8333,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/height_certificate.py",
+      "sha256": "30e2f4b5883c51aaa0c60b71c1da069980ac5d660b3423a01e144ab6ddc8baa0",
+      "bytes": 8006,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/sample_17_16.json",
+      "sha256": "fe09b38333894a84a72dc1fcb3497efcc4585219eaa301b58a03f29a7388aa07",
+      "bytes": 3106,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/sample_height_certificates.json",
+      "sha256": "bbb41fc0753433982ccbb32ffd6a702858b26b3319b04200e10a726c12ec1364",
+      "bytes": 11525,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/README.md",
+      "sha256": "d38f7b19ecd295687d0676a4028030d5c35da92bbe5a06ab6cec56b213d84728",
+      "bytes": 9055,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/benchmark.py",
+      "sha256": "8d46ca06bfaa8ce43363a5adf4cfc109a031044185e50fa6b72f8b379a2f7f1c",
+      "bytes": 4781,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/review.py",
+      "sha256": "fe2685c8d84ec602acd1b6cf04906424fdb3abcebc49f947277ad39932df62a4",
+      "bytes": 11562,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/io_review.py",
+      "sha256": "9578152b327aa5438e8d81e46dade206b1c3173edc83b6db46027ee6253e7493",
+      "bytes": 1726,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/make_fixture.py",
+      "sha256": "dc0ae982ebb4c9e3c8b18da1bc47ddb0195ed84050e13d9e251adfb556d0981e",
+      "bytes": 1957,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/freeze.py",
+      "sha256": "5aa3b33c61b8c2c3ca0feb0cd0a6bbda0cbc7ef30094dbf4e11183d4f7b5f6d6",
+      "bytes": 1911,
+      "mode": "0o644",
+      "role": "frozen_runtime"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/paired/SOURCE_MANIFEST.json",
+      "sha256": "32f0cac430d734bc597e71dc512d013567e1c405b41b5250c028640244ff6565",
+      "bytes": 2793,
+      "mode": "0o644",
+      "role": "runtime_manifest"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/paired/TEST_ONLY_RELEASE_REVIEW_4g9a4u1g/result.json",
+      "sha256": "87f5d0096ce831a90c25e75dc4e5fb3866a6a82816f9b4c6237a8b7a33f79801",
+      "bytes": 2340,
+      "mode": "0o644",
+      "role": "validation_evidence"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/code/verify_cuboid_gmp",
+      "sha256": "16e597ae9c36454a5a93055b418af939ee1f4bb1ebc34356afe6cdfe0a132d10",
+      "bytes": 27112,
+      "mode": "0o755",
+      "role": "independent_verifier"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/code/verify_cuboid_gmp.cpp",
+      "sha256": "75245f0a873db9e6842ad6e501c2f71fdeac847f54dd5365b9b62e91d0c523a3",
+      "bytes": 3344,
+      "mode": "0o644",
+      "role": "independent_verifier_source"
+    }
+  ],
+  "recommended_profile": {
+    "schema_version": 1,
+    "profile": "paired_certified_body_subgroup",
+    "recommended_method": "paired",
+    "recommended_height_cap": "required",
+    "body_max": "required explicit positive integer; no inferred odd-edge interval",
+    "coefficient_bound": "derive from the actual supplied rank-one certificates when omitted",
+    "default_config": "paired/sample_17_16.json",
+    "default_height_certificates": "paired/sample_height_certificates.json",
+    "runtime_bundle_sha256": "e720656d2ef6ab9d39619f5dce060f2f31ceb6709c66f4563805262d1b0d12b3",
+    "independent_verifier": "explicit trusted executable path and approved SHA256 supplied per host",
+    "convenience_wrapper": "release/paired/paired_job.sh",
+    "bundled_verifier": "campaigns/20260906T011140Z/code/verify_cuboid_gmp",
+    "bundled_verifier_sha256": "16e597ae9c36454a5a93055b418af939ee1f4bb1ebc34356afe6cdfe0a132d10",
+    "full_Mordell_Weil_basis_certified": false,
+    "campaign_interval_credit": false,
+    "notifications_sent": false,
+    "services_launched": false
+  },
+  "validation": {
+    "status": "PASS",
+    "groups": 16,
+    "result": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/paired/TEST_ONLY_RELEASE_REVIEW_4g9a4u1g/result.json",
+    "no_fake_perfect_cuboid_control": true
+  },
+  "dependencies": {
+    "runtime": "Python3.11+ stdlib (tested3.12)",
+    "live_fibres": "current project data/trackB/live_fibers.txt; preserve authoritative file",
+    "GMP_verifier": "packaged generic executable; approved path/SHA defaults in paired_job.sh, explicit overrides supported"
+  },
+  "preserve_existing": [
+    "CURRENT_ENGINE.json",
+    "CONSTRUCTIVE_ENGINES.json",
+    "data/trackB/live_fibers.txt",
+    "code/kroute/capped.sh",
+    "campaign configs, credentials, receipts, workloads and services"
+  ],
+  "candidate_notifications": "none; outer operator/coordinator owns notification",
+  "campaign_interval_credit": false,
+  "remote_or_GPU_actions_in_this_release": false
+}

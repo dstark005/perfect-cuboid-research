@@ -1,0 +1,34 @@
+Fri Dec 18 08:19:00 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+0dd8bed330bad6570cac84cf57a93afd1abd7230e33a8302248f9b8929a376fc  lakefile.toml
+d42e2c533058423eefe73cfc9cce260d121c650215bb3f9d5222f50c448f7d0d  CuboidSplitCount.lean
+a97c5c0a9108bd884650131ef146b44c0a626aa9747c786e1439c45dcd6d4c91  cuboid_split_count.py
+ebe349e3f23974b9f3b7464fcdc4e613f20f4cff8aa328535a2d236cd2bc8596  cuboid_split_count_run.sh
+CuboidNaturalLifts.lean: OK
+cuboid_natural_lifts.py: OK
+build wall=7.20s user=8.07s sys=1.66s rss=2899484 KiB
+info: CuboidNaturalLifts.lean:110:0: 'Cuboid.NaturalLifts.budgets' depends on axioms: [propext]
+info: CuboidSplitCount.lean:81:0: 'Cuboid.SplitCount.param' depends on axioms: [propext, Quot.sound]
+info: CuboidSplitCount.lean:82:0: 'Cuboid.SplitCount.product' depends on axioms: [propext, Quot.sound]
+info: CuboidSplitCount.lean:83:0: 'Cuboid.SplitCount.monic' depends on axioms: [propext]
+info: CuboidSplitCount.lean:84:0: 'Cuboid.SplitCount.signed' depends on axioms: [propext, Quot.sound]
+info: CuboidSplitCount.lean:85:0: 'Cuboid.SplitCount.mixed' depends on axioms: [propext, Quot.sound]
+info: CuboidSplitCount.lean:86:0: 'Cuboid.SplitCount.tangent' depends on axioms: [propext, Quot.sound]
+info: CuboidSplitCount.lean:87:0: 'Cuboid.SplitCount.duplicate' depends on axioms: [propext, Quot.sound]
+info: CuboidSplitCount.lean:88:0: 'Cuboid.SplitCount.height_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSplitCount.lean:89:0: 'Cuboid.SplitCount.prices' depends on axioms: [propext]
+Build completed successfully (2144 jobs).
+primitive models with split cubic 12212 tangent exceptions {(0, 0): 2, (0, 1): 2, (1, 0): 2, (1, 1): 2}
+map degree 4 m 5 columns 12 valuation 67
+map degree 16 m 5 columns 48 valuation 1210
+map degree 4 m 6 columns 12 valuation 67
+map degree 16 m 6 columns 48 valuation 1210
+map degree 4 m 7 columns 12 valuation 67
+map degree 16 m 7 columns 48 valuation 1210
+rational duplication controls 27
+large map degree 72057594037927936 columns 374144419156711147060143317175368525089512768929792 only scalar estimates computed
+all split curve checks passed
+wall=13.91s user=22.51s sys=0.22s rss=204660 KiB

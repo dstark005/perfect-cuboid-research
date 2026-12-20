@@ -1,0 +1,24 @@
+  153/3077 chunks, 79s, m done=74542, screened=140,519,756,742, solved=272,630,723
+  306/3077 chunks, 138s, m done=149135, screened=303,845,123,292, solved=560,984,656
+  459/3077 chunks, 194s, m done=223720, screened=455,182,175,106, solved=839,991,303
+  612/3077 chunks, 251s, m done=298309, screened=604,691,342,694, solved=1,114,884,142
+  765/3077 chunks, 305s, m done=372894, screened=748,108,349,322, solved=1,384,408,499
+  918/3077 chunks, 359s, m done=447485, screened=894,085,487,586, solved=1,651,117,962
+  1071/3077 chunks, 411s, m done=522070, screened=1,030,939,565,418, solved=1,911,455,678
+  1224/3077 chunks, 457s, m done=596658, screened=1,156,611,768,810, solved=2,159,765,098
+  1377/3077 chunks, 505s, m done=671244, screened=1,290,507,741,294, solved=2,412,251,685
+  1530/3077 chunks, 550s, m done=745837, screened=1,406,517,524,508, solved=2,649,031,558
+  1683/3077 chunks, 592s, m done=820419, screened=1,519,667,453,112, solved=2,880,359,527
+  1836/3077 chunks, 632s, m done=895010, screened=1,621,057,221,192, solved=3,099,506,872
+  1989/3077 chunks, 670s, m done=969596, screened=1,723,577,476,740, solved=3,316,040,573
+  2142/3077 chunks, 704s, m done=1044183, screened=1,813,123,423,416, solved=3,519,099,400
+  2295/3077 chunks, 736s, m done=1118767, screened=1,897,922,794,392, solved=3,712,927,131
+  2448/3077 chunks, 766s, m done=1193360, screened=1,973,199,016,560, solved=3,894,931,093
+  2601/3077 chunks, 791s, m done=1267948, screened=2,039,524,118,250, solved=4,063,535,514
+  2754/3077 chunks, 811s, m done=1342531, screened=2,092,142,888,688, solved=4,213,148,010
+  2907/3077 chunks, 828s, m done=1417122, screened=2,132,618,524,608, solved=4,341,668,337
+  3060/3077 chunks, 835s, m done=1491707, screened=2,153,971,100,724, solved=4,430,075,077
+odd m in [3,3000000] (full): 1499999 values; quadratics screened 2,155,545,819,936; survivors solved exactly 4,437,912,216; integer roots 1,068,452,797; A=1 triples 66,659; wall 836s on 77 workers
+  prime-square roots with p not | m: small regime 0, large regime (A=1) 0; lemma violations 0
+verified perfect cuboids: 0
+CERTIFICATE: no primitive perfect cuboid has odd edge m*p for any odd m in [3,3000000] and any prime p not | m (all p)

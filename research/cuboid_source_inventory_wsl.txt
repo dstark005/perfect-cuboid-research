@@ -1,0 +1,39 @@
+Archive wsl under /home/researcher
+Root | nondependency files | scanned source/text files <=3MB | source manifest SHA256
+cnsieve 6 5 d9d49801a54631954baa986454db2bdbec92ca3b0b6d32304af1846b627cf23c
+cuboid_campaigns 15516 342 b85598fb0e3fd77f0a6841efc1d9f2da094c07b1de350b5715e93b949f68d55c
+cuboid_hunt_dgame 109 27 d5b7cc6e95c6084f71136df385617e8b746e9904bba225617810855ddd36bc4f
+cuboid_ryzen 599 304 3c2f0585313ac8217d2a0d25b809f5e86ab3d5a9dd27b4146fe57f623e25f5f8
+cuboid_structural_gpu 79863 21 c3e7f8cf02631dd79b6fc8cc942711cc4dfc0093e1ab8a4ef965dd760e6c74af
+cuboid_training 6624 61 ae59be56ea679cffad2b5c643985f4b810f0c6d6367a1366b822ad7d15e62b2c
+pc1000 162 61 6672bedb2fd9f06419d7dc32a4f2c8ecc837dc8997244352a79c905da65b5036
+perfect_cuboid_1000 333 217 f4505c592954d60c0103876ec2d1480cf694b73e04f451b01a603b04bf80cb8d
+ugsieve 21 13 6bfde70726e5c98da3fbbc8bba9d70e1bb1d9b9ce4c8cbbd8b9457b554dc21dd
+Unique source/text hashes 764 matching documents {'trackF': 20, 'trackD': 7}
+track D perfect_cuboid_1000/OPEN_QUESTIONS.md
+track D perfect_cuboid_1000/STATE.md
+track D perfect_cuboid_1000/attempts/0014/notes.md
+track D perfect_cuboid_1000/attempts/0015/notes.md
+track D perfect_cuboid_1000/attempts/0016/notes.md
+track D perfect_cuboid_1000/attempts/0017/notes.md
+track D perfect_cuboid_1000/code/fiber_exact_search.py
+track F perfect_cuboid_1000/CLAIMS.md
+track F perfect_cuboid_1000/OPEN_QUESTIONS.md
+track F perfect_cuboid_1000/RUNNING_JOBS.md
+track F perfect_cuboid_1000/STATE.md
+track F perfect_cuboid_1000/attempts/0003/notes.md
+track F perfect_cuboid_1000/attempts/0009/notes.md
+track F perfect_cuboid_1000/attempts/0013/notes.md
+track F perfect_cuboid_1000/attempts/0017/notes.md
+track F perfect_cuboid_1000/attempts/0018/notes.md
+track F perfect_cuboid_1000/attempts/0020/notes.md
+track F perfect_cuboid_1000/attempts/0021/notes.md
+track F perfect_cuboid_1000/attempts/0022/notes.md
+track F perfect_cuboid_1000/attempts/0023/notes.md
+track F perfect_cuboid_1000/attempts/0024/notes.md
+track F perfect_cuboid_1000/code/rootnumber_uv_sage.py
+track F perfect_cuboid_1000/code/trackF_batch.py
+track F perfect_cuboid_1000/code/trackF_fiber_setup.gp
+track F perfect_cuboid_1000/code/trackF_sieve.py
+track F perfect_cuboid_1000/data/attempt_0023/e0_vs_epq_conductor.txt
+track F perfect_cuboid_1000/reconstructions/2026-08-22_0229Z_reconstruction.md

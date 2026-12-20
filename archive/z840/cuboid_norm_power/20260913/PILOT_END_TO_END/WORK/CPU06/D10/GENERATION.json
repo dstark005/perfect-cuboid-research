@@ -1,0 +1,49 @@
+{
+  "N": 16474,
+  "elapsed_seconds": 0.1991930566728115,
+  "engine_sha256": "7be4b1358a809d9edc35e6a84f66090cb8fc05283df0055f99c6ba6723f6e815",
+  "evaluation_points": [
+    1000003,
+    1000004
+  ],
+  "fingerprint_modulus": 2305843009213693951,
+  "fingerprint_sha256": "c1ce6852979304a70267807bbdd5b76e6d6b84bdf59b38c265755f5c837c1669",
+  "pairs_expected": 135688101,
+  "parameters": {
+    "D": 10,
+    "E": 8,
+    "common_L": 6,
+    "format_version": 1,
+    "lambdas": [
+      "1/3",
+      "1/2",
+      "2/3",
+      "1",
+      "3/2",
+      "2",
+      "3"
+    ],
+    "shifts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "target": {
+      "coefficients": [
+        -2,
+        0,
+        1
+      ],
+      "kind": "quadratic"
+    },
+    "target_discriminant": 8,
+    "target_exponent": 10
+  },
+  "scope": "Necessary projection for same-label pure target-power polynomial identities; no odd-edge interval coverage",
+  "status": "COMPLETE_FINGERPRINT_GENERATION"
+}

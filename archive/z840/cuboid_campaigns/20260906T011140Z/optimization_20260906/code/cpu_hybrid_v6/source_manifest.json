@@ -1,0 +1,18 @@
+{
+  "scope": "current-domain x<2^47 output preservation: pre-wait GPU flush, per-record mutex, SIGPIPE handling, private UNVERIFIED GPU batch backup; no math/kernel changes",
+  "input_sha256": {
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v5/campaign_cpu_hybrid.cu": "99f363bef60c64d9aad8ddcac5f757a6f80b02f9a8c68454d269607a6f4966f8",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v5/campaign_cpu_pool.hpp": "1b94d200a2b03d642f91e8f61343c7a48222b35865cc638f1dc78d2f9ae622e3",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v5/campaign_hypotenuse_library.hpp": "b9b02084a03c948176e240b494db1c412f08de51d05033af5171934e6fa51647",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v5/campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+  },
+  "file_sha256": {
+    "campaign_cpu_hybrid.cu": "6aee62720e20b165d9ce388eb0762055c73ae9ba61ebb4a0d6324dcda925f2bb",
+    "campaign_cpu_pool.hpp": "1b94d200a2b03d642f91e8f61343c7a48222b35865cc638f1dc78d2f9ae622e3",
+    "campaign_hypotenuse_library.hpp": "844044657d8a607f2fe8d1b0b42ccaeaf40247e5badd17b9c33546a6960b5183",
+    "campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+  },
+  "bundle_sha256": "f14e649f03a217dbd8cebf8000fc2568d661624f9f98e84a99c39e99482d589f",
+  "bundle_hash_definition": "SHA256 of compact sorted-key JSON mapping four filenames to file SHA256",
+  "status": "staged; no GPU execution by author"
+}

@@ -1,0 +1,33 @@
+{
+ "objects": 1471,
+ "rejected_by_exact_check": 0,
+ "by_kind": {
+  "E": 187,
+  "F": 499,
+  "B": 635,
+  "I": 150
+ },
+ "rule_compatible": 880,
+ "beyond_matson_smallest_edge": 838,
+ "odd_edge_beyond_project": 32,
+ "body_beyond_yoyo_perfect": 2,
+ "beyond_all_bounds": 2,
+ "compatible_and_beyond_all": 1,
+ "by_source": {
+  "hunt_near": 1066,
+  "hunt_filler": 399,
+  "hunt_mid": 1,
+  "hunt_gpu": 5
+ },
+ "excluded_by": {
+  "19_divides_no_edge": 235,
+  "imaginary_edge": 150,
+  "nine_divides_no_edge": 36,
+  "E8_no_edge_divisible_by_16": 55,
+  "11_divides_no_edge": 16,
+  "7_divides_no_edge": 73,
+  "saunderson_family": 14,
+  "5_divides_no_edge": 9,
+  "C412_exp1_prime_cofactor_le_3e6:odd": 3
+ }
+}

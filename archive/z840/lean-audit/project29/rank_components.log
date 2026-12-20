@@ -1,0 +1,3 @@
+  ***   Warning: new maximum stack size = 536870912 (512.000 Mbytes).
+model -1 local points 1080 orders odd / twice odd / divisible by four [315, 315, 450] max v2 5
+model 1 local points 1200 orders odd / twice odd / divisible by four [350, 350, 500] max v2 5

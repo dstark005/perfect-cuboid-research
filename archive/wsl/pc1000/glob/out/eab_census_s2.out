@@ -1,0 +1,94 @@
+[0;31m  ***   Warning: new stack size = 2000000000 (1907.349 Mbytes).[0m
+t=52/101 E_ab 2..2 (s=0) E_ba 0..2 (s=0) both positive/undetermined
+t=68/101 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=98/101 E_ab 0..0 (s=2) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=19/102 E_ab 1..1 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=49/102 E_ab 0..0 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=53/102 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=67/102 E_ab 0..0 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=18/103 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=44/103 E_ab 2..2 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=54/103 E_ab 0..0 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=66/103 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=98/103 E_ab 0..0 (s=0) E_ba 1..1 (s=0) SETTLED (rank-0 factor)
+t=17/104 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=43/104 E_ab 1..1 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=49/104 E_ab 2..2 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=55/104 E_ab 0..0 (s=2) E_ba 1..1 (s=2) SETTLED (rank-0 factor)
+t=16/105 E_ab 1..1 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=64/105 E_ab 0..0 (s=2) E_ba 0..2 (s=0) SETTLED (rank-0 factor)
+t=15/106 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=41/106 E_ab 1..1 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=49/106 E_ab 1..1 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=57/106 E_ab 1..1 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=63/106 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=14/107 E_ab 0..0 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=40/107 E_ab 1..1 (s=0) E_ba 1..3 (s=0) both positive/undetermined
+t=58/107 E_ab 0..0 (s=2) E_ba 1..1 (s=0) SETTLED (rank-0 factor)
+t=62/107 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=98/107 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=13/108 E_ab 1..3 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=49/108 E_ab 1..1 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=59/108 E_ab 1..1 (s=2) E_ba 1..1 (s=0) both positive/undetermined
+t=61/108 E_ab 0..0 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=12/109 E_ab 0..0 (s=0) E_ba 2..2 (s=0) SETTLED (rank-0 factor)
+t=38/109 E_ab 1..1 (s=0) E_ba 2..2 (s=0) both positive/undetermined
+t=60/109 E_ab 0..0 (s=2) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=98/109 E_ab 2..2 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=37/110 E_ab 2..2 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=49/110 E_ab 0..0 (s=0) E_ba 2..2 (s=0) SETTLED (rank-0 factor)
+t=59/110 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=61/110 E_ab 1..1 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=10/111 E_ab 1..1 (s=2) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=58/111 E_ab 2..2 (s=0) E_ba 2..2 (s=0) both positive/undetermined
+t=62/111 E_ab 0..0 (s=2) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=98/111 E_ab 0..0 (s=0) E_ba 1..1 (s=0) SETTLED (rank-0 factor)
+t=9/112 E_ab 0..0 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=57/112 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=8/113 E_ab 1..1 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=34/113 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=56/113 E_ab 0..0 (s=0) E_ba 1..1 (s=0) SETTLED (rank-0 factor)
+t=64/113 E_ab 0..0 (s=2) E_ba 1..1 (s=0) SETTLED (rank-0 factor)
+t=98/113 E_ab 0..0 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=7/114 E_ab 0..0 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=49/114 E_ab 1..1 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=55/114 E_ab 1..1 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=65/114 E_ab 0..0 (s=0) E_ba 1..1 (s=2) SETTLED (rank-0 factor)
+t=6/115 E_ab 1..1 (s=2) E_ba 1..1 (s=0) both positive/undetermined
+t=32/115 E_ab 1..1 (s=0) E_ba 1..1 (s=2) both positive/undetermined
+t=54/115 E_ab 0..0 (s=0) E_ba 1..1 (s=0) SETTLED (rank-0 factor)
+t=66/115 E_ab 0..0 (s=0) E_ba 1..1 (s=2) SETTLED (rank-0 factor)
+t=98/115 E_ab 0..2 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=5/116 E_ab 0..0 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=31/116 E_ab 1..1 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=49/116 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=53/116 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=67/116 E_ab 1..1 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=4/117 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=68/117 E_ab 0..0 (s=2) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=98/117 E_ab 1..1 (s=0) E_ba 0..2 (s=0) both positive/undetermined
+t=3/118 E_ab 0..0 (s=2) E_ba 1..1 (s=0) SETTLED (rank-0 factor)
+t=29/118 E_ab 0..0 (s=0) E_ba 2..2 (s=0) SETTLED (rank-0 factor)
+t=49/118 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=51/118 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=69/118 E_ab 0..0 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=2/119 E_ab 0..0 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=50/119 E_ab 0..0 (s=0) E_ba 0..2 (s=0) SETTLED (rank-0 factor)
+t=1/120 E_ab 1..1 (s=0) E_ba 0..2 (s=0) both positive/undetermined
+t=49/120 E_ab 1..1 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=71/120 E_ab 0..2 (s=0) E_ba 2..4 (s=0) both positive/undetermined
+t=2/121 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=4/121 E_ab 0..2 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=6/121 E_ab 1..1 (s=2) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=8/121 E_ab 0..0 (s=0) E_ba 1..1 (s=0) SETTLED (rank-0 factor)
+t=10/121 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=12/121 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=14/121 E_ab 1..1 (s=0) E_ba 0..2 (s=0) both positive/undetermined
+t=16/121 E_ab 1..3 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+t=18/121 E_ab 1..1 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=20/121 E_ab 0..0 (s=0) E_ba 1..1 (s=0) SETTLED (rank-0 factor)
+t=24/121 E_ab 0..2 (s=0) E_ba 0..2 (s=0) both positive/undetermined
+t=26/121 E_ab 1..1 (s=0) E_ba 0..0 (s=0) SETTLED (rank-0 factor)
+t=28/121 E_ab 1..1 (s=0) E_ba 1..1 (s=0) both positive/undetermined
+t=30/121 E_ab 1..1 (s=0) E_ba 0..0 (s=2) SETTLED (rank-0 factor)
+DONE settled 55

@@ -1,0 +1,98 @@
+Fri Dec 18 06:17:34 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+bd9425d9d537392123d80647679594ca838bb0d051d3faa4d1180f2f5b0c8795  lakefile.toml
+aa53ba92f9deac73ba48855e32b32b74cf631360d13c2affd0119cc4099c76c9  CuboidSharedIndex.lean
+85b4a27fad61c5529e7ed76833ccbc56c8a713da630e51b89fd050c8b41f59ed  cuboid_shared_index.py
+9edcc829ac976d649a3200c10e817c46d6790e1fb839bda79f0cfc8e8f873a2e  cuboid_shared_index_run.sh
+CuboidSignedResidual.lean: OK
+CuboidRotationIndex.lean: OK
+cuboid_rotation_index.py: OK
+CuboidSharedABC.lean: OK
+CuboidMixedSpan.lean: OK
+cuboid_shared_abc.py: OK
+CuboidQuotientGrid.lean: OK
+CuboidComplement.lean: OK
+CuboidConicCount.lean: OK
+CuboidPowerGrid.lean: OK
+cuboid_quotient_grid.py: OK
+info: CuboidSharedIndex.lean:239:0: 'Cuboid.SharedIndex.wide_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:240:0: 'Cuboid.SharedIndex.narrow_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:241:0: 'Cuboid.SharedIndex.signed_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:242:0: 'Cuboid.SharedIndex.trace_144' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:243:0: 'Cuboid.SharedIndex.trace_1024' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:244:0: 'Cuboid.SharedIndex.index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:245:0: 'Cuboid.SharedIndex.numerical_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:246:0: 'Cuboid.SharedIndex.signed_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:247:0: 'Cuboid.SharedIndex.smaller_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:248:0: 'Cuboid.SharedIndex.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:249:0: 'Cuboid.SharedIndex.exceptional_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:250:0: 'Cuboid.SharedIndex.three_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:251:0: 'Cuboid.SharedIndex.three_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:252:0: 'Cuboid.SharedIndex.sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:253:0: 'Cuboid.SharedIndex.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:254:0: 'Cuboid.SharedIndex.score_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:255:0: 'Cuboid.SharedIndex.score_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:256:0: 'Cuboid.SharedIndex.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:257:0: 'Cuboid.SharedIndex.large_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:258:0: 'Cuboid.SharedIndex.small_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:259:0: 'Cuboid.SharedIndex.small_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:260:0: 'Cuboid.SharedIndex.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:261:0: 'Cuboid.SharedIndex.repeated_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:262:0: 'Cuboid.SharedIndex.fourth_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:263:0: 'Cuboid.SharedIndex.eighth_reduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:264:0: 'Cuboid.SharedIndex.two_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:265:0: 'Cuboid.SharedIndex.first_half_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:266:0: 'Cuboid.SharedIndex.no_more_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:267:0: 'Cuboid.SharedIndex.two_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:268:0: 'Cuboid.SharedIndex.quarter_to_half' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedIndex.lean:269:0: 'Cuboid.SharedIndex.quarter_to_kernel' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedIndex.lean:270:0: 'Cuboid.SharedIndex.plus_minus' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedIndex.lean:271:0: 'Cuboid.SharedIndex.eighth_cases' does not depend on any axioms
+info: CuboidSharedIndex.lean:272:0: 'Cuboid.SharedIndex.eighth_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:273:0: 'Cuboid.SharedIndex.eighth_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedIndex.lean:274:0: 'Cuboid.SharedIndex.torsion_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2139 jobs).
+columns, X, Y, offset, modulus: (96480, 11001400, 8294600, 24460360, 8294600)
+columns, X, Y, offset, modulus: (27, 31, 23, 112, 23)
+minimum margins first, second, end-linear, second-linear, lattice, d, e
+31480687/10000 4283695719/10000 52817/250000 1337/62500 53071/1000000 21483/2000000 159483/2000000
+quadratic quotient minimum margins for k = 0 through 7
+7528/15625 4928/15625 96563/500000 57497/500000 20249/250000 22783/250000 72701/500000 121903/500000
+nonzero quotient checks 29 scalar bit range 1456 4764
+all quotient grid controls passed
+wall=1.72s user=10.41s sys=0.19s rss=219200 KiB
+signed matrices with strict cost below 10 {'index 2': 160, 'index 1': 120, 'index 4': 40}
+minimum costs for small Smith data [((1, 1), 2), ((2, 1), 4), ((3, 1), 10), ((4, 1), 10), ((4, 2), 8), ((5, 1), 10)]
+every good prime below 500 has a shift 91 disjoint witness shifts [(3, ['U']), (17, ['O'])]
+archive diagnostics {'two-face controls': 98, 'max basis prime': 71, 'test directions': 949, 'max witness prime': 83} cosine indices above trigger {4: 11, 2: 62}
+q 21 tower input 1376258 log growth floor 242837/300000
+q 41 tower input 2686978 log growth floor 3699719/4100000
+q 144 tower input 9437186 log growth floor 6999499/7200000
+all rotation index controls passed
+wall=4.36s user=12.91s sys=0.24s rss=223324 KiB
+quadratic signed-sum checks 392 on 98 two-face controls
+order 2 directions 3 LP minimum 4 {(0, 0, 1): 6, (0, 1, 1): 6, (1, 1, 1): 4}
+order 3 directions 3 LP minimum 10 {(0, 0, 1): 11, (0, 1, 1): 10, (1, 1, 1): 18}
+order 4 directions 6 LP minimum 8 {(0, 0, 1): 18, (0, 1, 1): 18, (0, 1, 2): 8, (1, 1, 1): 16, (1, 1, 2): 10, (1, 2, 2): 10}
+order 5 directions 5 LP minimum 10 {(0, 0, 1): 27, (0, 1, 1): 26, (0, 1, 2): 11, (1, 1, 1): 50, (1, 1, 2): 10}
+order 7 directions 7 LP minimum 10 {(0, 0, 1): 51, (0, 1, 1): 50, (0, 1, 2): 82/5, (1, 1, 1): 98, (1, 1, 2): 98/5, (1, 1, 3): 98/5, (1, 2, 3): 10}
+order 8 directions 14 LP minimum 13 {(0, 0, 1): 66, (0, 1, 1): 66, (0, 1, 2): 20, (0, 1, 3): 18, (0, 1, 4): 20, (1, 1, 1): 64, (1, 1, 2): 22, (1, 1, 3): 16, (1, 1, 4): 34, (1, 2, 2): 22, (1, 2, 3): 13, (1, 2, 4): 13, (1, 3, 4): 18, (1, 4, 4): 34}
+order 11 directions 11 LP minimum 154/9 
+order 13 directions 15 LP minimum 18 
+order 17 directions 21 LP minimum 374/19 
+order 19 directions 25 LP minimum 238/11 
+order 23 directions 33 LP minimum 2362/97 
+abstract index 3 signed costs [10, 10, 6, 6]
+abstract index 4 signed costs [8, 8, 8, 8]
+independent rational control N 1254 abscissas -912 -528 -171
+2-part 1 halves [] quarter partners []
+2-part 2 halves [(1, 0, 0)] quarter partners []
+2-part 4 halves [(0, 1, 0), (1, 0, 0), (1, 1, 0)] quarter partners []
+2-part 4 halves [(1, 0, 0)] quarter partners [1]
+2-part 2 halves [(1, 1, 1)] quarter partners []
+six nonconstant first-class patterns, one triple requiring square W
+all shared index controls passed
+wall=16.63s user=25.16s sys=0.30s rss=225764 KiB

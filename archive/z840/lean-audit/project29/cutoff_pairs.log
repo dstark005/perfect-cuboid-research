@@ -1,0 +1,7 @@
+empty nonzero-square pair tables through 150 [3, 5, 7, 11, 13, 19, 29, 37, 61] product 18672759105
+prime 29 ordered squares and only possible flat entry [((1, 5, 24), 1), ((1, 6, 23), 1)]
+prime 37 ordered squares and only possible flat entry [((1, 10, 27), 1), ((1, 11, 26), 1)]
+prime 61 ordered squares and only possible flat entry [((1, 4, 57), 1), ((1, 13, 48), 1), ((1, 14, 47), 1), ((1, 15, 46), 1), ((4, 16, 42), 42), ((5, 15, 42), 15), ((16, 49, 58), 16), ((20, 46, 57), 57)]
+positive rational parameter pairs, exact squared recovery 8818
+through 61 places 18 height bits of squared edges [6955, 10116, 4426] global square flags [False, False, False, False, False, False] all six lengths and all three parameters local squares
+through 997 places 168 height bits of squared edges [121614, 176892, 77391] global square flags [False, False, False, False, False, False] all six lengths and all three parameters local squares

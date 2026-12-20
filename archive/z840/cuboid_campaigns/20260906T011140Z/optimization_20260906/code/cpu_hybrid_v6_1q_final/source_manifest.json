@@ -1,0 +1,130 @@
+{
+  "status": "STAGED_CPU_COMPILE_PENDING_GPU_TESTS_REQUIRED",
+  "GPU_executed": false,
+  "coverage_credited": false,
+  "source_dir": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6",
+  "output_dir": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6_1q_final",
+  "input_sha256": {
+    "campaign_cpu_hybrid.cu": "6aee62720e20b165d9ce388eb0762055c73ae9ba61ebb4a0d6324dcda925f2bb",
+    "campaign_cpu_pool.hpp": "1b94d200a2b03d642f91e8f61343c7a48222b35865cc638f1dc78d2f9ae622e3",
+    "campaign_hypotenuse_library.hpp": "844044657d8a607f2fe8d1b0b42ccaeaf40247e5badd17b9c33546a6960b5183",
+    "campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+  },
+  "file_sha256": {
+    "campaign_cpu_hybrid.cu": "1a4a98bac935202c1ae9f7f5cf80463ec33e3094835c67fbdd65ae8a1f65a76c",
+    "campaign_cpu_pool.hpp": "1b94d200a2b03d642f91e8f61343c7a48222b35865cc638f1dc78d2f9ae622e3",
+    "campaign_hypotenuse_library.hpp": "62614d8430f57d344f9dc4979c45452d80f0a08bdaa8104c6d646be243b2de73",
+    "campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+  },
+  "bundle_sha256": "eaecac27e06f28a2beaca844c290bc76722bcea569f9be3cbaf665436edbef1e",
+  "bundle_hash_definition": "SHA256 of compact sorted-key JSON mapping four filenames to file SHA256 values",
+  "generator_sha256": {
+    "make_cpu_hybrid_1q_v6_final": "03a08486e61c8550f2652c5de642baa03d61d67e2fa15907c3e0d6699c97d8e5",
+    "make_capacity_variant": "698e307ee1acc64b4c760d8c27e3df887c3ef059b1ca4c3843b87868183ec202",
+    "make_adaptive_capacity_variant": "9ebc90541bc975954c62cc38be7708e285fe56cfb36ad42f7778a4ec3e206edb"
+  },
+  "exclusive_x_limit": 1125899906842624,
+  "natural_leg_bits": 99,
+  "residue_chunks": 7,
+  "max_partners": 482233,
+  "adaptive_small_arena_through_exclusive_end": 100179964819935,
+  "small_arena_partners": 262144,
+  "large_arena_partners": 524288,
+  "probe_producers_saturating": 4,
+  "pre_stage_overflow_checks": 4,
+  "giant_launch_paths": 2,
+  "quiet_retry_branch_text_unchanged": true,
+  "pool_and_uint256_byte_identical": true,
+  "GPU_emitted_before_CPU_wait": true,
+  "shared_protocol_mutex_preserved": true,
+  "SIGPIPE_initialization_preserved": true,
+  "complete_GPU_batch_backup_preserved": true,
+  "representation_cap": 1000000,
+  "representation_cap_uniform_sufficiency_proved": false,
+  "CPU_guard_changes": [
+    "two domain guards",
+    "zero factor rejected",
+    "certified partner bound"
+  ],
+  "capacity_generator_anchors": [
+    {
+      "anchor": "#define MAXF   12",
+      "count": 1
+    },
+    {
+      "anchor": "#define NALL (NQ+NM+2)",
+      "count": 1
+    },
+    {
+      "anchor": "[NALL][6]",
+      "count": 2
+    },
+    {
+      "anchor": "uint c[6]; leg_chunks(lo,hi,c);",
+      "count": 1
+    },
+    {
+      "anchor": "  uint h=(uint)hi % q, l1=((uint)(lo>>32)) % q, l0=((uint)lo) % q;\n  return (h*R64 + l1*R32 + l0) % q;",
+      "count": 1
+    },
+    {
+      "anchor": "  c[0]=(uint)(lo&0xffff); c[1]=(uint)((lo>>16)&0xffff); c[2]=(uint)((lo>>32)&0xffff); c[3]=(uint)((lo>>48)&0xf",
+      "count": 1
+    },
+    {
+      "anchor": "c[0]*R[0]+c[1]*R[1]+c[2]*R[2]+c[3]*R[3]+c[4]*R[4]+c[5]*R[5]",
+      "count": 1
+    },
+    {
+      "anchor": "for(int j=0;j<6;j++)",
+      "count": 2
+    },
+    {
+      "anchor": "uint c[6]={(uint)(lo&0xffff),(uint)((lo>>16)&0xffff),(uint)((lo>>32)&0xffff),(uint)((lo>>48)&0xffff),(uint)(hi",
+      "count": 1
+    },
+    {
+      "anchor": "u64 hi=(u64)(rand()&0x1fffffff);",
+      "count": 2
+    },
+    {
+      "anchor": "uint h=(uint)hi%q,l1=((uint)(lo>>32))%q,l0=((uint)lo)%q; uint got=(h*hR64[i]+l1*hR32[i]+l0)%q;",
+      "count": 1
+    },
+    {
+      "anchor": "const uint CAP_G=262144,HB_G=1u<<19;",
+      "count": 1
+    },
+    {
+      "anchor": "(1ULL<<47)",
+      "count": 4
+    },
+    {
+      "anchor": "(1ULL<<29)",
+      "count": 2
+    },
+    {
+      "anchor": "// ---------------------------------------------------------------- pair search (templated on hash entry type)",
+      "count": 1
+    },
+    {
+      "anchor": "atomicAdd(cnt,1ULL)",
+      "count": 2
+    },
+    {
+      "anchor": "atomicAdd(count,1ULL)",
+      "count": 2
+    },
+    {
+      "anchor": "    emit_candidates();",
+      "count": 2
+    }
+  ],
+  "device_validation_pending": [
+    "wide CUDA and CPU ownership",
+    "quiet CPU failure to full GPU retry",
+    "boundary inputs and modes",
+    "output saturation",
+    "matched timings"
+  ]
+}

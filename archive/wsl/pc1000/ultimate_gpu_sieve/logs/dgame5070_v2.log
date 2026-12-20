@@ -1,0 +1,2 @@
+# ugsieve_run tag=dgame5070_v2 cfg=d4aca3f6155d53f4 host=workstation gpu=0 range=[25254000000001,27500000000001) resume_at=27500000000001 chunk=4000000000
+# RANGE COMPLETE [25254000000001,27500000000001)  totals={"x": 1123000000000, "probes": 0, "cuboids": 0, "secs": 149713.1947104931}

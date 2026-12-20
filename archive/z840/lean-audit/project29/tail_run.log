@@ -1,0 +1,19 @@
+s 11 gap sum 917 degree bits 256 ordinary elimination bits 1901656 log recurrence [139, 881, 2959, 8897, 26119, 76601, 225679, 668177, 1986199, 76071533] need 107249435
+indices 646328434752000010 10159344000009 3386448000009
+s 12 gap sum 549755813876 degree bits 243 ordinary elimination bits 10298650 log recurrence [217, 1271, 4441, 13967, 42577, 128471, 386281, 1159967, 3481537, 10447271, 407606749] need 574833547
+indices 989721933200000010 12223350000009 4074450000009
+modified transfer 11 108000000 4926 index 3386448000009
+modified transfer 12 575000000 881 index 4074450000009
+modified transfer 11 1950000 12308 index 147513600009
+modified transfer 12 10500000 2286 index 162918000009
+modified transfer 12 10500000 2000003000 index 126000207900000009
+modified transfer 12 1024 10 index 1904649
+p 7 restricted restart, minor size 4, determinant terms 46 tail residue classes 17
+p 11 restricted restart, minor size 4, determinant terms 46 tail residue classes 17
+p 13 restricted restart, minor size 4, determinant terms 46 tail residue classes 17
+p 17 restricted restart, minor size 4, determinant terms 46 tail residue classes 17
+p 29 rectangle 6 3 rank 8 shifted scalar recovered, moving error rejected
+p 37 rectangle 8 4 rank 10 shifted scalar recovered, moving error rejected
+p 47 rectangle 10 3 rank 12 shifted scalar recovered, moving error rejected
+all tail controls passed
+wall=23.23s user=31.89s sys=0.23s rss=227624 KiB

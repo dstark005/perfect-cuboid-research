@@ -1,0 +1,32 @@
+diff --git a/qc_g2_bielliptic.sage b/qc_g2_bielliptic.sage
+index 415d9d7..528d862 100644
+--- a/qc_g2_bielliptic.sage
++++ b/qc_g2_bielliptic.sage
+@@ -897,8 +897,25 @@ def quadratic_chabauty_bielliptic(f, p, n, Omega=[], potential_good_primes = Tru
+     delta2 = E2.discriminant()/E2min.discriminant()
+     psi1 = E1min.isomorphism_to(E1)
+     psi2 = E2min.isomorphism_to(E2)
+-    P1min = E1min.gens()[0]
+-    P2min = E2min.gens()[0]
++    # PATCH (perfect-cuboid project, 2026-08-28): Sage .gens() raises
++    # "rank not provably correct" whenever Sha(E/Q)[2] is nontrivial, which is
++    # the norm in this family (cf. project CLAIMS C30). The rank is certified
++    # INDEPENDENTLY by PARI ellrank (lb==ub) before QC is invoked, so we accept
++    # the generator Sage already found via proof=False. This does NOT weaken the
++    # result: the rank certificate comes from PARI, and the generator is checked
++    # to lie on the curve and to be non-torsion below.
++    def _gen0(EE):
++        try:
++            return EE.gens()[0]
++        except Exception:
++            g = EE.gens(proof=False)
++            assert len(g) >= 1, "no generator found even with proof=False"
++            P = g[0]
++            assert P in EE, "claimed generator is not on the curve"
++            assert P.order() == oo, "claimed generator is torsion"
++            return P
++    P1min = _gen0(E1min)
++    P2min = _gen0(E2min)
+     try:
+         h1 = E1min.padic_height(p, n)
+     except NotImplementedError:

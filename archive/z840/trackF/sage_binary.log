@@ -1,0 +1,25 @@
+++ curl -s https://api.github.com/repos/sagemath/sage/releases/latest
+++ grep -o '"tag_name": *"v[0-9.]*"'
+++ grep -o '[0-9.]*'
+++ head -1
++ VER=
++ echo VERSION=
+VERSION=
++ curl -L -o /tmp/sage.tgz https://github.com/sagemath/sage/releases/download/v/sage--Linux-x86_64.tar.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100     9  100     9    0     0     23      0 --:--:-- --:--:-- --:--:--    23
++ ls -la /tmp/sage.tgz
+-rw-rw-r-- 1 d d 9 Aug 21 10:47 /tmp/sage.tgz
++ tar -xzf /tmp/sage.tgz -C /home/researcher
+
+gzip: stdin: not in gzip format
+tar: Child returned status 1
+tar: Error is not recoverable: exiting now
++ mv /home/researcher/sage- /home/researcher/sage
+mv: cannot stat '/home/researcher/sage-': No such file or directory
++ ln -sf /home/researcher/sage/bin/sage /home/researcher/sage/sagebin
++ /home/researcher/sage/bin/sage --version
+bash: line 11: /home/researcher/sage/bin/sage: No such file or directory
++ echo SAGE_BINARY_DONE
+SAGE_BINARY_DONE

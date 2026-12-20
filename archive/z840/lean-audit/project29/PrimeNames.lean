@@ -1,0 +1,22 @@
+import CuboidWittBound
+open scoped Pointwise
+#check Matrix.eq_zero_of_mulVec_eq_zero
+#check Matrix.eq_zero_of_mulVec_eq_zero'
+#check Matrix.mulVec_injective_of_isUnit
+#check Matrix.mulVec_injective_of_invertible
+#check Matrix.mulVec
+#check Matrix.dotProduct
+#check dotProduct
+#check Matrix.isUnit_iff_isUnit_det
+#check Submodule.mul_mem_mul
+#check Submodule.subset_span
+#check Submodule.mem_sup_left
+#check Submodule.mem_sup_right
+#check Submodule.sum_mem
+#check Submodule.mem_iInf
+#check Matrix.det_map
+#check RingHom.map_det
+#check Matrix.mulVec_mulVec
+#check Matrix.nonsing_inv_mul
+#check Matrix.mulVec_zero
+#check ZMod.intCast_zmod_eq_zero_iff_dvd

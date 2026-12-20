@@ -1,0 +1,268 @@
+{
+  "status": "READY_FOR_TRUSTED_HOST_RUNTIME_SMOKE",
+  "time_utc": "2026-09-08T03:57:55.421451+00:00",
+  "source_bundle": "409277e916a10fb2e1b5661b7ea65f962066ace9066493eaed59b058f625e35e",
+  "files": [
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/FINAL_VALIDATION.json",
+      "sha256": "1811e4be856d8d65924dde1ef6aad8582dad750bcff18f2080b8bff8866a1140",
+      "bytes": 2308,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/README.md",
+      "sha256": "9d2d75c4ebac232748aef0de295aabd302d728d58d41100c4795b283fc536423",
+      "bytes": 8130,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/auxiliary_bridge.py",
+      "sha256": "cfdbd84dbc5446caf501cd4b40d4fb2d23693f0d3798751d3c08c401aadf357f",
+      "bytes": 2069,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/auxiliary_c.cpp",
+      "sha256": "383d4317a73778518c753635c893e4119445c0ae59442c06bb6d308154473581",
+      "bytes": 1789,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/auxiliary_check.cpp",
+      "sha256": "1493af23561e7212f994290a958310ec5b17568e795a02a079f3ebe0f1dfa2ea",
+      "bytes": 10430,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/benchmark.py",
+      "sha256": "80968093d4feef52b02787e8fc86c6f251c99e81b31f7b4608971184f454ba64",
+      "bytes": 3886,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/benchmark_summary.json",
+      "sha256": "bc46e73c199d0ab7d45c9bf9901606b5296481dbe1616f3b059d38f44c1b673b",
+      "bytes": 6186,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/build.py",
+      "sha256": "9f608815450b9c942e5f4c595655fc27ed0f59fa4bb44f253350c8ffe08a6fbb",
+      "bytes": 2618,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/auxiliary_check",
+      "sha256": "ff3654a775d01dec432ed425cdd3956fb79f53ca6a1003a27461d04f816b9ea7",
+      "bytes": 107728,
+      "mode": "0o755"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/build_manifest.json",
+      "sha256": "63ba69178bf605adc1d5e473a34196a8d10b2d09bcdb7dbda853a56c6edb8ffe",
+      "bytes": 2423,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/libcuboid_auxiliary.so",
+      "sha256": "0e20147cfb5d41e8723db92830ebcbea3fcb9c3df9ec07a2e955514f8bdc8a50",
+      "bytes": 47096,
+      "mode": "0o755"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/source/auxiliary_c.cpp",
+      "sha256": "383d4317a73778518c753635c893e4119445c0ae59442c06bb6d308154473581",
+      "bytes": 1789,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/source/auxiliary_check.cpp",
+      "sha256": "1493af23561e7212f994290a958310ec5b17568e795a02a079f3ebe0f1dfa2ea",
+      "bytes": 10430,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/source/six_length.hpp",
+      "sha256": "251bb0c3f40a4945b3a4c2df8732e6728c90af47e63389fa06f0782f22708164",
+      "bytes": 9492,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/family/compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/family/family_engine",
+      "sha256": "0b42b2fd309ead074d8bf3d7422409ead29fcc49417d5ea1d631c4df77e381aa",
+      "bytes": 157224,
+      "mode": "0o755"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/family/family_engine.cpp",
+      "sha256": "ce5d11efc94a4f4c33da2b18ffaeaea377d7c8af12125dc7c8af8c96cfda1eee",
+      "bytes": 9763,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/family/family_engine.hpp",
+      "sha256": "4bfabfa0771ac4ca5321a3d51f48db0548dd7cb2d0071cd336be52105972ab3d",
+      "bytes": 16930,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/family/six_length.hpp",
+      "sha256": "251bb0c3f40a4945b3a4c2df8732e6728c90af47e63389fa06f0782f22708164",
+      "bytes": 9492,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/geometry/auxiliary_bridge.py",
+      "sha256": "cfdbd84dbc5446caf501cd4b40d4fb2d23693f0d3798751d3c08c401aadf357f",
+      "bytes": 2069,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/geometry/build_manifest.json",
+      "sha256": "de0e12e02d81f79f96806731ac24c7c12ee22ec8683594d94b0ae023a3d8c5cb",
+      "bytes": 2488,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/geometry/geometry_driver.py",
+      "sha256": "6a0099b6d4d18f8d670a1cb07081272fdf3b3c043b6e53876d9e29d696f0ae3b",
+      "bytes": 10674,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/geometry/geometry_tables.py",
+      "sha256": "15d2a3bd5f315cf3a36bb82a5a2db8cb4622cf0337be39d6424d2c8382df11ef",
+      "bytes": 11346,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/geometry/libcuboid_auxiliary.so",
+      "sha256": "0e20147cfb5d41e8723db92830ebcbea3fcb9c3df9ec07a2e955514f8bdc8a50",
+      "bytes": 47096,
+      "mode": "0o755"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/geometry/native_geometry",
+      "sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+      "bytes": 129648,
+      "mode": "0o755"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/geometry/native_geometry.cpp",
+      "sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+      "bytes": 19041,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/integrations/manifest.json",
+      "sha256": "f3adc6f8430432794c5b792ef94037a7e92b0fbc7d370e5bcf576477f9d93146",
+      "bytes": 2786,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/review_generic_v2.json",
+      "sha256": "9a8214589ad46ef437d1ae812e24166fb7b6419b3259008ddd7f24b16c2f0e87",
+      "bytes": 792,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/review_integrations.json",
+      "sha256": "110630b82e1f2990ccfced8bb3c5b9a76b632042b5d308aa4f5e41637fac5df5",
+      "bytes": 622,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/review_sanitized_v2.json",
+      "sha256": "9e7370807f05b37f92a953517dbd7b85ca072e0b1f9c6ca778c99378f6977eb4",
+      "bytes": 789,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/six_length.hpp",
+      "sha256": "251bb0c3f40a4945b3a4c2df8732e6728c90af47e63389fa06f0782f22708164",
+      "bytes": 9492,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/smoke.py",
+      "sha256": "c653f89ef03cd68e61f25036eb3d97375543ecf809ceb449bb4fa46e4f8df566",
+      "bytes": 2113,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/smoke.six",
+      "sha256": "1e286f94cc0451b6c2e326240672b277ea143a4f826b1cf8b3aade6cfcd283f0",
+      "bytes": 97,
+      "mode": "0o644"
+    }
+  ],
+  "defaults": {
+    "strip": false,
+    "prime_bound": 0,
+    "reason": "all measured post-construction variants slower"
+  },
+  "native_dependencies": {
+    "architecture": "x86_64 generic; no mandatory AVX extension",
+    "libraries": [
+      "linux-vdso.so.1 (0x00007c4942dfd000)",
+      "\tlibgmp.so.10 => /lib/x86_64-linux-gnu/libgmp.so.10 (0x00007c4942d52000)",
+      "\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007c4942a00000)",
+      "\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007c4942d24000)",
+      "\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007c4942600000)",
+      "\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007c4942917000)",
+      "\t/lib64/ld-linux-x86-64.so.2 (0x00007c4942dff000)"
+    ],
+    "symbol_versions": [
+      "CXXABI_1.3",
+      "CXXABI_1.3.9",
+      "GCC_3.0",
+      "GLIBCXX_3.4",
+      "GLIBCXX_3.4.11",
+      "GLIBCXX_3.4.14",
+      "GLIBCXX_3.4.19",
+      "GLIBCXX_3.4.21",
+      "GLIBCXX_3.4.32",
+      "GLIBCXX_3.4.9",
+      "GLIBC_2.14",
+      "GLIBC_2.17",
+      "GLIBC_2.2.5",
+      "GLIBC_2.3.4",
+      "GLIBC_2.33",
+      "GLIBC_2.34",
+      "GLIBC_2.4"
+    ],
+    "python_core_smoke": "Python3 standard library only; ctypes loads GMP-linked shared library",
+    "build_requirements": [
+      "g++ supporting C++17",
+      "GMP development headers/libraries"
+    ],
+    "optional_geometry_integration": [
+      "SymPy",
+      "existing project root with CLAUDE.md",
+      "original live-fibre data must be preserved; not bundled"
+    ]
+  },
+  "smoke_argv": [
+    "python3",
+    "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/smoke.py"
+  ],
+  "native_smoke_argv": [
+    "campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/auxiliary_check",
+    "--selftest"
+  ],
+  "services_or_jobs_started": false,
+  "production_or_registry_changed": false,
+  "do_not_overwrite": [
+    "CURRENT_ENGINE.json",
+    "CURRENT_ENGINE_1Q.json",
+    "data/trackB/live_fibers.txt",
+    "code/kroute/capped.sh"
+  ],
+  "validation_manifest_sha256": "1811e4be856d8d65924dde1ef6aad8582dad750bcff18f2080b8bff8866a1140"
+}

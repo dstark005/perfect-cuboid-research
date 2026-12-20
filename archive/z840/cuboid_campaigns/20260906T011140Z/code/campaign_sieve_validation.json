@@ -1,0 +1,429 @@
+{
+  "source_sha256": "71ac39b7902d80467fc6549ca3447bd04d45822daf21cdd3176ede930fcbaf62",
+  "controls": [
+    {
+      "kind": "strict argument failures",
+      "count": 12
+    },
+    {
+      "body_cases": 12040,
+      "actual_device_checks": 144480,
+      "all_bypasses_and_boundaries": true
+    },
+    {
+      "kind": "full dump/residue/mask independent check with body gate",
+      "x": 85,
+      "legs": 4,
+      "eligible_body_targets": 0
+    },
+    {
+      "kind": "full dump/residue/mask independent check with body gate",
+      "x": 255255,
+      "legs": 364,
+      "eligible_body_targets": 0
+    },
+    {
+      "kind": "full dump/residue/mask independent check with body gate",
+      "x": 24938113575375,
+      "legs": 114817,
+      "eligible_body_targets": 46975
+    },
+    {
+      "kind": "complete independent probe set",
+      "x": 85,
+      "mode": 1,
+      "planted": true,
+      "hits": 1,
+      "wide": false
+    },
+    {
+      "kind": "complete independent probe set",
+      "x": 117,
+      "mode": 1,
+      "planted": true,
+      "hits": 1,
+      "wide": false
+    },
+    {
+      "kind": "complete independent probe set",
+      "x": 105,
+      "mode": 1,
+      "planted": false,
+      "hits": 0,
+      "wide": false
+    },
+    {
+      "kind": "complete independent probe set",
+      "x": 255255,
+      "mode": 1,
+      "planted": false,
+      "hits": 0,
+      "wide": false
+    },
+    {
+      "kind": "complete independent probe set",
+      "x": 117,
+      "mode": 0,
+      "planted": true,
+      "hits": 1,
+      "wide": false
+    },
+    {
+      "kind": "complete independent probe set",
+      "x": 32244466959705,
+      "mode": 0,
+      "planted": true,
+      "hits": 1,
+      "wide": true
+    },
+    {
+      "kind": "giant positive control",
+      "x": 334639305,
+      "hits": 1
+    },
+    {
+      "kind": "actual output overflow preserves stored P then fails",
+      "returncode": 3,
+      "stdout": "P 85 720 0 132 0 732 0\n",
+      "stderr": "# body_min=9007199254740992 target_only=1 (0=disabled)\n# device NVIDIA GeForce RTX 3050 Laptop GPU sm_86  SMs=16  light shared=7452 B  slots M=64 G=32\noutput overflow: probes=2/1 flags=0/8192; stored records emitted; incomplete\n"
+    },
+    {
+      "kind": "selftest",
+      "stderr": "SELFTEST: residue tables 0/66730 entries wrong; legmod 0/1800000 wrong\nSELFTEST: chunked reduction 0/1400000 wrong-or-overflow\n# body_min=9007199254740992 target_only=1 (0=disabled)\n# device NVIDIA GeForce RTX 3050 Laptop GPU sm_86  SMs=16  light shared=7452 B  slots M=64 G=32\nsearched 1 odd x in [3,5) in 0.022835s (43.7917949 x/s): 0 probe hits, 0 heavy, 0 giant, 0 flagged for CPU [sieve 0.022040s light 0.000199s heavy 0.000038s giant 0.000018s] mode=0\n"
+    },
+    {
+      "kind": "memcheck",
+      "x": 32244466959705,
+      "stderr": "# body_min=9007199254740992 target_only=1 (0=disabled)\n# device NVIDIA GeForce RTX 3050 Laptop GPU sm_86  SMs=16  light shared=7452 B  slots M=64 G=32\nsearched 1 odd x in [32244466959705,32244466959707) in 0.183939s (5.43657591 x/s): 1 probe hits, 1 heavy, 0 giant, 0 flagged for CPU [sieve 0.174904s light 0.000429s heavy 0.007732s giant 0.000034s] mode=0\n",
+      "stdout": "========= COMPUTE-SANITIZER\nP 32244466959705 1821692337700998264 28181278 10589641290130524506 21135958 11500487458981023638 35226597\n========= ERROR SUMMARY: 0 errors\n"
+    },
+    {
+      "kind": "synccheck",
+      "x": 32244466959705,
+      "stderr": "# body_min=9007199254740992 target_only=1 (0=disabled)\n# device NVIDIA GeForce RTX 3050 Laptop GPU sm_86  SMs=16  light shared=7452 B  slots M=64 G=32\nsearched 1 odd x in [32244466959705,32244466959707) in 0.486579s (2.05516509 x/s): 1 probe hits, 1 heavy, 0 giant, 0 flagged for CPU [sieve 0.484277s light 0.000297s heavy 0.001473s giant 0.000029s] mode=0\n",
+      "stdout": "========= COMPUTE-SANITIZER\nP 32244466959705 1821692337700998264 28181278 10589641290130524506 21135958 11500487458981023638 35226597\n========= ERROR SUMMARY: 0 errors\n"
+    }
+  ],
+  "runs": [
+    {
+      "name": "retained",
+      "start": 25000000000001,
+      "repeat": 0,
+      "seconds": 1.146354,
+      "process_seconds": 1.3876920140028233,
+      "odd_per_second": 1744661.7711457368,
+      "heavy": 135268,
+      "giant": 617,
+      "stages": {
+        "sieve": 0.030151,
+        "light": 0.173201,
+        "medium": 0.551109,
+        "giant": 0.390898
+      }
+    },
+    {
+      "name": "campaign_unrestricted",
+      "start": 25000000000001,
+      "repeat": 0,
+      "seconds": 1.141856,
+      "process_seconds": 1.3857451289950404,
+      "odd_per_second": 1751534.3440854189,
+      "heavy": 135268,
+      "giant": 617,
+      "stages": {
+        "sieve": 0.02962,
+        "light": 0.173765,
+        "medium": 0.546995,
+        "giant": 0.390237
+      }
+    },
+    {
+      "name": "campaign_body_min",
+      "start": 25000000000001,
+      "repeat": 0,
+      "seconds": 1.046628,
+      "process_seconds": 1.2846266779961297,
+      "odd_per_second": 1910898.619184658,
+      "heavy": 135268,
+      "giant": 617,
+      "stages": {
+        "sieve": 0.02979,
+        "light": 0.134169,
+        "medium": 0.502583,
+        "giant": 0.379108
+      }
+    },
+    {
+      "name": "campaign_body_min",
+      "start": 25000000000001,
+      "repeat": 1,
+      "seconds": 1.050217,
+      "process_seconds": 1.255047493003076,
+      "odd_per_second": 1904368.3353059415,
+      "heavy": 135268,
+      "giant": 617,
+      "stages": {
+        "sieve": 0.030678,
+        "light": 0.134091,
+        "medium": 0.501925,
+        "giant": 0.382775
+      }
+    },
+    {
+      "name": "campaign_unrestricted",
+      "start": 25000000000001,
+      "repeat": 1,
+      "seconds": 1.138075,
+      "process_seconds": 1.3991790809959639,
+      "odd_per_second": 1757353.4257408343,
+      "heavy": 135268,
+      "giant": 617,
+      "stages": {
+        "sieve": 0.029628,
+        "light": 0.173734,
+        "medium": 0.546883,
+        "giant": 0.38664
+      }
+    },
+    {
+      "name": "retained",
+      "start": 25000000000001,
+      "repeat": 1,
+      "seconds": 1.144006,
+      "process_seconds": 1.3920243400061736,
+      "odd_per_second": 1748242.579147312,
+      "heavy": 135268,
+      "giant": 617,
+      "stages": {
+        "sieve": 0.029573,
+        "light": 0.173245,
+        "medium": 0.551331,
+        "giant": 0.388695
+      }
+    },
+    {
+      "name": "retained",
+      "start": 25000000000001,
+      "repeat": 2,
+      "seconds": 1.139475,
+      "process_seconds": 1.3717205129942158,
+      "odd_per_second": 1755194.2780666535,
+      "heavy": 135268,
+      "giant": 617,
+      "stages": {
+        "sieve": 0.030486,
+        "light": 0.173282,
+        "medium": 0.551296,
+        "giant": 0.383484
+      }
+    },
+    {
+      "name": "campaign_unrestricted",
+      "start": 25000000000001,
+      "repeat": 2,
+      "seconds": 1.139027,
+      "process_seconds": 1.3795287029934116,
+      "odd_per_second": 1755884.6278446428,
+      "heavy": 135268,
+      "giant": 617,
+      "stages": {
+        "sieve": 0.029849,
+        "light": 0.17371,
+        "medium": 0.547234,
+        "giant": 0.387331
+      }
+    },
+    {
+      "name": "campaign_body_min",
+      "start": 25000000000001,
+      "repeat": 2,
+      "seconds": 1.049353,
+      "process_seconds": 1.299866428002133,
+      "odd_per_second": 1905936.3245733324,
+      "heavy": 135268,
+      "giant": 617,
+      "stages": {
+        "sieve": 0.029807,
+        "light": 0.1343,
+        "medium": 0.50235,
+        "giant": 0.381641
+      }
+    },
+    {
+      "name": "retained",
+      "start": 29000000000001,
+      "repeat": 0,
+      "seconds": 1.07829,
+      "process_seconds": 1.3226764400023967,
+      "odd_per_second": 1854788.6004692616,
+      "heavy": 136662,
+      "giant": 641,
+      "stages": {
+        "sieve": 0.030316,
+        "light": 0.173415,
+        "medium": 0.554748,
+        "giant": 0.318412
+      }
+    },
+    {
+      "name": "campaign_unrestricted",
+      "start": 29000000000001,
+      "repeat": 0,
+      "seconds": 1.076257,
+      "process_seconds": 1.3218026039976394,
+      "odd_per_second": 1858292.2108752835,
+      "heavy": 136662,
+      "giant": 641,
+      "stages": {
+        "sieve": 0.030221,
+        "light": 0.174067,
+        "medium": 0.550797,
+        "giant": 0.320097
+      }
+    },
+    {
+      "name": "campaign_body_min",
+      "start": 29000000000001,
+      "repeat": 0,
+      "seconds": 0.991279,
+      "process_seconds": 1.2347573199949693,
+      "odd_per_second": 2017595.4499187414,
+      "heavy": 136662,
+      "giant": 641,
+      "stages": {
+        "sieve": 0.030409,
+        "light": 0.13615,
+        "medium": 0.509369,
+        "giant": 0.314433
+      }
+    },
+    {
+      "name": "campaign_body_min",
+      "start": 29000000000001,
+      "repeat": 1,
+      "seconds": 0.991216,
+      "process_seconds": 1.240430492995074,
+      "odd_per_second": 2017723.6848477023,
+      "heavy": 136662,
+      "giant": 641,
+      "stages": {
+        "sieve": 0.030891,
+        "light": 0.136525,
+        "medium": 0.509105,
+        "giant": 0.313728
+      }
+    },
+    {
+      "name": "campaign_unrestricted",
+      "start": 29000000000001,
+      "repeat": 1,
+      "seconds": 1.078718,
+      "process_seconds": 1.3323743440123508,
+      "odd_per_second": 1854052.6810528794,
+      "heavy": 136662,
+      "giant": 641,
+      "stages": {
+        "sieve": 0.030884,
+        "light": 0.17488,
+        "medium": 0.553455,
+        "giant": 0.318432
+      }
+    },
+    {
+      "name": "retained",
+      "start": 29000000000001,
+      "repeat": 1,
+      "seconds": 1.084139,
+      "process_seconds": 1.3185584939928958,
+      "odd_per_second": 1844781.896048385,
+      "heavy": 136662,
+      "giant": 641,
+      "stages": {
+        "sieve": 0.03058,
+        "light": 0.174528,
+        "medium": 0.557973,
+        "giant": 0.320063
+      }
+    },
+    {
+      "name": "retained",
+      "start": 29000000000001,
+      "repeat": 2,
+      "seconds": 1.082399,
+      "process_seconds": 1.3207642679917626,
+      "odd_per_second": 1847747.4572685305,
+      "heavy": 136662,
+      "giant": 641,
+      "stages": {
+        "sieve": 0.030583,
+        "light": 0.1744,
+        "medium": 0.557989,
+        "giant": 0.318456
+      }
+    },
+    {
+      "name": "campaign_unrestricted",
+      "start": 29000000000001,
+      "repeat": 2,
+      "seconds": 1.081104,
+      "process_seconds": 1.3250122270110296,
+      "odd_per_second": 1849960.7808314462,
+      "heavy": 136662,
+      "giant": 641,
+      "stages": {
+        "sieve": 0.031073,
+        "light": 0.174998,
+        "medium": 0.553697,
+        "giant": 0.320314
+      }
+    },
+    {
+      "name": "campaign_body_min",
+      "start": 29000000000001,
+      "repeat": 2,
+      "seconds": 0.990583,
+      "process_seconds": 1.202641746000154,
+      "odd_per_second": 2019013.0458527957,
+      "heavy": 136662,
+      "giant": 641,
+      "stages": {
+        "sieve": 0.031121,
+        "light": 0.136084,
+        "medium": 0.509152,
+        "giant": 0.31344
+      }
+    }
+  ],
+  "summary": [
+    {
+      "start": 25000000000001,
+      "name": "retained",
+      "median_seconds": 1.144006
+    },
+    {
+      "start": 25000000000001,
+      "name": "campaign_unrestricted",
+      "median_seconds": 1.139027
+    },
+    {
+      "start": 25000000000001,
+      "name": "campaign_body_min",
+      "median_seconds": 1.049353
+    },
+    {
+      "start": 29000000000001,
+      "name": "retained",
+      "median_seconds": 1.082399
+    },
+    {
+      "start": 29000000000001,
+      "name": "campaign_unrestricted",
+      "median_seconds": 1.078718
+    },
+    {
+      "start": 29000000000001,
+      "name": "campaign_body_min",
+      "median_seconds": 0.991216
+    }
+  ]
+}

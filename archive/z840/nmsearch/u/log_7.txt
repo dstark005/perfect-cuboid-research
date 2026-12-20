@@ -1,0 +1,1 @@
+[17500003,20000003) admissible=3 satisfy_U=3 VIOLATIONS=0 1742s

@@ -1,0 +1,62 @@
+Wed Dec 16 00:16:55 UTC 2026
+Model name:                              Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz
+Core(s) per socket:                      22
+Socket(s):                               2
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+00aa0b3a3b87b50a32de2d25157b8843c0f2690311be5dee0ae1d0c6864f49ae  CuboidJointRanks.lean
+4bc2ec671a3af526a82351577bd5ff43814cb07a70bd1270e0f5f87ed7465ed6  lakefile.toml
+3da6d3cb7922bc08edabb7b457acb8ace89bc39ca21548640cac51a0bab5fac2  cuboid_joint_controls.py
+9001ebc8a69f03ce9586a4728f986b509b7e2a62c591c987c41e5cc83e839164  cuboid_joint_join.py
+888e9c1d751e221c7eba4cf9f5319fbf679d7425c591fcb26ab879df8bfc9e69  cuboid_joint_ranks.py
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+4f01c42f3004842bf714692256ade8593dbad9023fe67b64d3983a210cb59848  cuboid_joint_ranks_100000.txt
+4cd2c745e502606064224c0e32e9340e2afa7a6f38bcea49cf24551f58f9c979  cuboid_joint_receipt.txt
+info: CuboidJointRanks.lean:156:0: 'Cuboid.JointRanks.row_product' depends on axioms: [propext]
+info: CuboidJointRanks.lean:157:0: 'Cuboid.JointRanks.radii' depends on axioms: [propext]
+info: CuboidJointRanks.lean:158:0: 'Cuboid.JointRanks.two_rows' depends on axioms: [propext]
+info: CuboidJointRanks.lean:159:0: 'Cuboid.JointRanks.three_rows' depends on axioms: [propext]
+info: CuboidJointRanks.lean:160:0: 'Cuboid.JointRanks.thresholds' depends on axioms: [propext]
+info: CuboidJointRanks.lean:161:0: 'Cuboid.JointRanks.two_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointRanks.lean:163:0: 'Cuboid.JointRanks.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointRanks.lean:164:0: 'Cuboid.JointRanks.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointRanks.lean:165:0: 'Cuboid.JointRanks.square_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointRanks.lean:166:0: 'Cuboid.JointRanks.pick_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointRanks.lean:167:0: 'Cuboid.JointRanks.translates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointRanks.lean:168:0: 'Cuboid.JointRanks.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2307 jobs).
+Wed Dec 16 00:11:24 UTC 2026
+888e9c1d751e221c7eba4cf9f5319fbf679d7425c591fcb26ab879df8bfc9e69  cuboid_joint_ranks.py
+e6e79351eaf72769e1bc0d542bd30a6bb650f8a7a3c79c3b7da4e5ab64a48c59  cuboid_row_ranks_10000.txt
+reuse previous ranks
+rows 3186 Bmax 9997 E2 upper bound counts [(0, 1129), (1, 1550), (2, 490), (3, 17)]
+E2 upper below 2 2679 E3 extra zeros 119
+remaining 388 positive lower bounds at required ranks 162 unique denominators 329
+first remaining [(105, 137, 2, 2, 1, 1), (84, 205, 2, 2, 2, 2), (255, 257, 0, 2, 1, 1), (160, 281, 2, 2, 1, 1), (161, 289, 2, 2, 1, 1)]
+additional exclusions over rank zero tests 1071
+full-denominator cases 31838 candidate other leg pairs 72888 witnesses 0
+new rows 28652 workers 32
+new processed 4800 seconds 12.669
+new processed 9600 seconds 23.675
+new processed 14400 seconds 35.008
+new processed 19200 seconds 48.058
+new processed 24000 seconds 60.637
+new rank seconds 72.7283 total seconds 72.8973
+rows 31838 Bmax 99989 E2 upper bound counts [(0, 10184), (1, 15386), (2, 5778), (3, 479), (4, 11)]
+E2 upper below 2 25570 E3 extra zeros 1383
+remaining 4885 positive lower bounds at required ranks 1220 unique denominators 3896
+first remaining [(105, 137, 2, 2, 1, 1), (84, 205, 2, 2, 2, 2), (255, 257, 0, 2, 1, 1), (160, 281, 2, 2, 1, 1), (161, 289, 2, 2, 1, 1)]
+elapsed 73.03 peak KiB 50084
+Wed Dec 16 00:12:37 UTC 2026
+non-box positive control (1, 1, 0, [(119, 1092, 120, 1105)])
+625 all labels 198 triples 1274196 denominator patterns 7 compatible 448 first face 0 body 0 seconds 0.00024
+625 rank labels 11 triples 165 denominator patterns 0 compatible 0 first face 0 body 0 seconds 2e-05
+10000 all labels 3186 triples 5384892240 denominator patterns 1143 compatible 130944 first face 24 body 0 seconds 0.04286
+10000 rank labels 388 triples 9660036 denominator patterns 48 compatible 112 first face 0 body 0 seconds 0.0014
+100000 all labels 31838 triples 5378301710236 denominator patterns 39032 compatible 7504832 first face 296 body 0 seconds 2.25442
+100000 rank labels 4885 triples 19416712370 denominator patterns 4077 compatible 11428 first face 0 body 0 seconds 0.05286
+elapsed including controls 2.829
+body limit 500000 controls 98 case counts [(1, 16), (2, 82)]
+test 1 first ['495', '952', '264', '1105', '1', '9.9169437927568041519854127831641097899'] min numerical determinant 9.916943792756804
+test 2 first ['104', '672', '153', '697', '2', '18.038253851420279430247648593537586300'] min numerical determinant 16.35601792065795

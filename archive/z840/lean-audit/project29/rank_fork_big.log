@@ -1,0 +1,3 @@
+root 100000000 bound 10000000000000000 primes through 250
+{'square denominator even numerator': 15915492, 'forced divisors': 264768, 'split face': 21613, 'face tests': 5581, 'parameter tests': 825} surviving labels 0 seconds 5192.194
+first ten []

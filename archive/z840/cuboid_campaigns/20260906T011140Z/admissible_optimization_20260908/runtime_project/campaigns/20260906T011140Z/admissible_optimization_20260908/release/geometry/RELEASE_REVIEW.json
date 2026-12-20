@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "eight_argument_profiles_explicit_overrides_win",
+      "status": "PASS"
+    },
+    {
+      "name": "bounded_body_profile_actual_stdlib_exact_driver",
+      "status": "PASS",
+      "effective_bound": 3,
+      "points": 98
+    },
+    {
+      "name": "no_body_bound_preserves_native_fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "custom_mismatch_auto_native_and_explicit_on_fail_closed",
+      "status": "PASS"
+    },
+    {
+      "name": "forged_source_and_rewritten_manifest_refused",
+      "status": "PASS"
+    },
+    {
+      "name": "direct_seven_length_schema_real_GMP_negative",
+      "status": "PASS"
+    }
+  ],
+  "artifacts": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/TEST_ONLY_GEOMETRY_RELEASE_07w9a_8s",
+  "runtime_bundle": "027ac004fb5d0424b67798d87cafe3e133776140c6a105947d08258a8404872d",
+  "runtime_manifest_sha256": "f90b65f543e8559faee27ed087057358e2058fa2074fce68caaace06bccbac57",
+  "vendor_pins": {
+    "witness_adapter.py": "6d9b97f1070dc140a1b1a26735231fb2a8f78684a0377548656a93ad522c7890",
+    "paired_transport.py": "255fe7ec19ee4c4c03be04b914031eb08df129af4a44dad8732c097ed5bba4ec"
+  },
+  "services_changed": false,
+  "registries_changed": false,
+  "GPU_used": false,
+  "campaign_interval_credit": false
+}

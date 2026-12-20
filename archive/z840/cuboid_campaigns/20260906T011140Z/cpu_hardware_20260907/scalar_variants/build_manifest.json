@@ -1,0 +1,320 @@
+{
+  "status": "COMPILE_PASS",
+  "GPU_executed": false,
+  "sequential": true,
+  "CPU_memory_cap": "1GiB outer capped.sh",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "driver_sha256": "45ba4e9d0b01f616fd2a7d9ec453304e235a7048700224e413fb2f5abdd66fbd",
+  "builds": [
+    {
+      "variant": "baseline",
+      "architecture": "generic",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/baseline",
+        "-DHARDWARE_VARIANT=\"baseline\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/baseline/driver_generic"
+      ],
+      "seconds": 3.4058666179771535,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df"
+    },
+    {
+      "variant": "inline_divq",
+      "architecture": "generic",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/inline_divq",
+        "-DHARDWARE_VARIANT=\"inline_divq\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/inline_divq/driver_generic"
+      ],
+      "seconds": 3.4507656790083274,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/inline_divq/driver_generic",
+      "sha256": "d0acbd375915029f0cd9026ae2128e544ad311224f3224f82505f8babb49a735"
+    },
+    {
+      "variant": "mont_pow",
+      "architecture": "generic",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/mont_pow",
+        "-DHARDWARE_VARIANT=\"mont_pow\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/mont_pow/driver_generic"
+      ],
+      "seconds": 3.391769451991422,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/mont_pow/driver_generic",
+      "sha256": "291f80a810a037ecb27470a40d78934ef57a9d67101daef9a63b5bc3c1b7ed8a"
+    },
+    {
+      "variant": "rho_add",
+      "architecture": "generic",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/rho_add",
+        "-DHARDWARE_VARIANT=\"rho_add\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/rho_add/driver_generic"
+      ],
+      "seconds": 3.486088709003525,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/rho_add/driver_generic",
+      "sha256": "35a110f0d3ac603e3b0a8ad6f01928563825da9cf04bfae4a493871a2e0274d7"
+    },
+    {
+      "variant": "combined",
+      "architecture": "generic",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/combined",
+        "-DHARDWARE_VARIANT=\"combined\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/combined/driver_generic"
+      ],
+      "seconds": 3.3428021100116894,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/combined/driver_generic",
+      "sha256": "90d79e2fec1400fac7f4de8c6277147d0901b70e7bb19b5122589c038cbcb825"
+    },
+    {
+      "variant": "baseline",
+      "architecture": "broadwell",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-march=broadwell",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/baseline",
+        "-DHARDWARE_VARIANT=\"baseline\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/baseline/driver_broadwell"
+      ],
+      "seconds": 3.2012028449971694,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41"
+    },
+    {
+      "variant": "inline_divq",
+      "architecture": "broadwell",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-march=broadwell",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/inline_divq",
+        "-DHARDWARE_VARIANT=\"inline_divq\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/inline_divq/driver_broadwell"
+      ],
+      "seconds": 3.122286500001792,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef"
+    },
+    {
+      "variant": "mont_pow",
+      "architecture": "broadwell",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-march=broadwell",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/mont_pow",
+        "-DHARDWARE_VARIANT=\"mont_pow\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/mont_pow/driver_broadwell"
+      ],
+      "seconds": 3.398274356004549,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95"
+    },
+    {
+      "variant": "rho_add",
+      "architecture": "broadwell",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-march=broadwell",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/rho_add",
+        "-DHARDWARE_VARIANT=\"rho_add\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/rho_add/driver_broadwell"
+      ],
+      "seconds": 3.5478721230174415,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001"
+    },
+    {
+      "variant": "combined",
+      "architecture": "broadwell",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-march=broadwell",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/combined",
+        "-DHARDWARE_VARIANT=\"combined\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/combined/driver_broadwell"
+      ],
+      "seconds": 3.545989759004442,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00"
+    },
+    {
+      "variant": "baseline",
+      "architecture": "tigerlake",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-march=tigerlake",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/baseline",
+        "-DHARDWARE_VARIANT=\"baseline\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/baseline/driver_tigerlake"
+      ],
+      "seconds": 3.406979382998543,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/baseline/driver_tigerlake",
+      "sha256": "232285cbf1626dc8156d920daccf3360e4451814cc3eb5a0efaed7b8b875e93a"
+    },
+    {
+      "variant": "inline_divq",
+      "architecture": "tigerlake",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-march=tigerlake",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/inline_divq",
+        "-DHARDWARE_VARIANT=\"inline_divq\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/inline_divq/driver_tigerlake"
+      ],
+      "seconds": 3.4423645369824953,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/inline_divq/driver_tigerlake",
+      "sha256": "1e25b83adfa28f23116ef2cff984b8f9d70b0ea76cd80e8925d55c94b0309b2f"
+    },
+    {
+      "variant": "mont_pow",
+      "architecture": "tigerlake",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-march=tigerlake",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/mont_pow",
+        "-DHARDWARE_VARIANT=\"mont_pow\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/mont_pow/driver_tigerlake"
+      ],
+      "seconds": 3.4925991390191484,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/mont_pow/driver_tigerlake",
+      "sha256": "f45869b193f27aafe8c6464567b8e2f81a2b60e639058c41847ce64e5b3c0211"
+    },
+    {
+      "variant": "rho_add",
+      "architecture": "tigerlake",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-march=tigerlake",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/rho_add",
+        "-DHARDWARE_VARIANT=\"rho_add\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/rho_add/driver_tigerlake"
+      ],
+      "seconds": 3.6540696670126636,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/rho_add/driver_tigerlake",
+      "sha256": "9729e345f13b68fe248df20fff688b9d16052291fb27390095952687015d509e"
+    },
+    {
+      "variant": "combined",
+      "architecture": "tigerlake",
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-DNDEBUG",
+        "-pthread",
+        "-march=tigerlake",
+        "-I",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/combined",
+        "-DHARDWARE_VARIANT=\"combined\"",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/driver.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/combined/driver_tigerlake"
+      ],
+      "seconds": 3.7008951470197644,
+      "binary": "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/scalar_variants/combined/driver_tigerlake",
+      "sha256": "ccdc0f384a05aeb60c29bf26ee813e894b57ce3d15e4569a2ebaace7e4a8887c"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+import CuboidCompanionSieve
+#check Nat.Coprime
+#check Nat.Coprime.mul_right
+#check exists_eq_pow_of_mul_eq_pow
+#check Nat.isSquare_iff_exists_sq
+#check isSquare_iff_exists_sq
+#check IsSquare.mul
+#check IsSquare.mul_self
+#check Nat.Coprime.of_dvd_left
+#check Nat.Coprime.symm
+#check Nat.coprime_mul_iff_left
+#check Nat.Coprime.mul_left
+#check Nat.dvd_mul_right
+#check Nat.eq_of_mul_eq_mul_left
+#check Nat.gcd_eq_gcd_ab
+#check Fin.prod_univ_four

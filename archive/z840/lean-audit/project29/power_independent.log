@@ -1,0 +1,40 @@
+p period 1303 163
+p period 1307 109
+p period 1319 165
+p period 1321 111
+p period 1327 166
+p period 1361 178
+p period 1381 169
+p period 1399 175
+p period 1423 89
+p period 1427 51
+p period 1429 173
+p period 1433 170
+p period 1447 181
+p period 1453 181
+p period 1471 184
+p period 1511 189
+p period 1523 127
+p period 1543 193
+p period 1549 185
+p period 1553 100
+p period 1559 65
+p period 1567 196
+p period 1571 131
+p period 1597 205
+p period 1621 193
+p period 1657 45
+p period 1663 52
+p period 1697 202
+p period 1721 218
+p period 1733 85
+p period 1759 110
+p period 1783 223
+p period 1787 149
+p period 1789 75
+p period 1831 229
+p period 1847 231
+post-table rejection, j n p x1 x2 residue 168286 407250 5003 1740 1267 2774
+post-table rejection, j n p x1 x2 residue 250120 431420 5011 1234 3826 3343
+independent N 500000 pairs 124999750000 post-table rejections 2 survivors 0
+wall=34.14s user=33.95s sys=0.16s rss=231400 KiB

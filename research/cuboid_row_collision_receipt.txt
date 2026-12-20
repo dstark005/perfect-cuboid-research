@@ -1,0 +1,24 @@
+Wed Dec 16 19:25:52 UTC 2026
+localhost.localdomain
+Python 3.12.14
+2.17.3
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+ed849df91172cf734f651d98c475cb40e97c51aead7be8a0a2a5d336a3fc6f50  CuboidRowCollision.lean
+59c33a69c334dfcc491e3e8ba86b4c1c32f9f1fb5c6246d1c143d5a99540ee95  cuboid_row_collision.py
+e00143dcbdcb32fb6d85476fe5239af39e825bbe82bb30af449d24374af0b0bb  cuboid_row_collision_run.sh
+3f2c6e6a59cbd2be33d5b0bed5ea3ef35db915bdb35f42d80e7020012b334ef9  cuboid_dependence.py
+info: CuboidRowCollision.lean:145:0: 'Cuboid.RowCollision.no3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRowCollision.lean:146:0: 'Cuboid.RowCollision.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRowCollision.lean:147:0: 'Cuboid.RowCollision.signed_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRowCollision.lean:148:0: 'Cuboid.RowCollision.no_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRowCollision.lean:149:0: 'Cuboid.RowCollision.no_double_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRowCollision.lean:150:0: 'Cuboid.RowCollision.forbid_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1947 jobs).
+endpoint curve rank bounds [0, 0, 0, []] torsion [4, [2, 2], [[-4, 0], [0, 0]]] orders 3,7 = 4,4
+primitive class 2 obstruction modulo 8 verified on the first curve
+role o m 609 n 8 depths and gcds (2, 6, 1, 21, 20, 1, 1, 29) body bits 1242 SHA256(x,y,z,D LF) d9224a757e3e6cb2459da1f57c99d84795019b8e31ea95c51b6761e566786304
+role l m 145 n 2 depths and gcds (2, 6, 1, 21, 20, 1, 1, 29) body bits 128 SHA256(x,y,z,D LF) 65480e569e29c8f2d06a5b974e05a0a8995a609172fd9276b01621382af80f69
+role h m 210 n 20 depths and gcds (2, 6, 1, 21, 20, 1, 1, 29) body bits 10832 SHA256(x,y,z,D LF) 39574c2c3497658757da42db52974b6210c03014ec917948b121ed70d0841940
+distinct boxes, no generator present, cross checks passed on 12 unordered pairs
+boundary complementary and triple-angle alternatives checked
+wall=0.50s user=0.45s sys=0.05s rss=71328 KiB

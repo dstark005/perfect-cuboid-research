@@ -1,0 +1,23 @@
+# rhorank shard 4/6: 2038 fibres rho=c/e with 2<=e<=200
+  400/2038 done, 156 eliminated [154s]
+  800/2038 done, 313 eliminated [1205s]
+  1200/2038 done, 496 eliminated [4981s]
+  1600/2038 done, 658 eliminated [10928s]
+Traceback (most recent call last):
+  File "/home/researcher/pc1000/ultimate_gpu_sieve/code/rhorank.py", line 84, in <module>
+    out2 = gp_run("\n".join(el), STACK*3)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/pc1000/ultimate_gpu_sieve/code/rhorank.py", line 52, in gp_run
+    r = subprocess.run(["gp", "-q", "-s", str(stack)], input=script,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['gp', '-q', '-s', '6000000000']' timed out after 7200 seconds

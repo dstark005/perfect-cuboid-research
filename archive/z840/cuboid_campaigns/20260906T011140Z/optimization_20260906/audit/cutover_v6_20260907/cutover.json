@@ -1,0 +1,41 @@
+{
+  "status": "PASS; revised coordinator paused, workers stopped",
+  "revision": 1,
+  "completed_odd_inputs": 4132134664078,
+  "contiguous_odd_frontier": 33264269328156,
+  "preserved_receipts": 13122,
+  "ledger_audit": {
+    "status": "PASS",
+    "read_only": true,
+    "identity_sha256": "2ae95d4bfc01673a5d82031edf0936e4c328677c31f3b942fc2122c879d165b2",
+    "complete_receipts": 13122,
+    "historically_pinned_receipts": 13122,
+    "completed_odd_inputs": 4132134664078,
+    "allocated_next_odd": 33264269328157,
+    "contiguous_next_odd": 33264269328157,
+    "active_leases": 0,
+    "revisions": 1,
+    "scope": "Exact ledger/receipt/build-pin audit; does not replay remote raw logs or GPU work"
+  },
+  "disabled_rental_devices": [
+    "rental-1",
+    "rental-2",
+    "rental-3",
+    "rental-4",
+    "rental-5",
+    "rental-6",
+    "rental-7",
+    "rental-8"
+  ],
+  "home_private_configs_installed": true,
+  "workers_started": false,
+  "remaining_root_steps": [
+    "install laptop and collector configs",
+    "verify old credentials rejected",
+    "start workers",
+    "resume claims",
+    "audit new receipts"
+  ],
+  "backup": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/audit/cutover_v6_20260907/coordinator_before.sqlite3",
+  "time_utc": "2026-09-07T02:27:18Z"
+}

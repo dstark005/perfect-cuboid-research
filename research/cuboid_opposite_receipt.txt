@@ -1,0 +1,34 @@
+Thu Dec 17 05:33:38 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+210bc88c1eb60302d57692939d6d62eb56e5ef12298a9fb3f0ae0b24958f89c5  CuboidOpposite.lean
+ce4a3222a5592368d49beb883820828df1738a60916fe0349841865268c30a04  CuboidJointDet.lean
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+adebf56f9209ef56d33b7bf98d4a6b94f224c34088cd70b93bccb09971fd44b6  cuboid_opposite.py
+ca58b18ec62c8111d3457f923778f5e898e6c4653eca780d38ed6a6b505daff8  cuboid_opposite_run.sh
+info: CuboidOpposite.lean:124:0: 'Cuboid.Opposite.common_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:125:0: 'Cuboid.Opposite.opposite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:126:0: 'Cuboid.Opposite.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:127:0: 'Cuboid.Opposite.side_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:128:0: 'Cuboid.Opposite.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:129:0: 'Cuboid.Opposite.slot_min' depends on axioms: [propext, Quot.sound]
+info: CuboidOpposite.lean:130:0: 'Cuboid.Opposite.excess_match' depends on axioms: [propext, Quot.sound]
+info: CuboidOpposite.lean:131:0: 'Cuboid.Opposite.common_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:132:0: 'Cuboid.Opposite.both_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:133:0: 'Cuboid.Opposite.hard_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:134:0: 'Cuboid.Opposite.no_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:135:0: 'Cuboid.Opposite.one_deficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:136:0: 'Cuboid.Opposite.narrow_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:137:0: 'Cuboid.Opposite.full_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:138:0: 'Cuboid.Opposite.two_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:139:0: 'Cuboid.Opposite.high_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidOpposite.lean:140:0: 'Cuboid.Opposite.middle_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2070 jobs).
+ordered two-face rows and admissible (epsilon,kappa) {'rotations': 196, ('e,k', 1, 1): 96, ('e,k', 1, 2): 50, ('e,k', 2, 1): 14}
+even-total primitive valuation patterns 761
+both parities of the unit-row 2-adic shifts checked
+matched permutations [(2, 3, 0, 1), (2, 3, 1, 0), (3, 2, 0, 1), (3, 2, 1, 0)]
+tail target 5649/10000 large primes 1441/10000 1471/10000
+all opposite checks passed
+wall=0.10s user=0.09s sys=0.01s rss=25852 KiB

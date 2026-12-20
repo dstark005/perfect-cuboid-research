@@ -1,0 +1,7990 @@
+[
+  {
+    "fixed_cofactor": 1,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 0,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 5,
+    "pair_checks": [
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 13,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 17,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 25,
+    "pair_checks": [
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 2,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 150,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 29,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 2,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 2,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 37,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 41,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 2,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 53,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 61,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 65,
+    "pair_checks": [
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 73,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 85,
+    "pair_checks": [
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 2,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 2,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 972,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 89,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 2,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 97,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 101,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 109,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 113,
+    "pair_checks": [
+      {
+        "primes": [
+          5,
+          13
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          5,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 27,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  },
+  {
+    "fixed_cofactor": 125,
+    "pair_checks": [
+      {
+        "primes": [
+          13,
+          17
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          29
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 2,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          37
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          41
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          53
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          61
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          73
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          89
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          13,
+          97
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          29
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          37
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          41
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          53
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          61
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          73
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          89
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          17,
+          97
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          37
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          41
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          53
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          61
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          73
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          89
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          29,
+          97
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          41
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          53
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          61
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          73
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          89
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          37,
+          97
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          53
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          61
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          73
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          89
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          41,
+          97
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          61
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          73
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          89
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          53,
+          97
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          73
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          89
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          61,
+          97
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          89
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 1,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          73,
+          97
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      },
+      {
+        "primes": [
+          89,
+          97
+        ],
+        "coefficient_cases": 441,
+        "exponent_pairs_checked": 0,
+        "witnesses": []
+      }
+    ]
+  }
+]

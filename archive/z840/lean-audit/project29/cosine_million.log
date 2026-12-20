@@ -1,0 +1,8 @@
+{'labels': 50000, 'off flat': 2172, 'small': 2170, 'pass': 1, 'M': 1} 26.4
+{'labels': 100000, 'off flat': 4627, 'small': 4617, 'pass': 6, 'M': 4} 61.9
+{'labels': 150000, 'off flat': 7200, 'small': 7186, 'pass': 10, 'M': 4} 102.7
+{'labels': 200000, 'off flat': 9914, 'small': 9892, 'pass': 17, 'M': 5} 145.6
+{'labels': 250000, 'off flat': 12597, 'small': 12566, 'pass': 25, 'M': 6} 189.0
+{'labels': 300000, 'off flat': 15270, 'small': 15216, 'pass': 42, 'M': 12} 234.1
+reconciled archived rows 31838 through 1000000
+{'labels': 318278, 'off flat': 16187, 'small': 16130, 'pass': 43, 'M': 14} [(0, 12818759), (1, 4693663), (2, 1573567), (3, 1708504), (4, 293565), (5, 334465)] seconds 250.04

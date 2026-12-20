@@ -1,0 +1,8 @@
+[start] 6 fibers to search (of 6), B=200000, P=5000000, 8 workers -> data/witness_w4
+[done] m=35 n=22 checked=5955246850 near=1 hits=0 max_edge=61599999986140 t=18488.0s
+[done] m=40 n=29 checked=7409180760 near=0 hits=0 max_edge=92799999979120 t=22365.4s
+[done] m=63 n=38 checked=10243971720 near=3 hits=0 max_edge=201998990000000 t=30314.3s
+[done] m=99 n=70 checked=11383251830 near=2 hits=0 max_edge=554399999986140 t=34807.3s
+[done] m=86 n=31 checked=11131131552 near=0 hits=0 max_edge=514784556064350 t=36974.6s
+[done] m=99 n=28 checked=11383251830 near=4 hits=0 max_edge=721356393200000 t=39509.4s
+[finish] 6 fibers in 39509.5s wall (1,455,500 pairs/s aggregate); total_hits=0

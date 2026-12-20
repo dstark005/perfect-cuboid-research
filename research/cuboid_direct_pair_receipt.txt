@@ -1,0 +1,195 @@
+Tue Dec 15 23:35:37 UTC 2026
+Model name:                              Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      22
+Socket(s):                               2
+g++ (conda-forge gcc 16.2.0-4) 16.2.0
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+02f9b33a66a8abf33668a1b043dc364a67f7714f967d0717f8baeca151d5a68a  CuboidDirectPair.lean
+2d52e2c379f78c587ee1cf91b5e2f48ef58749971e5caf2ad9cf63b0e17d8e13  lakefile.toml
+bf3060b212861efda563bf11cfd1ac12ecb7f68836b27bb23148bc3c4dceee00  cuboid_direct_pair.cpp
+4385861da357e3e55ec2d4e04d1bd0819924ebdfa53c6c7695828c1eb20dfd33  cuboid_exact_join.cpp
+43db5ef90557cfb2572f86ccb87c8c9224170b9b50d9e8d1f63e6bcfe4fc6d1b  cuboid_divisor_pair.cpp
+2e1e28e8df4e93a4cb36e3002bab269490947544ad67b2310505d51a1edcd705  cuboid_direct_pair_audit.py
+2d0b3d437198d6f0242444ffd08593e3a35fa6a48da33acf6c8a37950ff2fb5d  cuboid_divisor_pair_check.py
+info: CuboidDirectPair.lean:60:0: 'Cuboid.DirectPair.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:61:0: 'Cuboid.DirectPair.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:62:0: 'Cuboid.DirectPair.three_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:63:0: 'Cuboid.DirectPair.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:64:0: 'Cuboid.DirectPair.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:65:0: 'Cuboid.DirectPair.four_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:66:0: 'Cuboid.DirectPair.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:67:0: 'Cuboid.DirectPair.opposite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:68:0: 'Cuboid.DirectPair.small_torsion' depends on axioms: [propext, Quot.sound]
+info: CuboidDirectPair.lean:113:0: 'Cuboid.DirectPair.exact_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:114:0: 'Cuboid.DirectPair.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:115:0: 'Cuboid.DirectPair.gaussian_product' depends on axioms: [propext, Quot.sound]
+info: CuboidDirectPair.lean:156:0: 'Cuboid.DirectPair.cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:157:0: 'Cuboid.DirectPair.half_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:158:0: 'Cuboid.DirectPair.divisor_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidDirectPair.lean:159:0: 'Cuboid.DirectPair.divisor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2301 jobs).
+--- direct_audit.txt
+Unit circle tables verified for 86 primes. First eight [211, 131, 107, 163, 151, 103, 179, 127]
+Independent check m <= 625 single, slack, after four, eight, all 1003 770 [46, 0, 0]
+Exhaustive signed hits from integer square roots 15
+m <= 625 initial fractions 13057154 initial pairs 85244628761281
+m <= 12500 initial fractions 88646286853 initial pairs 3929082086367857178378
+m <= 20000 initial fractions 355180639939 initial pairs 63076643493561190641891
+m <= 60000 initial fractions 9148226969709 initial pairs 41845028344650982288287486
+--- divcheck.txt
+Independent full-lcm counts at 625 (58151, 1355, 704, 0)
+--- direct3500.txt
+inclusive denominator root 3500 primes 86 threads 24
+reduced ratios 2059033545
+raw pairs 2119809568688116740
+wheel visits before gcd 2811431
+local 134215
+slack 98176
+projected pairs 4819214400
+generation seconds 0.258282
+after 4 joins 872602
+after 8 joins 182
+after 12 joins 0
+after all 86 primes 0
+total seconds 0.299058
+--- direct12500.txt
+inclusive denominator root 12500 primes 86 threads 32
+reduced ratios 88646286853
+raw pairs 3929082086367857178378
+wheel visits before gcd 120661515
+local 5735620
+slack 4189374
+projected pairs 8775425161251
+generation seconds 3.2525
+after 4 joins 1579902736
+after 8 joins 359680
+after 12 joins 6
+after all 86 primes 0
+total seconds 18.059
+wall 18.13, peak memory KiB 1390176
+--- direct20000.txt
+inclusive denominator root 20000 primes 86 threads 40
+reduced ratios 355180639939
+raw pairs 63076643493561190641891
+wheel visits before gcd 483667330
+local 22969993
+slack 16775759
+projected pairs 140713036625161
+generation seconds 12.7452
+after 4 joins 25363924143
+after 8 joins 5776649
+after 12 joins 127
+after all 86 primes 0
+total seconds 195.638
+wall 195.87, peak memory KiB 5624412
+--- exact625.txt
+m <= 625 threads 40 groups 80
+raw fractions 13057154 pairs 85244628761281
+wheel visits 17850 local 1003 kept 770 naive remaining pairs 296065
+generation seconds 0.167957
+signed leg products 58304
+divisible by 24 58304
+residue matches 7243
+exact hits 15
+after 4 0
+after 8 0
+after all 0
+join seconds 0.000269959
+total seconds 0.16823
+wall 0.17, peak memory KiB 28924
+--- exact_checked3500.txt
+m <= 3500 threads 6 groups 398
+raw fractions 2059033545 pairs 2119809568688116740
+wheel visits 2811431 local 134215 kept 98176 naive remaining pairs 4819214400
+generation seconds 0.404106
+signed leg products 2229710
+divisible by 24 2229710
+residue matches 628095
+exact hits 2856
+after 4 6
+after 8 1
+after all 0
+join seconds 0.0401622
+total seconds 0.444272
+--- exact12500.txt
+m <= 12500 threads 40 groups 1326
+raw fractions 88646286853 pairs 3929082086367857178378
+wheel visits 120661515 local 5735620 kept 4189374 naive remaining pairs 8775425161251
+generation seconds 0.561783
+signed leg products 31708656
+divisible by 24 31708656
+residue matches 25901307
+exact hits 140341
+after 4 434
+after 8 1
+after all 0
+join seconds 0.0784726
+total seconds 0.640265
+wall 0.66, peak memory KiB 188100
+--- exact20000.txt
+m <= 20000 threads 40 groups 2072
+raw fractions 355180639939 pairs 63076643493561190641891
+wheel visits 483667330 local 22969993 kept 16775759 naive remaining pairs 140713036625161
+generation seconds 1.70448
+signed leg products 84984268
+divisible by 24 84984268
+residue matches 107796265
+exact hits 593376
+after 4 1821
+after 8 2
+after all 0
+join seconds 0.373746
+total seconds 2.07823
+wall 2.14, peak memory KiB 635812
+--- exact60000.txt
+m <= 60000 threads 40 groups 5903
+raw fractions 9148226969709 pairs 41845028344650982288287486
+wheel visits 12443218358 local 591288168 kept 431829135 naive remaining pairs 93238200701509545
+generation seconds 39.2554
+signed leg products 828785030
+divisible by 24 828785030
+residue matches 2963229901
+exact hits 17343641
+after 4 52778
+after 8 148
+after all 0
+join seconds 6.23911
+total seconds 45.4945
+wall 46.46, peak memory KiB 14206824
+--- div625_0.txt
+root limit 625 cutoff 0 groups 79 threads 40
+leg products 58151 CRT visits 0 factorizations 116302 eligible divisors 9767358
+cosine squares 1355 reduced 704 with square complement 0
+seconds 0.0802249
+--- div625_80.txt
+root limit 625 cutoff 80 groups 79 threads 40
+leg products 58151 CRT visits 44278 factorizations 400 eligible divisors 5335
+cosine squares 1355 reduced 704 with square complement 0
+seconds 0.00456185
+--- div625_625.txt
+root limit 625 cutoff 625 groups 79 threads 40
+leg products 58151 CRT visits 939431 factorizations 0 eligible divisors 0
+cosine squares 1355 reduced 704 with square complement 0
+seconds 0.00673882
+--- div3500_80.txt
+root limit 3500 cutoff 80 groups 397 threads 40
+leg products 2228722 CRT visits 2353995 factorizations 13922 eligible divisors 845737
+cosine squares 27627 reduced 8978 with square complement 0
+seconds 0.0220389
+--- div3500_san.txt
+root limit 3500 cutoff 3500 groups 397 threads 8
+leg products 2228722 CRT visits 191899818 factorizations 0 eligible divisors 0
+cosine squares 27627 reduced 8978 with square complement 0
+seconds 0.626797
+--- div20000_80.txt
+root limit 20000 cutoff 80 groups 2071 threads 40
+leg products 84978008 CRT visits 93141407 factorizations 590854 eligible divisors 107916274
+cosine squares 577482 reduced 102747 with square complement 0
+seconds 0.596465
+--- div60000_128.txt
+root limit 60000 cutoff 128 groups 5902 threads 40
+leg products 828765240 CRT visits 1420640009 factorizations 3429026 eligible divisors 1004454962
+cosine squares 3966427 reduced 457959 with square complement 0
+seconds 5.65644
+wall 5.69, peak memory KiB 203648

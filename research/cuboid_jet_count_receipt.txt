@@ -1,0 +1,58 @@
+Thu Dec 17 09:44:35 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+637fca4b59e189af90742e1a22a2ab58c48527e4030841465da82adc324ab3f4  CuboidJetCount.lean
+07c03bff55710b8bc8f91922306d822ea16cfb9909eead157da5307d194b6d78  CuboidFlag.lean
+d4532e9d62d1b0a56f4017d6895143c07c08fc56dec3e6db63e1e5c2f34058ae  CuboidCommonForm.lean
+efe4c369b17e9ba3face9056ec52b4fb4508232b1feb13a0dd1189e8af291401  CuboidTangent.lean
+c98ca2b435e6c806de5ca0ccee7d78740edd9c5d2646841afaa1ce0a48714cb3  CuboidEleven.lean
+505a868460083ee30a02e65f9c403e70eae62f325a7b1f55fbe366a7d9c329c9  CuboidWittBound.lean
+41a889bd5f0b63bd9ba708fe0fe94d6bddaea6be943453757cbcb73c04ff20be  cuboid_jet_count.py
+867a8524bd9f61080ae8d7d635773951840832d4b1121990dd3b9401529f7b87  cuboid_jet_count_run.sh
+b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a  ../vojta383.pdf
+info: CuboidJetCount.lean:334:0: 'Cuboid.JetCount.exchange' depends on axioms: [propext]
+info: CuboidJetCount.lean:335:0: 'Cuboid.JetCount.no_drop' depends on axioms: [propext, Quot.sound]
+info: CuboidJetCount.lean:336:0: 'Cuboid.JetCount.no_early_term' depends on axioms: [propext, Quot.sound]
+info: CuboidJetCount.lean:337:0: 'Cuboid.JetCount.no_positive_exchange' depends on axioms: [propext, Quot.sound]
+info: CuboidJetCount.lean:338:0: 'Cuboid.JetCount.positive_energy' depends on axioms: [propext]
+info: CuboidJetCount.lean:339:0: 'Cuboid.JetCount.iterates' depends on axioms: [propext, Quot.sound]
+info: CuboidJetCount.lean:340:0: 'Cuboid.JetCount.stronger_degree' depends on axioms: [propext]
+info: CuboidJetCount.lean:341:0: 'Cuboid.JetCount.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJetCount.lean:342:0: 'Cuboid.JetCount.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJetCount.lean:343:0: 'Cuboid.JetCount.simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJetCount.lean:344:0: 'Cuboid.JetCount.count_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJetCount.lean:345:0: 'Cuboid.JetCount.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJetCount.lean:346:0: 'Cuboid.JetCount.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJetCount.lean:347:0: 'Cuboid.JetCount.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJetCount.lean:348:0: 'Cuboid.JetCount.lift_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJetCount.lean:349:0: 'Cuboid.JetCount.simultaneous' depends on axioms: [propext]
+info: CuboidJetCount.lean:350:0: 'Cuboid.JetCount.indices' depends on axioms: [propext]
+info: CuboidJetCount.lean:351:0: 'Cuboid.JetCount.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2141 jobs).
+improved simultaneous equation bits 399
+s 11 length bits for flag, curves, points and combined equation [389, 759, 796, 759]
+direct thresholds (363514511370, 5713929)
+preliminary shortenings 1 log input 99 k 1012 restoration 6834772942
+indices 4809604800000000010 75600000000009 required margin 0
+indices 4466731509240000010 70210530000009 required margin 900
+improved simultaneous equation bits 749
+s 12 length bits for flag, curves, points and combined equation [737, 1432, 1496, 1432]
+direct thresholds (462654832650, 5713929)
+preliminary shortenings 2 log input 531 k 5332 restoration 31639145038
+indices 29848698880000000010 368640000000009 required margin 0
+indices 27550509386400000010 340256700000009 required margin 4500
+59279 monotone codimension chains checked
+836 simplex lengths and inseparable factors checked
+684 full rank slices via greedy projection
+p 3 Witt graph lengths 8 24 and non-greedy negative control
+p 3 true order 9 defect order and path length 3 inseparable slice length 9
+p 5 Witt graph lengths 12 60 and non-greedy negative control
+p 5 true order 25 defect order and path length 5 inseparable slice length 25
+p 7 Witt graph lengths 16 112 and non-greedy negative control
+p 7 true order 49 defect order and path length 7 inseparable slice length 49
+nine arbitrary-slice length checks
+four extension-field rank tests, conic and exceptional point
+all jet count controls passed
+wall=1.55s user=11.98s sys=0.23s rss=220792 KiB

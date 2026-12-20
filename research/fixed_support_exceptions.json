@@ -1,0 +1,92 @@
+[
+  {
+    "lattice_exponent_bounds": [
+      69,
+      3,
+      2,
+      2,
+      2
+    ],
+    "bodies_checked": 3838,
+    "maximum_body_checked": 1238390588462388538538994087190303616807796061038970947265625,
+    "witnesses": [],
+    "exceptional_primes": [
+      5
+    ],
+    "maximum_allocation_gaps_checked": {
+      "5": 2
+    }
+  },
+  {
+    "lattice_exponent_bounds": [
+      4,
+      41,
+      2,
+      2,
+      2
+    ],
+    "bodies_checked": 2904,
+    "maximum_body_checked": 976460654715316720438883985700726212343878428519484908125,
+    "witnesses": [],
+    "exceptional_primes": [
+      13
+    ],
+    "maximum_allocation_gaps_checked": {
+      "13": 1
+    }
+  },
+  {
+    "lattice_exponent_bounds": [
+      4,
+      2,
+      36,
+      2,
+      2
+    ],
+    "bodies_checked": 2585,
+    "maximum_body_checked": 24050678645606517897291487064028634859317710253862925625,
+    "witnesses": [],
+    "exceptional_primes": [
+      17
+    ],
+    "maximum_allocation_gaps_checked": {
+      "17": 1
+    }
+  },
+  {
+    "lattice_exponent_bounds": [
+      4,
+      3,
+      2,
+      32,
+      2
+    ],
+    "bodies_checked": 3072,
+    "maximum_body_checked": 34021017467029292344028734316848744112389425584298431348125,
+    "witnesses": [],
+    "exceptional_primes": [
+      29
+    ],
+    "maximum_allocation_gaps_checked": {
+      "29": 1
+    }
+  },
+  {
+    "lattice_exponent_bounds": [
+      4,
+      3,
+      2,
+      3,
+      33
+    ],
+    "bodies_checked": 4214,
+    "maximum_body_checked": 54507818975952314558515567145269750759605807372895574726851368125,
+    "witnesses": [],
+    "exceptional_primes": [
+      37
+    ],
+    "maximum_allocation_gaps_checked": {
+      "37": 1
+    }
+  }
+]

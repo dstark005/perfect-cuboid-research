@@ -1,0 +1,6 @@
+longest initial edge 100000 reduced depth 4
+edges (44, 117, 240) N 73225 B [2929, 5, 5, 1] Q [2929, 1, 1, 1] D lower bound 271
+edges (140, 480, 693) N 730249 B [29, 169, 149, 1] Q [29, 169, 149, 1] D lower bound 26406191184
+edges (1008, 1100, 1155) N 3560089 B [181, 13, 89, 17] Q [181, 13, 89, 17] D lower bound 524712294437448160463553273539522990355480997868193496115510950589738291117029176855498547443816074
+initial primitive bricks 65 number of nonsquare factors [(1, 7), (2, 5), (3, 39), (4, 14)]
+[('degenerate endpoints', 7), ('increasing steps', 10106), ('quartic checks', 30381), ('reciprocal agreement', 10185), ('steps', 10127)] unchanged class 0

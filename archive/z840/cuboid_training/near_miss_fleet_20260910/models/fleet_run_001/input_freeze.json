@@ -1,0 +1,8 @@
+{
+  "addendum_sha256": "a535019ebed90edcef4055dd40c9445dc6d45a5afc87fe63fbf373b0d97dd8ec",
+  "at": "2026-09-10T20:59:15.820668+00:00",
+  "dataset_manifest_sha256": "1f7ad52648745a2baf764cc1abeb37b0394891cde9771ef05baf0c67ef99516b",
+  "driver_sha256": "b46b7f717842daf4e44b7ef21d75df415253ea8d6b3df92e4cb96cb34e981da6",
+  "protocol_sha256": "0afe34c881732a35885a23af91ad675d4be5ad509df553525b33b12e271c8994",
+  "splits_sha256": "e332ba4ad81d64485f98ba13b4628276db169093ee49c0ac571d7aa647d78dde"
+}

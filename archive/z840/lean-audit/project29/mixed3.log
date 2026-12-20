@@ -1,0 +1,13 @@
+allocations {4: 2374, 3: 2374, None: 238} rows 2374 target curves 65925
+pure histogram {0: 2807, 1: 9715, 2: 16671, 3: 16867, 4: 12305, 5: 5626, 6: 1571, 7: 316, 8: 42, 9: 4, 10: 1}
+at start 3680 allocations open 164 labels open 79
+stage 1 tried 13 GP entries 3693 allocations open 164 labels open 79 elapsed 2.48
+stage 2 tried 8 GP entries 3701 allocations open 162 labels open 78 elapsed 4.85
+stage 3 tried 7 GP entries 3708 allocations open 160 labels open 78 elapsed 6.59
+stage 4 tried 5 GP entries 3713 allocations open 160 labels open 78 elapsed 8.21
+stage 5 tried 2 GP entries 3715 allocations open 160 labels open 78 elapsed 8.8
+stage 6 tried 2 GP entries 3717 allocations open 160 labels open 78 elapsed 9.38
+stage 7 tried 2 GP entries 3719 allocations open 160 labels open 78 elapsed 9.98
+stage 8 tried 1 GP entries 3720 allocations open 160 labels open 78 elapsed 10.43
+stage 9 tried 1 GP entries 3721 allocations open 160 labels open 78 elapsed 10.79
+stage 10 tried 1 GP entries 3722 allocations open 160 labels open 78 elapsed 11.09

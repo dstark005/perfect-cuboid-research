@@ -1,0 +1,79 @@
+{
+ "status": "POOL2_DIVERSITY_PILOT_DATA_ONLY",
+ "pool": [
+  157,
+  173,
+  181,
+  193,
+  197,
+  229,
+  233,
+  241,
+  257,
+  269,
+  277,
+  281,
+  293,
+  313,
+  317,
+  337
+ ],
+ "elapsed_seconds": 9.266037702560425,
+ "tasks": 860,
+ "status_counts": {
+  "COMPLETE": 860
+ },
+ "hits": [],
+ "rows": 512503,
+ "quadratics": 32257280,
+ "distinct_nonclassical_bricks": 4,
+ "bricks_by_cohort": {
+  "three_prime_e1": 2,
+  "four_prime_e1": 4
+ },
+ "distinct_positive_families": 2,
+ "exact_recheck_failures": 0,
+ "bricks": {
+  "d8d0914a1d3e0349b8bdbf4de33a913c5fb45db673d73f12c8e65b337bb6bba5": {
+   "edges": [
+    "9405",
+    "23600",
+    "53196"
+   ],
+   "body_N": "3475228441",
+   "family": "8cb72c5a085230173efd30cc62514b0078104b5c7d23c7a29076119980dfa14f",
+   "cofactors": 27
+  },
+  "9f0ec82eed7b554ebe563d9bb5c5765840f3e1befa0a7b2d861c84bb8d8acc21": {
+   "edges": [
+    "6435",
+    "24080",
+    "24684"
+   ],
+   "body_N": "1230555481",
+   "family": "8cb72c5a085230173efd30cc62514b0078104b5c7d23c7a29076119980dfa14f",
+   "cofactors": 27
+  },
+  "a4895f81168661d2f66f7edad42bc05caa46804583ebacd444137af56934bb4f": {
+   "edges": [
+    "81840",
+    "122636",
+    "148005"
+   ],
+   "body_N": "43642854121",
+   "family": "0c1454674e9ba6ae4e35a3bc67b2f263dd2bc9060f3c197971daf90949a32728",
+   "cofactors": 1
+  },
+  "8c3dce43a454257eb54f451b6a8c80bcc151e6ddac4711059505a16aa4e9b3da": {
+   "edges": [
+    "5025973770675",
+    "12884360253796",
+    "48049694726880"
+   ],
+   "body_N": "2500040314839470880816899641",
+   "family": "0c1454674e9ba6ae4e35a3bc67b2f263dd2bc9060f3c197971daf90949a32728",
+   "cofactors": 1
+  }
+ },
+ "cuboid_coverage_credit": 0
+}

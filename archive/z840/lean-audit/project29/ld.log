@@ -1,0 +1,11 @@
+h,p,power,dimension 5 23 2 168 jets seconds 0.458
+index bits 128433 construction seconds 5.598 basis max bits 1520
+k, range 94 1424 93 96
+U max 10
+remaining rescalings 94
+k, range 93 1423 93 96
+U max 25
+remaining rescalings 93
+k, range 92 1415 94 96
+Command terminated by signal 15
+wall=127.09s user=135.44s sys=0.29s rss=277844 KiB

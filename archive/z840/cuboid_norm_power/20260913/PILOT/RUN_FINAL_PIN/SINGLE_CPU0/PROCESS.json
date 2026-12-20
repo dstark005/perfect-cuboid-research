@@ -1,0 +1,19 @@
+{
+  "affinity": [
+    0
+  ],
+  "command": [
+    "/home/researcher/cuboid_norm_power/20260913/PILOT/RUN_FINAL_PIN/family_fp_scan",
+    "--input",
+    "/home/researcher/cuboid_norm_power/20260913/PILOT/RUN_FINAL_PIN/PRODUCER.fingerprints.bin",
+    "--threads",
+    "1",
+    "--capacity",
+    "100000",
+    "--max-pairs",
+    "263638203"
+  ],
+  "cpu": 0,
+  "deadline_seconds": 90,
+  "pid": 1112636
+}

@@ -1,0 +1,13 @@
+import CuboidMomentCover
+#check Fintype.card_le_of_injective
+#check Finset.card_le_mul_card_image_of_maps_to
+#check Function.Embedding.nonempty_of_card_le
+#check Fintype.card_coe
+#check Finset.card_product
+#check Finset.card_range
+#check Finset.mem_product
+#check Finset.mem_filter
+#check Finset.mem_range
+#check Finset.coe_sort_coe
+#check Finset.card_le_mul_card_of_maps_to
+#check Finset.card_le_mul_card_image

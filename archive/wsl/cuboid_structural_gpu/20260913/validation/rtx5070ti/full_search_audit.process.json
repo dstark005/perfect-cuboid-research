@@ -1,0 +1,23 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "0,2",
+    "/home/researcher/cuboid_structural_gpu/20260913/bin/balanced_gpu_parallel",
+    "--threads",
+    "2",
+    "--gpu",
+    "--audit",
+    "--batch-file",
+    "/home/researcher/cuboid_structural_gpu/20260913/plans/validation23.batch",
+    "--candidate-log",
+    "/home/researcher/cuboid_structural_gpu/20260913/validation/rtx5070ti/VERIFIED_CANDIDATES.jsonl"
+  ],
+  "elapsed_seconds": 0.22030161899988343,
+  "returncode": 0,
+  "stderr_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/rtx5070ti/full_search_audit.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/rtx5070ti/full_search_audit.stdout",
+  "stdout_sha256": "02d423281e227a67eeff1e8015a8756207555260abb15c60d3953f964f01090d",
+  "timed_out": false
+}

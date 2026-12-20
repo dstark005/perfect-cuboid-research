@@ -1,0 +1,58 @@
+{
+  "status": "COMPILE_PASS_TESTS_PENDING",
+  "file_sha256": {
+    "family_engine.hpp": "69aa89cd92cf8c6a34858b22e4a7bc7f752fb2c4bfb9322f01d16022290391c3",
+    "family_engine.cpp": "86ff405055065b59122b7dcc63e5f2c98b6c3dc0d6d90c4655b2d7fe80b6d48c",
+    "target_divisors.hpp": "41ac08a544cf4e620edc1e76df04f3463e16b4a22391408d57fc2a073417b052"
+  },
+  "bundle_sha256": "58dbaa9c80dcecf02df320b75698434cefeba3b59bbf726ea9e8be36c9f2cdf2",
+  "arch": "generic",
+  "sanitizer": false,
+  "builds": [
+    {
+      "source": "family_engine.cpp",
+      "source_sha256": "86ff405055065b59122b7dcc63e5f2c98b6c3dc0d6d90c4655b2d7fe80b6d48c",
+      "binary": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/admissible_optimization_20260908/cofactor/family_target_generic_v2",
+      "binary_sha256": "f24fc4602bfbbf30225cc11522876e77573a94913efa1b267398aa2ff969219f",
+      "compile_argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-DFAMILY_SOURCE_SHA256=\"58dbaa9c80dcecf02df320b75698434cefeba3b59bbf726ea9e8be36c9f2cdf2\"",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/admissible_optimization_20260908/cofactor/family_engine.cpp",
+        "-lgmpxx",
+        "-lgmp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/admissible_optimization_20260908/cofactor/family_target_generic_v2"
+      ],
+      "returncode": 0,
+      "compile_seconds": 4.394047005000175
+    },
+    {
+      "source": "target_controls.cpp",
+      "source_sha256": "25e9a0b5b8e5358b46c8f0c3abdd247ffd4b9537c2bcad0a02b475c687c11d74",
+      "binary": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/admissible_optimization_20260908/cofactor/target_controls_generic_v2",
+      "binary_sha256": "870cd26745aa83630ebb1b6113d475527ac5dfa65d779e5636d63d74d4187355",
+      "compile_argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-DFAMILY_SOURCE_SHA256=\"58dbaa9c80dcecf02df320b75698434cefeba3b59bbf726ea9e8be36c9f2cdf2\"",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/admissible_optimization_20260908/cofactor/target_controls.cpp",
+        "-lgmpxx",
+        "-lgmp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/admissible_optimization_20260908/cofactor/target_controls_generic_v2"
+      ],
+      "returncode": 0,
+      "compile_seconds": 2.2689266499946825
+    }
+  ],
+  "GPU_executed": false
+}

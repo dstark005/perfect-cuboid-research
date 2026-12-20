@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "family_runs": 5,
+  "family_root_count": 160,
+  "geometry_comparisons": 392,
+  "geometry_boundaries": 2,
+  "invalid_and_cap_fallbacks": 2,
+  "manifest_sha256": "f3adc6f8430432794c5b792ef94037a7e92b0fbc7d370e5bcf576477f9d93146",
+  "script_sha256": "8dfc37d42380e7add0f1a28b17c2a130b76efd08c409a1aa1985d274085cc598",
+  "artifacts": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/TEST_ONLY_INTEGRATION_z9tbusp2",
+  "scope": "Staged copies only; same fixed family root set and98 small coefficient/torsion examples; no claim of performance gain"
+}

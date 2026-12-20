@@ -1,0 +1,18 @@
+{
+  "id": "56df6e5d-88a3-46d3-b6b6-6e08bb8871c4",
+  "generation": 0,
+  "iteration": 0,
+  "timestamp": 1789707961.2461312,
+  "parent_id": null,
+  "metrics": {
+    "combined_score": 0.0,
+    "predicted_yield": 0.23669723516692978,
+    "stage1_passed": 0.0,
+    "smooth_bits": 20.867239147476997,
+    "rough_mean": 1.533,
+    "pattern_diversity": 0.5716666666666667,
+    "valid_fraction": 0.5883333333333334
+  },
+  "language": "python",
+  "saved_at": 1789708118.1846309
+}

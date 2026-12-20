@@ -1,0 +1,12 @@
+inclusive numerator 5000000
+input ratios 46590044000
+input pairs 1085316099937672978000
+after 7 and 19 1725505140
+single projection 11231109
+pair projection 3205592
+projected pairs 5137908432436
+after 4 joins 1148974738
+after 8 joins 283545
+after 12 joins 52
+after all 40 primes 0
+seconds 22.49 peak_KiB 1011616

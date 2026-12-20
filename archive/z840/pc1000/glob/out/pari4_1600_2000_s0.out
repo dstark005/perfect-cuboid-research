@@ -1,0 +1,39 @@
+[0;31m  ***   Warning: new stack size = 2147483648 (2048.000 Mbytes).[0m
+EXCLUDED 1601 15 O r=863284319 v=1
+EXCLUDED 1601 18 O r=16802063 v=1
+  factoring timed out for 1601 20 O
+STILL UNRESOLVED 1601 20 O (factors found: 0)
+EXCLUDED 1601 25 E r=507771301 v=1
+  factoring timed out for 1601 25 O
+STILL UNRESOLVED 1601 25 O (factors found: 0)
+EXCLUDED 1601 30 E r=863284319 v=1
+  factoring timed out for 1601 30 O
+STILL UNRESOLVED 1601 30 O (factors found: 0)
+  factoring timed out for 1601 33 O
+STILL UNRESOLVED 1601 33 O (factors found: 0)
+EXCLUDED 1601 35 O r=76749119 v=1
+EXCLUDED 1601 36 E r=16802063 v=1
+  factoring timed out for 1601 36 O
+STILL UNRESOLVED 1601 36 O (factors found: 0)
+  factoring timed out for 1601 38 O
+STILL UNRESOLVED 1601 38 O (factors found: 0)
+  factoring timed out for 1601 40 E
+STILL UNRESOLVED 1601 40 E (factors found: 0)
+EXCLUDED 1609 15 O r=1075199519 v=1
+EXCLUDED 1609 21 E r=84147839 v=1
+  factoring timed out for 1609 26 O
+STILL UNRESOLVED 1609 26 O (factors found: 0)
+EXCLUDED 1609 30 E r=1075199519 v=1
+EXCLUDED 1609 31 E r=22515797 v=1
+  factoring timed out for 1609 36 O
+STILL UNRESOLVED 1609 36 O (factors found: 0)
+  factoring timed out for 1609 37 O
+STILL UNRESOLVED 1609 37 O (factors found: 0)
+  factoring timed out for 1609 40 O
+STILL UNRESOLVED 1609 40 O (factors found: 0)
+EXCLUDED 1613 24 E r=10672561428959 v=1
+EXCLUDED 1621 23 E r=1755536411469149 v=1
+EXCLUDED 1621 29 E r=5307811 v=1
+EXCLUDED 1621 39 E r=9397223783 v=1
+EXCLUDED 1621 40 E r=404226401 v=1
+DONE

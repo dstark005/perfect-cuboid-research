@@ -1,0 +1,32 @@
+{
+  "id": "a43664ad-6dc6-4594-ad4d-72b01e1d8b10",
+  "generation": 2,
+  "iteration": 225,
+  "timestamp": 1789712601.2486076,
+  "parent_id": "a2be284d-f9d6-4b74-9e5b-f524a5371dd7",
+  "metrics": {
+    "combined_score": 8.314275877226443,
+    "predicted_yield": 1.525226031640746,
+    "stage1_passed": 1.0,
+    "smooth_bits": 21.24703432741329,
+    "rough_mean": 2.844333333333333,
+    "pattern_diversity": 0.03933333333333333,
+    "valid_fraction": 0.5316666666666666,
+    "score_run1": 8.380228357979103,
+    "n_runs": 3.0,
+    "stage2_passed": 1.0,
+    "pairs_per_second": 2020600.3947264485,
+    "live_share": 1.0,
+    "edges_searched": 7530.0,
+    "actual_new": 0.0,
+    "actual_compatible": 0.0,
+    "bricks": 0.0,
+    "faces": 0.0,
+    "edge_cuboids": 0.0,
+    "score_run2": 8.293993510065821,
+    "score_run3": 8.268605763634405,
+    "score_sd": 0.058510099173467306
+  },
+  "language": "python",
+  "saved_at": 1789714441.2320733
+}

@@ -1,0 +1,42 @@
+Thu Dec 17 06:13:58 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+4694f03f73addf453101fb6673885de0a9393aa673bc3566c7817dfd9c891691  CuboidNextCoeff.lean
+ce4a3222a5592368d49beb883820828df1738a60916fe0349841865268c30a04  CuboidJointDet.lean
+f0ecf26f491733fd0c73b65300f6a9db09ab4752b64ab6c5d8e110f44d291e7e  CuboidPowerGrid.lean
+69172dd5abdadcb6beee5a4c36d6051c169e894f46487de00c6e0468bc12c8f1  CuboidGridCover.lean
+73ca37f6ab6c81d483d8ab709165927b96546b69a049e279664d9ea397839b0a  cuboid_next_coeff.py
+e89e8eb0ef1818b948ce5f876da57e9106e158647c306b1b201b1f92a6bcfe79  cuboid_next_coeff_run.sh
+info: CuboidNextCoeff.lean:206:0: 'Cuboid.NextCoeff.pair_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:207:0: 'Cuboid.NextCoeff.det_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:208:0: 'Cuboid.NextCoeff.both_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:209:0: 'Cuboid.NextCoeff.swap_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:210:0: 'Cuboid.NextCoeff.unique_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:211:0: 'Cuboid.NextCoeff.centre_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:212:0: 'Cuboid.NextCoeff.bounded_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:213:0: 'Cuboid.NextCoeff.zero_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:214:0: 'Cuboid.NextCoeff.quotient_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:215:0: 'Cuboid.NextCoeff.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:216:0: 'Cuboid.NextCoeff.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:217:0: 'Cuboid.NextCoeff.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:218:0: 'Cuboid.NextCoeff.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:219:0: 'Cuboid.NextCoeff.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:220:0: 'Cuboid.NextCoeff.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:221:0: 'Cuboid.NextCoeff.diminished' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:222:0: 'Cuboid.NextCoeff.three_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:223:0: 'Cuboid.NextCoeff.terminal_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:224:0: 'Cuboid.NextCoeff.lattice_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:225:0: 'Cuboid.NextCoeff.heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:226:0: 'Cuboid.NextCoeff.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNextCoeff.lean:227:0: 'Cuboid.NextCoeff.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2070 jobs).
+determinant size 2852 minimum first-stage log margin 113641203/1000000
+determinant size 16 minimum first-stage log margin 72917/1000000
+second-stage log margin 25559/400000
+exponent at loglog=10^10 1405043/2500000
+{'polynomials': 400, 'interpolations': 24}
+centres {'nonprimitive generators': 3, 'zero': 20, 'nonzero': 1696}
+orientation controls {'pairs': 194068, 'triples': 194068}
+all next-coefficient checks passed
+wall=0.68s user=0.67s sys=0.01s rss=12332 KiB

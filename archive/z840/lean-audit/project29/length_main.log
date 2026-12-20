@@ -1,0 +1,120 @@
+Fri Dec 18 09:22:21 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+fpylll 0.6.4
+fa5cc7bb318010562d712b5767174789af833d2525d2c2578a99e5a3f56a42ba  lakefile.toml
+13da7e616a2e84d5223a0710a4b32b68cb02be9f25c34b1ababea415b8a2aec7  CuboidLengthLattice.lean
+5e5f1334d2a303bb8f6eb4745c8b21b10115cf20af60402987ed1e772e5d73f4  cuboid_length_lattice.py
+0adfc92c28c460564fb67559a1e4116b0ef2f929380397ed419d2910aa361fe0  cuboid_length_controls.py
+a6c6093f281ac99a071c250942e2f2ad2abb14ac1d1a1a3b271a94fcbb8dd0aa  cuboid_length_lattice_run.sh
+CuboidWittCover.lean: OK
+CuboidWittBound.lean: OK
+CuboidCurveCover.lean: OK
+cuboid_curve_cover.py: OK
+cuboid_joint_controls_500000.txt: OK
+cuboid_witt_cover.py: OK
+../vojta383.pdf: OK
+CuboidNaturalLifts.lean: OK
+cuboid_natural_lifts.py: OK
+cuboid_joint_controls_500000.txt: OK
+CuboidSplitCount.lean: OK
+cuboid_split_count.py: OK
+build wall=9.31s user=11.00s sys=1.73s rss=2919784 KiB
+info: CuboidNaturalLifts.lean:110:0: 'Cuboid.NaturalLifts.budgets' depends on axioms: [propext]
+info: CuboidSplitCount.lean:89:0: 'Cuboid.SplitCount.prices' depends on axioms: [propext]
+info: CuboidLengthLattice.lean:219:0: 'Cuboid.LengthLattice.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLengthLattice.lean:220:0: 'Cuboid.LengthLattice.cross_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLengthLattice.lean:221:0: 'Cuboid.LengthLattice.crossing_prices' depends on axioms: [propext]
+info: CuboidLengthLattice.lean:222:0: 'Cuboid.LengthLattice.extended_prices' depends on axioms: [propext]
+info: CuboidLengthLattice.lean:223:0: 'Cuboid.LengthLattice.sizes' depends on axioms: [propext]
+info: CuboidLengthLattice.lean:224:0: 'Cuboid.LengthLattice.transfer_prices' does not depend on any axioms
+info: CuboidLengthLattice.lean:225:0: 'Cuboid.LengthLattice.component_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLengthLattice.lean:226:0: 'Cuboid.LengthLattice.projection_prices' depends on axioms: [propext]
+info: CuboidLengthLattice.lean:227:0: 'Cuboid.LengthLattice.sign_norm' depends on axioms: [propext, Quot.sound]
+info: CuboidLengthLattice.lean:228:0: 'Cuboid.LengthLattice.nonzero_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLengthLattice.lean:229:0: 'Cuboid.LengthLattice.sqrt_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLengthLattice.lean:230:0: 'Cuboid.LengthLattice.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLengthLattice.lean:231:0: 'Cuboid.LengthLattice.zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLengthLattice.lean:232:0: 'Cuboid.LengthLattice.disk_cost' depends on axioms: [propext]
+info: CuboidLengthLattice.lean:233:0: 'Cuboid.LengthLattice.trial_cost' depends on axioms: [propext, Quot.sound]
+info: CuboidLengthLattice.lean:234:0: 'Cuboid.LengthLattice.within' depends on axioms: [propext, Quot.sound]
+Build completed successfully (2146 jobs).
+cuboid_witt_cover.py
+log2(B) 77023970485862400 log2(log2(K)) 385119852429312000 coefficient margin in bits 9326592000
+fixed degree 281474976710656 lattice dimension 39614081257132591009237041153 record exponent 3/8796093022208
+smaller lattice dimension 33153 record exponent 29/512
+recovered all 3 at height 7 for -x^3 + y^2 degree cap 2 prime 43
+recovered all 2 at height 7 for x^5 + y^3 - 1 degree cap 2 prime 43
+recovered all 3 at height 7 for -x^5 + y^2 degree cap 3 prime 43
+recovered all 3 at height 7 for -x^6 + y degree cap 3 prime 43
+recovered all 3 at height 7 for -y^5 + x degree cap 2 prime 43
+recovered all 6 at height 7 for -x^3 - 2*x^2 + y^2 degree cap 2 prime 43
+tests {'floor tests': 72, 'lattices': 268, 'swapped': 3, 'degree gap at least two': 183, 'prefix rational points': 20, 'two-face ratio recoveries': 12}
+all relative Witt cover checks passed
+wall=2.88s user=11.47s sys=0.20s rss=209700 KiB
+cuboid_natural_lifts.py
+length 11 reserve 16 log2(A,B,exceptions) 270.46388883979154 542.0380310888527 543.587170552108
+length 12 reserve 17179869184 log2(A,B,exceptions) 258.97942831312577 518.7449445718647 520.4047910354558
+first residuals 270 including cancellations 30 all slots zero controls 54
+Vandermonde checks 36 determinant cut tested on both sides
+two-face records 98 vertex divisibilities 1764 nontrivial 1065
+all natural lift controls passed
+wall=1.53s user=10.10s sys=0.18s rss=199636 KiB
+cuboid_split_count.py
+primitive models with split cubic 12212 tangent exceptions {(0, 0): 2, (0, 1): 2, (1, 0): 2, (1, 1): 2}
+map degree 4 m 5 columns 12 valuation 67
+map degree 16 m 5 columns 48 valuation 1210
+map degree 4 m 6 columns 12 valuation 67
+map degree 16 m 6 columns 48 valuation 1210
+map degree 4 m 7 columns 12 valuation 67
+map degree 16 m 7 columns 48 valuation 1210
+rational duplication controls 27
+large map degree 72057594037927936 columns 374144419156711147060143317175368525089512768929792 only scalar estimates computed
+all split curve checks passed
+wall=14.44s user=23.01s sys=0.27s rss=205404 KiB
+cuboid_length_controls.py
+s,b,n 11 1950000 11283 index pair 25865195756400010 406563300009
+s,b,n 12 10500000 2096 index pair 36666678048000010 452844000009
+extended s,b,n 11 1950000 12308 index pair 28154052326400010 442540800009
+extended s,b,n 12 10500000 2286 index pair 39574302768000010 488754000009
+degree, dim, gap, trial power per 10000 5 168 44 604
+degree, dim, gap, trial power per 10000 6 248 1540 494
+degree, dim, gap, trial power per 10000 7 344 544 414
+degree, dim, gap, trial power per 10000 8 456 6656 364
+degree, dim, gap, trial power per 10000 9 584 11916 324
+degree, dim, gap, trial power per 10000 10 728 5624 284
+degree, dim, gap, trial power per 10000 16 1928 11260 174
+high count 11 bits A,B 255.8443911859276 719.5033443674689 total exponent 1950257 index pair 610287317640000010 9592830000009
+high count 12 bits A,B 242.0636850502127 1407.2681590090017 total exponent 10500244 index pair 742209468000000010 9166500000009
+smooth lift comparisons with both choices of partial 1336
+norm degree 32 nonzero terms 489 sign orbits 25
+norm degree 64 nonzero terms 2135 sign orbits 25
+norm degree 96 nonzero terms 4733 sign orbits 25
+norm degree 128 nonzero terms 8375 sign orbits 25
+norm degree 160 nonzero terms 13031 sign orbits 25
+index bits 1441 construction seconds 0.012 basis max bits 153
+LLL plus verification seconds 0.075 coefficient bits 19 active entries 3
+two-face recovery 697 prime 19 power 2 norm degree 32 substitution degree 1056 third face rejected
+index bits 1445 construction seconds 0.004 basis max bits 153
+LLL plus verification seconds 0.008 coefficient bits 20 active entries 3
+two-face recovery 925 prime 19 power 2 norm degree 32 substitution degree 1056 third face rejected
+index bits 1441 construction seconds 0.004 basis max bits 153
+LLL plus verification seconds 0.008 coefficient bits 21 active entries 3
+two-face recovery 1073 prime 19 power 2 norm degree 32 substitution degree 1056 third face rejected
+all seven length controls passed
+wall=20.28s user=28.92s sys=0.27s rss=238488 KiB
+cuboid_length_lattice.py
+degree-257 varying graph
+h,p,power,dimension 3 23 2 56 jets seconds 0.04
+index bits 14440 construction seconds 0.112 basis max bits 507
+LLL plus verification seconds 6.122 coefficient bits 259 active entries 56
+six evaluations modulo Q^m passed
+degree-257 graph tangent to the line V=1 through the jet order
+h,p,power,dimension 5 23 2 168 jets seconds 0.245
+index bits 28680 construction seconds 1.125 basis max bits 1520
+LLL plus verification seconds 17.082 coefficient bits 1 active entries 2
+six evaluations modulo Q^m passed
+tangent sign product degree 128 rational lift rejected
+wall=25.91s user=34.38s sys=0.26s rss=277192 KiB

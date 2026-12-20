@@ -1,0 +1,23 @@
+    Memory Throughput                 %         3.64
+    Duration                         ms       206.18
+    Compute (SM) Throughput           %        52.38
+    Executed Ipc Active   inst/cycle         2.13
+    Executed Ipc Elapsed  inst/cycle         2.10
+    Issue Slots Busy               %        53.28
+    Memory Throughput     Kbyte/s       871.17
+    L1/TEX Hit Rate             %        72.73
+    L2 Hit Rate                 %        58.20
+    OPT   Est. Local Speedup: 46.15%                                                                                    
+    Warp Cycles Per Issued Instruction             cycle        10.22
+    Avg. Active Threads Per Warp                                13.84
+    Registers Per Thread             register/thread              60
+    Block Limit SM                        block           32
+    Block Limit Registers                 block            4
+    Block Limit Shared Mem                block           32
+    Block Limit Warps                     block            8
+    Theoretical Occupancy                     %           50
+    Achieved Occupancy                        %        34.05
+    Branch Instructions Ratio           %         0.07
+    Branch Instructions              inst   2881950118
+    Branch Efficiency                   %        99.92
+    Avg. Divergent Branches                    6322.56

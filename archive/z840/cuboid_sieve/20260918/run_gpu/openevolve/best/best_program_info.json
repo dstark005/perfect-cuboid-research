@@ -1,0 +1,19 @@
+{
+  "id": "27519556-217e-4468-a85f-c7ed2552455e",
+  "generation": 24,
+  "iteration": 3785,
+  "timestamp": 1790010935.7519717,
+  "parent_id": "f5656988-7cff-43a3-8285-cdb65d893ac4",
+  "metrics": {
+    "combined_score": 50970164199.538506,
+    "valid": 1.0,
+    "gpu_rate": 50973281794.36018,
+    "keep_fraction": 2.5408492915677404e-11,
+    "n_moduli": 35.0,
+    "exact_tests": 62.0,
+    "k_reached": 321734497.0,
+    "live": 62.0
+  },
+  "language": "python",
+  "saved_at": 1790025559.0867836
+}

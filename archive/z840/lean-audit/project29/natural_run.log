@@ -1,0 +1,83 @@
+Fri Dec 18 08:10:59 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+ca2c31f6d5ab91263eb3b565f5ae94821dec0776fbd144e7b7f6e6286f3efc15  lakefile.toml
+964d0814c873442220949c4af69dfcc0394cddce570ac0250fa12c89a3d862fc  CuboidNaturalLifts.lean
+b2f51ce98e24360da26408d338d5ae4ef3b2e6c0eba368b1b215ff56f6befe20  cuboid_natural_lifts.py
+685214e3cbf5b67af0fb8a7be854cb8149e89a82bce56731f188d8d05e0b2207  cuboid_natural_lifts_run.sh
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+CuboidLocalProduct.lean: OK
+CuboidJetCount.lean: OK
+CuboidFlag.lean: OK
+CuboidCommonForm.lean: OK
+CuboidTangent.lean: OK
+CuboidEleven.lean: OK
+CuboidWittBound.lean: OK
+cuboid_local_product.py: OK
+../vojta383.pdf: OK
+CuboidFullQuotient.lean: OK
+cuboid_full_quotient.py: OK
+build wall=6.68s user=7.68s sys=1.72s rss=2907676 KiB
+info: CuboidLocalProduct.lean:250:0: 'Cuboid.LocalProduct.schedules' depends on axioms: [propext]
+info: CuboidNaturalLifts.lean:110:0: 'Cuboid.NaturalLifts.budgets' depends on axioms: [propext]
+info: CuboidNaturalLifts.lean:111:0: 'Cuboid.NaturalLifts.lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNaturalLifts.lean:112:0: 'Cuboid.NaturalLifts.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNaturalLifts.lean:113:0: 'Cuboid.NaturalLifts.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNaturalLifts.lean:114:0: 'Cuboid.NaturalLifts.uncapping' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNaturalLifts.lean:115:0: 'Cuboid.NaturalLifts.exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNaturalLifts.lean:116:0: 'Cuboid.NaturalLifts.vertex' depends on axioms: [propext]
+info: CuboidNaturalLifts.lean:117:0: 'Cuboid.NaturalLifts.supports' depends on axioms: [propext]
+info: CuboidNaturalLifts.lean:118:0: 'Cuboid.NaturalLifts.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidNaturalLifts.lean:119:0: 'Cuboid.NaturalLifts.price' depends on axioms: [propext]
+Build completed successfully (2159 jobs).
+cuboid_local_product.py
+length 11 budgets 897 900 bit lengths 263 274 550 276
+cutoff log cost 708263061 indices 870778949040000010 13687380000009
+interval log cost 1950000 indices 849221613240000010 13348530000009
+length 12 budgets 549621596160 549621596160 bit lengths 248 260 530 266
+cutoff log cost 4416408271 indices 2728357632000000010 33696000000009
+interval log cost 10500000 indices 2682666386400000010 33131700000009
+36 complete intersections including inseparable cuts and powers
+p 11 two-stage reduction, squarefree inverse and failed nonreduced inverse
+p 11 mixed roots, two stable ranks [4, 4] moving multiplicity 3, product passed
+p 13 two-stage reduction, squarefree inverse and failed nonreduced inverse
+p 13 mixed roots, two stable ranks [4, 4] moving multiplicity 3, product passed
+p 17 two-stage reduction, squarefree inverse and failed nonreduced inverse
+p 17 mixed roots, two stable ranks [4, 4] moving multiplicity 3, product passed
+p 3 quadratic extension, fractional projection, higher carry and two order-Q tests
+p 5 quadratic extension, fractional projection, higher carry and two order-Q tests
+p 7 quadratic extension, fractional projection, higher carry and two order-Q tests
+p 5 tame cover 4 first differences, pole and zero inertia cases
+p 7 tame cover 6 first differences, pole and zero inertia cases
+p 13 tame cover 6 first differences, pole and zero inertia cases
+144 ordered conjugate pairs checked
+all local product controls passed
+wall=84.84s user=93.36s sys=0.24s rss=240492 KiB
+cuboid_full_quotient.py
+beta -3/58*r + 20/29 approx 0.552805966669073 ratio 1/3*r + 1/3
+n, c, columns 1000000 1215250 2215253215251 normalized savings at endpoints [3120.7580036366708, 3.217560449731536]
+n, c, columns 10000000 12152504 221525072152505 normalized savings at endpoints [31180.42821983248, 3.217559752985835]
+n, c, columns 100000000 121525043 22152504621525044 normalized savings at endpoints [311777.0775985867, 3.2175596430897713]
+support/subsupport comparisons 29354
+n,c,b,m,D,d (3, 2, 1, 0, 45, 45) k,r,inner power,Q,scalar bits (15, 9, 11, 45, 562)
+n,c,b,m,D,d (4, 1, 1, 3, 45, 3) k,r,inner power,Q,scalar bits (9, 21, 5, 3, 3557)
+n,c,b,m,D,d (4, 0, 1, 2, 12, 4) k,r,inner power,Q,scalar bits (9, 16, 5, 4, 1810)
+n,c,b,m,D,d (3, 3, 2, 1, 45, 9) k,r,inner power,Q,scalar bits (8, 20, 3, 81, 3535)
+n,c,b,m,D,d (4, 2, 2, 3, 12, 6) k,r,inner power,Q,scalar bits (6, 29, 2, 36, 6868)
+n,c,b,m,D,d (4, 3, 2, 1, 45, 1) k,r,inner power,Q,scalar bits (15, 25, 11, 1, 5401)
+n,c,b,m,D,d (4, 2, 3, 1, 45, 5) k,r,inner power,Q,scalar bits (6, 29, 2, 125, 9129)
+n,c,b,m,D,d (4, 1, 3, 2, 12, 12) k,r,inner power,Q,scalar bits (2, 28, 0, 1728, 8062)
+n,c,b,m,D,d (4, 4, 4, 3, 45, 15) k,r,inner power,Q,scalar bits (2, 43, 0, 50625, 25350)
+terminal grouping checked through degree five
+all full quotient controls passed
+wall=5.78s user=14.41s sys=0.26s rss=218200 KiB
+cuboid_natural_lifts.py
+length 11 reserve 16 log2(A,B,exceptions) 270.46388883979154 542.0380310888527 543.587170552108
+length 12 reserve 17179869184 log2(A,B,exceptions) 258.97942831312577 518.7449445718647 520.4047910354558
+first residuals 270 including cancellations 30 all slots zero controls 54
+Vandermonde checks 36 determinant cut tested on both sides
+two-face records 98 vertex divisibilities 1764 nontrivial 1065
+all natural lift controls passed
+wall=1.44s user=10.23s sys=0.16s rss=200984 KiB

@@ -1,0 +1,1 @@
+Independent full-lcm counts at 625 (58151, 1355, 704, 0)

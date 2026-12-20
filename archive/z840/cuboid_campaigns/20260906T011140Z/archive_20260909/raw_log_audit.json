@@ -1,0 +1,67 @@
+{
+  "status": "PASS_ALL29573_ACCEPTED_RAW_LOG_HASHES",
+  "hosts": {
+    "home": {
+      "status": "PASS",
+      "expected_files": 22650,
+      "by_device": {
+        "v100-1": 4092,
+        "v100-2": 4091,
+        "p600": 4072,
+        "v100-3": 4091,
+        "rental-1": 788,
+        "rental-7": 790,
+        "rental-2": 790,
+        "rental-4": 789,
+        "rental-3": 790,
+        "rental-6": 786,
+        "rental-5": 788,
+        "rental-8": 783
+      },
+      "available_files": 22650,
+      "missing_files": [],
+      "available_bytes": 61942934,
+      "hash_checked_files": 22650,
+      "hash_check_scope": "all available home files",
+      "hash_mismatches": [],
+      "hash_seconds": 0.9734493480063975,
+      "rental_host_contacted": false,
+      "private_configs_read": false,
+      "source_files_modified": false
+    },
+    "local": {
+      "status": "PASS",
+      "expected_files": 3809,
+      "available_files": 3809,
+      "available_bytes": 12576320,
+      "hash_checked_files": 3809,
+      "missing_files": [],
+      "hash_mismatches": [],
+      "hash_seconds": 1.0935884959981195,
+      "source_files_modified": false,
+      "private_configs_read": false
+    },
+    "node": {
+      "status": "PASS",
+      "expected_files": 3114,
+      "available_files": 3114,
+      "available_bytes": 12024488,
+      "hash_checked_files": 3114,
+      "missing_files": [],
+      "hash_mismatches": [],
+      "hash_seconds": 0.6866414849937428,
+      "source_files_modified": false,
+      "private_configs_read": false
+    }
+  },
+  "expected_logs": 29573,
+  "hash_verified_logs": 29573,
+  "total_raw_bytes": 86543742,
+  "missing_logs": 0,
+  "mismatched_logs": 0,
+  "rental_gateway_raw_logs_retained_at_home": 6304,
+  "rental_cloud_host_accessed": false,
+  "raw_logs_all_copied_into_local_archive": false,
+  "scope": "all accepted completion raw logs freshly hash checked at source;only two probe logs copied here",
+  "no_private_configs_transferred": true
+}

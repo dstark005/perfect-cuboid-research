@@ -1,0 +1,66 @@
+{
+  "status": "COMPILED",
+  "cpu_only": true,
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "builds": [
+    {
+      "source": "native_geometry.cpp",
+      "source_sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+      "binary": "native_geometry",
+      "binary_sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/native_geometry.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/native_geometry.building"
+      ]
+    },
+    {
+      "source": "legacy_row_wheel.cpp",
+      "source_sha256": "ea21a15bc5f755e14499cffeef4f72156f9fad1490622b36c7f68da85ab5414f",
+      "binary": "legacy_row_wheel",
+      "binary_sha256": "d089ba5d5a803248b3c509cc38817fc9b98fa1837b3e90f0733ffdfa5bd7e594",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/legacy_row_wheel.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/legacy_row_wheel.building"
+      ]
+    },
+    {
+      "source": "legacy_affine_cpu.cpp",
+      "source_sha256": "baa0f687532b21cd35f270c77259686bbadde2b0f068cd134d83cf74ed8d2484",
+      "binary": "legacy_affine_cpu",
+      "binary_sha256": "6de45fd3bef8812497241f15bac04235e0ded23d157da06215f1d1bf48f6d185",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/legacy_affine_cpu.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/legacy_affine_cpu.building"
+      ]
+    }
+  ],
+  "geometry_tables_sha256": "fe593805480bef96c47f9f3195e9606d8ef646091d101a5dd539b8b82f5e19d1",
+  "prime_power_lift_sha256": "f8aa9cb4fd2dae1fbc14cc73acb79d88ae8f62223180d94d7a48f7df3ba42c8e",
+  "direct_height_sources": {
+    "geometry_driver.py": "078f0f9c2f5b77dacd6dbe2b29f5c5b618d42a98c92814c26abdb320308bf99b",
+    "direct_height.py": "5f309e771f6aa88bcd00ace06decc5e37be401c16b5ed36c90264f44db52edc8",
+    "direct_tiny.py": "06baec1bd2fae777b434e7478ae11e424c1fd1e9ff2854a8873feb0ad5eaf2db",
+    "paired_models.py": "5ff29c6dc1aae2d117931b598d1c976b40cb82d8e18d05b80df33685913c9cdb",
+    "height_certificate.py": "30e2f4b5883c51aaa0c60b71c1da069980ac5d660b3423a01e144ab6ddc8baa0",
+    "gram_height_certificate.py": "a3b18c168003826e3f5e18afc119429f8d5002de79a408c82be85d91e326921b"
+  },
+  "note": "Native binary and modular implementation copied unchanged; direct-map body predicate and certified height wrapper staged separately."
+}

@@ -1,0 +1,56 @@
+{
+  "addendum_sha256": "a535019ebed90edcef4055dd40c9445dc6d45a5afc87fe63fbf373b0d97dd8ec",
+  "arrays": {
+    "fleet_test": {
+      "dtype": "int64",
+      "path": "split_fleet_test.npy",
+      "sha256": "4a724a629f13955505b98e15047753026a1e1c8a6d74a71bda439dc1b4bf3dcd",
+      "shape": [
+        5895732
+      ]
+    },
+    "fleet_validation": {
+      "dtype": "int64",
+      "path": "split_fleet_validation.npy",
+      "sha256": "4cad0b57f33c0dde892ea43427dcf3c50f28eb54215cdfc51d03785228094a9c",
+      "shape": [
+        3405603
+      ]
+    },
+    "test": {
+      "dtype": "int64",
+      "path": "split_test.npy",
+      "sha256": "d29d518436ee3649597807da26a7263690b6357fdb5576941db297376901d32b",
+      "shape": [
+        5943390
+      ]
+    },
+    "train": {
+      "dtype": "int64",
+      "path": "split_train.npy",
+      "sha256": "a6ca191fd55c6d8cdf089f51313481cac35c898cc2249eaa75cc1c8df8c25d4c",
+      "shape": [
+        10152836
+      ]
+    },
+    "validation": {
+      "dtype": "int64",
+      "path": "split_validation.npy",
+      "sha256": "3e822b9fced25ea9ee88c4508e514c4dabfd390cfa6cd3295dd82ed3252ac523",
+      "shape": [
+        3432611
+      ]
+    }
+  },
+  "counts": {
+    "fleet_test": 5895732,
+    "fleet_validation": 3405603,
+    "test": 5943390,
+    "train": 10152836,
+    "validation": 3432611
+  },
+  "failures": [],
+  "null_inputs": 1723743,
+  "protocol_sha256": "0afe34c881732a35885a23af91ad675d4be5ad509df553525b33b12e271c8994",
+  "status": "COMPLETE"
+}

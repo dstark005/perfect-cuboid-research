@@ -1,0 +1,7 @@
+Unit circle tables verified for 86 primes. First eight [211, 131, 107, 163, 151, 103, 179, 127]
+Independent check m <= 625 single, slack, after four, eight, all 1003 770 [46, 0, 0]
+Exhaustive signed hits from integer square roots 15
+m <= 625 initial fractions 13057154 initial pairs 85244628761281
+m <= 12500 initial fractions 88646286853 initial pairs 3929082086367857178378
+m <= 20000 initial fractions 355180639939 initial pairs 63076643493561190641891
+m <= 60000 initial fractions 9148226969709 initial pairs 41845028344650982288287486

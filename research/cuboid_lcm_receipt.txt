@@ -1,0 +1,63 @@
+Tue Dec 15 23:54:15 UTC 2026
+Model name:                              Intel(R) Xeon(R) CPU E5-2699 v4 @ 2.20GHz
+Core(s) per socket:                      22
+Socket(s):                               2
+g++ (conda-forge gcc 16.2.0-4) 16.2.0
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+4f2f4df0bee317a9f75dcd4d921c3868e0f9913f333ccd7d7d45d585f5d7ee2d  CuboidLcm.lean
+90c0459d3b7ae50385abf93614fa67e04066b301bd0925a77530603f9549b7ca  lakefile.toml
+c2bf02c5379e21ef3ce5d5fba49ed785d61e0a4331bde68c2d5edbf1027002a4  cuboid_lcm.cpp
+f0ebe0b98396b916874c1bd253312888de9c2014ddeb340f57bbd72f720c5eb5  cuboid_lcm_audit.py
+info: CuboidLcm.lean:154:0: 'Cuboid.Lcm.cross_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLcm.lean:155:0: 'Cuboid.Lcm.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLcm.lean:156:0: 'Cuboid.Lcm.box_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLcm.lean:157:0: 'Cuboid.Lcm.shared_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLcm.lean:158:0: 'Cuboid.Lcm.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLcm.lean:159:0: 'Cuboid.Lcm.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLcm.lean:160:0: 'Cuboid.Lcm.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLcm.lean:161:0: 'Cuboid.Lcm.scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLcm.lean:162:0: 'Cuboid.Lcm.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2303 jobs).
+integral l X C K ratio 481 360 223236 181764 53
+integral l X C K ratio 3145 336 169065 125847 13
+inclusive 5 10000 threads 4
+groups 1073 row legs 6000 cosine legs 18600
+cartesian pairs 248704 root trials 2782 inner squares 84 integral ratios 2 square ratios 0
+setup seconds 0.00322855 total seconds 0.00701687
+Tue Dec 15 23:47:16 UTC 2026
+c2bf02c5379e21ef3ce5d5fba49ed785d61e0a4331bde68c2d5edbf1027002a4  cuboid_lcm.cpp
+integral l X C K ratio 481 360 223236 181764 53
+integral l X C K ratio 3145 336 169065 125847 13
+integral l X C K ratio 157441 73920 6185163600 2898126000 22313
+inclusive 5 100000000 threads 40
+groups 7618315 row legs 87049030 cosine legs 412757300
+cartesian pairs 23682504360 root trials 347524213 inner squares 505253 integral ratios 3 square ratios 0
+setup seconds 0.956041 total seconds 6.74162
+peak KiB 102208 elapsed 6.75
+Tue Dec 15 23:47:22 UTC 2026
+Tue Dec 15 23:47:27 UTC 2026
+c2bf02c5379e21ef3ce5d5fba49ed785d61e0a4331bde68c2d5edbf1027002a4  cuboid_lcm.cpp
+inclusive 100000001 1000000000 threads 40
+groups 64220153 row legs 838991928 cosine legs 4360675688
+cartesian pairs 343350010080 root trials 5122111032 inner squares 4190920 integral ratios 0 square ratios 0
+setup seconds 15.2304 total seconds 97.2858
+peak KiB 1006144 elapsed 97.37
+Tue Dec 15 23:49:04 UTC 2026
+Tue Dec 15 23:49:21 UTC 2026
+c2bf02c5379e21ef3ce5d5fba49ed785d61e0a4331bde68c2d5edbf1027002a4  cuboid_lcm.cpp
+inclusive 1000000001 3000000000 threads 40
+groups 138193594 row legs 1928174316 cosine legs 10501497072
+cartesian pairs 974017153184 root trials 14619719840 inner squares 8956115 integral ratios 0 square ratios 0
+setup seconds 49.8536 total seconds 282.281
+peak KiB 2977056 elapsed 282.50
+Tue Dec 15 23:54:04 UTC 2026
+l, X, c, v, ratio, cross gcds 481 360 17172/17797 400/689 53 53 1
+l, X, c, v, ratio, cross gcds 3145 336 117/6845 12544/18785 13 13 1
+through 10000 counts [1073, 6000, 18600, 248704, 84, 2, 0] predicted [1073, 6000, 18600, 248704]
+independent reconstruction ([1073, 6000, 18600, 248704, 84, 2, 0], [(481, 360, 223236, 181764, 53), (3145, 336, 169065, 125847, 13)])
+l, X, c, v, ratio, cross gcds 481 360 17172/17797 400/689 53 53 1
+l, X, c, v, ratio, cross gcds 3145 336 117/6845 12544/18785 13 13 1
+l, X, c, v, ratio, cross gcds 157441 73920 6185163600/24787668481 19712/22313 22313 22313 1
+through 100000000 counts [7618315, 87049030, 412757300, 23682504360, 505253, 3, 0] predicted [7618315, 87049030, 412757300, 23682504360]
+through 1000000000 counts [71838468, 926040958, 4773432988, 367032514440, 4696173, 3, 0] predicted [71838468, 926040958, 4773432988, 367032514440]
+through 3000000000 counts [210032062, 2854215274, 15274930060, 1341049667624, 13652288, 3, 0] predicted [210032062, 2854215274, 15274930060, 1341049667624]

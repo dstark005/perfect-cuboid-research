@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "source_bundle_sha256": "e720656d2ef6ab9d39619f5dce060f2f31ceb6709c66f4563805262d1b0d12b3",
+  "files": [
+    {
+      "path": "paired_search.py",
+      "sha256": "56bbf73ea63410c13baa48431a34e8ef3cb8fb7cce7ae1879a9d98e79271d006",
+      "bytes": 17369
+    },
+    {
+      "path": "paired_core.py",
+      "sha256": "0ecc6260c2b49d282ac82ac51219fc38f8b3154c30fef9b64d4f0e802828e42f",
+      "bytes": 14426
+    },
+    {
+      "path": "paired_ec.py",
+      "sha256": "feae18d91ceb9cb67adb3b2dda8eed796c9932713e793d68d1e800fd773c4d41",
+      "bytes": 4729
+    },
+    {
+      "path": "paired_models.py",
+      "sha256": "5ff29c6dc1aae2d117931b598d1c976b40cb82d8e18d05b80df33685913c9cdb",
+      "bytes": 8333
+    },
+    {
+      "path": "height_certificate.py",
+      "sha256": "30e2f4b5883c51aaa0c60b71c1da069980ac5d660b3423a01e144ab6ddc8baa0",
+      "bytes": 8006
+    },
+    {
+      "path": "sample_17_16.json",
+      "sha256": "fe09b38333894a84a72dc1fcb3497efcc4585219eaa301b58a03f29a7388aa07",
+      "bytes": 3106
+    },
+    {
+      "path": "sample_height_certificates.json",
+      "sha256": "bbb41fc0753433982ccbb32ffd6a702858b26b3319b04200e10a726c12ec1364",
+      "bytes": 11525
+    },
+    {
+      "path": "README.md",
+      "sha256": "d38f7b19ecd295687d0676a4028030d5c35da92bbe5a06ab6cec56b213d84728",
+      "bytes": 9055
+    },
+    {
+      "path": "benchmark.py",
+      "sha256": "8d46ca06bfaa8ce43363a5adf4cfc109a031044185e50fa6b72f8b379a2f7f1c",
+      "bytes": 4781
+    },
+    {
+      "path": "review.py",
+      "sha256": "fe2685c8d84ec602acd1b6cf04906424fdb3abcebc49f947277ad39932df62a4",
+      "bytes": 11562
+    },
+    {
+      "path": "io_review.py",
+      "sha256": "9578152b327aa5438e8d81e46dade206b1c3173edc83b6db46027ee6253e7493",
+      "bytes": 1726
+    },
+    {
+      "path": "make_fixture.py",
+      "sha256": "dc0ae982ebb4c9e3c8b18da1bc47ddb0195ed84050e13d9e251adfb556d0981e",
+      "bytes": 1957
+    },
+    {
+      "path": "freeze.py",
+      "sha256": "5aa3b33c61b8c2c3ca0feb0cd0a6bbda0cbc7ef30094dbf4e11183d4f7b5f6d6",
+      "bytes": 1911
+    }
+  ],
+  "upstream_helpers": {
+    "paired_models.py": "5ff29c6dc1aae2d117931b598d1c976b40cb82d8e18d05b80df33685913c9cdb",
+    "height_certificate.py": "30e2f4b5883c51aaa0c60b71c1da069980ac5d660b3423a01e144ab6ddc8baa0"
+  },
+  "dependencies": {
+    "runtime": "Python3.11+ stdlib (tested3.12); frozen helper modules; current selected live-fibre text file",
+    "new_height_certificate_builder": "optional SymPy; not needed with supplied certificates"
+  },
+  "scope": "two supplied subgroup coefficient boxes; optional certified rank-one body caps",
+  "campaign_interval_credit": false,
+  "production_selection": "not selected by this implementation",
+  "default_method": "paired",
+  "default_height_cap": "off"
+}

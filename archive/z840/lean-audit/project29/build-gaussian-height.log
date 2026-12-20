@@ -1,0 +1,20 @@
+ℹ [947/1015] Replayed Cuboid
+info: Cuboid.lean:185:0: 'Cuboid.perfect_at_odd_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cuboid.lean:186:0: 'Cuboid.fixed_modulus_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cuboid.lean:187:0: 'Cuboid.body_le_edge_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1847/1851] Replayed GaussianCutoff
+info: GaussianCutoff.lean:379:0: 'Cuboid.gaussian_endpoint_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:380:0: 'Cuboid.gaussian_mixed_block_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:381:0: 'Cuboid.gaussian_mixed_prime_power_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:382:0: 'Cuboid.gaussian_mixed_leading_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:383:0: 'Cuboid.body_cutoff_of_bounded_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:384:0: 'Cuboid.finite_search_of_bounded_primitive_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:385:0: 'Cuboid.unbounded_products_with_small_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [1850/1851] Built GaussianHeight (4.4s)
+warning: GaussianHeight.lean:28:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: GaussianHeight.lean:149:0: 'Cuboid.gaussian_hermitian_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianHeight.lean:150:0: 'Cuboid.exact_gaussian_body_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianHeight.lean:151:0: 'Cuboid.gaussian_body_and_face_norms' depends on axioms: [propext, Quot.sound]
+Build completed successfully (1851 jobs).

@@ -1,0 +1,5 @@
+  ***   Warning: new maximum stack size = 536870912 (512.000 Mbytes).
+split primes 5 13 17 29 37 41 73 97, exponents 1..10
+unequal reduction checks 720, shared two-row comparisons 490, including extra face valuation 80
+unshared three-row comparisons with all eight face signs 3120, rows 9360
+deeper edge, two-row exact depth checks 680

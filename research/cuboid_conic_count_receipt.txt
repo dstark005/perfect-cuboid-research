@@ -1,0 +1,43 @@
+Thu Dec 17 14:24:47 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+5f5caf04be98431a4f88ce5fe83dfb916a0a18397cea111d466dacbbcc407edd  CuboidConicCount.lean
+4694f03f73addf453101fb6673885de0a9393aa673bc3566c7817dfd9c891691  CuboidNextCoeff.lean
+ce4a3222a5592368d49beb883820828df1738a60916fe0349841865268c30a04  CuboidJointDet.lean
+f0ecf26f491733fd0c73b65300f6a9db09ab4752b64ab6c5d8e110f44d291e7e  CuboidPowerGrid.lean
+69172dd5abdadcb6beee5a4c36d6051c169e894f46487de00c6e0468bc12c8f1  CuboidGridCover.lean
+16722009140889c05a2faa4621ddf63779c7559a655ae0d25ff4b5ab376aac82  cuboid_conic_count.py
+3f2bc865e3dff6c780467c2f92becb1127a8195f936164645c2499aaf75d1aff  cuboid_conic_count_run.sh
+info: CuboidConicCount.lean:227:0: 'Cuboid.ConicCount.two_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:228:0: 'Cuboid.ConicCount.pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:229:0: 'Cuboid.ConicCount.circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:230:0: 'Cuboid.ConicCount.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:231:0: 'Cuboid.ConicCount.arc_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:232:0: 'Cuboid.ConicCount.arc_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:233:0: 'Cuboid.ConicCount.arc_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:234:0: 'Cuboid.ConicCount.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:235:0: 'Cuboid.ConicCount.small_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:236:0: 'Cuboid.ConicCount.signed_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:237:0: 'Cuboid.ConicCount.lift12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:238:0: 'Cuboid.ConicCount.joint12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:239:0: 'Cuboid.ConicCount.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:240:0: 'Cuboid.ConicCount.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:241:0: 'Cuboid.ConicCount.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:242:0: 'Cuboid.ConicCount.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:243:0: 'Cuboid.ConicCount.diminished' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:244:0: 'Cuboid.ConicCount.terminal_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:245:0: 'Cuboid.ConicCount.lattice_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:246:0: 'Cuboid.ConicCount.heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:247:0: 'Cuboid.ConicCount.factor_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:248:0: 'Cuboid.ConicCount.graph_resultant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:249:0: 'Cuboid.ConicCount.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:250:0: 'Cuboid.ConicCount.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidConicCount.lean:251:0: 'Cuboid.ConicCount.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2071 jobs).
+columns=97686 powers=(11122000, 8415200, 25042255, 8415200) local=12
+positive normalized margins high,local,second,lattice,d,e,graph,minor: 2118784483/2000000 623/500000 7851/2000000 69739/1000000 43983/2000000 209483/2000000 24487/500000 1505743/400000
+conic groups=157621 odd ratios=612819 shared two=8770 above threshold=602 volumes=57192 with odd modulus>1=57132
+nonzero 12 by 12 joint determinants=18
+all conic and count checks passed
+wall=1.47s user=1.42s sys=0.05s rss=78128 KiB

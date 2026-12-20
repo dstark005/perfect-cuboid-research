@@ -1,0 +1,2 @@
+Verified 7/4 rank upper bound 1
+Sage/PARI verified all 144 rank upper bounds of one.

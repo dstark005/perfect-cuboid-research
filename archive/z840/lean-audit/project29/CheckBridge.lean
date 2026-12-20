@@ -1,0 +1,11 @@
+import CuboidCompanionSieve
+#check ZMod.intCast_zmod_eq_zero_iff_dvd
+#check ZMod.natCast_eq_zero_iff
+#check ZMod.natCast_eq_zero_iff_dvd
+#check Nat.prime_dvd_prime_iff_eq
+#check Nat.Prime.eq_of_dvd_of_natAbs_le
+#check CharP.cast_eq_zero
+#check CharP.cast_eq_zero_iff
+#check Nat.prime_two
+#check CharP.intCast_eq_zero_iff
+#check Cuboid.PrimitiveEdges

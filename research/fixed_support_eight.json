@@ -1,0 +1,28 @@
+{
+  "primes": [
+    5,
+    13,
+    17,
+    29,
+    37,
+    41,
+    53,
+    61
+  ],
+  "constant_upper_bound": 2104090692578371480332533760000000000000000,
+  "exponent_bound": 157806801943377861024940032000000000000000000,
+  "lattice_exponent_bounds": [
+    7,
+    5,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "bodies_checked": 495,
+  "maximum_body_checked": 284173387928323148125,
+  "witnesses": [],
+  "eliminated_by_phase_sieve": 245265
+}

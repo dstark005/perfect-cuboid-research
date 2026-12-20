@@ -1,0 +1,111 @@
+Fri Dec 18 13:31:19 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+5096487d13959132ff3923867ae4c899000bdf9865bde8b0bd013bd8d70d9304  lakefile.toml
+176805fc638d5900b4ac1947230ea855b96d6fb646ab7e34b6a4b75233b81ab6  CuboidJointPower.lean
+118979e47edc34c83ba37264925e809de7c007aa14adadfb4a2140d54273b9ee  cuboid_joint_power.py
+5d37d8b8daf4328c174da5573e0af2a93e6804505742ab0743f4792a141b78ca  cuboid_joint_power_run.sh
+dad17e9ef6e1a5f6a33dfe0f8f9fc0e1786cb6cb70a59b3c31b4ca92ca0bb89f  CuboidGlobalPower.lean
+ac1fd45ee9a8eca3746984760cb58a95185e0da1d1c8caaf7fb60970b3aabf6a  CuboidPrime.lean
+1f5792247915e35ad66d555faf1fcd7576721e49e3fab882bb27f8f3a2c8b80b  cuboid_prime.py
+ddfbda1c28baf8d23ee4a806a381fb1c74639709d87dd15549312c9df409fe1d  CuboidPrimeLayers.lean
+44b1102c384cf6cfff7d3f9735f016ad37a20184cacf1e3b4e49c5d7e3714e32  cuboid_energy.py
+lakefile.toml: OK
+cuboid_energy.py: OK
+CuboidPrime.lean: OK
+cuboid_prime.py: OK
+lakefile.toml: OK
+CuboidPrimeLayers.lean: OK
+lakefile.toml: OK
+CuboidGlobalPower.lean: OK
+'Cuboid.PrimeStep.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.expand' depends on axioms: [propext, Quot.sound]
+'Cuboid.PrimeStep.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.root_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.dominant'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.indices' does not depend on any axioms
+dependency wall=7.17s user=10.12s sys=1.12s peak=2905900 KiB
+'Cuboid.PrimeLayers.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeLayers.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeLayers.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+dependency wall=4.15s user=3.84s sys=0.91s peak=2477420 KiB
+'Cuboid.GlobalPower.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.embedded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.good_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.reduction_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.strict_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.compare_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.iterate' depends on axioms: [propext]
+'Cuboid.GlobalPower.degrees' depends on axioms: [propext]
+'Cuboid.GlobalPower.contacts' depends on axioms: [propext]
+'Cuboid.GlobalPower.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+dependency wall=7.30s user=9.97s sys=1.08s peak=2921036 KiB
+'Cuboid.JointPower.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.JointPower.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.JointPower.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.JointPower.infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.JointPower.iterate' depends on axioms: [propext]
+'Cuboid.JointPower.clear' depends on axioms: [propext]
+'Cuboid.JointPower.degrees' depends on axioms: [propext]
+'Cuboid.JointPower.contacts' depends on axioms: [propext]
+'Cuboid.JointPower.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.JointPower.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+JointPower wall=6.73s user=7.37s sys=1.03s peak=2894668 KiB
+readable source, checksums only https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/03-effective-mordell-skolem-ridout/src/
+2692b85e7b7c6d3750c3c27b27c64d5f16032fce8a812b9611e3be6fe074c883 GrpOver.lean
+2dcfe76ef6a8d27232506150c9fed9901a86f12aa59a6388cc4bab21a25f2f9b DepRestrictSupport.lean
+382d57c2f6c66372736186f8a96d967cd75048da2334d5a8a4c64532788e61fd RulesDep.lean
+fa5e5fcfc9639073823802192797442b669ad7978fda5abe046d9edba468588e WeightInr.lean
+6af42b648f33f7237f34c070dff20a0418fbed8a670e34b7b60c321734e54c43 Shift.lean
+36abe0948670dfd67701832e5b28b06b2c8c0e8460fb213488121e2d5358140c CardConditionConstantTuple.lean
+586e60131220223eeb898283e646de88f550a6372fe88cdb06f41a2e640e7262 ArithmeticCurveHeights.lean
+4eccd97fffdb6cc97930dcac93d04e6043464a4dec5906b742ec4b14369270d2 TripleLogb.lean
+311842057fd73c2ed356133ba637bf61387e5ff256e1d30777fe9b9574e1ec77 DisjointUnion.lean
+342789dfd7ee86a92eb67868caa1efc8f51b600c77826e489205563398b4cab4 PrimesErr.lean
+cddbfd55df9951e92454fef60e213bc18df8c305d42df00a740d794b9d9551ff AbcStatementTowerCondition.lean
+a3d74aafe227f18169d5f1dcd82b14208e8ed148f670d32e0ad5d16a8a4b7f16 DepthCondition.lean
+4dd7e7476177cee1d5e07f29936d23653fc97e20019847605f48ea4b12ba2a32 WeightedProjectiveModel.lean
+pinned sources 13
+n,u,chart bits,restored bits,exact-binomial bits,old affine bits 12 447968000000000000 1587 1590 1590 10298650
+n 12 b 1590 n0 2100000000 final bits 1590 logk 3341100015910 log2 log2 upper bits as offsets from 2b [68, 70, 71, 76, 101] seed 3308
+n 12 b 1590 n0 40000000 final bits 1590 logk 63640015910 log2 log2 upper bits as offsets from 2b [62, 64, 65, 70, 95] seed 3308
+n,u,chart bits,restored bits,exact-binomial bits,old affine bits 11 6999950000 861 864 864 1901656
+n 11 b 864 n0 2100000000 final bits 864 logk 1816500008650 log2 log2 upper bits as offsets from 2b [67, 69, 70, 75, 100] seed 1856
+n 11 b 864 n0 40000000 final bits 864 logk 34600008650 log2 log2 upper bits as offsets from 2b [61, 63, 64, 69, 94] seed 1856
+n,u,chart bits,restored bits,exact-binomial bits,old affine bits 12 83995000 779 783 782 4574610
+n 12 b 783 n0 2100000000 final bits 783 logk 1646400007840 log2 log2 upper bits as offsets from 2b [67, 69, 70, 75, 100] seed 1694
+n 12 b 783 n0 40000000 final bits 783 logk 31360007840 log2 log2 upper bits as offsets from 2b [61, 63, 64, 69, 94] seed 1694
+n,u,chart bits,restored bits,exact-binomial bits,old affine bits 11 62995700 705 708 708 1500362
+n 11 b 708 n0 2100000000 final bits 708 logk 1488900007090 log2 log2 upper bits as offsets from 2b [67, 69, 70, 75, 100] seed 1544
+n 11 b 708 n0 40000000 final bits 708 logk 28360007090 log2 log2 upper bits as offsets from 2b [61, 63, 64, 69, 94] seed 1544
+section n A t 12 6000000 5000 floor(1e12*[volume,face1,face2,error,edge,vertex,dual,net]) [621120844, 44579891053, -51971458937, 194109, 4033333, 58231, 15937, 616819233]
+section n A t 11 4500000 4300 floor(1e12*[volume,face1,face2,error,edge,vertex,dual,net]) [499906270, 54401612158, -72276276551, 260638, 4444444, 70370, 0, 495130816]
+inseparable slice p, projected multiplicity, total length 11 16 176
+inseparable slice p, projected multiplicity, total length 13 16 208
+inseparable slice p, projected multiplicity, total length 17 16 272
+inseparable slice p, projected multiplicity, total length 19 16 304
+inseparable slice p, projected multiplicity, total length 23 16 368
+boundary p,t,h,layers,jet length,residual length 17 12 17 3485 289 152852100
+boundary p,t,h,layers,jet length,residual length 17 12 289 59245 4913 43690817700
+boundary p,t,h,layers,jet length,residual length 19 12 19 4351 361 238086720
+boundary p,t,h,layers,jet length,residual length 19 12 361 82669 6859 85101121980
+boundary p,t,h,layers,jet length,residual length 23 12 23 6371 529 509934840
+boundary p,t,h,layers,jet length,residual length 23 12 529 146533 12167 267531159420
+restoration p, exact slot-one pole 3 6
+restoration p, exact slot-one pole 5 10
+restoration p, exact slot-one pole 7 14
+all joint power controls passed
+Sage wall=1.32s user=11.42s sys=0.18s peak=211496 KiB
+ 7610 CuboidJointPower.lean
+ 5552 cuboid_joint_power.py
+ 1940 cuboid_joint_power_run.sh
+15102 total

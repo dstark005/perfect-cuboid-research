@@ -1,0 +1,6 @@
+integral l X C K ratio 481 360 223236 181764 53
+integral l X C K ratio 3145 336 169065 125847 13
+inclusive 5 10000 threads 4
+groups 1073 row legs 6000 cosine legs 18600
+cartesian pairs 248704 root trials 2782 inner squares 84 integral ratios 2 square ratios 0
+setup seconds 0.00322855 total seconds 0.00701687

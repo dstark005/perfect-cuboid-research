@@ -1,0 +1,4 @@
+The 2026-09-14 cuboid search campaign was stopped on 2026-09-18 by the user.
+Reason: the search ceiling is about 2 new beyond-bounds 6-of-7 objects per day and a perfect cuboid is ~10 orders
+of magnitude out of reach of any such search; the fleet moves to theory and elimination work.
+Nothing here is deleted. Final catalogue: catalog/catalog.jsonl. Findings: PROGRAM.md sections 17-20.

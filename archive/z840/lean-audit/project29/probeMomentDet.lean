@@ -1,0 +1,16 @@
+import CuboidMomentCover
+import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+#check Matrix.det_updateCol_add_smul
+#check Matrix.det_updateCol_add_smul_self
+#check Matrix.updateCol_self
+#check Matrix.updateCol_apply
+#check Matrix.det_updateCol_eq_zero
+#check Matrix.det_updateCol_add
+#check Finset.prod_dvd_prod_of_dvd
+#check Finset.prod_dvd_prod_of_subset
+#check Finset.prod_dvd_prod_of_subset_of_dvd
+#check Finset.prod_const
+#check Finset.prod_filter
+#check Int.gcd_eq_one_iff_coprime
+#check IsCoprime.mul_dvd
+#check Finset.card_filter

@@ -1,0 +1,2 @@
+ADM 35947197 403/477 11/17 4743/7579 U=1
+# [35000003,37500003) admissible=1 satisfy_U=1 violations=0 secs=1627

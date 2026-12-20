@@ -1,0 +1,8 @@
+new curves 4497 workers 24 rank seconds 15.1462
+B <= 10000 previously remaining 388 E1 upper [(1, 115), (2, 174), (3, 92), (4, 6), (5, 1)]
+excluded extra 115 remaining 273 proven lower ranks >=2,2,1 70 first [(84, 205, 2, 2, 2, 2, 2, 2), (161, 289, 2, 2, 2, 2, 1, 1), (217, 505, 3, 3, 2, 2, 1, 3), (165, 557, 3, 3, 2, 2, 1, 1), (240, 601, 3, 3, 2, 2, 2, 2)]
+raw 3353896 patterns / compatible / first face / hits (13, 35, 0, [])
+B <= 100000 previously remaining 4885 E1 upper [(1, 1317), (2, 2332), (3, 1091), (4, 141), (5, 4)]
+excluded extra 1317 remaining 3568 proven lower ranks >=2,2,1 391 first [(84, 205, 2, 2, 2, 2, 2, 2), (161, 289, 2, 2, 2, 2, 1, 1), (217, 505, 3, 3, 2, 2, 1, 3), (165, 557, 3, 3, 2, 2, 1, 1), (240, 601, 3, 3, 2, 2, 2, 2)]
+raw 7564113616 patterns / compatible / first face / hits (1940, 4570, 0, [])
+total seconds 15.2224

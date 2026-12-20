@@ -1,0 +1,88 @@
+{
+  "status": "COMPILE_PASS_NATIVE_SM120_GPU_VALIDATION_PENDING",
+  "source_bundle_sha256": "8d5baa63da4cbe9ef0d73844aae52c9cb3344c185dfb08780ad80d4f54f3cefd",
+  "file_sha256": {
+    "campaign_cpu_pool.hpp": "faa56ca80d79a8031fd3010a0b300058507ed87e4d1a93885beb2c24171f0cd9",
+    "campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b",
+    "campaign_hypotenuse_library.hpp": "7e7d8dfbe30e3c09b9b332aec2e06df31a89b795e7cc9eae8e85240ed2af3a1c",
+    "campaign_cpu_hybrid.cu": "d2d4b351090dece9782b4ceda978b0a0811e0c8dd374544bd2be95af54b4fad0"
+  },
+  "source_copied_byte_identically": true,
+  "binary": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/zen5_5070ti_20260907/code/engine/campaign_scalar_zen5_sm120",
+  "binary_sha256": "bc86865a11f943c26601364c4d1377559aeb3228afeebb49e53986673859ea57",
+  "compile_argv": [
+    "/usr/local/cuda-12.9/bin/nvcc",
+    "-O3",
+    "-std=c++17",
+    "-arch=sm_120",
+    "-Xcompiler",
+    "-pthread",
+    "-DBATCH_LOG2_DEFAULT=22u",
+    "-DCPU_HYBRID_THREADS=8u",
+    "-DCPU_HYBRID_CUTOFF=8192u",
+    "-DEARLY_CPU_DEFAULT=1u",
+    "-DLOOKAHEAD_DEFAULT=0u",
+    "-DOVERLAP_METRICS_DEFAULT=0u",
+    "-DRETAINED_GSPLIT=4u",
+    "-DMAXS_L=128",
+    "-DNT=128",
+    "-DCAPM_D=4096u",
+    "-DNTH=256",
+    "-DGSPLIT=16u",
+    "-DNB2D=128u",
+    "-DDIRECT_M=512u",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/zen5_5070ti_20260907/code/engine/campaign_cpu_hybrid.cu",
+    "-o",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/zen5_5070ti_20260907/code/engine/campaign_scalar_zen5_sm120"
+  ],
+  "compile_seconds": 11.230904800002463,
+  "CPU_threads": 8,
+  "CPU_cutoff": 8192,
+  "batch_log2": 22,
+  "retained_stripes": 4,
+  "quiet_retry_stripes": 16,
+  "early_CPU": 1,
+  "lookahead": 0,
+  "CPU_memory_cap_GiB": 1,
+  "CPU_affinity": [
+    0
+  ],
+  "GPU_executed": false,
+  "remote_or_live_files_modified": false,
+  "architecture_inspection": {
+    "elf_architectures": {
+      "returncode": 0,
+      "command": [
+        "/usr/local/cuda-12.9/bin/cuobjdump",
+        "--list-elf",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/zen5_5070ti_20260907/code/engine/campaign_scalar_zen5_sm120"
+      ]
+    },
+    "kernel_resources": {
+      "returncode": 0,
+      "command": [
+        "/usr/local/cuda-12.9/bin/cuobjdump",
+        "--dump-resource-usage",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/zen5_5070ti_20260907/code/engine/campaign_scalar_zen5_sm120"
+      ]
+    },
+    "host_versions": {
+      "returncode": 0,
+      "command": [
+        "readelf",
+        "--version-info",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/zen5_5070ti_20260907/code/engine/campaign_scalar_zen5_sm120"
+      ]
+    },
+    "host_dependencies": {
+      "returncode": 0,
+      "command": [
+        "readelf",
+        "-d",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/zen5_5070ti_20260907/code/engine/campaign_scalar_zen5_sm120"
+      ]
+    }
+  },
+  "host_CPU_target": "generic x86-64; no Zen5-only CPU ISA assumption",
+  "scope": "Current campaign domain x<2^47; initial new-node candidate only, cutoff/thread tuning still root-owned"
+}

@@ -1,0 +1,2 @@
+separate half classes {'numerator link': 624, 'denominator link': 546, 'plus': 588, 'shared': 32, 'minus split': 558, 'ordered cases': 196}
+flat rows by number of possible ordered factors [(2, 458), (4, 816), (8, 585), (16, 342), (32, 145), (64, 22), (128, 6)]

@@ -1,0 +1,61 @@
+Wed Dec 16 14:53:51 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+Sage 10.6
+Z840 project29. lake build, python cuboid_shared_rank.py, python cuboid_projection_recheck.py. Assertions on.
+3d91adf4554e093563599247c602dbf1a055f1bca53ec2525b503f51758f3ac7  lakefile.toml
+0d8d2b74e5bd89bf716e74458c7121d8a2bf1c89fb6dd3d486d3dd0048327757  CuboidSharedRank.lean
+d39654ae96f6e70b9ae06007f3cceaf08a19d3cb6b73b6cf7926dea852aec40e  CuboidCongruent.lean
+40e5ff1c129b494b08ff3570e72099478d712692ff6b52df33bcfbfb8eedb131  CuboidProjectionRanks.lean
+b68c4f27776cadd25025ff603a36367bafb49936546210dc9ec586375586b271  cuboid_shared_rank.py
+87d3d341f4e43ee1a2d7d819cce0f1586560d462ad3fd0d6eb2d4a393fc607c4  cuboid_shared_rank.md
+f823217962d0460b04709bbcc390282803c8d84d384e25535b2589142f3a2b5f  cuboid_shared_rank.txt
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+4cd82af82fbd58f19d3e0b7f35508d4968db58a0d735b72f0824a5e7f23672dd  cuboid_projection_recheck.py
+ee114879c5500363c089a30782ae41abc39c929e168825e06b366560f21cb0fe  cuboid_projection_recheck.txt
+62b9764fe021c68373079990ce09ba0ff9871642adbfae81d0af0ae34d994619  cuboid_projection_descent.md
+435d605ee9b22a1493d3347d525eef44c01fef54ad8291f3ca90ee9cd81bf53b  cuboid_projection_ranks.md
+info: CuboidSharedRank.lean:198:0: 'Cuboid.SharedRank.half_angle_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedRank.lean:199:0: 'Cuboid.SharedRank.pole_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedRank.lean:200:0: 'Cuboid.SharedRank.independent_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedRank.lean:201:0: 'Cuboid.SharedRank.cm_both_odd' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedRank.lean:202:0: 'Cuboid.SharedRank.cm_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedRank.lean:203:0: 'Cuboid.SharedRank.split_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedRank.lean:204:0: 'Cuboid.SharedRank.extra_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedRank.lean:205:0: 'Cuboid.SharedRank.half_angle_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedRank.lean:206:0: 'Cuboid.SharedRank.pell_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedRank.lean:207:0: 'Cuboid.SharedRank.face_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedRank.lean:208:0: 'Cuboid.SharedRank.face_pair' depends on axioms: [propext, Quot.sound]
+Build completed successfully (2327 jobs).
+98 two-face controls, L*M and t, by (epsilon, W>1) {(1, True): 91, (2, True): 7}
+2-adic translated sign patterns {(1, 1, 1): 392, (0, 0, 1): 392, (0, 1, 0): 392, (1, 0, 0): 392} total 1568
+odd body prime with excess, by (also shared, poles) {(True, 1): 960, (True, 3): 320, (False, 1): 450, (False, 3): 150}
+odd edge prime with excess, by (also shared, pole) {(True, False): 552, (True, True): 552, (False, False): 336, (False, True): 336}
+CM triples (p, tested, character, odd multiple T/U) [(5, 2, 0, 0), (13, 10, 4, 4), (17, 14, 6, 4), (29, 26, 12, 8), (37, 34, 16, 12), (41, 38, 18, 12), (53, 50, 24, 20), (61, 58, 28, 20), (73, 70, 34, 20), (89, 86, 42, 28), (97, 94, 46, 32), (101, 98, 48, 36), (109, 106, 52, 40), (113, 110, 54, 24), (137, 134, 66, 32), (149, 146, 72, 56), (157, 154, 76, 60), (173, 170, 84, 60), (181, 178, 88, 64), (193, 190, 94, 56), (197, 194, 96, 72), (229, 226, 112, 88), (233, 230, 114, 76), (241, 238, 118, 68)]
+CM totals {'tested': 2656, 'square': 1304, 'torsion': 892, 'direct positives': 160}
+primitive face 5 {}
+primitive face 13 {}
+primitive face 17 {'4S': 8}
+primitive face 29 {'O/S': 16, 'TU': 16}
+primitive face 41 {'4S': 8, 'other': 16}
+face reduction totals by (p mod 8, type) {(1, '4S'): 824, (5, 'O/S'): 2016, (5, 'TU'): 2016, (1, 'other'): 688, (1, 'TU'): 352, (1, 'O/S'): 352, (1, '8S'): 384}
+Simon descent base 1 alternative coefficient -194*w + 336 rank (1, 1)
+Simon descent base -3 alternative coefficient -42*w - 72 rank (1, 1)
+disc -1043677052928 norm kernel dim 5
+place 0 image basis ['x + 2'] remaining dimension 4
+place 2 image basis [4, 7, 12] remaining dimension 2
+Jacobian rank at most one
+disc -146767085568 norm kernel dim 8
+place 0 image basis [-1] remaining dimension 7
+place 2 image basis [1, 4, 7, 9] remaining dimension 3
+Jacobian rank at most one
+disc -329463749350954893312 norm kernel dim 7
+place 0 image basis [4] remaining dimension 6
+place 2 image basis [1, 4, 'x^2 - 24*x + 72'] remaining dimension 3
+place 3 image basis ['x^2 - 24*x + 72'] remaining dimension 3
+place 11 image basis [3, 5] remaining dimension 2
+Jacobian rank at most one
+tangent p 7 order 30 additional multiples [4, 5, 7] direction (0, 3)
+tangent p 11 order 34 additional multiples [4, 5, 7] direction (5, 6)
+tangent p 7 order 24 additional multiples [5, 7, 8] direction (5, 1)
+tangent p 5 order 38 additional multiples [3, 4, 5] direction (2, 4)

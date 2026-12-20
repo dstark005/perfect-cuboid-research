@@ -1,0 +1,7 @@
+[3corner] progress q=3 pairs=0
+[3corner] progress q=3583 pairs=43444
+[3corner] progress q=7933 pairs=176451
+[3corner] progress q=12577 pairs=400344
+[3corner] progress q=17401 pairs=636801
+[3corner] DONE q<20000: pairs=670471
+[pair] DONE: triple hits 0

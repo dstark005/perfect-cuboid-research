@@ -1,0 +1,38 @@
+Fri Dec 18 05:04:05 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+fccebd749111290ee6fff32af28d05490ac1b0b4e6cbd40513d1f155e9414155  CuboidQuotientGrid.lean
+4c6375274b74799ecb895db9c7319b2b5a10fcf797bb4ec9b077fdae5177a0fb  CuboidComplement.lean
+5f5caf04be98431a4f88ce5fe83dfb916a0a18397cea111d466dacbbcc407edd  CuboidConicCount.lean
+f0ecf26f491733fd0c73b65300f6a9db09ab4752b64ab6c5d8e110f44d291e7e  CuboidPowerGrid.lean
+52b7a80220b23cdc45dbbef0044eb34489e8fded6ef911c2df685c67257b29d4  cuboid_quotient_grid.py
+39d77467c339913cd94ec9bdbf87bdaa5987626b380544f43acc22f50323c3c1  cuboid_quotient_grid_run.sh
+info: CuboidQuotientGrid.lean:171:0: 'Cuboid.QuotientGrid.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:172:0: 'Cuboid.QuotientGrid.quad_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:173:0: 'Cuboid.QuotientGrid.modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:174:0: 'Cuboid.QuotientGrid.eval_content' depends on axioms: [propext]
+info: CuboidQuotientGrid.lean:175:0: 'Cuboid.QuotientGrid.content_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:176:0: 'Cuboid.QuotientGrid.pivots' does not depend on any axioms
+info: CuboidQuotientGrid.lean:177:0: 'Cuboid.QuotientGrid.multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:178:0: 'Cuboid.QuotientGrid.scalar_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:179:0: 'Cuboid.QuotientGrid.paired_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:180:0: 'Cuboid.QuotientGrid.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:181:0: 'Cuboid.QuotientGrid.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:182:0: 'Cuboid.QuotientGrid.range_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:183:0: 'Cuboid.QuotientGrid.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:184:0: 'Cuboid.QuotientGrid.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:185:0: 'Cuboid.QuotientGrid.lift_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:186:0: 'Cuboid.QuotientGrid.end_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:187:0: 'Cuboid.QuotientGrid.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidQuotientGrid.lean:188:0: 'Cuboid.QuotientGrid.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2074 jobs).
+columns, X, Y, offset, modulus: (96480, 11001400, 8294600, 24460360, 8294600)
+columns, X, Y, offset, modulus: (27, 31, 23, 112, 23)
+minimum margins first, second, end-linear, second-linear, lattice, d, e
+31480687/10000 4283695719/10000 52817/250000 1337/62500 53071/1000000 21483/2000000 159483/2000000
+quadratic quotient minimum margins for k = 0 through 7
+7528/15625 4928/15625 96563/500000 57497/500000 20249/250000 22783/250000 72701/500000 121903/500000
+nonzero quotient checks 29 scalar bit range 1456 4764
+all quotient grid controls passed
+wall=3.86s user=11.31s sys=0.54s rss=214928 KiB

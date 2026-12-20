@@ -1,0 +1,36 @@
+CuboidSlotPower.lean:45:13: error: Function expected at
+  Nat.mul_lt_mul_left (Nat.pow_pos hh0)
+but this term has type
+  h ^ c * ?m.184 < h ^ c * ?m.185 ↔ ?m.184 < ?m.185
+
+Note: Expected a function because this term is being applied to the argument
+  hs
+CuboidSlotPower.lean:37:19: error: unsolved goals
+A B M x P h y c : ℕ
+hp : 0 < P
+hh : B * (x * P + y) ^ c < h
+mixed : M * A * (P * h) ^ c ≤ B * (x * P * h + y) ^ c
+hh0 : 0 < h
+hn : B * (h * (x * P * h + y) ^ c + h ^ c * (x * P) ^ c) ≤ B * (h * (x * P * h) ^ c + h ^ c * (x * P + y) ^ c)
+hs : B * (x * P + y) ^ c < h * P ^ c
+hbad : B * x ^ c < M * A
+hl : (B * x ^ c + 1) * (P * h) ^ c ≤ M * A * (P * h) ^ c
+hm : h * ((B * x ^ c + 1) * (P * h) ^ c) ≤ h * (B * (x * P * h + y) ^ c)
+⊢ False
+CuboidSlotPower.lean:55:12: error: Type mismatch: After simplification, term
+  m
+ has type
+  v * (P ^ b * (h ^ b * (u * (P * h)) ^ a)) ≤ i * (j * (v * (X * Y)))
+but is expected to have type
+  v * (u ^ a * ((P * h) ^ a * (P * h) ^ b)) ≤ i * (j * (v * (X * Y)))
+'Cuboid.SlotPower.count_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.SlotPower.mixed_limit' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Cuboid.SlotPower.product_card' depends on axioms: [propext, sorryAx]
+'Cuboid.SlotPower.aggregate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Cuboid.SlotPower.iterate' depends on axioms: [propext]
+'Cuboid.SlotPower.degrees' depends on axioms: [propext]
+'Cuboid.SlotPower.contacts' depends on axioms: [propext]
+'Cuboid.SlotPower.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.SlotPower.root_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.SlotPower.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.SlotPower.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]

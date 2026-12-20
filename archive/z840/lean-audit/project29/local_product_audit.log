@@ -1,0 +1,54 @@
+Thu Dec 17 10:33:38 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+39d9913ee9e4a74b7c2ceb60c2adccc0f61460fe7bfbb9e0ac0f8dc8bd890b60  CuboidLocalProduct.lean
+637fca4b59e189af90742e1a22a2ab58c48527e4030841465da82adc324ab3f4  CuboidJetCount.lean
+07c03bff55710b8bc8f91922306d822ea16cfb9909eead157da5307d194b6d78  CuboidFlag.lean
+d4532e9d62d1b0a56f4017d6895143c07c08fc56dec3e6db63e1e5c2f34058ae  CuboidCommonForm.lean
+efe4c369b17e9ba3face9056ec52b4fb4508232b1feb13a0dd1189e8af291401  CuboidTangent.lean
+c98ca2b435e6c806de5ca0ccee7d78740edd9c5d2646841afaa1ce0a48714cb3  CuboidEleven.lean
+505a868460083ee30a02e65f9c403e70eae62f325a7b1f55fbe366a7d9c329c9  CuboidWittBound.lean
+d8f2cce69473caa2351f1e8641f10cbd6dfdf9d20f7e1c3785c17a17bb333086  cuboid_local_product.py
+4d664b5cebb63741b9e4ee1681fb9512ef70e07b1186c718aee2e59155d73b24  cuboid_local_product_run.sh
+71c445e6b84042c29bc4e07da3189dd47efa7edb9a0702eb358adc2db2fa125a  lakefile.toml
+b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a  ../vojta383.pdf
+info: CuboidLocalProduct.lean:239:0: 'Cuboid.LocalProduct.product_rule' depends on axioms: [propext]
+info: CuboidLocalProduct.lean:240:0: 'Cuboid.LocalProduct.order_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLocalProduct.lean:241:0: 'Cuboid.LocalProduct.stable_error' depends on axioms: [propext, Quot.sound]
+info: CuboidLocalProduct.lean:242:0: 'Cuboid.LocalProduct.normalize_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLocalProduct.lean:243:0: 'Cuboid.LocalProduct.scalar_product' depends on axioms: [propext, Quot.sound]
+info: CuboidLocalProduct.lean:244:0: 'Cuboid.LocalProduct.root_product' depends on axioms: [propext]
+info: CuboidLocalProduct.lean:245:0: 'Cuboid.LocalProduct.two_reductions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLocalProduct.lean:246:0: 'Cuboid.LocalProduct.leading_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLocalProduct.lean:247:0: 'Cuboid.LocalProduct.tame_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLocalProduct.lean:248:0: 'Cuboid.LocalProduct.orbit_charge' depends on axioms: [propext, Quot.sound]
+info: CuboidLocalProduct.lean:249:0: 'Cuboid.LocalProduct.branch_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidLocalProduct.lean:250:0: 'Cuboid.LocalProduct.schedules' depends on axioms: [propext]
+info: CuboidLocalProduct.lean:251:0: 'Cuboid.LocalProduct.contacts' depends on axioms: [propext]
+info: CuboidLocalProduct.lean:252:0: 'Cuboid.LocalProduct.parameters' depends on axioms: [propext]
+info: CuboidLocalProduct.lean:253:0: 'Cuboid.LocalProduct.proposals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2142 jobs).
+length 11 budgets 897 900 bit lengths 263 274 550 276
+cutoff log cost 708263061 indices 870778949040000010 13687380000009
+interval log cost 1950000 indices 849221613240000010 13348530000009
+length 12 budgets 549621596160 549621596160 bit lengths 248 260 530 266
+cutoff log cost 4416408271 indices 2728357632000000010 33696000000009
+interval log cost 10500000 indices 2682666386400000010 33131700000009
+36 complete intersections including inseparable cuts and powers
+p 11 two-stage reduction, squarefree inverse and failed nonreduced inverse
+p 11 mixed roots, two stable ranks [4, 4] moving multiplicity 3, product passed
+p 13 two-stage reduction, squarefree inverse and failed nonreduced inverse
+p 13 mixed roots, two stable ranks [4, 4] moving multiplicity 3, product passed
+p 17 two-stage reduction, squarefree inverse and failed nonreduced inverse
+p 17 mixed roots, two stable ranks [4, 4] moving multiplicity 3, product passed
+p 3 quadratic extension, fractional projection, higher carry and two order-Q tests
+p 5 quadratic extension, fractional projection, higher carry and two order-Q tests
+p 7 quadratic extension, fractional projection, higher carry and two order-Q tests
+p 5 tame cover 4 first differences, pole and zero inertia cases
+p 7 tame cover 6 first differences, pole and zero inertia cases
+p 13 tame cover 6 first differences, pole and zero inertia cases
+144 ordered conjugate pairs checked
+all local product controls passed
+wall=68.67s user=79.00s sys=0.32s rss=242040 KiB

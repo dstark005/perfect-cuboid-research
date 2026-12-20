@@ -1,0 +1,29 @@
+Fri Dec 18 12:27:22 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+SageMath version 10.6, Release Date: 2025-03-31
+5096487d13959132ff3923867ae4c899000bdf9865bde8b0bd013bd8d70d9304  lakefile.toml
+ddfbda1c28baf8d23ee4a806a381fb1c74639709d87dd15549312c9df409fe1d  CuboidPrimeLayers.lean
+1533a77edcc6e596cfc8219a70ba5b495b8d202132aaf813c14ecf9c73573957  cuboid_prime_layers.py
+82a59e933c4da5c91a07378542dedf6116a2bc9d44c89cc73d8f6a3714dcea38  cuboid_prime_layers_run.sh
+1ebff26dd76fb938aabe8e75639f3f3234c08b6b4485092be4ecd3064ee1e0e6  ../mathlib29/Mathlib/RingTheory/Length.lean
+'Cuboid.PrimeLayers.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeLayers.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeLayers.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean wall=4.10s user=3.96s sys=0.83s peak=2473512 KiB
+translation 7 4 residual rank 28 coefficient at order P 4
+embedded p,t,order 7 3 1 generic x order 14 after a=z=0 35
+embedded p,t,order 7 3 8 generic x order 7 after a=z=0 28
+strict simplex 7 4 [0, 0, 1, 2, 3] 2293298
+translation 11 4 residual rank 44 coefficient at order P 4
+embedded p,t,order 11 3 1 generic x order 22 after a=z=0 55
+embedded p,t,order 11 3 12 generic x order 11 after a=z=0 44
+strict simplex 11 4 [0, 0, 1, 2, 3] 118952801
+translation 17 4 residual rank 68 coefficient at order P 4
+embedded p,t,order 17 3 1 generic x order 34 after a=z=0 85
+embedded p,t,order 17 3 18 generic x order 17 after a=z=0 68
+strict simplex 17 4 [0, 0, 1, 2, 3] 5579109453
+n 11 maximum exponent multiplier bits 790
+n 12 maximum exponent multiplier bits 1487
+all layer checks passed
+Sage wall=1.20s user=9.98s sys=0.20s peak=200360 KiB

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "nvidia-smi",
+    "-i",
+    "GPU-00000000-0000-0000-0000-000000000000",
+    "--query-gpu=uuid,name,driver_version,memory.total",
+    "--format=csv,noheader,nounits"
+  ],
+  "elapsed_seconds": 0.065565365832299,
+  "returncode": 0,
+  "stderr_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_3/gpu_identity.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_3/gpu_identity.stdout",
+  "stdout_sha256": "544ef194e840491d0f962ff757c16fa2b5a514069c8e42f15f545515944566a9",
+  "timed_out": false
+}

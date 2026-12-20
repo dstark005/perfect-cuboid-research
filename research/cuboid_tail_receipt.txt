@@ -1,0 +1,132 @@
+Fri Dec 18 10:12:08 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+5096487d13959132ff3923867ae4c899000bdf9865bde8b0bd013bd8d70d9304  lakefile.toml
+67af58a933ad46b9b405ca39f7d5b46facf02e27e38fa18c1c3d7a29895853a9  CuboidTail.lean
+72b88e0410828e01af033e019b661da08a2ef10c15589ef875c67cc71858ac0b  cuboid_tail.py
+decf4ebdec3dd02ec316845351ca9f4d36f3c92949a9d0fbe21e68e3dad30760  cuboid_tail_run.sh
+b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a  ../vojta383.pdf
+47d56e1f0a0617c25cd487c3ff65c396322de645acef45dca0a4ba64bdb17a92  ../vojta383.txt
+CuboidLengthLattice.lean: OK
+cuboid_length_lattice.py: OK
+cuboid_length_controls.py: OK
+CuboidLocalProduct.lean: OK
+CuboidJetCount.lean: OK
+CuboidFlag.lean: OK
+CuboidCommonForm.lean: OK
+CuboidTangent.lean: OK
+CuboidEleven.lean: OK
+CuboidWittBound.lean: OK
+cuboid_local_product.py: OK
+../vojta383.pdf: OK
+build wall=12.56s user=19.54s sys=1.74s rss=2936116 KiB
+info: CuboidLocalProduct.lean:243:0: 'Cuboid.LocalProduct.scalar_product' depends on axioms: [propext, Quot.sound]
+info: CuboidLocalProduct.lean:244:0: 'Cuboid.LocalProduct.root_product' depends on axioms: [propext]
+info: CuboidLocalProduct.lean:251:0: 'Cuboid.LocalProduct.contacts' depends on axioms: [propext]
+info: CuboidLengthLattice.lean:221:0: 'Cuboid.LengthLattice.crossing_prices' depends on axioms: [propext]
+info: CuboidLengthLattice.lean:222:0: 'Cuboid.LengthLattice.extended_prices' depends on axioms: [propext]
+info: CuboidTail.lean:248:0: 'Cuboid.Tail.nested' depends on axioms: [propext, Quot.sound]
+info: CuboidTail.lean:249:0: 'Cuboid.Tail.span_closed' depends on axioms: [propext, Quot.sound]
+info: CuboidTail.lean:250:0: 'Cuboid.Tail.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTail.lean:251:0: 'Cuboid.Tail.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTail.lean:252:0: 'Cuboid.Tail.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTail.lean:253:0: 'Cuboid.Tail.rectangular_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTail.lean:254:0: 'Cuboid.Tail.two_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTail.lean:255:0: 'Cuboid.Tail.order_price' depends on axioms: [propext, Quot.sound]
+info: CuboidTail.lean:256:0: 'Cuboid.Tail.budgets' depends on axioms: [propext]
+info: CuboidTail.lean:257:0: 'Cuboid.Tail.join_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTail.lean:258:0: 'Cuboid.Tail.functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTail.lean:259:0: 'Cuboid.Tail.transport_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTail.lean:260:0: 'Cuboid.Tail.floor_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTail.lean:261:0: 'Cuboid.Tail.indices' depends on axioms: [propext]
+info: CuboidTail.lean:262:0: 'Cuboid.Tail.ceilings' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2144 jobs).
+cuboid_length_controls.py
+s,b,n 11 1950000 11283 index pair 25865195756400010 406563300009
+s,b,n 12 10500000 2096 index pair 36666678048000010 452844000009
+extended s,b,n 11 1950000 12308 index pair 28154052326400010 442540800009
+extended s,b,n 12 10500000 2286 index pair 39574302768000010 488754000009
+degree, dim, gap, trial power per 10000 5 168 44 604
+degree, dim, gap, trial power per 10000 6 248 1540 494
+degree, dim, gap, trial power per 10000 7 344 544 414
+degree, dim, gap, trial power per 10000 8 456 6656 364
+degree, dim, gap, trial power per 10000 9 584 11916 324
+degree, dim, gap, trial power per 10000 10 728 5624 284
+degree, dim, gap, trial power per 10000 16 1928 11260 174
+high count 11 bits A,B 255.8443911859276 719.5033443674689 total exponent 1950257 index pair 610287317640000010 9592830000009
+high count 12 bits A,B 242.0636850502127 1407.2681590090017 total exponent 10500244 index pair 742209468000000010 9166500000009
+smooth lift comparisons with both choices of partial 1336
+norm degree 32 nonzero terms 489 sign orbits 25
+norm degree 64 nonzero terms 2135 sign orbits 25
+norm degree 96 nonzero terms 4733 sign orbits 25
+norm degree 128 nonzero terms 8375 sign orbits 25
+norm degree 160 nonzero terms 13031 sign orbits 25
+index bits 1441 construction seconds 0.011 basis max bits 153
+LLL plus verification seconds 0.077 coefficient bits 19 active entries 3
+two-face recovery 697 prime 19 power 2 norm degree 32 substitution degree 1056 third face rejected
+index bits 1445 construction seconds 0.004 basis max bits 153
+LLL plus verification seconds 0.008 coefficient bits 20 active entries 3
+two-face recovery 925 prime 19 power 2 norm degree 32 substitution degree 1056 third face rejected
+index bits 1441 construction seconds 0.004 basis max bits 153
+LLL plus verification seconds 0.008 coefficient bits 21 active entries 3
+two-face recovery 1073 prime 19 power 2 norm degree 32 substitution degree 1056 third face rejected
+all seven length controls passed
+wall=20.04s user=28.62s sys=0.25s rss=238676 KiB
+cuboid_length_lattice.py
+degree-257 varying graph
+h,p,power,dimension 3 23 2 56 jets seconds 0.04
+index bits 14440 construction seconds 0.108 basis max bits 507
+LLL plus verification seconds 6.101 coefficient bits 259 active entries 56
+six evaluations modulo Q^m passed
+degree-257 graph tangent to the line V=1 through the jet order
+h,p,power,dimension 5 23 2 168 jets seconds 0.243
+index bits 28680 construction seconds 1.112 basis max bits 1520
+LLL plus verification seconds 17.162 coefficient bits 1 active entries 2
+six evaluations modulo Q^m passed
+tangent sign product degree 128 rational lift rejected
+wall=25.98s user=34.49s sys=0.28s rss=277764 KiB
+cuboid_local_product.py
+length 11 budgets 897 900 bit lengths 263 274 550 276
+cutoff log cost 708263061 indices 870778949040000010 13687380000009
+interval log cost 1950000 indices 849221613240000010 13348530000009
+length 12 budgets 549621596160 549621596160 bit lengths 248 260 530 266
+cutoff log cost 4416408271 indices 2728357632000000010 33696000000009
+interval log cost 10500000 indices 2682666386400000010 33131700000009
+36 complete intersections including inseparable cuts and powers
+p 11 two-stage reduction, squarefree inverse and failed nonreduced inverse
+p 11 mixed roots, two stable ranks [4, 4] moving multiplicity 3, product passed
+p 13 two-stage reduction, squarefree inverse and failed nonreduced inverse
+p 13 mixed roots, two stable ranks [4, 4] moving multiplicity 3, product passed
+p 17 two-stage reduction, squarefree inverse and failed nonreduced inverse
+p 17 mixed roots, two stable ranks [4, 4] moving multiplicity 3, product passed
+p 3 quadratic extension, fractional projection, higher carry and two order-Q tests
+p 5 quadratic extension, fractional projection, higher carry and two order-Q tests
+p 7 quadratic extension, fractional projection, higher carry and two order-Q tests
+p 5 tame cover 4 first differences, pole and zero inertia cases
+p 7 tame cover 6 first differences, pole and zero inertia cases
+p 13 tame cover 6 first differences, pole and zero inertia cases
+144 ordered conjugate pairs checked
+all local product controls passed
+wall=85.39s user=93.95s sys=0.32s rss=242240 KiB
+cuboid_tail.py
+s 11 gap sum 917 degree bits 256 ordinary elimination bits 1901656 log recurrence [139, 881, 2959, 8897, 26119, 76601, 225679, 668177, 1986199, 76071533] need 107249435
+indices 646328434752000010 10159344000009 3328128001545
+s 12 gap sum 549755813876 degree bits 243 ordinary elimination bits 10298650 log recurrence [217, 1271, 4441, 13967, 42577, 128471, 386281, 1159967, 3481537, 10447271, 407606749] need 574833547
+indices 989721933200000010 12223350000009 3763950001545
+modified transfer 11 108000000 4926 sufficient-test floor 3328127999980 index 3328128001545
+modified transfer 12 575000000 881 sufficient-test floor 3763949999980 index 3763950001545
+modified transfer 11 1950000 12308 sufficient-test floor 146460599980 index 146460601545
+modified transfer 12 10500000 2286 sufficient-test floor 157247999980 index 157248001545
+modified transfer 12 10500000 2000003000 sufficient-test floor 126000202229999980 index 126000202230001545
+modified transfer 12 1024 10 sufficient-test floor 1351660 index 1353225
+p 7 restricted restart, minor size 4, determinant terms 46 tail residue classes 17
+p 11 restricted restart, minor size 4, determinant terms 46 tail residue classes 17
+p 13 restricted restart, minor size 4, determinant terms 46 tail residue classes 17
+p 17 restricted restart, minor size 4, determinant terms 46 tail residue classes 17
+p 29 rectangle 6 3 rank 8 shifted scalar recovered, moving error rejected
+p 37 rectangle 8 4 rank 10 shifted scalar recovered, moving error rejected
+p 47 rectangle 10 3 rank 12 shifted scalar recovered, moving error rejected
+all tail controls passed
+wall=23.04s user=31.53s sys=0.32s rss=228132 KiB

@@ -1,0 +1,102 @@
+Wed Dec 16 16:37:28 UTC 2026
+localhost.localdomain
+Python 3.12.14
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+g++ (conda-forge gcc 16.2.0-4) 16.2.0
+d4203fa3a6db47943fa9070d84640e2b495488f2b6c820ec22edd0cd8692b474  CuboidSurvivorCount.lean
+0f3c9d86175c4740595e57e8273807087addfe2cc360abfa2f18961b8765ea0e  cuboid_survivor_family.py
+92f81a7fd8fcc6b3fafdb88386b4473057d9f6507ac772fe9b5c64a332a4cb24  cuboid_survivor_prime.py
+b8fbfa0270318517b4be169f45a95e0379322b24d31ef335fc21d372436688e0  cuboid_survivor_lift.py
+bdeecea8e4c87d54153203dc67a18f60c58e0fd12b3111a8bc9b0ddb46e582c6  cuboid_survivor_encoding.py
+1a70a2cf3b4ed6cecd0616e61b33924b326d535a417d6154077f6ab35f5b9cfd  cuboid_survivor_signature.cpp
+84190c57712e87941727c27b8f0211bd760d50ee82e1dc2656c0de5bf45cd257  cuboid_survivor_run.sh
+7194c18aa767739ba33c1db7ec42c0b07ea8f0cd1427278026445b0353411831  cuboid_cutoff_linear_100m.txt
+fad7e4d3e8b6610c3cd7f8ae63671d186da5e4681fc2ce54d94ec9b1ca84f7d9  cuboid_cutoff_replay_100m.txt
+27a6399c963cb294ff41b3d8961b1bcbc77f27dae92bf999690326c4a0006488  cuboid_cosine_direct.cpp
+d2949d18ba407b7b93bb5140ff135cc6fae0958d774015074617ad40db9b5638  cuboid_cutoff_linear.cpp
+9649fddc9fbd146693d420051cbbbc0e79c353dc4c8c991b82ade5e1509f6e0a  cuboid_cosine_exception.py
+9a474271f07ae87f7997dcbc31a28da98c2660457edf773e1e7be476140be84d  cuboid_cutoff_pairs.py
+838d9ff9dede4263cebaf131f71e337f23db65a7e0b59c3c779028f40e2e66f4  cuboid_cosine_sieve.py
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+common content m=21, normalized prime tables 167 match=1 apply=1
+wall=6.34s user=6.34s system=0.00s peak_RSS=7136_KiB
+binary elimination m=21, normalized prime tables 167 match=1 apply=1
+wall=6.38s user=6.37s system=0.00s peak_RSS=7140_KiB
+Stage encoding
+encoded triples 16891 ratios 16304 orientations 10
+occupied buckets 5706 noninitial slopes 11185 largest bucket 1563
+shell constant 31961088 < 33554432
+wall=2.92s user=2.86s system=0.05s peak_RSS=58872_KiB
+Stage family
+P, N, K, L bits [4231, 16924, 26, 4254]
+C bit length 84726 C sha256 in big endian 05fc0f2084656bb536110a1c249d25aec26eafeb1031a5095ca64649ed91dcdf
+sample i,j 1 2 bits A,B 67823 84717
+sample i,j 2 1 bits A,B 67825 84721
+sample i,j 10 12 bits A,B 67836 84730
+sample i,j 123 124 bits A,B 67850 84744
+distinct full-size samples 4 local places on first 430
+moving-prime root checks through 3000 {'B': 212, 'face': 212, 'M': 192}
+X 4 coprime pairs 12 safe floor 8
+X 64 coprime pairs 4032 safe floor 2048
+X 3000 coprime pairs 8997000 safe floor 4500000
+X 10000 coprime pairs 99988528 safe floor 50000000
+wall=4.35s user=4.31s system=0.04s peak_RSS=57116_KiB
+Stage prime
+sample certificate 21 1 ('odd', 3041, (1, 1, 0), 774, 1096)
+sample certificate 21 1 ('split', 3529, (1, 1, 0), 808, 730)
+two-face controls passed 98
+reject A B m d 40077840 40580521 1598 1 certificates [('split', 40580521, (1, 1, 0), 343405, 17420702)]
+reject A B m d 41499960 46353169 478 1 certificates [('split', 17, (1, 1, 0), 4, 6)]
+reject A B m d 19579856 47807825 6617 6617 certificates [('split', 17, (1, 0, -1), 4, 1)]
+reject A B m d 8631351 49257449 170441 340882 certificates [('split', 17, (405, -170441, -397), 4, 3)]
+reject A B m d 3717780 50407669 174421 174421 certificates [('split', 17, (1, 0, -1), 4, 1)]
+reject A B m d 38642829 51003221 1850801 60682 certificates [('split', 41, (411, 30341, -71), 9, 16)]
+reject A B m d 56489745 57847697 200337 3106 certificates [('split', 193, (-29, -1553, -1), 81, 57)]
+reject A B m d 62309760 62615569 46 1 certificates [('split', 193, (1, 1, 0), 81, 25)]
+reject A B m d 11256720 62995969 34 1 certificates [('split', mpz(7937), (1, 1, 0), 1962, 488)]
+reject A B m d 64320844 66942005 2465 2465 certificates [('split', 2089, (1, 0, 1), 789, 1)]
+reject A B m d 25833072 67966153 470354 235177 certificates [('split', 17, (675, -235177, 332), 4, 6)]
+reject A B m d 67986240 72839449 1062285 1 certificates [('split', 60649, (1, 1, 0), 19717, 21260)]
+reject A B m d 31802280 76545001 3 1 certificates [('split', 673, (1, 1, 0), 58, 26)]
+reject A B m d 57889524 77065165 341 1 certificates [('odd', 17, (1, 1, 0), 4, 1)]
+reject A B m d 78839124 79341805 1679 1 certificates [('split', 933433, (1, 1, 0), 452875, 145002)]
+reject A B m d 45538920 97191889 14 1 certificates [('split', 1289, (1, 1, 0), 479, 447)]
+reject A B m d 61695440 99924929 816687482 345761 certificates [('split', 17, (-2031, 345761, -40), 4, 4)]
+archived linear tuples 16891 common-content tuples 8
+rejections {'union': 17, 'd1': 9, 'split': 16, 'd_other': 8, 'odd': 1} among last eight 0
+wall=1.54s user=1.47s system=0.06s peak_RSS=65476_KiB
+Stage lift
+discriminant prime factors {2: 8, 3: 7, 5: 3, 7: 7, 17: 3}
+local parameter depth, p n depth 2 4 5
+local parameter depth, p n depth 11 6 1
+local parameter depth, p n depth 5 10 2
+local parameter depth, p n depth 3 12 2
+local parameter depth, p n depth 7 28 1
+local parameter depth, p n depth 17 34 1
+odd multiples through 35, lifted identities OK
+good groups independently counted 425 K bits 38087 v11(K) 44 forced v11(A) 45
+K big-endian sha256 96a16113c563ebdbca06b63fefaee7935f4b4a5cd0b346a2418368c1f50c4b4b
+index for j=11a+1, 0<=a<2^599, max bit length 38690
+a bound valid without large coordinates: log2 B <= 100*(1+j*K)^10
+wall=0.79s user=0.73s system=0.05s peak_RSS=67092_KiB
+Optional cross-check on E_21. Neither family nor the tangent test needs this rank.
+[1, 1, 0, [[-3, 36]]]
+[4, [2, 2], [[-21, 0], [0, 0]]]
+[3152, 788, [Mod(21, 3041), Mod(0, 3041)]]
+info: CuboidSurvivorCount.lean:231:0: 'Cuboid.SurvivorCount.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSurvivorCount.lean:232:0: 'Cuboid.SurvivorCount.tangent' depends on axioms: [propext, Quot.sound]
+info: CuboidSurvivorCount.lean:233:0: 'Cuboid.SurvivorCount.lifted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSurvivorCount.lean:234:0: 'Cuboid.SurvivorCount.cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSurvivorCount.lean:235:0: 'Cuboid.SurvivorCount.below_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSurvivorCount.lean:236:0: 'Cuboid.SurvivorCount.half_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1942 jobs).
+Direct recheck from source
+CuboidSurvivorCount.lean:102:2: warning: exponent 600 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+CuboidSurvivorCount.lean:109:2: warning: exponent 85926 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'Cuboid.SurvivorCount.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.SurvivorCount.tangent' depends on axioms: [propext, Quot.sound]
+'Cuboid.SurvivorCount.lifted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.SurvivorCount.cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.SurvivorCount.below_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.SurvivorCount.half_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+wall=5.21s user=8.17s system=1.11s peak_RSS=2843932_KiB

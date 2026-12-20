@@ -1,0 +1,26 @@
+Wed Dec 16 22:19:05 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+0e3d8346e0e6aed22aaa9f42a13db9fcc83aed370e8706a35c7a0da71015dc6e  CuboidFaceGenus.lean
+5493b0fd78b0eda0bc2aea0dbda485b65a548714ceda0b061d81267a07b0ab53  CuboidTwoDependent.lean
+ad5f182f6ef04bcc477237eb94fa7c4590986143dd46d01f517d835278f41d15  cuboid_face_genus.py
+9f53b825fedf7889d3d771161f0d0af52c783b618e98325cc18fbd6551bd9892  cuboid_face_genus_run.sh
+info: CuboidFaceGenus.lean:62:0: 'Cuboid.FaceGenus.fixed_cosine' depends on axioms: [propext, Quot.sound]
+info: CuboidFaceGenus.lean:63:0: 'Cuboid.FaceGenus.six_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFaceGenus.lean:64:0: 'Cuboid.FaceGenus.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFaceGenus.lean:65:0: 'Cuboid.FaceGenus.branch_floor' depends on axioms: [propext, Quot.sound]
+info: CuboidFaceGenus.lean:66:0: 'Cuboid.FaceGenus.ladder' depends on axioms: [propext, Quot.sound]
+info: CuboidFaceGenus.lean:67:0: 'Cuboid.FaceGenus.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1948 jobs).
+binary multipliers checked through 16
+indices 2 1 branches 8 genus 3
+indices 3 1 branches 16 genus 7
+indices 3 2 branches 24 genus 11
+indices 5 2 branches 56 genus 27
+indices 7 3 branches 112 genus 55
+indices 16 15 branches 960 genus 479
+coprime pairs 79 meeting lower bound exactly 79
+fixed cosine sextics 307
+all face genus checks passed
+wall=1.82s user=12.13s sys=0.22s rss=200976 KiB

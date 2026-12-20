@@ -1,0 +1,32 @@
+CERTIFIED-SHARD0 FINAL: {'killed': 254, 'residual': 2}
+CERTIFIED-SHARD1 FINAL: {'killed': 256}
+CERTIFIED-SHARD10 FINAL: {'killed': 244, 'residual': 12}
+CERTIFIED-SHARD11 FINAL: {'killed': 226, 'residual': 30}
+CERTIFIED-SHARD12 FINAL: {'killed': 256}
+CERTIFIED-SHARD13 FINAL: {'killed': 248, 'residual': 8}
+CERTIFIED-SHARD14 FINAL: {'killed': 238, 'residual': 18}
+CERTIFIED-SHARD15 FINAL: {'killed': 185, 'residual': 71}
+CERTIFIED-SHARD16 FINAL: {'killed': 254, 'residual': 2}
+CERTIFIED-SHARD17 FINAL: {'killed': 252, 'residual': 4}
+CERTIFIED-SHARD18 FINAL: {'killed': 246, 'residual': 10}
+CERTIFIED-SHARD19 FINAL: {'killed': 256}
+CERTIFIED-SHARD2 FINAL: {'killed': 256}
+CERTIFIED-SHARD20 FINAL: {'killed': 247, 'residual': 9}
+CERTIFIED-SHARD21 FINAL: {'killed': 246, 'residual': 10}
+CERTIFIED-SHARD22 FINAL: {'killed': 240, 'residual': 16}
+CERTIFIED-SHARD23 FINAL: {'killed': 240, 'residual': 16}
+CERTIFIED-SHARD24 FINAL: {'killed': 252, 'residual': 4}
+CERTIFIED-SHARD25 FINAL: {'killed': 231, 'residual': 25}
+CERTIFIED-SHARD26 FINAL: {'killed': 241, 'residual': 15}
+CERTIFIED-SHARD27 FINAL: {'killed': 226, 'residual': 30}
+CERTIFIED-SHARD28 FINAL: {'killed': 245, 'residual': 11}
+CERTIFIED-SHARD29 FINAL: {'killed': 213, 'residual': 43}
+CERTIFIED-SHARD3 FINAL: {'killed': 256}
+CERTIFIED-SHARD30 FINAL: {'killed': 239, 'residual': 17}
+CERTIFIED-SHARD31 FINAL: {'killed': 217, 'residual': 39}
+CERTIFIED-SHARD4 FINAL: {'killed': 254, 'residual': 2}
+CERTIFIED-SHARD5 FINAL: {'killed': 256}
+CERTIFIED-SHARD6 FINAL: {'killed': 246, 'residual': 10}
+CERTIFIED-SHARD7 FINAL: {'killed': 240, 'residual': 16}
+CERTIFIED-SHARD8 FINAL: {'killed': 256}
+CERTIFIED-SHARD9 FINAL: {'killed': 248, 'residual': 8}

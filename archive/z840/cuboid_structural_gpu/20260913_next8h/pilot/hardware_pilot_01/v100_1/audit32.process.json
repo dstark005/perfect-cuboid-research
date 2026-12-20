@@ -1,0 +1,21 @@
+{
+  "command": [
+    "taskset",
+    "-c",
+    "0,2",
+    "/home/researcher/cuboid_structural_gpu/20260913/bin/balanced_gpu_parallel",
+    "--threads",
+    "2",
+    "--gpu",
+    "--batch-file",
+    "/home/researcher/cuboid_structural_gpu/20260913_next8h/pilot/hardware_pilot_01/v100_1/controls32.batch",
+    "--candidate-log",
+    "/home/researcher/cuboid_structural_gpu/20260913_next8h/pilot/hardware_pilot_01/v100_1/VERIFIED_CANDIDATES.jsonl",
+    "--audit"
+  ],
+  "elapsed_seconds": 1.269120803102851,
+  "returncode": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "ca3a60f9fafd2143632faeea24c258925312008a26307c174b2ab8dabcce00f0",
+  "timed_out": false
+}

@@ -1,0 +1,24 @@
+{
+ "M0": 3000000,
+ "lo": 3,
+ "mode": "full",
+ "m_values": 1499999,
+ "quadratics_screened": 2155545819936,
+ "quadratics_by_case": {
+  "A": 860425673754,
+  "B": 863413430788,
+  "D": 431706715394
+ },
+ "survivors_solved_exactly": 4437912216,
+ "positive_integer_roots": 1068452797,
+ "A1_triples": 66659,
+ "prime_square_roots_p_not_dividing_m_small": 0,
+ "prime_square_roots_large_A1": 0,
+ "lemma_violations": [],
+ "candidates": [],
+ "cuboids": 0,
+ "wall_s": 836.2198939323425,
+ "workers": 77,
+ "kernel": "/home/researcher/dc20260911/theory/e1kernel",
+ "host": "localhost.localdomain"
+}

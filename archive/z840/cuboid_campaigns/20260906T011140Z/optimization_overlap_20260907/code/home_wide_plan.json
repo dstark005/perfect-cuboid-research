@@ -1,0 +1,50 @@
+{
+  "stage": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907",
+  "binaries": {
+    "r1": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/retained1_home_sm61_sm70",
+    "r4": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/retained4_home_sm61_sm70",
+    "r16": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/retained16_home_sm61_sm70",
+    "b20": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/batch20_retained4_home_sm61_sm70",
+    "b21": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/batch21_retained4_home_sm61_sm70",
+    "b22": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/batch22_retained4_home_sm61_sm70",
+    "baseline": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6/campaign_cpu_hybrid_home8_sm61_sm70_final"
+  },
+  "devices": [
+    {
+      "id": "v100-1",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "count": 100000000,
+      "baseline": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6/campaign_cpu_hybrid_home8_sm61_sm70_final",
+      "candidate": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/final_scalar/campaign_scalar_v100_sm70",
+      "wide_candidate": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/final_scalar_1q/campaign_scalar_1q_v100_sm70",
+      "wide_baseline": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6_1q_final/campaign_cpu_hybrid_1q_home8_sm70"
+    },
+    {
+      "id": "v100-2",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "count": 100000000,
+      "baseline": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6/campaign_cpu_hybrid_home8_sm61_sm70_final",
+      "candidate": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/final_scalar/campaign_scalar_v100_sm70",
+      "wide_candidate": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/final_scalar_1q/campaign_scalar_1q_v100_sm70",
+      "wide_baseline": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6_1q_final/campaign_cpu_hybrid_1q_home8_sm70"
+    },
+    {
+      "id": "v100-3",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "count": 100000000,
+      "baseline": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6/campaign_cpu_hybrid_home8_sm61_sm70_final",
+      "candidate": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/final_scalar/campaign_scalar_v100_sm70",
+      "wide_candidate": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/final_scalar_1q/campaign_scalar_1q_v100_sm70",
+      "wide_baseline": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6_1q_final/campaign_cpu_hybrid_1q_home8_sm70"
+    },
+    {
+      "id": "p600",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "count": 8000000,
+      "baseline": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6/campaign_cpu_hybrid_home8_sm61_sm70_final",
+      "candidate": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/final_scalar/campaign_scalar_p600_sm61",
+      "wide_candidate": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_overlap_20260907/code/final_scalar_1q/campaign_scalar_1q_p600_sm61",
+      "wide_baseline": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6_1q_final/campaign_cpu_hybrid_1q_home8_sm61"
+    }
+  ]
+}

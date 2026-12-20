@@ -1,0 +1,155 @@
+{
+  "scope": "Actual standalone primality function disassembly; static instruction counts are not dynamic work or speedups",
+  "rows": [
+    {
+      "variant": "baseline",
+      "architecture": "generic",
+      "binary_sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "static_umodti3_calls": 4,
+      "static_div_instructions": 1,
+      "static_mulx_instructions": 0,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "inline_divq",
+      "architecture": "generic",
+      "binary_sha256": "d0acbd375915029f0cd9026ae2128e544ad311224f3224f82505f8babb49a735",
+      "static_umodti3_calls": 0,
+      "static_div_instructions": 5,
+      "static_mulx_instructions": 0,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "mont_pow",
+      "architecture": "generic",
+      "binary_sha256": "291f80a810a037ecb27470a40d78934ef57a9d67101daef9a63b5bc3c1b7ed8a",
+      "static_umodti3_calls": 4,
+      "static_div_instructions": 1,
+      "static_mulx_instructions": 0,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "rho_add",
+      "architecture": "generic",
+      "binary_sha256": "35a110f0d3ac603e3b0a8ad6f01928563825da9cf04bfae4a493871a2e0274d7",
+      "static_umodti3_calls": 4,
+      "static_div_instructions": 1,
+      "static_mulx_instructions": 0,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "combined",
+      "architecture": "generic",
+      "binary_sha256": "90d79e2fec1400fac7f4de8c6277147d0901b70e7bb19b5122589c038cbcb825",
+      "static_umodti3_calls": 0,
+      "static_div_instructions": 5,
+      "static_mulx_instructions": 0,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "baseline",
+      "architecture": "broadwell",
+      "binary_sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "static_umodti3_calls": 4,
+      "static_div_instructions": 1,
+      "static_mulx_instructions": 3,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "inline_divq",
+      "architecture": "broadwell",
+      "binary_sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "static_umodti3_calls": 0,
+      "static_div_instructions": 5,
+      "static_mulx_instructions": 4,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "mont_pow",
+      "architecture": "broadwell",
+      "binary_sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "static_umodti3_calls": 4,
+      "static_div_instructions": 1,
+      "static_mulx_instructions": 3,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "rho_add",
+      "architecture": "broadwell",
+      "binary_sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "static_umodti3_calls": 4,
+      "static_div_instructions": 1,
+      "static_mulx_instructions": 3,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "combined",
+      "architecture": "broadwell",
+      "binary_sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "static_umodti3_calls": 0,
+      "static_div_instructions": 5,
+      "static_mulx_instructions": 4,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "baseline",
+      "architecture": "tigerlake",
+      "binary_sha256": "232285cbf1626dc8156d920daccf3360e4451814cc3eb5a0efaed7b8b875e93a",
+      "static_umodti3_calls": 4,
+      "static_div_instructions": 1,
+      "static_mulx_instructions": 3,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "inline_divq",
+      "architecture": "tigerlake",
+      "binary_sha256": "1e25b83adfa28f23116ef2cff984b8f9d70b0ea76cd80e8925d55c94b0309b2f",
+      "static_umodti3_calls": 0,
+      "static_div_instructions": 5,
+      "static_mulx_instructions": 4,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "mont_pow",
+      "architecture": "tigerlake",
+      "binary_sha256": "f45869b193f27aafe8c6464567b8e2f81a2b60e639058c41847ce64e5b3c0211",
+      "static_umodti3_calls": 4,
+      "static_div_instructions": 1,
+      "static_mulx_instructions": 3,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "rho_add",
+      "architecture": "tigerlake",
+      "binary_sha256": "9729e345f13b68fe248df20fff688b9d16052291fb27390095952687015d509e",
+      "static_umodti3_calls": 4,
+      "static_div_instructions": 1,
+      "static_mulx_instructions": 3,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    },
+    {
+      "variant": "combined",
+      "architecture": "tigerlake",
+      "binary_sha256": "ccdc0f384a05aeb60c29bf26ee813e894b57ce3d15e4569a2ebaace7e4a8887c",
+      "static_umodti3_calls": 0,
+      "static_div_instructions": 5,
+      "static_mulx_instructions": 4,
+      "static_adcx_instructions": 0,
+      "static_adox_instructions": 0
+    }
+  ]
+}

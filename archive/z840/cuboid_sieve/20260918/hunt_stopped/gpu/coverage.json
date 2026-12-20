@@ -1,0 +1,19 @@
+{
+ "family": "dgh2-gpu",
+ "device": "Tesla V100 (GPU 3)",
+ "started_utc": "2026-09-18T19:31:13Z",
+ "start_param": 935889,
+ "published_bound": null,
+ "note": "GPU sieve, exact test on the CPU",
+ "next": 30255057,
+ "params_done": 120961179758520,
+ "live": 10029137,
+ "survivors": 10029137,
+ "beyond_bounds": 120961179758520,
+ "seconds": 5611.5,
+ "rate": 22956568997.5,
+ "live_rate": 1787.2,
+ "gpu_seconds": 5269.1,
+ "keep_fraction": 8.291203028956561e-08,
+ "utc": "2026-09-18T21:04:45Z"
+}

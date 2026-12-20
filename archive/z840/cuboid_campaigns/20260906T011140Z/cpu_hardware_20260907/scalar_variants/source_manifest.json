@@ -1,0 +1,45 @@
+{
+  "status": "isolated_exact_scalar_variants",
+  "source": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6/campaign_hypotenuse_library.hpp",
+  "source_sha256": "844044657d8a607f2fe8d1b0b42ccaeaf40247e5badd17b9c33546a6960b5183",
+  "x_exclusive_limit": 140737488355328,
+  "GPU_executed": false,
+  "campaign_sources_modified": false,
+  "variants": {
+    "baseline": {
+      "edits": [],
+      "header_sha256": "844044657d8a607f2fe8d1b0b42ccaeaf40247e5badd17b9c33546a6960b5183",
+      "wide_sha256": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+    },
+    "inline_divq": {
+      "edits": [
+        "inline_divq"
+      ],
+      "header_sha256": "89adf25b413b1fd52eb9e5e84164a9db11f1361e85490af40fc4ddf9162068cc",
+      "wide_sha256": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+    },
+    "mont_pow": {
+      "edits": [
+        "mont_pow"
+      ],
+      "header_sha256": "46c4596e85318469ab9aa600a5cd9c9e60cc706c8422d2a1122f298ade249fba",
+      "wide_sha256": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+    },
+    "rho_add": {
+      "edits": [
+        "rho_add"
+      ],
+      "header_sha256": "153096090e9640f456ddd70503ef2ba43fb4d2e74398f88cf110a56205678daa",
+      "wide_sha256": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+    },
+    "combined": {
+      "edits": [
+        "inline_divq",
+        "mont_pow",
+        "rho_add"
+      ],
+      "header_sha256": "8245f47fe8ea543af035344ebeeb0e03e1ebf09fa3a0302d1de67a294f503890",
+      "wide_sha256": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+    }
+  }
+}

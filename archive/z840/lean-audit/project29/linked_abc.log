@@ -1,0 +1,12 @@
+AbcInequalityRationals.lean 3272d992967acfe7799c9d401e6b77ae1fe6ff5dc43827cfd61ddfb9d7e8f1af
+AbcInequalityRationalsProved.solution.ndjson ff171433d3f76546656ddf368168fb4e3dfb924f64850b4b9a9d4ae53bb7b24d
+Checked 135570 declarations with no errors
+theorem w072955.w765667 : AbcInequalityRationals.Statement := _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+

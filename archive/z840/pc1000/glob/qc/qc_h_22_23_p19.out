@@ -1,0 +1,12 @@
+t = 22/23  rho = -1057/967  transform ratio (must be a square in Q(z)): (zz - 1)^-6
+f = -2214575223381936071236364400*z^6 + 1122240646646387952375468939799*z^4 - 1122240646646387952375468939799*z^2 + 2214575223381936071236364400
+bits of coefficients: [91, 100, 100, 91]
+E1 minimal: (0, 1, 0, -350316308320, 79805402505279668)  conductor bits 26
+E2 minimal: (1, 1, 1, -21894769270, -1246970361529630)  conductor bits 22
+E1 rank (pari): [1, 1, 0, [[28708231764802894466/83690679324121, 643951994516214410844054720/765624177724362503581]]]  E2 rank (pari): [1, 1, 0, []]
+Traceback (most recent call last):
+  File "/home/researcher/pc1000/glob/qc/qc_h.sage.py", line 41, in <module>
+    G1 = E1m.pari_curve().ellsaturation([R1[_sage_const_3 ][_sage_const_0 ]], _sage_const_1000 ); G2 = E2m.pari_curve().ellsaturation([R2[_sage_const_3 ][_sage_const_0 ]], _sage_const_1000 )
+                                                                                                                                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "cypari2/gen.pyx", line 1393, in cypari2.gen.Gen.__getitem__
+IndexError: index out of range

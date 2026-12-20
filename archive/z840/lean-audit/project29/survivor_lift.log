@@ -1,0 +1,12 @@
+discriminant prime factors {2: 8, 3: 7, 5: 3, 7: 7, 17: 3}
+local parameter depth, p n depth 2 4 5
+local parameter depth, p n depth 11 6 1
+local parameter depth, p n depth 5 10 2
+local parameter depth, p n depth 3 12 2
+local parameter depth, p n depth 7 28 1
+local parameter depth, p n depth 17 34 1
+odd multiples through 35, lifted identities OK
+good groups independently counted 425 K bits 38087 v11(K) 44 forced v11(A) 45
+K big-endian sha256 96a16113c563ebdbca06b63fefaee7935f4b4a5cd0b346a2418368c1f50c4b4b
+index for j=11a+1, 0<=a<2^599, max bit length 38690
+a bound valid without large coordinates: log2 B <= 100*(1+j*K)^10

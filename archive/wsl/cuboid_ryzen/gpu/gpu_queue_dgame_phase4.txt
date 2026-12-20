@@ -1,0 +1,9 @@
+82 47 euv
+100 59 euv
+94 7 euv
+99 14 euv
+94 35 euv
+98 51 euv
+92 13 euv
+97 34 euv
+86 7 euv

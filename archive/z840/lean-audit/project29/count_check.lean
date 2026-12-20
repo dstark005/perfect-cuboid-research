@@ -1,0 +1,10 @@
+import CuboidExplicitCutoff
+#check Nat.le_of_mul_le_mul_right
+#check Nat.mul_le_mul_right
+#check Finset.card_biUnion_le
+#check Finset.card_le_card_of_injOn
+#check Nat.pow_le_pow_left
+#check Nat.lt_two_pow_self
+#check Nat.div_le_div_right
+#check Nat.div_mul_le_self
+#check Nat.lt_of_mul_lt_mul_right

@@ -1,0 +1,25 @@
+{
+  "aggregate_pairs": 74286559380,
+  "all_degree_candidate_arrays_and_input_hashes_identical": true,
+  "collisions_per_copy": 0,
+  "copies": 44,
+  "degree_pools_per_hour": 4826.088930143037,
+  "degrees_per_copy": 9,
+  "distinct_search_credit": 0,
+  "engine_sha256": "7be4b1358a809d9edc35e6a84f66090cb8fc05283df0055f99c6ba6723f6e815",
+  "native_sha256": "dd9d7adcfbe8414b2166e14a2ce7cee55c020d9609d4028c6209d3114946725c",
+  "pairs_per_copy": 1688330895,
+  "pairs_per_second": 2263343067.438329,
+  "phase_seconds_median": {
+    "generation_seconds": 2.1030775532126427,
+    "native_seconds": 29.6878822396975,
+    "record_storage_seconds": 0.057363734347745776,
+    "verification_seconds": 1.341523602604866e-05,
+    "wall_seconds": 31.875709800049663
+  },
+  "scope": "Measured generation+native+full verification+durable evidence; repeated benchmark, not new family coverage",
+  "status": "PASS_44_COMPLETE_END_TO_END_COPIES",
+  "wall_seconds": 32.821608199272305,
+  "worker_wall_max": 32.647680308669806,
+  "worker_wall_min": 31.524652640335262
+}

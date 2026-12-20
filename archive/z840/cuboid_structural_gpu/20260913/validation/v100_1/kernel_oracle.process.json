@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "-B",
+    "/home/researcher/cuboid_structural_gpu/20260913/source/test_gpu_pair_oracle.py",
+    "--run-gpu",
+    "--library",
+    "/home/researcher/cuboid_structural_gpu/20260913/lib/libgpu_pair_fleet.so",
+    "--device",
+    "0"
+  ],
+  "elapsed_seconds": 2.1686411183327436,
+  "returncode": 0,
+  "stderr_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_1/kernel_oracle.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_1/kernel_oracle.stdout",
+  "stdout_sha256": "e21096f9dd0226fd1f416db928fb4279c132840f9da1086936f7d5e485f3b8e3",
+  "timed_out": false
+}

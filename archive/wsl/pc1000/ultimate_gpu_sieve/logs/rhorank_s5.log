@@ -1,0 +1,13 @@
+# rhorank shard 5/6: 2038 fibres rho=c/e with 2<=e<=200
+  400/2038 done, 168 eliminated [121s]
+  800/2038 done, 333 eliminated [1153s]
+  1200/2038 done, 490 eliminated [3035s]
+  1600/2038 done, 666 eliminated [5357s]
+  2000/2038 done, 833 eliminated [10506s]
+  2038/2038 done, 845 eliminated [10752s]
+
+# shard 5/6 complete in 10752s
+  ELIMINATED : 845  (41.5%)  <- each an INFINITE elimination
+  POSITIVE   : 1193
+  KEPT       : 0
+  written /home/researcher/pc1000/ultimate_gpu_sieve/data/rhorank_e200_s5.jsonl

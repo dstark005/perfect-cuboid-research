@@ -1,0 +1,32 @@
+Z840 rotation forcing checks
+Tue Dec 15 21:46:10 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+a7b6e615cc5151bd234d02f918182a676c5c7ef9b81a68bf4832e3a8a3d46573  CuboidRotationForcing.lean
+360a12a984e23237a35687a20437351c6ee8ef87e2a01e921c85317cd983d9d0  cuboid_rotation_forcing.py
+8f7c2e04fb334e39d5e4939dd06b41f0e95124043b69f0e9d558a0f841a05cbe  cuboid_rotation_forcing.gp
+6b1a12ea59c5a8701206b9d24d1c38c98cac582ea53cb398ceaca65ebd0a77f7  cuboid_rotation_walk.py
+fd64dd6e2fd2c471073f577b365c474a862757c469e4531667b2b9bf3bc4da53  lakefile.toml
+info: CuboidRotationForcing.lean:121:0: 'Cuboid.RotationForcing.class_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationForcing.lean:122:0: 'Cuboid.RotationForcing.cubic_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationForcing.lean:123:0: 'Cuboid.RotationForcing.norm_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationForcing.lean:124:0: 'Cuboid.RotationForcing.all_tests_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationForcing.lean:188:0: 'Cuboid.RotationForcing.transported_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationForcing.lean:189:0: 'Cuboid.RotationForcing.half_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationForcing.lean:190:0: 'Cuboid.RotationForcing.translated_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationForcing.lean:236:0: 'Cuboid.RotationForcing.half_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationForcing.lean:237:0: 'Cuboid.RotationForcing.fermat_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationForcing.lean:238:0: 'Cuboid.RotationForcing.chord_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationForcing.lean:239:0: 'Cuboid.RotationForcing.outside_half' depends on axioms: [propext]
+info: CuboidRotationForcing.lean:262:0: 'Cuboid.RotationForcing.local_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2288 jobs).
+[('bricks', 65), ('cubic points & transport equations', 780), ('degenerate rotations', 7), ('nondegenerate rotations', 253), ('one independent class', 9), ('prime incidences, including old body', 1559), ('two independent classes', 56)]
+p 5197 edges (423, 2558, 4727) faces (8739772, 22343860, 18244597) D 1029007 R mod p^2 (5706306, 14676636, 25735218, 20075425) marked quotient 1098
+p 6373 edges (-423, 131, 2916) faces (8695872, 5080685, 37715484) D 24657138 R mod p^2 (34970853, 36338846, 3613476, 13723545) marked quotient 5702
+p 6397 edges (1459, -4366, 2853) faces (20636683, 18737641, 26790990) D 35125928 R mod p^2 (3761245, 24084177, 14687512, 1146960) marked quotient 2296
+p 7237 edges (1984, 4674, -2564) faces (18376927, 293808, 37769054) D 42365399 R mod p^2 (41306086, 46420571, 43251790, 40339038) marked quotient 5574
+individual area classes with explicit triangles [14, 30, 210, 455, 910]
+control t 15/16 d 289/64 row X 16 rational half abscissa 17/32
+control t 12/25 d 1201/625 row X 49/25 rational half abscissa None
+t=15/16 row=[16, 105/2] rank bounds=[1, 1] torsion=[8, [4, 2], [[17/32, 255/256], [0, 0]]]
+t=12/25 row=[49/25, 168/625] rank bounds=[1, 1] torsion=[4, [2, 2], [[1201/625, 0], [0, 0]]]

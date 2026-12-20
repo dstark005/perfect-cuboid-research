@@ -1,0 +1,111 @@
+Fri Dec 18 14:19:04 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+5096487d13959132ff3923867ae4c899000bdf9865bde8b0bd013bd8d70d9304  lakefile.toml
+cb7f26878b199103349db142c18570f4d93fdd0729e54cb3312f3b4e52dbbb9a  CuboidAmplify.lean
+02ed6dfb2300e9831cb4784f7392f82940a92eba51c89086a1c4b9c853d3a94b  cuboid_amplify.py
+4a2449c18f1cd3332b4ae65c2479a1eb76eb3a5733755d4d68f30f9ab726983e  cuboid_amplify_run.sh
+dad17e9ef6e1a5f6a33dfe0f8f9fc0e1786cb6cb70a59b3c31b4ca92ca0bb89f  CuboidGlobalPower.lean
+ac1fd45ee9a8eca3746984760cb58a95185e0da1d1c8caaf7fb60970b3aabf6a  CuboidPrime.lean
+1f5792247915e35ad66d555faf1fcd7576721e49e3fab882bb27f8f3a2c8b80b  cuboid_prime.py
+ddfbda1c28baf8d23ee4a806a381fb1c74639709d87dd15549312c9df409fe1d  CuboidPrimeLayers.lean
+44b1102c384cf6cfff7d3f9735f016ad37a20184cacf1e3b4e49c5d7e3714e32  cuboid_energy.py
+lakefile.toml: OK
+cuboid_energy.py: OK
+CuboidPrime.lean: OK
+cuboid_prime.py: OK
+lakefile.toml: OK
+CuboidPrimeLayers.lean: OK
+lakefile.toml: OK
+CuboidGlobalPower.lean: OK
+'Cuboid.PrimeStep.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.expand' depends on axioms: [propext, Quot.sound]
+'Cuboid.PrimeStep.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.root_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.dominant'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.indices' does not depend on any axioms
+dependency wall=7.80s user=10.77s sys=1.19s peak=2903440 KiB
+'Cuboid.PrimeLayers.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeLayers.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeLayers.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+dependency wall=4.39s user=4.03s sys=1.01s peak=2474956 KiB
+'Cuboid.GlobalPower.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.embedded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.good_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.reduction_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.strict_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.compare_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.iterate' depends on axioms: [propext]
+'Cuboid.GlobalPower.degrees' depends on axioms: [propext]
+'Cuboid.GlobalPower.contacts' depends on axioms: [propext]
+'Cuboid.GlobalPower.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.GlobalPower.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+dependency wall=7.45s user=9.94s sys=1.12s peak=2922620 KiB
+'Cuboid.Amplify.fpow' depends on axioms: [propext, Quot.sound]
+'Cuboid.Amplify.distribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Amplify.power_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Amplify.amplified_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Amplify.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Amplify.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Amplify.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Amplify.schedules' depends on axioms: [propext]
+'Cuboid.Amplify.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Amplify.root_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Amplify.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Amplify.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+Amplify wall=8.79s user=14.67s sys=1.19s peak=2947592 KiB
+readable source, checksums only https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/03-effective-mordell-skolem-ridout/src/
+2692b85e7b7c6d3750c3c27b27c64d5f16032fce8a812b9611e3be6fe074c883 GrpOver.lean
+2dcfe76ef6a8d27232506150c9fed9901a86f12aa59a6388cc4bab21a25f2f9b DepRestrictSupport.lean
+382d57c2f6c66372736186f8a96d967cd75048da2334d5a8a4c64532788e61fd RulesDep.lean
+fa5e5fcfc9639073823802192797442b669ad7978fda5abe046d9edba468588e WeightInr.lean
+6af42b648f33f7237f34c070dff20a0418fbed8a670e34b7b60c321734e54c43 Shift.lean
+36abe0948670dfd67701832e5b28b06b2c8c0e8460fb213488121e2d5358140c CardConditionConstantTuple.lean
+586e60131220223eeb898283e646de88f550a6372fe88cdb06f41a2e640e7262 ArithmeticCurveHeights.lean
+4eccd97fffdb6cc97930dcac93d04e6043464a4dec5906b742ec4b14369270d2 TripleLogb.lean
+311842057fd73c2ed356133ba637bf61387e5ff256e1d30777fe9b9574e1ec77 DisjointUnion.lean
+342789dfd7ee86a92eb67868caa1efc8f51b600c77826e489205563398b4cab4 PrimesErr.lean
+cddbfd55df9951e92454fef60e213bc18df8c305d42df00a740d794b9d9551ff AbcStatementTowerCondition.lean
+a3d74aafe227f18169d5f1dcd82b14208e8ed148f670d32e0ad5d16a8a4b7f16 DepthCondition.lean
+4dd7e7476177cee1d5e07f29936d23653fc97e20019847605f48ea4b12ba2a32 WeightedProjectiveModel.lean
+pinned sources 13
+n,r,delta,b,curve bits,point bits,geometric power bits,M bits 12 64000000000000000 32000000000000 200 199 397 2302 3201
+gaps [1, 1, 1, 2798, 1613132, 105619400, 2001780595, 17497671961, 91221420162, 330373553537, 913675064053, 2045668395089, 708055437, 2676736501, 8344206543, 22233967245, 52042010366, 109273695676, 209206267271, 369839999321, 609537977922, 942910193322, 1373528216766, 1875886189353] sum 8976732636453 loss 9024000000000
+n 12 b 200 n0 2200000000 final bits 200 logk 442200004824 log2 log2 upper bits as offsets from 2b [55, 57, 58, 64, 88] seed 496
+n 12 b 200 n0 140000000 final bits 200 logk 28140004824 log2 log2 upper bits as offsets from 2b [51, 53, 54, 60, 84] seed 496
+n,r,delta,b,curve bits,point bits,geometric power bits,M bits 11 1000000000 50000 219 217 434 1250 3505
+gaps [1, 1, 1, 1, 1, 1, 5, 47, 290, 1195, 3638, 1, 2, 6, 20, 57, 144, 325, 662, 1231, 2107, 3310] sum 13046 loss 14100
+n 11 b 219 n0 2200000000 final bits 219 logk 484000005280 log2 log2 upper bits as offsets from 2b [55, 57, 58, 64, 88] seed 534
+n 11 b 219 n0 140000000 final bits 219 logk 30800005280 log2 log2 upper bits as offsets from 2b [51, 53, 54, 60, 84] seed 534
+n,r,delta,b,curve bits,point bits,geometric power bits,M bits 12 40000000 18000 204 202 405 1201 3265
+gaps [1, 1, 1, 1, 1, 1, 1, 8, 42, 157, 444, 1015, 1, 2, 4, 10, 24, 51, 98, 176, 293, 459, 675, 931] sum 4397 loss 5076
+n 12 b 204 n0 2200000000 final bits 204 logk 451000004920 log2 log2 upper bits as offsets from 2b [55, 57, 58, 64, 88] seed 504
+n 12 b 204 n0 140000000 final bits 204 logk 28700004920 log2 log2 upper bits as offsets from 2b [51, 53, 54, 60, 84] seed 504
+n,r,delta,b,curve bits,point bits,geometric power bits,M bits 11 40000000 20000 185 183 367 1097 2961
+gaps [1, 1, 1, 1, 1, 1, 5, 36, 159, 505, 1240, 1, 2, 7, 18, 43, 92, 179, 317, 520, 795, 1128] sum 5053 loss 5640
+n 11 b 185 n0 2200000000 final bits 185 logk 409200004464 log2 log2 upper bits as offsets from 2b [55, 57, 58, 63, 88] seed 466
+n 11 b 185 n0 140000000 final bits 185 logk 26040004464 log2 log2 upper bits as offsets from 2b [51, 53, 54, 59, 84] seed 466
+section n A t 12 20000000 18000 floor(1e12*[volume,face1,face2,error,edge,vertex,dual,net]) [481993005, 44438804915, -52116952788, 17469, 1210000, 5240, 15934, 480744361]
+section n A t 11 20000000 20000 floor(1e12*[volume,face1,face2,error,edge,vertex,dual,net]) [408265430, 54308628266, -72373841076, 13194, 1000000, 3562, 0, 407248673]
+field p, exact radical-to-power tests 3 16
+invariant pth powers checked 3
+field p, exact radical-to-power tests 5 16
+invariant pth powers checked 5
+field p, exact radical-to-power tests 7 16
+invariant pth powers checked 7
+field p, exact radical-to-power tests 13 16
+invariant pth powers checked 13
+all amplify controls passed
+Sage wall=1.45s user=11.00s sys=0.24s peak=214220 KiB
+13574 CuboidAmplify.lean
+ 6088 cuboid_amplify.py
+ 1912 cuboid_amplify_run.sh
+21574 total

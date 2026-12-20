@@ -1,0 +1,118 @@
+{
+  "base": "/home/researcher/cuboid_structural_gpu/20260913",
+  "cpu_affinity": [
+    0,
+    2
+  ],
+  "elapsed_seconds": 3.9873682828620076,
+  "expected_hashes": {
+    "bin/balanced_gpu_parallel": "07b90ee053fb299b423b54279c935162764283a53971ed391e5ba81a04861c4e",
+    "bin/balanced_native_t1": "62bd46eaa8de6ad25706140961d6a48cfefca9ad01fd59d2fb5895a450579e41",
+    "lib/libgmp.so.10": "71a072c91addce36c8abd431c35a0662f942bd373b04305f06d4878066323f87",
+    "lib/libgmpxx.so.4": "64a9219006b8cdfab00235e9eedc3dee03d439d10008cfacfc40d45288a597c5",
+    "lib/libgpu_pair_fleet.so": "e8edafda40573665d785e686d458be91fa6ab8b7cd0bee290d21972ec5ac962d",
+    "plans/validation23.batch": "f4588db18180678fc8dbd59fdd8462c99e19aaa0af233838fc048218a3cec4c9",
+    "plans/validation_controls.json": "d0b80d217b6121025c73ce10c576dd88df3ebdc5293d2ac9753365167ab5e028",
+    "source/balanced_gpu_parallel.cpp": "72fd0394f2d207d3d583ce146b63d57a3769f17d8c3b2e350d24c3052868ceb4",
+    "source/gpu_pair_kernel.cu": "00b1008eb67df3ac5d2b8fddc23b929b55d175570beae2abd70dd5fbc59be40e",
+    "source/gpu_pair_kernel.h": "774b61fc75f41f4748ce33495d5e69b762a65aa7f7be3281828f6619dd0eb45b",
+    "source/test_gpu_pair_oracle.py": "4139244840a84dfd6e3efd808aa152c0f81babf4f42ee9a6f98a2fa0594024be",
+    "source/validate_host_gpu.py": "bc94ce226871dfdda244fe3a3994c22719de7cfbf8622c1b973459031ca540db"
+  },
+  "full_search_audit": {
+    "jobs": 23,
+    "max_squared_label_bits": 245,
+    "nonempty_audit_totals": {
+      "A_rational_roots": 2,
+      "A_templates": 52,
+      "B_ratio_prime_seeds": 1,
+      "D_ratio_prime_seeds": 1,
+      "mixed_content_seeds": 2
+    },
+    "process": {
+      "command": [
+        "taskset",
+        "-c",
+        "0,2",
+        "/home/researcher/cuboid_structural_gpu/20260913/bin/balanced_gpu_parallel",
+        "--threads",
+        "2",
+        "--gpu",
+        "--audit",
+        "--batch-file",
+        "/home/researcher/cuboid_structural_gpu/20260913/plans/validation23.batch",
+        "--candidate-log",
+        "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_1/VERIFIED_CANDIDATES.jsonl"
+      ],
+      "elapsed_seconds": 0.36584038939327,
+      "returncode": 0,
+      "stderr_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_1/full_search_audit.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_1/full_search_audit.stdout",
+      "stdout_sha256": "eb784aed0826d107ad9d80d9a881161756edb84f960bfd21a89dd6739a84bc1d",
+      "timed_out": false
+    },
+    "status": "EXACT_FULL_ARRAY_AND_COUNTER_MATCH"
+  },
+  "gpu_uuid": "GPU-00000000-0000-0000-0000-000000000000",
+  "host": "localhost.localdomain",
+  "host_search_threads": 2,
+  "kernel_oracle": {
+    "cases": 92,
+    "nonempty": 85,
+    "process": {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/researcher/cuboid_structural_gpu/20260913/source/test_gpu_pair_oracle.py",
+        "--run-gpu",
+        "--library",
+        "/home/researcher/cuboid_structural_gpu/20260913/lib/libgpu_pair_fleet.so",
+        "--device",
+        "0"
+      ],
+      "elapsed_seconds": 2.1686411183327436,
+      "returncode": 0,
+      "stderr_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_1/kernel_oracle.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_path": "/home/researcher/cuboid_structural_gpu/20260913/validation/v100_1/kernel_oracle.stdout",
+      "stdout_sha256": "e21096f9dd0226fd1f416db928fb4279c132840f9da1086936f7d5e485f3b8e3",
+      "timed_out": false
+    },
+    "status": "GPU_ARRAY_AND_COUNTERS_PASS",
+    "triples": 7090
+  },
+  "label": "v100_1",
+  "native_reference_replay": {
+    "jobs": 23,
+    "status": "EXACT_MATCH"
+  },
+  "no_driver_or_service_changes": true,
+  "nvidia_smi_identity": "GPU-00000000-0000-0000-0000-000000000000, Tesla PG500-216, 580.173.02, 32768",
+  "observed_cuda_device": {
+    "compute_capability": [
+      7,
+      0
+    ],
+    "cuda_driver_version": 13000,
+    "driver_library": "libcuda.so.1",
+    "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+    "visible_count": 1
+  },
+  "observed_staged_hashes": {
+    "bin/balanced_gpu_parallel": "07b90ee053fb299b423b54279c935162764283a53971ed391e5ba81a04861c4e",
+    "bin/balanced_native_t1": "62bd46eaa8de6ad25706140961d6a48cfefca9ad01fd59d2fb5895a450579e41",
+    "lib/libgmp.so.10": "71a072c91addce36c8abd431c35a0662f942bd373b04305f06d4878066323f87",
+    "lib/libgmpxx.so.4": "64a9219006b8cdfab00235e9eedc3dee03d439d10008cfacfc40d45288a597c5",
+    "lib/libgpu_pair_fleet.so": "e8edafda40573665d785e686d458be91fa6ab8b7cd0bee290d21972ec5ac962d",
+    "plans/validation23.batch": "f4588db18180678fc8dbd59fdd8462c99e19aaa0af233838fc048218a3cec4c9",
+    "plans/validation_controls.json": "d0b80d217b6121025c73ce10c576dd88df3ebdc5293d2ac9753365167ab5e028",
+    "source/balanced_gpu_parallel.cpp": "72fd0394f2d207d3d583ce146b63d57a3769f17d8c3b2e350d24c3052868ceb4",
+    "source/gpu_pair_kernel.cu": "00b1008eb67df3ac5d2b8fddc23b929b55d175570beae2abd70dd5fbc59be40e",
+    "source/gpu_pair_kernel.h": "774b61fc75f41f4748ce33495d5e69b762a65aa7f7be3281828f6619dd0eb45b",
+    "source/test_gpu_pair_oracle.py": "4139244840a84dfd6e3efd808aa152c0f81babf4f42ee9a6f98a2fa0594024be",
+    "source/validate_host_gpu.py": "bc94ce226871dfdda244fe3a3994c22719de7cfbf8622c1b973459031ca540db"
+  },
+  "pilot_coverage_credit": 0,
+  "status": "PASS"
+}

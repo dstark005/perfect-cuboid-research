@@ -1,0 +1,2 @@
+{"m": 36, "n": 17, "B": 1000000, "wall_s": 210.73, "cpu_s": 210.73, "status": "ok", "nP": 11, "nQ": 3, "n_inter": 0, "n_sp_only": 2, "n_sq_only": 0, "max_h_P": 2651, "max_h_Q": 1, "sp_only_ab": [[871, 816], [2651, 105]], "sq_only_ab": []}
+{"m": 36, "n": 19, "B": 1000000, "wall_s": 216.04, "cpu_s": 216.04, "status": "ok", "nP": 3, "nQ": 11, "n_inter": 0, "n_sp_only": 0, "n_sq_only": 2, "max_h_P": 1, "max_h_Q": 2184, "sp_only_ab": [], "sq_only_ab": [[713, 167], [2184, 1657]]}

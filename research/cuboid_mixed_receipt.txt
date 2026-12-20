@@ -1,0 +1,108 @@
+Wed Dec 16 13:44:46 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+Python 3.12.14
+SymPy 1.14.0
+g++ (conda-forge gcc 16.2.0-4) 16.2.0
+b13b02b480aca3d033d1dde2e0c70127121eccbbcd4ab10804e2bb0b76635455  CuboidMixedQuartics.lean
+c75fcc7356a7f47aa1391bbc245dda863733b1f907ea2564c7566b680e2e95fb  CuboidCosineSieve.lean
+81cba4df0b7f62e8ae161d0a75b2c6647a67d49495431335668358ded3e62b80  lakefile.toml
+27a6399c963cb294ff41b3d8961b1bcbc77f27dae92bf999690326c4a0006488  cuboid_cosine_direct.cpp
+32070f1d4fd829ea53d19800f51c8e7340b3503a56b4635e8b90e46076668251  cuboid_cosine_labels.txt
+c442e060503bbd12674b7efa6d3a28744f0b5875e6294a42a075a4e8bd5bd418  cuboid_twin_ranks_100000.txt
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+72f7536f847da21be3df1557e38dce957e5e0ced93f8321e18d7fb19221bb465  cuboid_mixed_allocations.cpp
+cd193ae0e4d9d897f2bee5abfb0b4e57f38a931cf11627270762118737c755d8  cuboid_mixed_cover.cpp
+b2c5e55620d763e78c747156acc5588f3e559d955281a34e17889a4af269db9c  cuboid_mixed_lvalue.cpp
+b90d44c61cc398b3495cb8eebb82c43c684432b68fbee3c426412150b7fd0de9  cuboid_mixed_alt.py
+4c94a61ff20ba0e2f34f1155051eef7eb1ef1bd46c22925845c6ed2a867d5f9d  cuboid_mixed_audit.py
+e5eee52de3f51f5763cbe65f34536a5dbf46dafc6d7c49eb2765acf281bcb1e8  cuboid_mixed_central.py
+30ed0ff9f717930c0c6dece82d390de3f9b740343d989514e314214a0d4c06e9  cuboid_mixed_certify.py
+8becdb858b12890560a438dca3228bc5a8432b2da4fc15362b53a7769854dc0a  cuboid_mixed_complement.py
+8b223501fe9d925e18f2dc0ee4a9d561c5630ca8aaa00c4fa06064403b25c312  cuboid_mixed_curves.py
+a8cf89abacce254a6896027f36856b37eb5c2c9ea8346c35fefc623425e87857  cuboid_mixed_descent.py
+e627ca46c87e59e4c7b3077004dca78797e99806884d65c48151ed366177d8cf  cuboid_mixed_isogeny.py
+745f41a5162efa3fe6c3ba291ca836ce1fe252fda91684bf3aa0d7fe4313cbc4  cuboid_mixed_lift.py
+6cc52dcacd39279a545117a415ce65e60155cdc7a2bb8c44ba6101532ad1dafa  cuboid_mixed_remaining.py
+f4d67473ebc64717af0530012e74e1f9bd9653dcb01f3e0277aaf3fb11bffb20  cuboid_mixed_run.py
+390cfd9f0ea8ba2ac376f627195c4b6d698e74d81d163782f9651294ff0a0c69  cuboid_mixed_allocations.txt
+49f0f9e6dcde9aac836d176d27bf733acc2d7da3f62500cf95b94bdde86deee1  cuboid_mixed_complement.txt
+d37dd33c073d14b2e2a9bdfbd5679c84ed8823566707cb3e73f4c12b3d9fefdd  cuboid_mixed_pure.txt
+1f78246cd996618cad38fce56ae3d33bd9a2bb7f484b56316d5e329f3f79f8b8  cuboid_mixed_pari.txt
+220bd9c61d47ea8da2b27a62f8370bd7fbe3e5f83f9dc6006cde6f81154a0a95  cuboid_mixed_neighbors.txt
+0b820ac16158fb5732936ed8c51ba57fdbf93c1bee4e02f69b7d88d500c7d456  cuboid_mixed_options.txt
+7e742b8415be2041425eae75fb31f2deb5acda7c92d144376d709d06fe92b9ce  cuboid_mixed_more.txt
+84b3fb6b8b20bef66f0b0368f778685b77830c454d701318cae299ee22761298  cuboid_mixed_witnesses.txt
+149b1493d6c4601dcd0f6e27f6fe50225e1b0593ab4ac6819e8cc502a6be1bd0  cuboid_mixed_second.txt
+ec280dc521c19f5253ea40654d83ca44d9bfea160e6b0088cf304e9970c1f809  cuboid_mixed_deeper.txt
+ea211d3ce2cd9cfbfbc9fa2cbf1d072f02702eab0dd6c4c94bcac9e62ebe3e37  cuboid_mixed_pending.txt
+403ac498aaea0f4d0417b90c756d64cb7df7d73888c89a12bd527566933f4e6b  cuboid_mixed_lift.txt
+7f6e39cc816ac9ebc3bbf74aed9c8c14b8d878ed741406521c6ead2d033a8f94  cuboid_mixed_alt.txt
+96dc065773ac389987637f59e106e2f6f7f02901149b1a46e0fcbd005097c7ec  cuboid_mixed_central.txt
+info: CuboidMixedQuartics.lean:136:0: 'Cuboid.MixedQuartics.torsion_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:137:0: 'Cuboid.MixedQuartics.two_small_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:138:0: 'Cuboid.MixedQuartics.remove_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:139:0: 'Cuboid.MixedQuartics.scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:140:0: 'Cuboid.MixedQuartics.four_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:141:0: 'Cuboid.MixedQuartics.nonsplit_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:142:0: 'Cuboid.MixedQuartics.mod_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:143:0: 'Cuboid.MixedQuartics.four_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:144:0: 'Cuboid.MixedQuartics.affine_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:145:0: 'Cuboid.MixedQuartics.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:146:0: 'Cuboid.MixedQuartics.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMixedQuartics.lean:147:0: 'Cuboid.MixedQuartics.second_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2323 jobs).
+Archived mismatch result used only for B <= 100000
+direct positive controls 98
+B <= 1000000 workers 24 labels 318278 alternatives 21104245 after elementary tests 76050 eight-form survivors 0 wall 11.3928
+New allocation tables and coverage audit
+previous labels 2374 flat allocations 4986 elapsed 7.06598
+previous labels 29464 flat allocations 61650 elapsed 17.154
+raw allocation audit labels 31838 assignments 66636 wall 6.85826
+sorted allocation tables agree
+Initial descent selection on original labels
+allocations {4: 2374, 3: 2374, None: 238} rows 2374 target curves 65925
+descent seconds 4.776
+pure histogram {0: 2807, 1: 9715, 2: 16671, 3: 16867, 4: 12305, 5: 5626, 6: 1571, 7: 316, 8: 42, 9: 4, 10: 1}
+at start 0 allocations open 2312 labels open 1110
+stage 1 tried 1156 GP entries 1156 allocations open 1378 labels open 661 elapsed 5.77
+stage 10 tried 1 GP entries 3722 allocations open 160 labels open 78 elapsed 11.09
+stage 4 known 880 labels 12 allocations 24 tests 0 elapsed 1.85
+[(0, 67), (2, 657), (4, 148), (6, 8)]
+Original 2374 only, with fresh GP descent checks
+original Counter({0: 2674, 1: 2152, 2: 136, 3: 24}) before each step [(2374, 261), (1110, 101), (78, 8), (12, 0)]
+pending first projection 24 Counter({4: 12, 3: 12})
+second 0 5 2 2 still open queries 143
+second 1 4 2 1 still open queries 202
+second 0 1 6 0 still open queries 222
+second 5 4 6 0 still open queries 222
+unresolved []
+raw determinant checks 4962 distinct split queries 2440
+second projection 12 ratios 54 cases
+distinct GP rechecks 2459 original torsion and rank on selected model Counter({(0, 4): 2373, (1, 4): 67, (0, 2): 16, (1, 2): 3})
+all verified 2459 histogram (lower upper pairing torsion) Counter({(0, 0, 0, 4): 1315, (0, 0, 2, 4): 951, (0, 0, 4, 4): 163, (0, 0, 6, 4): 11, (0, 0, 4, 2): 9, (0, 0, 2, 2): 9, (0, 0, 6, 2): 1}) seconds 9.131
+Disjoint complement, discovery timings including restart after GP memory warning
+options 32186 elapsed 21.800648066971917
+True 0 open 8189 queries 7865 elapsed 21.93
+True 1 open 4504 queries 4231 elapsed 58.9
+False 27 open 27 queries 9 elapsed 179.25
+False 28 open 27 queries 9 elapsed 180.57
+False 15 open 26 queries 1 elapsed 10.86
+False 16 open 26 queries 0 elapsed 11.24
+Full algebraic witness reconstruction and fresh GP replay
+original Counter({0: 2674, 1: 2152, 2: 136, 3: 24}) before each step [(2374, 261), (1110, 101), (78, 8), (12, 0)]
+additional Counter({0: 45902, 1: 15390, 2: 308, 3: 50}) before each step [(29464, 139), (7645, 47), (174, 2), (24, 0)]
+pending first projection 72 Counter({4: 36, 3: 36})
+second 0 5 2 7 still open queries 468
+second 1 4 2 2 still open queries 618
+second 0 1 6 0 still open queries 656
+second 5 4 6 0 still open queries 656
+unresolved []
+raw determinant checks 66562 mod 5 2 distinct split queries 32728
+second projection 36 ratios 206 cases
+distinct GP rechecks 32790 original torsion and rank on selected model Counter({(0, 4): 32511, (1, 4): 217, (0, 2): 58, (1, 2): 4})
+all verified 32790 histogram (lower upper pairing torsion) Counter({(0, 0, 0, 4): 23867, (0, 0, 2, 4): 8066, (0, 0, 4, 4): 759, (0, 0, 6, 4): 36, (0, 0, 2, 2): 32, (0, 0, 4, 2): 17, (0, 0, 0, 2): 10, (0, 0, 8, 2): 2, (0, 0, 6, 2): 1}) seconds 77.138
+two-face controls, both orderings, all quartic maps 13720
+second enumeration 36 ratios 22480 initial 206 final Counter({(0, 5, 2): 29, (1, 4, 2): 5, (0, 1, 6): 2})
+No L-value calculation is needed for any exclusion.

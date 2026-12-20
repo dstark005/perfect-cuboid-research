@@ -1,0 +1,10 @@
+  z c=534649250915012063 depth 40: root (peeled from L=39) states ['0'] -> OK
+  z c=1 depth 40: root (peeled from L=39) states ['0'] -> OK
+  z c=155377127490746320 depth 40: root (peeled from L=39) states ['-1'] -> OK
+  z c=110346071510662492 depth 40: root (peeled from L=39) states ['-1'] -> OK
+  z c=424303179404349570 depth 40: root (peeled from L=39) states ['-1'] -> OK
+  z c=519111538165937431 depth 40: root (peeled from L=39) states ['-1'] -> OK
+  inf c=0 depth 40: cusp x=inf states ['0'] -> OK
+  z c=0 depth 40: cusp x=0 states ['-1/2'] -> OK
+(35,2) q=37: 8 capped cylinders, 0 NOT certified; ORD=12; source 2bc2be6b18fb7ea5
+CAPCERT (all-order): ALL CAPPED CYLINDERS CERTIFIED

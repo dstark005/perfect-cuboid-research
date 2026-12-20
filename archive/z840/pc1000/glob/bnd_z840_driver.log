@@ -1,0 +1,214 @@
+done 18/49 0 flags
+done 4/45 0 flags
+done 11/38 0 flags
+done 19/30 0 flags
+done 23/26 2 flags
+done 6/43 0 flags
+done 10/49 0 flags
+done 20/29 0 flags
+done 18/31 0 flags
+done 17/32 2 flags
+done 16/33 2 flags
+done 10/39 0 flags
+done 22/27 0 flags
+done 13/36 0 flags
+done 12/37 0 flags
+done 24/25 0 flags
+done 9/40 0 flags
+done 8/41 2 flags
+done 15/34 0 flags
+done 1/50 0 flags
+done 2/49 0 flags
+done 5/44 0 flags
+done 38/49 2 flags
+done 3/46 2 flags
+done 5/54 0 flags
+done 16/49 0 flags
+done 59/62 2 flags
+done 49/64 2 flags
+done 20/49 1 flags
+done 12/61 0 flags
+done 1/48 0 flags
+done 49/62 0 flags
+done 8/49 2 flags
+done 12/49 0 flags
+done 2/47 0 flags
+done 4/49 0 flags
+done 6/49 0 flags
+done 22/49 0 flags
+done 30/49 0 flags
+done 26/49 0 flags
+done 24/49 0 flags
+done 34/49 0 flags
+done 32/49 0 flags
+done 36/49 0 flags
+done 40/49 0 flags
+done 44/49 0 flags
+done 4/53 0 flags
+done 46/49 0 flags
+./run_bnd_z840.sh: line 5: 1905686 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2082335 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 1942050 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2092116 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2268018 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2275295 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2276748 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2331095 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2349053 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2360361 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2535436 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2396071 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2552915 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2827610 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2904064 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2992062 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3029310 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2845510 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3185950 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324597 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324598 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3045922 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324637 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324642 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324656 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2908274 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 1993673 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324653 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2926823 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324626 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324658 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3041005 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 2233064 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3186547 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324632 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324617 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3324649 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+done 49/52 0 flags
+done 3/52 0 flags
+done 49/50 0 flags
+done 48/49 0 flags
+done 9/58 0 flags
+done 6/55 0 flags
+done 8/57 0 flags
+done 13/62 0 flags
+done 11/60 0 flags
+done 58/63 0 flags
+done 49/60 0 flags
+done 15/64 0 flags
+done 19/68 0 flags
+done 10/59 0 flags
+done 20/69 0 flags
+done 54/67 0 flags
+done 50/71 0 flags
+done 49/66 0 flags
+done 23/72 0 flags
+done 2/51 0 flags
+done 48/73 0 flags
+done 16/65 0 flags
+done 17/66 0 flags
+done 57/64 0 flags
+./run_bnd_z840.sh: line 5: 3324661 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+./run_bnd_z840.sh: line 5: 3351054 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+done 25/74 0 flags
+done 18/67 0 flags
+done 49/58 0 flags
+done 56/65 0 flags
+done 60/61 0 flags
+done 24/73 0 flags
+done 53/68 0 flags
+done 22/71 0 flags
+done 51/70 0 flags
+done 49/68 0 flags
+done 49/72 0 flags
+done 52/69 0 flags
+done 49/54 0 flags
+./run_bnd_z840.sh: line 5: 3367916 Killed                  nice -n 5 timeout 21600 python3 al_mu4h.py --boundary "$1" > "$f" 2>&1
+done 49/74 0 flags
+done 47/74 0 flags
+done 73/74 0 flags
+Terminated
+done 26/75 0 flags
+Terminated
+skip settled 81/88
+done 46/75 0 flags
+skip settled 32/89
+Terminated
+done 49/76 0 flags
+Terminated
+done 29/78 0 flags
+Terminated
+skip settled 31/90
+done 43/78 0 flags
+skip settled 49/90
+skip settled 79/90
+Terminated
+done 42/79 0 flags
+skip settled 29/92
+Terminated
+skip settled 43/92
+done 31/80 0 flags
+skip settled 49/92
+Terminated
+done 49/80 0 flags
+skip settled 28/93
+Terminated
+done 49/82 0 flags
+skip settled 76/93
+Terminated
+skip settled 27/94
+done 65/82 0 flags
+Terminated
+done 34/83 0 flags
+skip settled 45/94
+skip settled 49/94
+skip settled 75/94
+Terminated
+skip settled 46/95
+done 38/83 0 flags
+Terminated
+done 62/85 0 flags
+Terminated
+skip settled 25/96
+done 36/85 0 flags
+Terminated
+done 84/85 0 flags
+Terminated
+done 83/86 0 flags
+Terminated
+done 34/87 0 flags
+Terminated
+done 38/87 0 flags
+Terminated
+skip settled 50/97
+done 37/86 0 flags
+Terminated
+skip settled 72/97
+done 39/88 0 flags
+skip settled 1/98
+skip settled 3/98
+skip settled 5/98
+Terminated
+done 35/86 0 flags
+skip settled 15/98
+skip settled 17/98
+skip settled 19/98
+skip settled 23/98
+skip settled 25/98
+done 32/81 4 flags
+skip settled 29/98
+done 30/79 0 flags
+skip settled 33/98
+skip settled 37/98
+done 11/98 0 flags
+done 49/78 0 flags
+done 39/82 0 flags
+done 47/96 2 flags
+done 13/98 0 flags
+done 58/89 0 flags
+done 26/95 0 flags
+done 31/98 0 flags
+done 45/76 0 flags
+done 49/86 0 flags
+done 52/95 0 flags
+done 24/97 0 flags
+done 59/88 2 flags

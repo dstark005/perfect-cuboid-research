@@ -1,0 +1,38 @@
+{
+  "status": "PASS_BOUNDED_NATIVE_AND_ASAN_CONTROLS_PERFORMANCE_PENDING",
+  "baseline_directory": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/math_optimization_20260907/family",
+  "baseline_sha256": {
+    "family_engine.hpp": "5390e0827c06cd8510e6ff12234b161f2912dc21a65f194c4d8907da803e85fe",
+    "family_engine.cpp": "38d252c37463da3c91f5e2c675e9722dbadc076787581efef02cda1c052309cb"
+  },
+  "file_sha256": {
+    "family_engine.hpp": "69aa89cd92cf8c6a34858b22e4a7bc7f752fb2c4bfb9322f01d16022290391c3",
+    "family_engine.cpp": "86ff405055065b59122b7dcc63e5f2c98b6c3dc0d6d90c4655b2d7fe80b6d48c",
+    "target_divisors.hpp": "41ac08a544cf4e620edc1e76df04f3463e16b4a22391408d57fc2a073417b052"
+  },
+  "scope": "endpoint target-list generation only; original annulus/mixed/polynomial/exact verification/persistence remain",
+  "GPU_executed": false,
+  "followup_changes": [
+    "lazy legacy residue tables for new modes",
+    "explicit current-target scan baseline and bounded adaptive use",
+    "exact64-bit GMP modulo helper"
+  ],
+  "bundle_sha256": "58dbaa9c80dcecf02df320b75698434cefeba3b59bbf726ea9e8be36c9f2cdf2",
+  "tools_sha256": {
+    "stage_adapter.py": "11725c9be82ed7e0d27e7925e327701cc76a4820f85e657d0cdc3a3bb39eb687",
+    "build.py": "79a2ea7384c5c18d3a94454d7ced9562069058394ea26490a9882714185199ba",
+    "benchmark_targets.py": "a193f3919eaed218af21a553d0d605c0c623ad4f0da8ef577d32b0ce03688480",
+    "prepare_target_controls.py": "8b46f0863bba733e8fc4925281220ba0e764bb3ab647dbc2db06f56caf5fff7b",
+    "target_controls.cpp": "25e9a0b5b8e5358b46c8f0c3abdd247ffd4b9537c2bcad0a02b475c687c11d74",
+    "review_adapter.py": "e0bd1437e4d263f3b7720b50e6bdb4d46bc6377f8f18c2f2e7a326c4ff33f9ba"
+  },
+  "tests": {
+    "native": "adapter_review_generic_v2.json",
+    "native_target": "target_control_result_generic_v2.json",
+    "asan_ubsan": "adapter_review_generic_asan_v2.json",
+    "asan_ubsan_target": "target_control_result_generic_asan_v2.json"
+  },
+  "benchmark_source_frozen": true,
+  "production_changed": false,
+  "coverage_credited": 0
+}

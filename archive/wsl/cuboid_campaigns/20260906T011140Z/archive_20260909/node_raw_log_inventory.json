@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "expected_files": 3114,
+  "available_files": 3114,
+  "available_bytes": 12024488,
+  "hash_checked_files": 3114,
+  "missing_files": [],
+  "hash_mismatches": [],
+  "hash_seconds": 0.6866414849937428,
+  "source_files_modified": false,
+  "private_configs_read": false
+}

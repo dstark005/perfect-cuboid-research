@@ -1,0 +1,2 @@
+# ugsieve_run tag=dgame5070_ug cfg=ff1b68c5a6814bbf host=workstation gpu=0 range=[25240000000001,27500000000001) resume_at=25240000000001 chunk=2000000000
+{"X0": 25240000000001, "X1": 25242000000001, "status": "complete", "probes": 0, "flagged": 0, "cuboids": 0, "secs": 249.99, "rate": 4000145, "host": "workstation", "gpu": 0, "tag": "dgame5070_ug", "cfg": "ff1b68c5a6814bbf", "time": "2026-09-01T04:00:04Z"}

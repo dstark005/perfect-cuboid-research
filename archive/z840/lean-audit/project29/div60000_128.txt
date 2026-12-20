@@ -1,0 +1,5 @@
+root limit 60000 cutoff 128 groups 5902 threads 40
+leg products 828765240 CRT visits 1420640009 factorizations 3429026 eligible divisors 1004454962
+cosine squares 3966427 reduced 457959 with square complement 0
+seconds 5.65644
+wall 5.69, peak memory KiB 203648

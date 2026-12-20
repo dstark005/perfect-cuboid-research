@@ -1,0 +1,93 @@
+Z840 companion and divisor sieves
+Tue Dec 15 20:57:22 UTC 2026
+g++ (conda-forge gcc 16.2.0-4) 16.2.0
+6f1630c04c52df709dcc49b35eefc25b4450c72e593324fde102710fde1cc926  cuboid_companion_sieve.cpp
+ac0161cd50bd1517a66976b09e40243b6cb45d2591ee756d65e3ccc3789dba37  cuboid_divisor_join.cpp
+b77598fd660cbca9c2b6091cf8e91f66b19b1f6eddc6b2bfc768f558cf26e5f5  cuboid_companion_audit.py
+p 89 radicands mod p^2 [2538, 7867, 3668, 4717] odd valuation at index 3
+p 181 radicands mod p^2 [23168, 4889, 32224, 31363] odd valuation at index 0
+Lift test through 419, numerator digits 1015 mod 487 264 228 [6, 37, 452, 483]
+['./djoin', '5', '13', '17', '29'] {'M': 32045, 'labels': 312, 'within buckets': 3394, 'square products': 2, 'perfect witnesses': 0}
+['./djoin', '5', '5', '13', '17'] {'M': 5525, 'labels': 112, 'within buckets': 799, 'square products': 2, 'perfect witnesses': 0}
+['./djoin', '5', '13', '17', '29', '37'] {'M': 1185665, 'labels': 1562, 'within buckets': 45570, 'square products': 8, 'perfect witnesses': 0}
+['./companions', '10000'] {'input ratios': 303138, 'input pairs': 45946171953, 'after 7 and 19': 10923, 'single projection': 67, 'pair projection': 17, 'projected pairs': 136, 'after 4 joins': 0, 'after 8 joins': 0, 'after 12 joins': 0, 'after all 40 primes': 0}
+['./companions', '35000'] {'input ratios': 3294117, 'input pairs': 5425601757786, 'after 7 and 19': 121172, 'single projection': 736, 'pair projection': 196, 'projected pairs': 19110, 'after 4 joins': 2, 'after 8 joins': 0, 'after 12 joins': 0, 'after all 40 primes': 0}
+Alternate character set for the full divisor run
+M 10003628061488344205
+divisors 4096
+labels 122070312
+all distinct pairs 7450580474853516
+parity buckets 4096
+within buckets 2912199472294
+matching codes 4708034850
+body divides M 34958876
+square products 119
+perfect witnesses 0
+Original characters, full divisor run
+M 10003628061488344205
+divisors 4096
+labels 122070312
+all distinct pairs 7450580474853516
+parity buckets 4096
+within buckets 2912199472294
+matching codes 1942427856
+body divides M 12211565
+square products 119
+perfect witnesses 0
+seconds 1.22 peak_KiB 215664
+Pair projection run
+inclusive numerator 5000000
+input ratios 46590044000
+input pairs 1085316099937672978000
+after 7 and 19 1725505140
+single projection 11231109
+pair projection 3205592
+projected pairs 5137908432436
+after 4 joins 1148974738
+after 8 joins 283545
+after 12 joins 52
+after all 40 primes 0
+seconds 22.49 peak_KiB 1011616
+Undefined behavior sanitizer
+M 1557780031925
+divisors 324
+labels 82012
+all distinct pairs 3362943066
+parity buckets 64
+within buckets 59651789
+matching codes 64422
+body divides M 2781
+square products 45
+perfect witnesses 0
+inclusive numerator 200000
+input ratios 93210734
+input pairs 4344120419804011
+after 7 and 19 3448621
+single projection 22151
+pair projection 6386
+projected pairs 20387305
+after 4 joins 4422
+after 8 joins 2
+after 12 joins 0
+after all 40 primes 0
+
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+6b0bcb70d1d9c7b626512f80a100d6ecba9cd6ccf595cac1ea48fdc059ec943d  CuboidCompanionSieve.lean
+37e3831c1581c1a61fef3037561198ffe81b78c9c113b9a91c967e432cbe3189  lakefile.toml
+info: CuboidCompanionSieve.lean:112:0: 'Cuboid.CompanionSieve.fourth_power_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:113:0: 'Cuboid.CompanionSieve.ratio_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:114:0: 'Cuboid.CompanionSieve.residue_pair' depends on axioms: [propext, Quot.sound]
+info: CuboidCompanionSieve.lean:115:0: 'Cuboid.CompanionSieve.pair_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:228:0: 'Cuboid.CompanionSieve.short_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:229:0: 'Cuboid.CompanionSieve.denominator_content' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:230:0: 'Cuboid.CompanionSieve.direct_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:231:0: 'Cuboid.CompanionSieve.direct_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:232:0: 'Cuboid.CompanionSieve.mod_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:233:0: 'Cuboid.CompanionSieve.mod_nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:315:0: 'Cuboid.CompanionSieve.no_common_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:316:0: 'Cuboid.CompanionSieve.one_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:359:0: 'Cuboid.CompanionSieve.at_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:360:0: 'Cuboid.CompanionSieve.forcing_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:361:0: 'Cuboid.CompanionSieve.obstruction_89' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCompanionSieve.lean:448:0: 'Cuboid.CompanionSieve.no_prime_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2284 jobs).

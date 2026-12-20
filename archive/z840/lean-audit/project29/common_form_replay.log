@@ -1,0 +1,24 @@
+Thu Dec 17 06:31:41 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+caaa3caec37665ff32cd32485287110da0b516c7a6282f9f75123d4293aa713d  CuboidCommonForm.lean
+e06d66a70018ef24f55fa70b7f40a0022a4113e0fc5df3d46d0c08bebbac161c  CuboidWittCover.lean
+d0851349848d62e1c113011c8b209f9f715e0f292cdc68cd9611891d50ff439d  cuboid_common_form.py
+25ec15c763badaa882a160b81c725b85c6f27f3992d51dfe80e6bc6549eb03cd  cuboid_common_form_run.sh
+b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a  ../vojta383.pdf
+info: CuboidCommonForm.lean:55:0: 'Cuboid.CommonForm.paired_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCommonForm.lean:56:0: 'Cuboid.CommonForm.dual_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCommonForm.lean:57:0: 'Cuboid.CommonForm.minor_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCommonForm.lean:58:0: 'Cuboid.CommonForm.common_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCommonForm.lean:59:0: 'Cuboid.CommonForm.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCommonForm.lean:60:0: 'Cuboid.CommonForm.order_budget' does not depend on any axioms
+info: CuboidCommonForm.lean:61:0: 'Cuboid.CommonForm.forbids' depends on axioms: [propext, Quot.sound]
+Build completed successfully (2137 jobs).
+vanishing order 2 columns 55 rank 45 nullity 10
+vanishing order 3 columns 55 rank 54 nullity 1
+order-37 control 703 two-variable Hasse derivatives and a failing order-36 control
+dual congruence checks passed
+all common form checks passed
+wall=3.87s user=14.34s sys=0.18s rss=216352 KiB

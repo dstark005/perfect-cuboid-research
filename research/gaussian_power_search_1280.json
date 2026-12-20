@@ -1,0 +1,12 @@
+{
+  "minimum_cofactor": 1,
+  "maximum_cofactor": 1280,
+  "cofactors_checked": 156,
+  "body_factorizations_checked": 7477,
+  "distinct_body_diagonals_checked": 7327,
+  "distinct_bodies_checked_with_external_exponent_at_least_two": 6455,
+  "maximum_body_checked": 18293511075570809,
+  "distinct_bodies_above_2_to_53": 21,
+  "direct_partner_list_cross_checks": 579,
+  "witnesses": []
+}

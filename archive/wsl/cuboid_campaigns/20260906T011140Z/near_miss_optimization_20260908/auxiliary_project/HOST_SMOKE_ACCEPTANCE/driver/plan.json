@@ -1,0 +1,169 @@
+{
+  "format": 1,
+  "scope": {
+    "fiber": [
+      22,
+      1
+    ],
+    "face": [
+      483,
+      44,
+      485
+    ],
+    "generators": [
+      [
+        "-10164",
+        "4319700"
+      ],
+      [
+        "1636404/25",
+        "4537748292/125"
+      ]
+    ],
+    "scope": "supplied rank-two subgroup; full Mordell-Weil saturation is not certified"
+  },
+  "options": {
+    "config": null,
+    "output_dir": "/home/researcher/cuboid_campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary_project/HOST_SMOKE_ACCEPTANCE/driver",
+    "binary": "/home/researcher/cuboid_campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary_project/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/native_geometry",
+    "generator_mode": "original",
+    "torsion": "both",
+    "images": "full",
+    "prime_policy": "fixed",
+    "prime_count": 7,
+    "order": "cyclic-first",
+    "one_block": 0,
+    "prime_power_lift": "p2",
+    "lift_prime": 13,
+    "lift_position": "first",
+    "bound": 24,
+    "state_cap": 100000,
+    "point_cap": 100000,
+    "branch_cap": 100000,
+    "native_timeout": 60,
+    "reconstruct": "bounded",
+    "max_reconstructions": 100,
+    "max_reconstruction_bits": 1000000,
+    "reconstruction_seconds": 90.0,
+    "audit_states": false
+  },
+  "live_manifest_sha256": "222e908e773330dcaa95bdd79d82472a6c15057fd4df457d0e26c65424e9a03e",
+  "binary_sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+  "source_sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+  "table_source_sha256": "585da9321c41fb2ff188e3019fc07b20ce6e119602bb8d4c2aa04a51497c48ff",
+  "driver_sha256": "6aa0fa233e4b9a349a7eb1f9722e250f1c22a62c17900b71d70103178fad5fdc",
+  "effective_positive_generators": [
+    [
+      "5376756/625",
+      "-73172272404/15625"
+    ],
+    [
+      "1636404/25",
+      "4537748292/125"
+    ]
+  ],
+  "torsion_offsets": [
+    "identity",
+    "order_four"
+  ],
+  "table_preparation": {
+    "seconds": 0.002320306986803189,
+    "pool": [
+      {
+        "prime": 101,
+        "M": 30,
+        "h": 4,
+        "lambda_": 24
+      },
+      {
+        "prime": 103,
+        "M": 48,
+        "h": 1,
+        "lambda_": 15
+      },
+      {
+        "prime": 107,
+        "M": 6,
+        "h": 10,
+        "lambda_": 0
+      },
+      {
+        "prime": 109,
+        "M": 7,
+        "h": 8,
+        "lambda_": 6
+      },
+      {
+        "prime": 113,
+        "M": 64,
+        "h": 1,
+        "lambda_": 34
+      },
+      {
+        "prime": 127,
+        "M": 64,
+        "h": 1,
+        "lambda_": 44
+      },
+      {
+        "prime": 131,
+        "M": 76,
+        "h": 2,
+        "lambda_": 34
+      }
+    ],
+    "skipped": []
+  },
+  "prime_power_lift": [
+    {
+      "prime": 13,
+      "modulus": 169,
+      "mode": "p2",
+      "offset": "identity",
+      "status": "EXACT_NECESSARY_GATE",
+      "curve_order_mod_p": 16,
+      "period_bound": 208,
+      "original_image": {
+        "M": 104,
+        "h": 1,
+        "lambda_": 74,
+        "image_size": 104
+      },
+      "rejected_image_points": 48,
+      "allowed_image_points": 56,
+      "reasons": {
+        "formal_infinity_pass": 13,
+        "nonsingular_prime_square_lift": 52,
+        "unit_prime_condition": 39
+      },
+      "all_allowed_compressed": false,
+      "seconds": 0.00031899000168778
+    },
+    {
+      "prime": 13,
+      "modulus": 169,
+      "mode": "p2",
+      "offset": "order_four",
+      "status": "EXACT_NECESSARY_GATE",
+      "curve_order_mod_p": 16,
+      "period_bound": 208,
+      "original_image": {
+        "M": 104,
+        "h": 1,
+        "lambda_": 74,
+        "image_size": 104
+      },
+      "rejected_image_points": 48,
+      "allowed_image_points": 56,
+      "reasons": {
+        "unit_prime_condition": 39,
+        "nonsingular_prime_square_lift": 52,
+        "formal_infinity_pass": 13
+      },
+      "all_allowed_compressed": false,
+      "seconds": 0.00027306799893267453
+    }
+  ],
+  "lift_source_sha256": "f8aa9cb4fd2dae1fbc14cc73acb79d88ae8f62223180d94d7a48f7df3ba42c8e",
+  "meaning": "specified coefficient domains and necessary modular predicate; no physical edge interval or full MW basis claim"
+}

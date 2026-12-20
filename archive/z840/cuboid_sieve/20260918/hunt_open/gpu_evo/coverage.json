@@ -1,0 +1,16 @@
+{
+ "family": "dgh2-gpu",
+ "device": "Tesla V100 (GPU 3)",
+ "params_done": 7304818632432838,
+ "live": 5006018,
+ "survivors": 123831575,
+ "next": 332261217,
+ "rate": 47055203809.2,
+ "live_rate": 0.09,
+ "keep_fraction": 1.984147582695264e-12,
+ "published_bound": null,
+ "shards": 1,
+ "note": "GPU sieve; every evaluation sweeps new territory",
+ "seconds": 53.6,
+ "utc": "2026-09-21T21:18:49Z"
+}

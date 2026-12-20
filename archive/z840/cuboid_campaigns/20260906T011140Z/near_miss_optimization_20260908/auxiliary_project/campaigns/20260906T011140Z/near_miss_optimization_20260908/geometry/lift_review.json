@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "full_ring_and_cocycle",
+      "group_size": 208,
+      "affine_points": 195,
+      "associativity_cases": 4096,
+      "positive_lift": {
+        "base": [
+          2,
+          5
+        ],
+        "formal_lift": 1,
+        "affine_mod169": [
+          132,
+          83
+        ],
+        "F_mod169": 0
+      },
+      "false_lift": {
+        "base": [
+          2,
+          5
+        ],
+        "formal_lift": 0,
+        "affine_mod169": [
+          2,
+          161
+        ],
+        "F_mod169": 26
+      }
+    },
+    {
+      "name": "singular_unknown_survives",
+      "otherwise_nonsquare_ring_points_retained": 52
+    },
+    {
+      "name": "independent_fraction_points",
+      "points": 676,
+      "nonzero_formal_chart_occurrences": 121,
+      "nonzero_rejected_coefficients": 144
+    },
+    {
+      "name": "native_integration",
+      "cases": 64,
+      "nonzero_survivor_occurrences": 2456,
+      "positions": [
+        "first",
+        "last"
+      ],
+      "support": [
+        0,
+        1
+      ],
+      "images": [
+        "cyclic",
+        "full"
+      ]
+    },
+    {
+      "name": "bad_reduction_bypass",
+      "prime": 17,
+      "status": "BYPASSED_UNKNOWN"
+    }
+  ],
+  "artifacts": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/TEST_ONLY_LIFT_REVIEW_pdw9d7iu",
+  "live_fibre_sha256": "222e908e773330dcaa95bdd79d82472a6c15057fd4df457d0e26c65424e9a03e",
+  "module_sha256": "f8aa9cb4fd2dae1fbc14cc73acb79d88ae8f62223180d94d7a48f7df3ba42c8e",
+  "native_source_sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+  "no_perfect_cuboid_claim": true
+}

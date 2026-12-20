@@ -1,0 +1,10 @@
+p 53 radicands mod p^2 [515, 477, 1097, 631] odd valuation at index 1
+p 89 radicands mod p^2 [2538, 7867, 3668, 4717] odd valuation at index 3
+p 109 radicands mod p^2 [5707, 1235, 109, 1588] odd valuation at index 2
+p 181 radicands mod p^2 [23168, 4889, 32224, 31363] odd valuation at index 0
+Lift test through 419, numerator digits 1015 mod 487 264 228 [6, 37, 452, 483]
+['./djoin', '5', '13', '17', '29'] {'M': 32045, 'labels': 312, 'within buckets': 3394, 'square products': 2, 'perfect witnesses': 0}
+['./djoin', '5', '5', '13', '17'] {'M': 5525, 'labels': 112, 'within buckets': 799, 'square products': 2, 'perfect witnesses': 0}
+['./djoin', '5', '13', '17', '29', '37'] {'M': 1185665, 'labels': 1562, 'within buckets': 45570, 'square products': 8, 'perfect witnesses': 0}
+['./companions', '10000'] {'input ratios': 303138, 'input pairs': 45946171953, 'after 7 and 19': 10923, 'single projection': 67, 'pair projection': 17, 'projected pairs': 136, 'after 4 joins': 0, 'after 8 joins': 0, 'after 12 joins': 0, 'after all 40 primes': 0}
+['./companions', '35000'] {'input ratios': 3294117, 'input pairs': 5425601757786, 'after 7 and 19': 121172, 'single projection': 736, 'pair projection': 196, 'projected pairs': 19110, 'after 4 joins': 2, 'after 8 joins': 0, 'after 12 joins': 0, 'after all 40 primes': 0}

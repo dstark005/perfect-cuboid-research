@@ -1,0 +1,1 @@
+f=fileopen("/home/researcher/nmsearch/rank/r_14.txt","w");forstep(s=73,77,2,forstep(r=1,s-1,2,if(gcd(r,s)==1,m=s^2-r^2;n=s^2+r^2;E=ellinit([0,-(m^2+n^2),0,m^2*n^2,0]);v=ellrank(E);filewrite(f,Str(r," ",s," ",v[1]," ",v[2])))));fileclose(f);quit

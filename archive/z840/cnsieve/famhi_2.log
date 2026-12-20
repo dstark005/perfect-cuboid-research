@@ -1,0 +1,8 @@
+streaming angle-double seeds 100000001 <= m <= 300000000, shard 2/3 (project prior art: m <= 400, ~700 areas)
+  20000 seeds, 119994 pairs, 1856/s
+  40000 seeds, 239994 pairs, 1968/s
+  60000 seeds, 359994 pairs, 2009/s
+  80000 seeds, 479994 pairs, 2029/s
+  100000 seeds, 599994 pairs, 2042/s
+  120000 seeds, 719994 pairs, 2050/s
+  140000 seeds, 839994 pairs, 2055/s

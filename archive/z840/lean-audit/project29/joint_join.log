@@ -1,0 +1,8 @@
+non-box positive control (1, 1, 0, [(119, 1092, 120, 1105)])
+625 all labels 198 triples 1274196 denominator patterns 7 compatible 448 first face 0 body 0 seconds 0.00024
+625 rank labels 11 triples 165 denominator patterns 0 compatible 0 first face 0 body 0 seconds 2e-05
+10000 all labels 3186 triples 5384892240 denominator patterns 1143 compatible 130944 first face 24 body 0 seconds 0.04286
+10000 rank labels 388 triples 9660036 denominator patterns 48 compatible 112 first face 0 body 0 seconds 0.0014
+100000 all labels 31838 triples 5378301710236 denominator patterns 39032 compatible 7504832 first face 296 body 0 seconds 2.25442
+100000 rank labels 4885 triples 19416712370 denominator patterns 4077 compatible 11428 first face 0 body 0 seconds 0.05286
+elapsed including controls 2.829

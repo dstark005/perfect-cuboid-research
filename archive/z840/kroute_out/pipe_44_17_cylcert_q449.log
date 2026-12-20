@@ -1,0 +1,8 @@
+  ~20000/136868 cylinders, 0 uncertified [11s]
+  ~40000/136868 cylinders, 0 uncertified [20s]
+  ~60000/136868 cylinders, 0 uncertified [28s]
+  ~80000/136868 cylinders, 0 uncertified [37s]
+  ~100000/136868 cylinders, 0 uncertified [46s]
+  ~120000/136868 cylinders, 0 uncertified [55s]
+(44,17) q=449: 136868 accepted cylinders (of 136868 recorded), 0 NOT certified (64s), ORD=10, source 7ca0a6a26b860ffa
+CERTIFICATE (all-order): ALL ACCEPTED CYLINDERS CERTIFIED

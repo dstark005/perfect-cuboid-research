@@ -1,0 +1,57 @@
+{
+  "status": "COMPILED",
+  "cpu_only": true,
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "builds": [
+    {
+      "source": "native_geometry.cpp",
+      "source_sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+      "binary": "native_geometry",
+      "binary_sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/native_geometry.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/native_geometry.building"
+      ]
+    },
+    {
+      "source": "legacy_row_wheel.cpp",
+      "source_sha256": "ea21a15bc5f755e14499cffeef4f72156f9fad1490622b36c7f68da85ab5414f",
+      "binary": "legacy_row_wheel",
+      "binary_sha256": "d089ba5d5a803248b3c509cc38817fc9b98fa1837b3e90f0733ffdfa5bd7e594",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/legacy_row_wheel.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/legacy_row_wheel.building"
+      ]
+    },
+    {
+      "source": "legacy_affine_cpu.cpp",
+      "source_sha256": "baa0f687532b21cd35f270c77259686bbadde2b0f068cd134d83cf74ed8d2484",
+      "binary": "legacy_affine_cpu",
+      "binary_sha256": "6de45fd3bef8812497241f15bac04235e0ded23d157da06215f1d1bf48f6d185",
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/legacy_affine_cpu.cpp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/legacy_affine_cpu.building"
+      ]
+    }
+  ],
+  "geometry_tables_sha256": "585da9321c41fb2ff188e3019fc07b20ce6e119602bb8d4c2aa04a51497c48ff",
+  "prime_power_lift_sha256": "f8aa9cb4fd2dae1fbc14cc73acb79d88ae8f62223180d94d7a48f7df3ba42c8e"
+}

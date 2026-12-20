@@ -1,0 +1,14 @@
+16/33 shadow (2, 561): E23 rank 1..1 s=2 Sha2zero=False allowed w_M (known MW (possibly incomplete))=[7, 3927, 9415, 5281815] iota(Sel2) multipliers=[1, 21, 34, 66, 154, 561, 714, 1309, 1345, 28245, 45730, 88770, 207130, 754545, 960330, 1760605]
+      (9415, 9415): M-value in delta_M(E23(Q))
+      (9415, 18830): M-value in delta_M(E23(Q))
+      (5281815, 5281815): M-value in delta_M(E23(Q))
+      (5281815, 10563630): M-value in delta_M(E23(Q))
+      h-direction: w_M=9415 has w_h in [9415, 18830]: [g]-twist class 2; Sel2(E_12) second coords [1, 2, 17, 21, 33, 34, 42, 66, 77, 154, 357, 561, 714, 1122, 1309, 2618]: Sha(E12)-coordinate ✓
+      h-direction: w_M=5281815 has w_h in [5281815, 10563630]: [g]-twist class 2; Sel2(E_12) second coords [1, 2, 17, 21, 33, 34, 42, 66, 77, 154, 357, 561, 714, 1122, 1309, 2618]: Sha(E12)-coordinate ✓
+16/33 shadow (2, -561): E23 rank 1..1 s=2 Sha2zero=False allowed w_M (known MW (possibly incomplete))=[7, 3927, 9415, 5281815] iota(Sel2) multipliers=[1, 21, 34, 66, 154, 561, 714, 1309, 1345, 28245, 45730, 88770, 207130, 754545, 960330, 1760605]
+      (9415, 9415): M-value in delta_M(E23(Q))
+      (9415, 18830): M-value in delta_M(E23(Q))
+      (5281815, 5281815): M-value in delta_M(E23(Q))
+      (5281815, 10563630): M-value in delta_M(E23(Q))
+      h-direction: w_M=9415 has w_h in [9415, 18830]: [g]-twist class 2; Sel2(E_12) second coords [1, 2, 17, 21, 33, 34, 42, 66, 77, 154, 357, 561, 714, 1122, 1309, 2618]: Sha(E12)-coordinate ✓
+      h-direction: w_M=5281815 has w_h in [5281815, 10563630]: [g]-twist class 2; Sel2(E_12) second coords [1, 2, 17, 21, 33, 34, 42, 66, 77, 154, 357, 561, 714, 1122, 1309, 2618]: Sha(E12)-coordinate ✓

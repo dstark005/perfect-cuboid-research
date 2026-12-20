@@ -1,0 +1,58 @@
+Wed Dec 16 01:46:54 UTC 2026
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+65c46cee7e63d831d94972918406be177165353e7fe521b9a624f1b3bbcb6347  CuboidRankFork.lean
+c5f02e4d070d60ecea73e27a85a52e4484982f99dfcc9ef17f5d65b0c73194e2  lakefile.toml
+52d9495f910ba702a838f64f3176d3c73854ebb34937fc7f6451dac834116eda  cuboid_rank_components.gp
+95abb8eb65b3fba8f46386e400a5a127f8daaddceb71e06475ba2f515acb6221  cuboid_rank_fork.py
+69f554ba34d1dd57a09496471516162c4fb62e479f83e45c6efc154c5fcc25d4  cuboid_rank_fork_controls.py
+4c6ceff7ad568884e2840e1527434e7178d46fe10a3ba475c2da461e2eb8eda1  cuboid_rank_fork_faces.py
+53c228b10e2fc21ad591c3b15502c2063de4e0eeb5ecffba9d578f7fb223a84e  cuboid_rank_fork_join.py
+9e8b922edd199d28b0d1574808803cd9e0cd182b0486011f40fb9a7cddb596d9  cuboid_rank_fork_verify.py
+e1fde92034de4f9bae6113dea82518f7d043388faaa4944dc5437f20e2a8a012  cuboid_rank_fork_1000000.txt
+574bd744ff571616296795c18e01aaf601813d62d257f6ed187317b33f183143  cuboid_rank_fork_verify_100000000.txt
+cb87b0df94bdbfd0221c2295eb24bb2a8b56c91c702de9e7b6fb276b11c3b886  cuboid_twin_join.py
+c442e060503bbd12674b7efa6d3a28744f0b5875e6294a42a075a4e8bd5bd418  cuboid_twin_ranks_100000.txt
+info: CuboidRankFork.lean:157:0: 'Cuboid.RankFork.formal_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:158:0: 'Cuboid.RankFork.component_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:159:0: 'Cuboid.RankFork.three_second_rows' depends on axioms: [propext, Quot.sound]
+info: CuboidRankFork.lean:160:0: 'Cuboid.RankFork.chord_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:161:0: 'Cuboid.RankFork.lead_term' depends on axioms: [propext, Quot.sound]
+info: CuboidRankFork.lean:162:0: 'Cuboid.RankFork.fold_value' depends on axioms: [propext, Quot.sound]
+info: CuboidRankFork.lean:163:0: 'Cuboid.RankFork.fold_congruence' depends on axioms: [propext, Quot.sound]
+info: CuboidRankFork.lean:164:0: 'Cuboid.RankFork.exceptional_prime' depends on axioms: [propext, Quot.sound]
+info: CuboidRankFork.lean:165:0: 'Cuboid.RankFork.scaled_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:166:0: 'Cuboid.RankFork.different_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:167:0: 'Cuboid.RankFork.shallow' depends on axioms: [propext]
+info: CuboidRankFork.lean:168:0: 'Cuboid.RankFork.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:169:0: 'Cuboid.RankFork.full_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:170:0: 'Cuboid.RankFork.no_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:171:0: 'Cuboid.RankFork.rank_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:172:0: 'Cuboid.RankFork.no_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:173:0: 'Cuboid.RankFork.undetected_cube' depends on axioms: [propext, Quot.sound]
+info: CuboidRankFork.lean:174:0: 'Cuboid.RankFork.forced_primes' does not depend on any axioms
+info: CuboidRankFork.lean:175:0: 'Cuboid.RankFork.forced_product' does not depend on any axioms
+info: CuboidRankFork.lean:176:0: 'Cuboid.RankFork.face_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRankFork.lean:177:0: 'Cuboid.RankFork.square_parameter' depends on axioms: [propext, Quot.sound]
+Build completed successfully (2311 jobs).
+  ***   Warning: new maximum stack size = 536870912 (512.000 Mbytes).
+model -1 local points 1080 orders odd / twice odd / divisible by four [315, 315, 450] max v2 5
+model 1 local points 1200 orders odd / twice odd / divisible by four [350, 350, 500] max v2 5
+{'compatible': 4570, 'below three': 1302, 'previous': 38, 'odd 2-adic': 38, 'unequal shared': 38, 'partial odd': 38, 'rank-three requirement': 38}
+structural counts {'even square-denominator rows': 159139, 'A divisible by 16': 79561, 'F split': 4306, 'two odd primes in A': 4306, 'class test': 2905, 'four parameter classes': 411}
+B upper 1000000000000 structural seconds 2.665
+prior coverage 0 new rows 411
+upper rank >=3 206 then >=2 150
+unresolved 150 first [(111397440, 221920609, 1, 3, 0, 2, 1, 3), (820103760, 1159879249, 1, 3, 1, 3, 1, 1), (1247840160, 1764084001, 1, 3, 0, 4, 1, 3), (968958816, 2271952225, 1, 3, 1, 3, 1, 3)] total seconds 32.101
+faces on 411 prior class survivors [(-47, 1), (-17, 3), (-13, 3), (11, 272), (19, 111), (23, 13), (31, 5), (43, 1), (59, 2)]
+positive class controls 148 positive Q 66 negative Q 82 j greater than five 6
+independent sign check 100000000 {'split and faces': 5581} assignments 0 labels 0 seconds 8.612
+first []
+Wed Dec 16 02:57:59 UTC 2026
+574bd744ff571616296795c18e01aaf601813d62d257f6ed187317b33f183143  cuboid_rank_fork_faces_100000000.txt
+root 100000000 bound 10000000000000000 primes through 250
+{'square denominator even numerator': 15915492, 'forced divisors': 264768, 'split face': 21613, 'face tests': 5581, 'parameter tests': 825} surviving labels 0 seconds 5192.194
+first ten []
+The direct and independently generated final files agree.

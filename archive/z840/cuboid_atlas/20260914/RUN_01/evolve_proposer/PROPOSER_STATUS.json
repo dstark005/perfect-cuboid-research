@@ -1,0 +1,481 @@
+{
+ "state": "RUNNING",
+ "updated": "2026-09-15T19:00:04.157348+00:00",
+ "started": "2026-09-15T16:07:22.421441+00:00",
+ "evaluated": 1156,
+ "rejected": 5,
+ "best": {
+  "code": "# Empirical 2/3/5 bases, rough skewed to 1, greedy gain-per-bit fill with weight & bits caps.\ndef propose(rng):\n    lg=[1.0,1.585,2.322,2.807,3.459,3.700,4.087,4.248,4.524,4.858,4.954,5.209,5.358,5.426,5.555,5.728,5.882,5.930,6.066,6.150,6.189,6.299,6.383,6.476,6.599]\n    pr=[0,0,0,.66,.66,.59,.50,.51,.44,.42,.38,.37,.34,.33,.31,.30,.27,.28,.25,.24,.25,.23,.22,.22,.21]\n    def pick(d):\n        u=rng.random(); s=0.0\n        for i,v in enumerate(d):\n            s+=v\n            if u<=s: return i\n        return len(d)-1\n    r=rng.random()\n    rough=0 if r<0.03 else (1 if r<0.55 else (2 if r<0.90 else 3))\n    W=350.0*(10.0**rng.random())\n    if rough==0: W*=2.5\n    mb=25.0+12.0*rng.random()-1.0*rough\n    pat=[0]*25\n    pat[0]=pick([.28,0.0,.29,.13,.15,.10,.05,.015,.005])\n    pat[1]=pick([.27,.31,.25,.12,.04,.01])\n    pat[2]=pick([.46,.35,.15,.03,.01])\n    w=(2*pat[0]+1.0 if pat[0] else 1.0)*(2*pat[1]+1)*(2*pat[2]+1)\n    bits=pat[0]+1.585*pat[1]+2.322*pat[2]\n    while w<W and bits<mb:\n        best=-1; bs=0.0\n        for i in range(3,25):\n            if bits+lg[i]>mb: continue\n            s=pr[i]*rng.random()*(2.0/(2*pat[i]+1.0))/lg[i]\n            if s>bs: bs=s; best=i\n        if best<0: break\n        pat[best]+=1\n        w*=(2*pat[best]+1.0)/(2*pat[best]-1.0)\n        bits+=lg[best]\n    if rough==0 and bits<23.0: rough=1\n    return pat, min(rough,3)\n",
+  "fitness": 4.110362492322519,
+  "scores": [
+   3.3834188756090433,
+   4.387247758904469,
+   4.608434855811204,
+   4.062348478965358
+  ],
+  "n_evals": 4,
+  "info": {
+   "counts": {
+    "B": 44,
+    "F": 13,
+    "E": 17,
+    "I": 10,
+    "P": 0
+   },
+   "core_seconds": 480.49,
+   "edges": 23639,
+   "batches": 1,
+   "audit_failures": 0,
+   "distinct": 84,
+   "excluded": {
+    "C412_exp1_prime_cofactor_le_3e6:odd": 12,
+    "7_divides_no_edge": 2,
+    "19_divides_no_edge": 18,
+    "11_divides_no_edge": 2,
+    "nine_divides_no_edge": 8,
+    "E8_no_edge_divisible_by_16": 6,
+    "saunderson_family": 2
+   },
+   "weighted": {
+    "B": 53.78,
+    "F": 6.96,
+    "E": 28.86
+   }
+  },
+  "origin": "qwen",
+  "sha": "de431b9ad48b321b",
+  "utc": "2026-09-15T18:04:51.418365+00:00"
+ },
+ "history": [
+  {
+   "utc": "2026-09-15T16:07:22.446510+00:00",
+   "fitness": 4.187334384853297,
+   "scores": [
+    3.7284049325870487,
+    3.133125223140505,
+    5.700472998832336
+   ],
+   "evaluated": 763,
+   "author": "qwen"
+  },
+  {
+   "utc": "2026-09-15T16:11:53.431542+00:00",
+   "fitness": 4.75583425387824,
+   "scores": [
+    4.734099892869983,
+    5.246228954336124,
+    4.287173914428613
+   ],
+   "evaluated": 771,
+   "author": "qwen"
+  },
+  {
+   "utc": "2026-09-15T16:51:25.817017+00:00",
+   "fitness": 4.3223340306625895,
+   "scores": [
+    3.905040142079022,
+    4.54365371058668,
+    4.518308239322066
+   ],
+   "evaluated": 865,
+   "author": "qwen"
+  },
+  {
+   "utc": "2026-09-15T17:22:05.369295+00:00",
+   "fitness": 4.173750106896967,
+   "scores": [
+    3.8895232384743967,
+    4.169170152058255,
+    4.462556930158248
+   ],
+   "evaluated": 930,
+   "author": "qwen"
+  },
+  {
+   "utc": "2026-09-15T17:28:55.434512+00:00",
+   "fitness": 4.347691693704405,
+   "scores": [
+    4.384301227831872,
+    4.909119726096048,
+    3.7496541271852957
+   ],
+   "evaluated": 944,
+   "author": "qwen"
+  },
+  {
+   "utc": "2026-09-15T18:16:11.482464+00:00",
+   "fitness": 4.238909412099612,
+   "scores": [
+    3.559592908985659,
+    5.292659789635527,
+    3.8644755376776474
+   ],
+   "evaluated": 1053,
+   "author": "qwen"
+  }
+ ],
+ "audit_failures": 0,
+ "deployed": {
+  "code": "# Bias toward edges with 1-2 large primes, sample 2/3/5 from Rathbun, fill with small primes by freq/size.\ndef propose(rng):\n    lg=[1.0,1.585,2.322,2.807,3.459,3.700,4.087,4.248,4.524,4.858,4.954,5.209,5.358,5.426,5.555,5.728,5.882,5.930,6.066,6.150,6.189,6.299,6.383,6.476,6.599]\n    pr=[0,0,0,.66,.66,.59,.50,.51,.44,.42,.38,.37,.34,.33,.31,.30,.27,.28,.25,.24,.25,.23,.22,.22,.21]\n    def pick(d):\n        u=rng.random(); s=0.0\n        for i,v in enumerate(d):\n            s+=v\n            if u<=s: return i\n        return len(d)-1\n    r=rng.random()\n    rough=0 if r<0.02 else (1 if r<0.50 else (2 if r<0.94 else 3))\n    W=600.0*(5.0**rng.random())\n    if rough==0: W*=2.5\n    mb=30.0+14.0*rng.random()-1.5*rough\n    pat=[0]*25\n    pat[0]=pick([.30,0.0,.26,.12,.15,.10,.05,.015,.005])\n    pat[1]=pick([.28,.30,.26,.11,.04,.01])\n    pat[2]=pick([.46,.36,.14,.03,.01])\n    w=(2*pat[0]+1.0 if pat[0] else 1.0)*(2*pat[1]+1)*(2*pat[2]+1)\n    bits=pat[0]+1.585*pat[1]+2.322*pat[2]\n    while w<W and bits<mb:\n        best=-1; bs=0.0\n        for i in range(3,25):\n            if bits+lg[i]>mb: continue\n            s=pr[i]*rng.random()*(2.0/(2*pat[i]+1.0))/lg[i]\n            if s>bs: bs=s; best=i\n        if best<0: break\n        pat[best]+=1\n        w*=(2*pat[best]+1.0)/(2*pat[best]-1.0)\n        bits+=lg[best]\n    if rough==0 and bits<26.0: rough=1\n    return pat, rough\n",
+  "fitness": 3.6866003367032953,
+  "scores": [
+   3.559592908985659,
+   5.292659789635527,
+   3.8644755376776474,
+   2.029673110514348
+  ],
+  "n_evals": 4,
+  "info": {
+   "counts": {
+    "B": 47,
+    "F": 15,
+    "E": 14,
+    "I": 12,
+    "P": 0
+   },
+   "core_seconds": 480.59,
+   "edges": 18501,
+   "batches": 1,
+   "audit_failures": 0,
+   "distinct": 88,
+   "excluded": {
+    "19_divides_no_edge": 28,
+    "nine_divides_no_edge": 4,
+    "C412_exp1_prime_cofactor_le_3e6:odd": 14,
+    "E8_no_edge_divisible_by_16": 8,
+    "7_divides_no_edge": 2,
+    "saunderson_family": 1
+   },
+   "weighted": {
+    "B": 32.06,
+    "F": 9.42,
+    "E": 43.81
+   }
+  },
+  "origin": "qwen",
+  "sha": "23c06a849490ab44",
+  "utc": "2026-09-15T18:16:11.482464+00:00",
+  "large_scale": 1.2914099905860426
+ },
+ "gate_results": [
+  {
+   "utc": "2026-09-15T16:20:55.236731+00:00",
+   "challenger": "fbe25fb86c2cc1de",
+   "challenger_author": "qwen",
+   "challenger_small_scale": 4.4,
+   "challenger_large_scale": 1.18,
+   "champion": "b39e835194c71b6f",
+   "champion_large_scale": 0.91,
+   "passed": true,
+   "challenger_counts": {
+    "B": 20,
+    "F": 4,
+    "E": 3,
+    "I": 1,
+    "P": 0
+   },
+   "challenger_runs": [
+    1.23,
+    1.82,
+    0.5
+   ],
+   "champion_runs": [
+    1.25,
+    0.53,
+    0.95
+   ]
+  },
+  {
+   "utc": "2026-09-15T16:59:39.833318+00:00",
+   "challenger": "29c784d20ee9f55c",
+   "challenger_author": "qwen",
+   "challenger_small_scale": 4.32,
+   "challenger_large_scale": 1.64,
+   "champion": "fbe25fb86c2cc1de",
+   "champion_large_scale": 1.36,
+   "passed": true,
+   "challenger_counts": {
+    "B": 8,
+    "F": 4,
+    "E": 4,
+    "I": 2,
+    "P": 0
+   },
+   "challenger_runs": [
+    2.16,
+    1.87,
+    0.88
+   ],
+   "champion_runs": [
+    1.77,
+    1.19,
+    1.12
+   ]
+  },
+  {
+   "utc": "2026-09-15T17:30:54.085939+00:00",
+   "challenger": "237ce845a42fe0ed",
+   "challenger_author": "qwen",
+   "challenger_small_scale": 4.06,
+   "challenger_large_scale": 1.31,
+   "champion": "29c784d20ee9f55c",
+   "champion_large_scale": 1.37,
+   "passed": true,
+   "challenger_counts": {
+    "B": 16,
+    "F": 2,
+    "E": 4,
+    "I": 4,
+    "P": 0
+   },
+   "challenger_runs": [
+    1.2,
+    1.39,
+    1.35
+   ],
+   "champion_runs": [
+    1.41,
+    1.53,
+    1.15
+   ]
+  },
+  {
+   "utc": "2026-09-15T17:39:35.021826+00:00",
+   "challenger": "e6378508062e3f54",
+   "challenger_author": "qwen",
+   "challenger_small_scale": 3.84,
+   "challenger_large_scale": 1.52,
+   "champion": "237ce845a42fe0ed",
+   "champion_large_scale": 1.43,
+   "passed": true,
+   "challenger_counts": {
+    "B": 17,
+    "F": 4,
+    "E": 10,
+    "I": 5,
+    "P": 0
+   },
+   "challenger_runs": [
+    2.04,
+    1.17,
+    1.36
+   ],
+   "champion_runs": [
+    1.19,
+    1.61,
+    1.48
+   ]
+  },
+  {
+   "utc": "2026-09-15T18:25:06.689848+00:00",
+   "challenger": "23c06a849490ab44",
+   "challenger_author": "qwen",
+   "challenger_small_scale": 3.69,
+   "challenger_large_scale": 1.29,
+   "champion": "e6378508062e3f54",
+   "champion_large_scale": 0.78,
+   "passed": true,
+   "challenger_counts": {
+    "B": 21,
+    "F": 4,
+    "E": 2,
+    "I": 1,
+    "P": 0
+   },
+   "challenger_runs": [
+    1.17,
+    1.7,
+    1.0
+   ],
+   "champion_runs": [
+    1.01,
+    0.78,
+    0.54
+   ]
+  }
+ ],
+ "fitness_version": 2,
+ "restored": {
+  "confirmed_programs": 183,
+  "best_restored": 4.19,
+  "deployed": "b39e835194c71b6f"
+ },
+ "opus_answered": 17,
+ "opus_requests": 17,
+ "opus_backlog_full": 111,
+ "by_author": {
+  "qwen": {
+   "evaluated": 376,
+   "valid": 371,
+   "best": 4.75583425387824,
+   "became_champion": 5
+  },
+  "opus": {
+   "evaluated": 17,
+   "valid": 17,
+   "best": 3.231630281096992,
+   "became_champion": 0
+  }
+ },
+ "since_recheck": 18,
+ "gate_running": false,
+ "rechecks": 14,
+ "islands": [
+  [
+   {
+    "fitness": 4.11,
+    "n_evals": 4,
+    "origin": "qwen",
+    "sha": "de431b9ad48b321b"
+   },
+   {
+    "fitness": 4.1,
+    "n_evals": 5,
+    "origin": "qwen",
+    "sha": "c337651f4587dcda"
+   },
+   {
+    "fitness": 4.08,
+    "n_evals": 4,
+    "origin": "qwen",
+    "sha": "bcad5e970c614883"
+   },
+   {
+    "fitness": 4.08,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "a298628ca61e01fe"
+   },
+   {
+    "fitness": 4.06,
+    "n_evals": 4,
+    "origin": "qwen",
+    "sha": "237ce845a42fe0ed"
+   },
+   {
+    "fitness": 4.05,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "9236955ae494e989"
+   },
+   {
+    "fitness": 4.02,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "e697e65d35e41ba9"
+   },
+   {
+    "fitness": 4.02,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "3924b01345035a70"
+   }
+  ],
+  [
+   {
+    "fitness": 4.11,
+    "n_evals": 4,
+    "origin": "qwen",
+    "sha": "de431b9ad48b321b"
+   },
+   {
+    "fitness": 4.1,
+    "n_evals": 5,
+    "origin": "qwen",
+    "sha": "c337651f4587dcda"
+   },
+   {
+    "fitness": 4.06,
+    "n_evals": 4,
+    "origin": "qwen",
+    "sha": "237ce845a42fe0ed"
+   },
+   {
+    "fitness": 4.05,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "c620a42e1280f5ef"
+   },
+   {
+    "fitness": 4.0,
+    "n_evals": 4,
+    "origin": "qwen",
+    "sha": "7888838623ce1b41"
+   },
+   {
+    "fitness": 3.99,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "d8c098099681de5a"
+   },
+   {
+    "fitness": 3.99,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "f9292a9bf216cfd4"
+   },
+   {
+    "fitness": 3.89,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "3f139b0dfa0f7f33"
+   }
+  ],
+  [
+   {
+    "fitness": 4.11,
+    "n_evals": 4,
+    "origin": "qwen",
+    "sha": "de431b9ad48b321b"
+   },
+   {
+    "fitness": 4.1,
+    "n_evals": 5,
+    "origin": "qwen",
+    "sha": "c337651f4587dcda"
+   },
+   {
+    "fitness": 4.08,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "4932aff2560dab2d"
+   },
+   {
+    "fitness": 4.06,
+    "n_evals": 4,
+    "origin": "qwen",
+    "sha": "237ce845a42fe0ed"
+   },
+   {
+    "fitness": 4.05,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "46754b4f6888e8dc"
+   },
+   {
+    "fitness": 4.01,
+    "n_evals": 3,
+    "origin": "qwen",
+    "sha": "cbeb7a5543d1deaf"
+   },
+   {
+    "fitness": 4.0,
+    "n_evals": 4,
+    "origin": "qwen",
+    "sha": "7888838623ce1b41"
+   },
+   {
+    "fitness": 3.99,
+    "n_evals": 5,
+    "origin": "qwen",
+    "sha": "a414519f2c880fe8"
+   }
+  ]
+ ],
+ "evaluation": "distinct audited objects per core-minute of exact search, edges in [1e7,1e10]; fixed compute budget per run; balanced sqrt((bricks+1)(faces+1))-1 + 0.25*edge cuboids, size-weighted; finds must satisfy every proven perfect-cuboid condition; leaders confirmed by the mean of 3 runs; deployment requires passing a scale gate at edges 1e9-1e11 (mean of 3 paired runs vs the deployed champion)",
+ "evaluators": 3,
+ "llm_servers": [
+  "http://127.0.0.1:8081",
+  "http://127.0.0.1:8082"
+ ]
+}

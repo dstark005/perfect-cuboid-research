@@ -1,0 +1,31 @@
+# Restore proven top-performer: rough=3@94%, smooth~26.2, partner 800-3200, strong 7/11/19 bonuses, mild 17 bonus, low diversity
+def propose(rng):
+    lg=[1.0,1.585,2.322,2.807,3.459,3.700,4.087,4.248,4.524,4.858,4.954,5.209,5.358,5.426,5.555,5.728,5.882,5.930,6.066,6.150,6.189,6.299,6.383,6.476,6.599]
+    lf=[0.0,1.585,0.737,0.485,0.363,0.290,0.241,0.206,0.180,0.160,0.144,0.131,0.120,0.112,0.104,0.098,0.092,0.087,0.083,0.079,0.075,0.072,0.069,0.066,0.064]
+    rough=3 if rng.random()<0.94 else 2
+    cap=(27.5 if rough==3 else 31.5)-2.5*rng.random()**1.5
+    T=800.0*(4.0**rng.random())
+    sq=2 if rng.random()<0.50 else 1
+    mx=[11,5,4,4,4,3,3,3]+[sq]*17
+    bon=[0.0,1.3,0.9,1.9,1.8,0.5,0.0,1.9,0.0,0.0,0.0,0.0,0.3,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]
+    jit=[0.7+0.6*rng.random() for _ in range(25)]
+    pat=[0]*25
+    pat[0]=4
+    pat[3]=1; pat[4]=1; pat[7]=1
+    bits=4.0+lg[3]+lg[4]+lg[7]
+    w=7.0*3.0*3.0*3.0
+    while True:
+        best=-1; bs=0.0; bf=1.0
+        for i in range(25):
+            a=pat[i]
+            if a>=mx[i]: continue
+            k=a if i==0 else a+1
+            if k>=25: continue
+            f=(2.0*k+1.0)/(2.0*k-1.0)
+            if w*f>T or bits+lg[i]>cap: continue
+            v=lg[i]+bon[i]-(0.85 if a==0 and i>0 else 0.0)
+            s=jit[i]*v/lf[k] if lf[k]>0 else 0.0
+            if s>bs: bs=s; best=i; bf=f
+        if best<0: break
+        pat[best]+=1; w*=bf; bits+=lg[best]
+    return pat, rough

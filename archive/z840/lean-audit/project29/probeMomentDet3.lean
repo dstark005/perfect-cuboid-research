@@ -1,0 +1,13 @@
+import CuboidMomentCover
+import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+#check Int.units_eq_one_or
+#check Int.units_natAbs
+#check Int.units_sq
+#check Finset.abs_prod
+#check Finset.prod_pow_eq_pow_sum
+#check Finset.prod_mul_distrib
+#check Units.smul_def
+#check Matrix.det_apply
+#check Finset.sum_fin_eq_sum_range
+#check Fin.sum_univ_eq_sum_range
+#check Int.natAbs_eq_iff

@@ -1,0 +1,56 @@
+{
+  "audit32": {
+    "nonempty_audit_totals": {
+      "A_rational_roots": 0,
+      "A_templates": 0,
+      "B_ratio_prime_seeds": 0,
+      "D_ratio_prime_seeds": 0,
+      "mixed_content_seeds": 0
+    },
+    "process": {
+      "command": [
+        "taskset",
+        "-c",
+        "0,2",
+        "/home/researcher/cuboid_structural_gpu/20260913/bin/balanced_gpu_parallel",
+        "--threads",
+        "2",
+        "--gpu",
+        "--batch-file",
+        "/home/researcher/cuboid_structural_gpu/20260913_next8h/pilot/hardware_pilot_01/rtx5070ti/controls32.batch",
+        "--candidate-log",
+        "/home/researcher/cuboid_structural_gpu/20260913_next8h/pilot/hardware_pilot_01/rtx5070ti/VERIFIED_CANDIDATES.jsonl",
+        "--audit"
+      ],
+      "elapsed_seconds": 0.32792993399925763,
+      "returncode": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "06ebcc3d4561da35728d46031adaf83c2b7e5d3e508961947a1cb274b42d6beb",
+      "timed_out": false
+    },
+    "status": "EXACT_CPU_REFERENCE_MATCH"
+  },
+  "controls_sha256": "5a1aad475104f9fc75807df2079a04c28b4a38665a21c7cad298a0f8ebb1ddd0",
+  "elapsed_seconds": 0.42389992000062193,
+  "gpu_uuid": "GPU-00000000-0000-0000-0000-000000000000",
+  "immutable_pins": {
+    "bin/balanced_gpu_parallel": "07b90ee053fb299b423b54279c935162764283a53971ed391e5ba81a04861c4e",
+    "bin/balanced_native_t1": "62bd46eaa8de6ad25706140961d6a48cfefca9ad01fd59d2fb5895a450579e41",
+    "lib/libgmp.so.10": "71a072c91addce36c8abd431c35a0662f942bd373b04305f06d4878066323f87",
+    "lib/libgmpxx.so.4": "64a9219006b8cdfab00235e9eedc3dee03d439d10008cfacfc40d45288a597c5",
+    "lib/libgpu_pair_fleet.so": "e8edafda40573665d785e686d458be91fa6ab8b7cd0bee290d21972ec5ac962d"
+  },
+  "observed_device": {
+    "compute_capability": [
+      12,
+      0
+    ],
+    "cuda_driver_version": 12090,
+    "driver_library": "/usr/lib/wsl/lib/libcuda.so.1",
+    "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+    "visible_count": 1
+  },
+  "pilot_coverage_credit": 0,
+  "pilot_source_sha256": "2d6faff9572163e18814005c44666f925cf207a196b22c26015a72b407c725a6",
+  "status": "PASS"
+}

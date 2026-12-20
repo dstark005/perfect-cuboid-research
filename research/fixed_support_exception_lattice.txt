@@ -1,0 +1,46 @@
+Allowed primes: [5, 13, 17, 29, 37]
+Prime with unrestricted allocation: 5
+Initial effective exponent bound: 1341304395005952000000000000208
+Local precisions: [0, 113, 102, 87, 80], exponent bounds: [1420, 56, 50, 43, 39]
+Local precisions: [0, 12, 11, 9, 9], exponent bounds: [137, 5, 5, 4, 4]
+Local precisions: [0, 7, 7, 6, 6], exponent bounds: [76, 3, 3, 2, 2]
+Local precisions: [0, 7, 6, 6, 6], exponent bounds: [69, 3, 2, 2, 2]
+Local precisions: [0, 7, 6, 6, 5], exponent bounds: [69, 3, 2, 2, 2]
+Final effective exponent bounds: [69, 3, 2, 2, 2]
+Allowed primes: [5, 13, 17, 29, 37]
+Prime with unrestricted allocation: 13
+Initial effective exponent bound: 1341304395005952000000000000208
+Local precisions: [178, 0, 102, 87, 80], exponent bounds: [88, 887, 50, 43, 39]
+Local precisions: [17, 0, 11, 10, 9], exponent bounds: [8, 86, 5, 4, 4]
+Local precisions: [11, 0, 8, 6, 6], exponent bounds: [5, 48, 3, 2, 2]
+Local precisions: [10, 0, 6, 5, 5], exponent bounds: [4, 41, 2, 2, 2]
+Local precisions: [9, 0, 6, 5, 5], exponent bounds: [4, 41, 2, 2, 2]
+Final effective exponent bounds: [4, 41, 2, 2, 2]
+Allowed primes: [5, 13, 17, 29, 37]
+Prime with unrestricted allocation: 17
+Initial effective exponent bound: 1341304395005952000000000000208
+Local precisions: [178, 113, 0, 87, 80], exponent bounds: [88, 56, 806, 43, 39]
+Local precisions: [17, 12, 0, 9, 9], exponent bounds: [8, 5, 76, 4, 4]
+Local precisions: [11, 9, 0, 6, 6], exponent bounds: [5, 4, 46, 2, 2]
+Local precisions: [9, 7, 0, 6, 5], exponent bounds: [4, 3, 40, 2, 2]
+Local precisions: [9, 6, 0, 5, 5], exponent bounds: [4, 2, 36, 2, 2]
+Local precisions: [9, 6, 0, 5, 5], exponent bounds: [4, 2, 36, 2, 2]
+Final effective exponent bounds: [4, 2, 36, 2, 2]
+Allowed primes: [5, 13, 17, 29, 37]
+Prime with unrestricted allocation: 29
+Initial effective exponent bound: 1341304395005952000000000000208
+Local precisions: [178, 113, 102, 0, 80], exponent bounds: [88, 56, 50, 674, 39]
+Local precisions: [17, 12, 11, 0, 9], exponent bounds: [8, 5, 5, 65, 4]
+Local precisions: [11, 7, 7, 0, 6], exponent bounds: [5, 3, 3, 37, 2]
+Local precisions: [10, 7, 6, 0, 5], exponent bounds: [4, 3, 2, 32, 2]
+Local precisions: [10, 7, 6, 0, 5], exponent bounds: [4, 3, 2, 32, 2]
+Final effective exponent bounds: [4, 3, 2, 32, 2]
+Allowed primes: [5, 13, 17, 29, 37]
+Prime with unrestricted allocation: 37
+Initial effective exponent bound: 1341304395005952000000000000208
+Local precisions: [178, 113, 102, 87, 0], exponent bounds: [88, 56, 50, 43, 633]
+Local precisions: [16, 11, 10, 9, 0], exponent bounds: [7, 5, 4, 4, 54]
+Local precisions: [10, 7, 7, 8, 0], exponent bounds: [4, 3, 3, 3, 36]
+Local precisions: [10, 7, 6, 8, 0], exponent bounds: [4, 3, 2, 3, 33]
+Local precisions: [10, 7, 6, 8, 0], exponent bounds: [4, 3, 2, 3, 33]
+Final effective exponent bounds: [4, 3, 2, 3, 33]

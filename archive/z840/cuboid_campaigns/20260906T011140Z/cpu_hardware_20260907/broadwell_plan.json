@@ -1,0 +1,2393 @@
+{
+  "host": "broadwell",
+  "jobs": [
+    {
+      "label": "warmup",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "3"
+      ],
+      "group": null
+    },
+    {
+      "label": "r0_fixed_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r0_fixed_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r0_fixed_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r0_fixed_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r0_fixed_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r0_fixed_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r0_fixed_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r0_window0_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r0_window0_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r0_window0_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r0_window0_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r0_window0_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r0_window0_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r0_window0_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r0_window1_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r0_window1_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r0_window1_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r0_window1_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r0_window1_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r0_window1_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r0_window1_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r0_medium0_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r0_medium0_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r0_medium0_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r0_medium0_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r0_medium0_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r0_medium0_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r0_medium0_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r0_giant81920_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r0_giant81920_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r0_giant81920_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r0_giant81920_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r0_giant81920_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r0_giant81920_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r0_giant81920_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r0_giant163840_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r0_giant163840_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r0_giant163840_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r0_giant163840_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r0_giant163840_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r0_giant163840_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r0_giant163840_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r1_fixed_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r1_fixed_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r1_fixed_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r1_fixed_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r1_fixed_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r1_fixed_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r1_fixed_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r1_window0_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r1_window0_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r1_window0_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r1_window0_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r1_window0_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r1_window0_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r1_window0_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r1_window1_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r1_window1_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r1_window1_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r1_window1_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r1_window1_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r1_window1_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r1_window1_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r1_medium0_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r1_medium0_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r1_medium0_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r1_medium0_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r1_medium0_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r1_medium0_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r1_medium0_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r1_giant81920_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r1_giant81920_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r1_giant81920_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r1_giant81920_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r1_giant81920_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r1_giant81920_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r1_giant81920_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r1_giant163840_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r1_giant163840_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r1_giant163840_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r1_giant163840_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r1_giant163840_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r1_giant163840_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r1_giant163840_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r2_fixed_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r2_fixed_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r2_fixed_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r2_fixed_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r2_fixed_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r2_fixed_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r2_fixed_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "fixed"
+    },
+    {
+      "label": "r2_window0_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r2_window0_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r2_window0_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r2_window0_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r2_window0_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r2_window0_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r2_window0_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window0"
+    },
+    {
+      "label": "r2_window1_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r2_window1_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r2_window1_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r2_window1_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r2_window1_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r2_window1_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r2_window1_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "window1"
+    },
+    {
+      "label": "r2_medium0_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r2_medium0_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r2_medium0_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r2_medium0_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r2_medium0_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r2_medium0_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r2_medium0_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "medium0"
+    },
+    {
+      "label": "r2_giant81920_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r2_giant81920_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r2_giant81920_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r2_giant81920_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r2_giant81920_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r2_giant81920_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r2_giant81920_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant81920"
+    },
+    {
+      "label": "r2_giant163840_baseline",
+      "binary": "scalar_variants/baseline/driver_broadwell",
+      "sha256": "37158b5004fcc2215a613126f2ccf236d61e7096d24654bfae4966dcf26b6a41",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r2_giant163840_inline_divq",
+      "binary": "scalar_variants/inline_divq/driver_broadwell",
+      "sha256": "98a24cbdf8119c22cabddf89aecb4dbb73aee10d830135a510b6df11168637ef",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r2_giant163840_mont_pow",
+      "binary": "scalar_variants/mont_pow/driver_broadwell",
+      "sha256": "a8caa9b407bfb0e0544bc72747b3d8c0db3150e645115c3fc39eddb98904fe95",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r2_giant163840_rho_add",
+      "binary": "scalar_variants/rho_add/driver_broadwell",
+      "sha256": "ce764b22b6d28dc222d22a67002af88ac0e65616b440ffb60675571d585e9001",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r2_giant163840_combined",
+      "binary": "scalar_variants/combined/driver_broadwell",
+      "sha256": "b20045edcdef6d6f669bb5461f2775afddc0ca3dc52fd60ac9b3a4583fc2aa00",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r2_giant163840_generic",
+      "binary": "scalar_variants/baseline/driver_generic",
+      "sha256": "8fa3f60d25e970e2ba7fd5b5e6c0245029ed93511b427f28ec9e9460516fe7df",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "r2_giant163840_avx2",
+      "binary": "simd_variants/avx2_broadwell_driver",
+      "sha256": "777c031056ca782e1e4e2b800c6c428b39b24b8aaed33660f5f410178563861e",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ],
+      "group": "giant163840"
+    },
+    {
+      "label": "keys_avx2_0",
+      "binary": "simd_variants/avx2_broadwell_keys",
+      "sha256": "390834682742166b71eb2d577dae1fcbf6d1db06776f737a6c5b105ea9a621ca",
+      "args": [
+        "2000"
+      ],
+      "group": null
+    },
+    {
+      "label": "keys_avx2_1",
+      "binary": "simd_variants/avx2_broadwell_keys",
+      "sha256": "390834682742166b71eb2d577dae1fcbf6d1db06776f737a6c5b105ea9a621ca",
+      "args": [
+        "2000"
+      ],
+      "group": null
+    },
+    {
+      "label": "keys_avx2_2",
+      "binary": "simd_variants/avx2_broadwell_keys",
+      "sha256": "390834682742166b71eb2d577dae1fcbf6d1db06776f737a6c5b105ea9a621ca",
+      "args": [
+        "2000"
+      ],
+      "group": null
+    },
+    {
+      "label": "keys_scalar_0",
+      "binary": "simd_variants/scalar_broadwell_keys",
+      "sha256": "69990c32ad72e2f8742b0ee7d37b7e800f71bf90032eea025430a1844bdcb856",
+      "args": [
+        "2000"
+      ],
+      "group": null
+    },
+    {
+      "label": "keys_scalar_1",
+      "binary": "simd_variants/scalar_broadwell_keys",
+      "sha256": "69990c32ad72e2f8742b0ee7d37b7e800f71bf90032eea025430a1844bdcb856",
+      "args": [
+        "2000"
+      ],
+      "group": null
+    },
+    {
+      "label": "keys_scalar_2",
+      "binary": "simd_variants/scalar_broadwell_keys",
+      "sha256": "69990c32ad72e2f8742b0ee7d37b7e800f71bf90032eea025430a1844bdcb856",
+      "args": [
+        "2000"
+      ],
+      "group": null
+    },
+    {
+      "label": "r0_fixed_no_inner_clocks",
+      "group": "fixed",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_fixed_combined_no_inner_clocks",
+      "group": "fixed",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_window0_no_inner_clocks",
+      "group": "window0",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_window0_combined_no_inner_clocks",
+      "group": "window0",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_window1_no_inner_clocks",
+      "group": "window1",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_window1_combined_no_inner_clocks",
+      "group": "window1",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_medium0_no_inner_clocks",
+      "group": "medium0",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_medium0_combined_no_inner_clocks",
+      "group": "medium0",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_giant81920_no_inner_clocks",
+      "group": "giant81920",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_giant81920_combined_no_inner_clocks",
+      "group": "giant81920",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_giant163840_no_inner_clocks",
+      "group": "giant163840",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r0_giant163840_combined_no_inner_clocks",
+      "group": "giant163840",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_fixed_no_inner_clocks",
+      "group": "fixed",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_fixed_combined_no_inner_clocks",
+      "group": "fixed",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_window0_no_inner_clocks",
+      "group": "window0",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_window0_combined_no_inner_clocks",
+      "group": "window0",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_window1_no_inner_clocks",
+      "group": "window1",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_window1_combined_no_inner_clocks",
+      "group": "window1",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_medium0_no_inner_clocks",
+      "group": "medium0",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_medium0_combined_no_inner_clocks",
+      "group": "medium0",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_giant81920_no_inner_clocks",
+      "group": "giant81920",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_giant81920_combined_no_inner_clocks",
+      "group": "giant81920",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_giant163840_no_inner_clocks",
+      "group": "giant163840",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r1_giant163840_combined_no_inner_clocks",
+      "group": "giant163840",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_fixed_no_inner_clocks",
+      "group": "fixed",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_fixed_combined_no_inner_clocks",
+      "group": "fixed",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/fixed.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_window0_no_inner_clocks",
+      "group": "window0",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_window0_combined_no_inner_clocks",
+      "group": "window0",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window0.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_window1_no_inner_clocks",
+      "group": "window1",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_window1_combined_no_inner_clocks",
+      "group": "window1",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/window1.txt",
+        "--repeat",
+        "1",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_medium0_no_inner_clocks",
+      "group": "medium0",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_medium0_combined_no_inner_clocks",
+      "group": "medium0",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/medium0.txt",
+        "--repeat",
+        "4",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_giant81920_no_inner_clocks",
+      "group": "giant81920",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_giant81920_combined_no_inner_clocks",
+      "group": "giant81920",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant81920.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_giant163840_no_inner_clocks",
+      "group": "giant163840",
+      "binary": "scalar_variants/no_inner_clocks/driver_broadwell",
+      "sha256": "231b29966648224523506cab1456c35b43fdfc946335a8ef2c22a0a94fc03251",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "r2_giant163840_combined_no_inner_clocks",
+      "group": "giant163840",
+      "binary": "scalar_variants/combined_no_inner_clocks/driver_broadwell",
+      "sha256": "269cec4e478c1471cfeecbfcca843cbc73a8e14dff7dd3f73d68e41616392e5c",
+      "args": [
+        "--input",
+        "{ROOT}/corpus/giant163840.txt",
+        "--repeat",
+        "8",
+        "--candidate-log",
+        "{ROOT}/CPU_BENCH_NATIVE_WITNESSES.jsonl"
+      ]
+    },
+    {
+      "label": "interval_r0_window0",
+      "group": "interval_window0",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/window0.txt"
+      ]
+    },
+    {
+      "label": "interval_r0_window1",
+      "group": "interval_window1",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/window1.txt"
+      ]
+    },
+    {
+      "label": "interval_r1_window0",
+      "group": "interval_window0",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/window0.txt"
+      ]
+    },
+    {
+      "label": "interval_r1_window1",
+      "group": "interval_window1",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/window1.txt"
+      ]
+    },
+    {
+      "label": "interval_r2_window0",
+      "group": "interval_window0",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/window0.txt"
+      ]
+    },
+    {
+      "label": "interval_r2_window1",
+      "group": "interval_window1",
+      "binary": "interval_reference/interval_broadwell",
+      "sha256": "014c2303d6d94b8eb29741091496c264af22770399af1e77b09690c50db7c0b5",
+      "args": [
+        "{ROOT}/corpus/window1.txt"
+      ]
+    }
+  ]
+}

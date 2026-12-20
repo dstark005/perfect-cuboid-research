@@ -1,0 +1,4 @@
+# GPU 1 = Tesla PG500-216  primes near 2^20, QR bitmaps 4.0 MB  k<=60  shard 0/3
+# DIAGONAL CONTROL: 89301842/89301842 OK
+# seeds 89301842  (seed,k) pairs 5268808678  in 98.66s  (5.34e+07 pairs/s)  survivors 1
+# 1 survivors written to cnmod_survivors.txt -- confirm exactly on CPU

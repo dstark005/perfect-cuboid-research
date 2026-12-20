@@ -1,0 +1,17 @@
+h,p,power,dimension 5 23 2 168 jets seconds 0.448
+index bits 128433 construction seconds 5.498 basis max bits 1520
+Traceback (most recent call last):
+  File "/home/researcher/.cache/cuboid-lean-audit/project29/length_window_test.py", line 5, in <module>
+    c.full(5,23,2)
+  File "/home/researcher/.cache/cuboid-lean-audit/project29/cuboid_length_lattice.py", line 158, in full
+    A=relation(C,Q)
+      ^^^^^^^^^^^^^
+  File "/home/researcher/.cache/cuboid-lean-audit/project29/cuboid_length_lattice.py", line 132, in relation
+    R=balanced(B,perm,Q) if M>=100 else B.LLL(delta=0.78,eta=0.501,algorithm='fpLLL:wrapper')
+      ^^^^^^^^^^^^^^^^^^
+  File "<string>", line 18, in balanced
+  File "sage/matrix/matrix_integer_dense.pyx", line 3273, in sage.matrix.matrix_integer_dense.Matrix_integer_dense.LLL (build/cythonized/sage/matrix/matrix_integer_dense.cpp:41323)
+  File "src/fpylll/fplll/lll.pyx", line 618, in fpylll.fplll.lll.lll_reduction
+fpylll.util.ReductionError: b'infinite loop in babai'
+Command exited with non-zero status 1
+wall=13.11s user=21.47s sys=0.29s rss=278556 KiB

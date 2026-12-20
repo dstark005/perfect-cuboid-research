@@ -1,0 +1,14 @@
+{
+ "family": "b5",
+ "started_utc": "2026-09-18T16:24:30Z",
+ "start_param": 420325,
+ "next": 44006372,
+ "params_done": 43586047,
+ "live": 10814582,
+ "beyond_bounds": 43586047,
+ "seconds": 1496.0,
+ "rate": 29134.9,
+ "live_rate": 7229.0,
+ "published_bound": null,
+ "utc": "2026-09-18T16:49:26Z"
+}

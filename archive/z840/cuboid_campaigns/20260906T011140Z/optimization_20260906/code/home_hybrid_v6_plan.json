@@ -1,0 +1,37 @@
+{
+  "run_id": "preflight_hybrid_v6_20260907",
+  "python_path": "/usr/bin/python3",
+  "review_script": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/gpu_review.py",
+  "output_dir": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/preflight/preflight_hybrid_v6_20260907",
+  "max_device_seconds": 900,
+  "devices": [
+    {
+      "tag": "v100-1",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "baseline_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/code/campaign_sieve_sm70",
+      "candidate_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6/campaign_cpu_hybrid_home8_sm61_sm70_final",
+      "count": 20000000
+    },
+    {
+      "tag": "v100-2",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "baseline_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/code/campaign_sieve_sm70",
+      "candidate_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6/campaign_cpu_hybrid_home8_sm61_sm70_final",
+      "count": 20000000
+    },
+    {
+      "tag": "v100-3",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "baseline_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/code/campaign_sieve_sm70",
+      "candidate_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6/campaign_cpu_hybrid_home8_sm61_sm70_final",
+      "count": 20000000
+    },
+    {
+      "tag": "p600",
+      "uuid": "GPU-00000000-0000-0000-0000-000000000000",
+      "baseline_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/code/campaign_sieve_sm61",
+      "candidate_exe": "/home/researcher/cuboid_campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6/campaign_cpu_hybrid_home8_sm61_sm70_final",
+      "count": 4000000
+    }
+  ]
+}

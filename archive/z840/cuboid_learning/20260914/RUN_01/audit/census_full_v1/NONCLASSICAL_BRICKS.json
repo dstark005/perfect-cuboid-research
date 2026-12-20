@@ -1,0 +1,2368 @@
+{
+ "blocks_scanned": 3580,
+ "distinct_nonclassical_bricks": 124,
+ "bricks": {
+  "91cec4ad192a91026f25ffc37250442334f666af1d1fcd713381279418a2547c": {
+   "edges": [
+    "1560",
+    "2295",
+    "5984"
+   ],
+   "face_roots": [
+    "2775",
+    "6184",
+    "6409"
+   ],
+   "body_N": "43508881",
+   "roots": 656,
+   "records": 656,
+   "families": [
+    "95eadf0387d3cb690a21d1974bfc4d874a0b2156277baa391c904f417cc79697"
+   ],
+   "cofactor_count": 138
+  },
+  "2b59d9cb8b3429b4c155bf4e34a032a431fb22e056624df91379f369c3adbaf0": {
+   "edges": [
+    "22304",
+    "24225",
+    "51480"
+   ],
+   "face_roots": [
+    "32929",
+    "56104",
+    "56895"
+   ],
+   "body_N": "3734509441",
+   "roots": 656,
+   "records": 656,
+   "families": [
+    "95eadf0387d3cb690a21d1974bfc4d874a0b2156277baa391c904f417cc79697"
+   ],
+   "cofactor_count": 138
+  },
+  "16388a48c6a33342227b0b4749bfb640fcb3f1b4c3d67fcef9aa86ca05d0d6e0": {
+   "edges": [
+    "140",
+    "480",
+    "693"
+   ],
+   "face_roots": [
+    "500",
+    "707",
+    "843"
+   ],
+   "body_N": "730249",
+   "roots": 2568,
+   "records": 2568,
+   "families": [
+    "3c9adad1bdf1d37bcd3b21597f3606dbcae06c77f6c8a34227240926f10dbb77",
+    "96c4e3c5dc7df88b3023fa6eba8461d2680efd45e24b3088746f3fa3967abae1",
+    "9ff0f0808f99b4d60b3c9dba01388423620eb55bf31cbe511dd9d48e7ad6d41d",
+    "c378fefb8b91501e9a88bfc58a3615fbc86704ed73f40b45cef85945aa46932e"
+   ],
+   "cofactor_count": 459
+  },
+  "538b87c782709531ac3efe5edf8a6fb983a73b8d9bb7bed70f40926121eaf73a": {
+   "edges": [
+    "354123",
+    "934800",
+    "1490020"
+   ],
+   "face_roots": [
+    "999627",
+    "1531523",
+    "1758980"
+   ],
+   "body_N": "3219413739529",
+   "roots": 848,
+   "records": 848,
+   "families": [
+    "c378fefb8b91501e9a88bfc58a3615fbc86704ed73f40b45cef85945aa46932e"
+   ],
+   "cofactor_count": 176
+  },
+  "97f70ba5b55e01cf3240907da60fad11f7275481069a33aa86586321d3ce6aef": {
+   "edges": [
+    "160185",
+    "219600",
+    "375232"
+   ],
+   "face_roots": [
+    "271815",
+    "407993",
+    "434768"
+   ],
+   "body_N": "214682448049",
+   "roots": 820,
+   "records": 820,
+   "families": [
+    "e0ecf9918fceeca8119d1ece2238d8837cc52d6082b88b6c34ccb5acf9bc8511"
+   ],
+   "cofactor_count": 173
+  },
+  "7af47d038646e4e8c6f3c588a329cd9a30dcd629e31312e4ca6767143166faff": {
+   "edges": [
+    "832",
+    "855",
+    "2640"
+   ],
+   "face_roots": [
+    "1193",
+    "2768",
+    "2775"
+   ],
+   "body_N": "8392849",
+   "roots": 820,
+   "records": 820,
+   "families": [
+    "e0ecf9918fceeca8119d1ece2238d8837cc52d6082b88b6c34ccb5acf9bc8511"
+   ],
+   "cofactor_count": 173
+  },
+  "e74f59d67f0635944f8869930d188212b472dd7cfdd3be20edc4019fda04c834": {
+   "edges": [
+    "4900",
+    "17157",
+    "23760"
+   ],
+   "face_roots": [
+    "17843",
+    "24260",
+    "29307"
+   ],
+   "body_N": "882910249",
+   "roots": 764,
+   "records": 764,
+   "families": [
+    "96c4e3c5dc7df88b3023fa6eba8461d2680efd45e24b3088746f3fa3967abae1"
+   ],
+   "cofactor_count": 166
+  },
+  "e11e1e43cd9b94591c5e99b6c28295e445b45d3da4c11d4ca0d1e499cac6d8fd": {
+   "edges": [
+    "129888",
+    "141075",
+    "536900"
+   ],
+   "face_roots": [
+    "191763",
+    "552388",
+    "555125"
+   ],
+   "body_N": "325034658169",
+   "roots": 35,
+   "records": 35,
+   "families": [
+    "e1f465d6958d3536d2bf877a159ee9bcfc21fd20756f4519767b298b84a8c935"
+   ],
+   "cofactor_count": 16
+  },
+  "fb706d8d9d7c501a56b41e8ee8f97cdee870fbbdffbd607b68d4614ec8673e92": {
+   "edges": [
+    "209300",
+    "631125",
+    "644688"
+   ],
+   "face_roots": [
+    "664925",
+    "677812",
+    "902187"
+   ],
+   "body_N": "857747872969",
+   "roots": 35,
+   "records": 35,
+   "families": [
+    "e1f465d6958d3536d2bf877a159ee9bcfc21fd20756f4519767b298b84a8c935"
+   ],
+   "cofactor_count": 16
+  },
+  "df05a316009356160b7ec7ff2c56e33aaf24b35eece1b612754e380c79b1347b": {
+   "edges": [
+    "185787360",
+    "208583672",
+    "622526145"
+   ],
+   "face_roots": [
+    "279327928",
+    "649658175",
+    "656540897"
+   ],
+   "body_N": "465562892569334209",
+   "roots": 70,
+   "records": 70,
+   "families": [
+    "e9135e46a99089e4c3021b25e49eeb85be5b3d48115a15b45a8dc069c1706cc7"
+   ],
+   "cofactor_count": 27
+  },
+  "5b366a7e0421e57d67fd8a4c8f45554ddc2ef4996543fe0322695dfd8aafc33b": {
+   "edges": [
+    "85425",
+    "810568",
+    "839520"
+   ],
+   "face_roots": [
+    "815057",
+    "843855",
+    "1166968"
+   ],
+   "body_N": "1369111743649",
+   "roots": 70,
+   "records": 70,
+   "families": [
+    "e9135e46a99089e4c3021b25e49eeb85be5b3d48115a15b45a8dc069c1706cc7"
+   ],
+   "cofactor_count": 27
+  },
+  "7db6cf59f0133a9f60011a700f42c27b613f1a639dae7c96d234ed0d3402c6c3": {
+   "edges": [
+    "4124748",
+    "13203360",
+    "37171475"
+   ],
+   "face_roots": [
+    "13832652",
+    "37399627",
+    "39446765"
+   ],
+   "body_N": "1573060815028729",
+   "roots": 83,
+   "records": 83,
+   "families": [
+    "9a3c21705e879a3c1139a4edcdb608891d5438ef1973d40f0ad0653ba50c8c83"
+   ],
+   "cofactor_count": 28
+  },
+  "58bb0e50d2ddadabcda32347469d58f63da338deb80b5d954c60b0c005ff4a29": {
+   "edges": [
+    "8532",
+    "36960",
+    "57275"
+   ],
+   "face_roots": [
+    "37932",
+    "57907",
+    "68165"
+   ],
+   "body_N": "4719262249",
+   "roots": 83,
+   "records": 83,
+   "families": [
+    "9a3c21705e879a3c1139a4edcdb608891d5438ef1973d40f0ad0653ba50c8c83"
+   ],
+   "cofactor_count": 28
+  },
+  "7270586983455fc1752c28a845eb4cfec6da33fa49a393ddb3aa5def0779eb3d": {
+   "edges": [
+    "2163",
+    "15840",
+    "37100"
+   ],
+   "face_roots": [
+    "15987",
+    "37163",
+    "40340"
+   ],
+   "body_N": "1631994169",
+   "roots": 868,
+   "records": 868,
+   "families": [
+    "3c9adad1bdf1d37bcd3b21597f3606dbcae06c77f6c8a34227240926f10dbb77"
+   ],
+   "cofactor_count": 179
+  },
+  "13f928fe01fb0a88ad444ae34417a787a738dc37d2cc23b12e7a268e6161e4d5": {
+   "edges": [
+    "84708820",
+    "193735200",
+    "616942557"
+   ],
+   "face_roots": [
+    "211444820",
+    "622730843",
+    "646646307"
+   ],
+   "body_N": "425327030542530649",
+   "roots": 88,
+   "records": 88,
+   "families": [
+    "9ff0f0808f99b4d60b3c9dba01388423620eb55bf31cbe511dd9d48e7ad6d41d"
+   ],
+   "cofactor_count": 31
+  },
+  "f9690afe68c23170360959029acc2c57908a29933f5e821063ddf933f56c4e43": {
+   "edges": [
+    "240",
+    "252",
+    "275"
+   ],
+   "face_roots": [
+    "348",
+    "365",
+    "373"
+   ],
+   "body_N": "196729",
+   "roots": 828,
+   "records": 828,
+   "families": [
+    "5b908d6351d7f16e233a6f4ed81a78a6f24fa0ec6ed15be44fa3ed7e46ed94e8"
+   ],
+   "cofactor_count": 171
+  },
+  "1e03130255a46f951284267b04fcea104c29a143489dc1e0c451b6db1ac97023": {
+   "edges": [
+    "85",
+    "132",
+    "720"
+   ],
+   "face_roots": [
+    "157",
+    "725",
+    "732"
+   ],
+   "body_N": "543049",
+   "roots": 828,
+   "records": 828,
+   "families": [
+    "5b908d6351d7f16e233a6f4ed81a78a6f24fa0ec6ed15be44fa3ed7e46ed94e8"
+   ],
+   "cofactor_count": 171
+  },
+  "ba94dc3eaa12201f5f81d9cb72f550af6d4a3a47821f9b34984231a42a848e94": {
+   "edges": [
+    "1575",
+    "1672",
+    "9120"
+   ],
+   "face_roots": [
+    "2297",
+    "9255",
+    "9272"
+   ],
+   "body_N": "88450609",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "dee2fd81b913b7833b266ff65244893112821bbfe881c2b27b9e577a0d42b5f4"
+   ],
+   "cofactor_count": 1
+  },
+  "227f7e3ca47c255e529f97c1c125cbe0d858843ab34e39d13456555841677db0": {
+   "edges": [
+    "4113120",
+    "5725688",
+    "5799825"
+   ],
+   "face_roots": [
+    "7049912",
+    "7110255",
+    "8149937"
+   ],
+   "body_N": "83339229238369",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "dee2fd81b913b7833b266ff65244893112821bbfe881c2b27b9e577a0d42b5f4"
+   ],
+   "cofactor_count": 1
+  },
+  "44c2c9748b60215b11161d21b959c031bacea97b52e6fbcc992bb4ae1d499098": {
+   "edges": [
+    "176955075",
+    "1296055428",
+    "1716138560"
+   ],
+   "face_roots": [
+    "1308079803",
+    "1725237565",
+    "2150556028"
+   ],
+   "body_N": "4656204328135392409",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "79374e1548ef1c6ab6dacd76b504b7f8bd3e55cac8b4dd4d46e9e53186ccaa3d"
+   ],
+   "cofactor_count": 2
+  },
+  "a9b689ad9627b042266a77a111b5583eb1cfa1cfa268a61eb3fa6dd7d993299c": {
+   "edges": [
+    "69165",
+    "566720",
+    "599748"
+   ],
+   "face_roots": [
+    "570925",
+    "603723",
+    "825148"
+   ],
+   "body_N": "685653019129",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "79374e1548ef1c6ab6dacd76b504b7f8bd3e55cac8b4dd4d46e9e53186ccaa3d"
+   ],
+   "cofactor_count": 2
+  },
+  "22eb2ce65706fa759ba9e074c6a28cd679b71c32a2b1da5214f128718e7a69d9": {
+   "edges": [
+    "152766460",
+    "278380875",
+    "727295184"
+   ],
+   "face_roots": [
+    "317542915",
+    "743166116",
+    "778751691"
+   ],
+   "body_N": "629791787536291081",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "b8a3cb15845ca8904e1e3e021988370eb6d7a30676cb5f2ac3932c9f073e5976"
+   ],
+   "cofactor_count": 3
+  },
+  "cd5e5dc4e773aceb732dd6f3240aafa1b872360c84dfca648ca5c383b6ead505": {
+   "edges": [
+    "328944",
+    "2054565",
+    "2428580"
+   ],
+   "face_roots": [
+    "2080731",
+    "2450756",
+    "3181075"
+   ],
+   "body_N": "10227442310761",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "b8a3cb15845ca8904e1e3e021988370eb6d7a30676cb5f2ac3932c9f073e5976"
+   ],
+   "cofactor_count": 3
+  },
+  "ff9e108869683bd3fdde2976aba3ea990df16da6d95c48150ecb9ef9c5866ec2": {
+   "edges": [
+    "1008",
+    "1100",
+    "1155"
+   ],
+   "face_roots": [
+    "1492",
+    "1533",
+    "1595"
+   ],
+   "body_N": "3560089",
+   "roots": 56,
+   "records": 56,
+   "families": [
+    "d5c1542539d8b5d68246651223d93dd732098139f5bf20387fc663f9b134f783"
+   ],
+   "cofactor_count": 23
+  },
+  "7f0746957b54c40635bcef714322cfc32ab01348cd0b4bb87309a72090b9696b": {
+   "edges": [
+    "331485",
+    "350020",
+    "379008"
+   ],
+   "face_roots": [
+    "482075",
+    "503517",
+    "515908"
+   ],
+   "body_N": "376043369689",
+   "roots": 56,
+   "records": 56,
+   "families": [
+    "d5c1542539d8b5d68246651223d93dd732098139f5bf20387fc663f9b134f783"
+   ],
+   "cofactor_count": 23
+  },
+  "1121f174708b407b026755726d329c3d765e0da2002bdf270cee1a3c900e80cb": {
+   "edges": [
+    "696630675",
+    "1469257020",
+    "4228876784"
+   ],
+   "face_roots": [
+    "1626041355",
+    "4285871341",
+    "4476842084"
+   ],
+   "body_N": "20527409342424418681",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "59b374b839e8e2d5f06eeef123add5557ef64b2f37b23df87684c9e1519e76e1"
+   ],
+   "cofactor_count": 3
+  },
+  "b4244fdf437916d0c1536ba34032ad692a605d575e39a72013eea17809ed7021": {
+   "edges": [
+    "858176",
+    "2777940",
+    "3338205"
+   ],
+   "face_roots": [
+    "2907476",
+    "3446749",
+    "4342875"
+   ],
+   "body_N": "19597029312601",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "59b374b839e8e2d5f06eeef123add5557ef64b2f37b23df87684c9e1519e76e1"
+   ],
+   "cofactor_count": 3
+  },
+  "56237abcefa981ebec6734c3cfb3c98fd4a5781188657327840c275bd3c878ab": {
+   "edges": [
+    "6827744",
+    "62478465",
+    "114463800"
+   ],
+   "face_roots": [
+    "62850431",
+    "114667256",
+    "130405215"
+   ],
+   "body_N": "17052138187325761",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "5f07f37b357d4c4ddf2ab93413183eb90a71d6c3ad05fffb52ca80b9686488dc"
+   ],
+   "cofactor_count": 1
+  },
+  "3b4294e4fb9ef898402cfb150cf3bca748a3c63ee13423613e9cc4ee87ce1b3b": {
+   "edges": [
+    "83776",
+    "865305",
+    "1244760"
+   ],
+   "face_roots": [
+    "869351",
+    "1247576",
+    "1515975"
+   ],
+   "body_N": "2305198618801",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "5f07f37b357d4c4ddf2ab93413183eb90a71d6c3ad05fffb52ca80b9686488dc"
+   ],
+   "cofactor_count": 1
+  },
+  "1205fdd576f3e746ba88e10a357d57f49ad875108cca6e600e70c4752db1eceb": {
+   "edges": [
+    "230100",
+    "271040",
+    "518661"
+   ],
+   "face_roots": [
+    "355540",
+    "567411",
+    "585211"
+   ],
+   "body_N": "395417924521",
+   "roots": 52,
+   "records": 52,
+   "families": [
+    "e51a12e0c034c9099140bcdcf27c362bb5ba490af3f2c9d24868116f6d6625d5"
+   ],
+   "cofactor_count": 22
+  },
+  "b760ad71feafc83734a8f7f2b5081342662c6afb658ee86bfe7abaddfd2820aa": {
+   "edges": [
+    "137025",
+    "737880",
+    "1591744"
+   ],
+   "face_roots": [
+    "750495",
+    "1597631",
+    "1754456"
+   ],
+   "body_N": "3096891706561",
+   "roots": 860,
+   "records": 860,
+   "families": [
+    "ec7b63003ca025f8b6da6472ee2b3c4ce3b8e42929719ccc9364c6483df2939b"
+   ],
+   "cofactor_count": 176
+  },
+  "d4c63b546df9fea8f1cd16628b82ceea35ec86764fd990ec9094df3f28471545": {
+   "edges": [
+    "46816",
+    "122760",
+    "214305"
+   ],
+   "face_roots": [
+    "131384",
+    "219359",
+    "246975"
+   ],
+   "body_N": "63188388481",
+   "roots": 860,
+   "records": 860,
+   "families": [
+    "ec7b63003ca025f8b6da6472ee2b3c4ce3b8e42929719ccc9364c6483df2939b"
+   ],
+   "cofactor_count": 176
+  },
+  "6db9926b7cacfb846d56666f81ba0f5197ef3620cb6f654f6c5c890d5dc3c773": {
+   "edges": [
+    "4928",
+    "10725",
+    "30780"
+   ],
+   "face_roots": [
+    "11803",
+    "31172",
+    "32595"
+   ],
+   "body_N": "1086719209",
+   "roots": 860,
+   "records": 860,
+   "families": [
+    "553d560c14b730b55028171dfe0144d855c6647ccaf6563646957874eef89e68"
+   ],
+   "cofactor_count": 176
+  },
+  "cab0ad259f6bdb2dcddbf5268dd5d7bba4219b07db69adda12e051a25b55668c": {
+   "edges": [
+    "780",
+    "2475",
+    "2992"
+   ],
+   "face_roots": [
+    "2595",
+    "3092",
+    "3883"
+   ],
+   "body_N": "15686089",
+   "roots": 860,
+   "records": 860,
+   "families": [
+    "553d560c14b730b55028171dfe0144d855c6647ccaf6563646957874eef89e68"
+   ],
+   "cofactor_count": 176
+  },
+  "ceb3f3f5de12d67848d5f7a345c5d1225cb718f4ce26b642cd05a576ae271297": {
+   "edges": [
+    "273840",
+    "524349",
+    "609620"
+   ],
+   "face_roots": [
+    "591549",
+    "668300",
+    "804101"
+   ],
+   "body_N": "721566763801",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "c3ede5d3f1850b075c9c17a8b0fa5868f8092e42d353867260c7c0a0af88079b"
+   ],
+   "cofactor_count": 2
+  },
+  "f9d89b5399278b5ebf4bccbdb786b531ed291787f9167edf6cd9b097f8f7ca94": {
+   "edges": [
+    "40146525100",
+    "79162991019",
+    "281339656080"
+   ],
+   "face_roots": [
+    "88761042269",
+    "284189629580",
+    "292264916181"
+   ],
+   "body_N": "87030524707891885634761",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "c3ede5d3f1850b075c9c17a8b0fa5868f8092e42d353867260c7c0a0af88079b"
+   ],
+   "cofactor_count": 2
+  },
+  "840559dc1d738f191fac62c9c2e3e28cea883c8971657a62fe41de278bd1c4a3": {
+   "edges": [
+    "1008",
+    "1100",
+    "12075"
+   ],
+   "face_roots": [
+    "1492",
+    "12117",
+    "12125"
+   ],
+   "body_N": "148031689",
+   "roots": 68,
+   "records": 68,
+   "families": [
+    "3a03e65bc497819eacf31eadaf46cab74a606050fbeb83cf87c2ac2d3ed00dc7"
+   ],
+   "cofactor_count": 25
+  },
+  "467013e7d785f190a9e4e89ed533d2b6d51be6fd27d5a2e1573b157b93a102dd": {
+   "edges": [
+    "14500",
+    "29568",
+    "83475"
+   ],
+   "face_roots": [
+    "32932",
+    "84725",
+    "88557"
+   ],
+   "body_N": "8052592249",
+   "roots": 68,
+   "records": 68,
+   "families": [
+    "3a03e65bc497819eacf31eadaf46cab74a606050fbeb83cf87c2ac2d3ed00dc7"
+   ],
+   "cofactor_count": 25
+  },
+  "7c65516c765035c32ad89ad7068414c1c96657c7ac774455eb0cd7dccf45e64b": {
+   "edges": [
+    "225897448704",
+    "601574622660",
+    "1855295112275"
+   ],
+   "face_roots": [
+    "642589825596",
+    "1868996953171",
+    "1950387648715"
+   ],
+   "body_N": "3855041637591002552430841",
+   "roots": 4,
+   "records": 4,
+   "families": [
+    "fb1ef41a041910a49db336c252fa36319736d5f4fdc22b983333c8c06e52d0de"
+   ],
+   "cofactor_count": 3
+  },
+  "d2b7663a3917f026ae06fc90384c3ec78ac3b935a60026f344c3034ba948fa8f": {
+   "edges": [
+    "1146035",
+    "2536380",
+    "3138816"
+   ],
+   "face_roots": [
+    "2783275",
+    "3341491",
+    "4035516"
+   ],
+   "body_N": "17598785607481",
+   "roots": 4,
+   "records": 4,
+   "families": [
+    "fb1ef41a041910a49db336c252fa36319736d5f4fdc22b983333c8c06e52d0de"
+   ],
+   "cofactor_count": 3
+  },
+  "eeb3aba826b11202e8b2f7bf43114bb33d1125695c6b7430f89d45d04126b298": {
+   "edges": [
+    "2945052",
+    "6195280",
+    "7604835"
+   ],
+   "face_roots": [
+    "6859652",
+    "8155173",
+    "9808925"
+   ],
+   "body_N": "104888340938329",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "12147d0e3eb0f4943f782e9d473d51514f43cc1c169d66289b61dce494d8fb32"
+   ],
+   "cofactor_count": 3
+  },
+  "ab0af31df4d66726e234c5a50ffd7950f5dce05de0bea670402ca7972cddc957": {
+   "edges": [
+    "133489125",
+    "198248960",
+    "301079508"
+   ],
+   "face_roots": [
+    "239002085",
+    "329345133",
+    "360487892"
+   ],
+   "body_N": "147770866771869289",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "12147d0e3eb0f4943f782e9d473d51514f43cc1c169d66289b61dce494d8fb32"
+   ],
+   "cofactor_count": 3
+  },
+  "b0b5823fe73f93a1a467ae43a52fbc2dee49954701e0bf350939e7e84eb20430": {
+   "edges": [
+    "1155",
+    "6300",
+    "6688"
+   ],
+   "face_roots": [
+    "6405",
+    "6787",
+    "9188"
+   ],
+   "body_N": "85753369",
+   "roots": 64,
+   "records": 64,
+   "families": [
+    "02aa415ecc4642531115f58ee7efc428ac55c9283e0046669663080807f706f1"
+   ],
+   "cofactor_count": 24
+  },
+  "96fcfff1462d3c066bbd7e66d3cf9d3f5bbb04c2333a161636e7c6098c2b3f2f": {
+   "edges": [
+    "1322288",
+    "1631700",
+    "5046195"
+   ],
+   "face_roots": [
+    "2100212",
+    "5216563",
+    "5303445"
+   ],
+   "body_N": "29874974422969",
+   "roots": 64,
+   "records": 64,
+   "families": [
+    "02aa415ecc4642531115f58ee7efc428ac55c9283e0046669663080807f706f1"
+   ],
+   "cofactor_count": 24
+  },
+  "1ddfd6befc8ff700fde14680ff923fd9fa70ae1bae939df4fb3d2defc6859148": {
+   "edges": [
+    "105600",
+    "489991",
+    "2110680"
+   ],
+   "face_roots": [
+    "501241",
+    "2113320",
+    "2166809"
+   ],
+   "body_N": "4706212602481",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "931a582459f45e26c37a3c29b15767632807874a77395b62f6ae7156f1c3c2e7"
+   ],
+   "cofactor_count": 2
+  },
+  "20995fbaf7ab47da373288e29885025bfa8eced602c7037fe88ea8137b94e064": {
+   "edges": [
+    "1060801241",
+    "1074336120",
+    "1351442400"
+   ],
+   "face_roots": [
+    "1509800441",
+    "1718050009",
+    "1726439880"
+   ],
+   "body_N": "4105893932161554481",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "931a582459f45e26c37a3c29b15767632807874a77395b62f6ae7156f1c3c2e7"
+   ],
+   "cofactor_count": 2
+  },
+  "7e766bf679203f1d79da3e0ba0e781c1c8cc57ffd03183b0d16ec29b0386993c": {
+   "edges": [
+    "26775",
+    "50880",
+    "176176"
+   ],
+   "face_roots": [
+    "57495",
+    "178199",
+    "183376"
+   ],
+   "body_N": "34343658001",
+   "roots": 88,
+   "records": 88,
+   "families": [
+    "9cf6c9567b6a9c9d646e85e46cb6c4292432dc7060c0d8947c68e1e9fcf83057"
+   ],
+   "cofactor_count": 30
+  },
+  "0f1d2318f040fb5012fa85de8c7437f7b24a2b534af4eecd9012bdbabc6c8522": {
+   "edges": [
+    "662704",
+    "1383360",
+    "1601145"
+   ],
+   "face_roots": [
+    "1533904",
+    "1732871",
+    "2115975"
+   ],
+   "body_N": "4916526792241",
+   "roots": 88,
+   "records": 88,
+   "families": [
+    "9cf6c9567b6a9c9d646e85e46cb6c4292432dc7060c0d8947c68e1e9fcf83057"
+   ],
+   "cofactor_count": 30
+  },
+  "dee58098c6d07769203fae0994629cb501005aef0ceaf061a644f66874054b3e": {
+   "edges": [
+    "14112",
+    "15400",
+    "19305"
+   ],
+   "face_roots": [
+    "20888",
+    "23913",
+    "24695"
+   ],
+   "body_N": "808991569",
+   "roots": 60,
+   "records": 60,
+   "families": [
+    "391927728bce7db1cfccc44d4f4caf99b20370926ba9b468448aa90c0394d34b"
+   ],
+   "cofactor_count": 24
+  },
+  "5989692788cc8bb13badf6ae75d53960c1c6d438ec9dfaebc9d82392960f0b23": {
+   "edges": [
+    "8415",
+    "157248",
+    "643720"
+   ],
+   "face_roots": [
+    "157473",
+    "643775",
+    "662648"
+   ],
+   "body_N": "439173184129",
+   "roots": 60,
+   "records": 60,
+   "families": [
+    "391927728bce7db1cfccc44d4f4caf99b20370926ba9b468448aa90c0394d34b"
+   ],
+   "cofactor_count": 24
+  },
+  "3ab381ba19ebf492d128e1d7506309955856c2c66361791e5ab0e2767afa6dd2": {
+   "edges": [
+    "4482367140",
+    "5566810480",
+    "9536871267"
+   ],
+   "face_roots": [
+    "7147096900",
+    "10537719333",
+    "11042703133"
+   ],
+   "body_N": "142032907661319795289",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "a62b1ad071a04bf3de9a34fca91299dc48f23b52dff982d5b106dd57cce7b881"
+   ],
+   "cofactor_count": 3
+  },
+  "2a710d53e5a66c3e10882a666d6bf44425f73249da54e340784be1b745b50563": {
+   "edges": [
+    "144837",
+    "363440",
+    "404700"
+   ],
+   "face_roots": [
+    "391237",
+    "429837",
+    "543940"
+   ],
+   "body_N": "316848480169",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "a62b1ad071a04bf3de9a34fca91299dc48f23b52dff982d5b106dd57cce7b881"
+   ],
+   "cofactor_count": 3
+  },
+  "860814434db6c99256430115c9c2f5d7df4694173fc3b92d316e2aebdfc5677e": {
+   "edges": [
+    "449757",
+    "1439900",
+    "2280720"
+   ],
+   "face_roots": [
+    "1508507",
+    "2324643",
+    "2697220"
+   ],
+   "body_N": "7477277087449",
+   "roots": 7,
+   "records": 7,
+   "families": [
+    "33f1d7112340872f580f72421ed06aa081c067a9b1c3daf790f7a80bdd83d180"
+   ],
+   "cofactor_count": 4
+  },
+  "90cf79065a5175d12e65340ddf304d7c5be7d2454bc00119c0f296f8a29481d6": {
+   "edges": [
+    "502607040",
+    "1875037780",
+    "2823170427"
+   ],
+   "face_roots": [
+    "1941231700",
+    "2867560827",
+    "3389108723"
+   ],
+   "body_N": "11738671772972252329",
+   "roots": 7,
+   "records": 7,
+   "families": [
+    "33f1d7112340872f580f72421ed06aa081c067a9b1c3daf790f7a80bdd83d180"
+   ],
+   "cofactor_count": 4
+  },
+  "42e1e0d746e0496920c1dad2c78741b829b4353726af3cba9961a84ba7be6658": {
+   "edges": [
+    "2925",
+    "3536",
+    "11220"
+   ],
+   "face_roots": [
+    "4589",
+    "11595",
+    "11764"
+   ],
+   "body_N": "146947321",
+   "roots": 62,
+   "records": 62,
+   "families": [
+    "81f042f494163077072024f479e06a33f4fdce4ea93ea99f24e9056a44225589"
+   ],
+   "cofactor_count": 24
+  },
+  "3941d0064f1857afbfd2901e934ccb89151bd3d859b69bdb26b2e1c10611d1ca": {
+   "edges": [
+    "218595",
+    "431460",
+    "544544"
+   ],
+   "face_roots": [
+    "483675",
+    "586781",
+    "694756"
+   ],
+   "body_N": "530469673561",
+   "roots": 62,
+   "records": 62,
+   "families": [
+    "81f042f494163077072024f479e06a33f4fdce4ea93ea99f24e9056a44225589"
+   ],
+   "cofactor_count": 24
+  },
+  "48f0466469e9ab35ee493fd79550706acd5abd35ca05125df331439c65dbc157": {
+   "edges": [
+    "213895275",
+    "405596268",
+    "677831840"
+   ],
+   "face_roots": [
+    "458540643",
+    "710779285",
+    "789914132"
+   ],
+   "body_N": "669715524600639049",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "c4bad58475bc3b65d1fc6c96c8d56abb57e4b79a2bb3c1f9cfbcddf1d6609ce2"
+   ],
+   "cofactor_count": 1
+  },
+  "ffdbeee2af1ea044caa27e0e0e5b5455c66c1480cafbb5c443770d3b87a6ba71": {
+   "edges": [
+    "26114879840",
+    "149214360372",
+    "361269119475"
+   ],
+   "face_roots": [
+    "151482382772",
+    "362211766285",
+    "390871209003"
+   ],
+   "body_N": "153462288976524546679609",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "c4bad58475bc3b65d1fc6c96c8d56abb57e4b79a2bb3c1f9cfbcddf1d6609ce2"
+   ],
+   "cofactor_count": 1
+  },
+  "3f870c847926354a0cf541fc85fb187ef311b65b282a4ee4775464261e5218fc": {
+   "edges": [
+    "109600",
+    "130152",
+    "462825"
+   ],
+   "face_roots": [
+    "170152",
+    "475625",
+    "480777"
+   ],
+   "body_N": "243158683729",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "a17eb65c9cfedcef41157732b934a6353fd5dc61ea346c00f4bb3f490a0cb720"
+   ],
+   "cofactor_count": 3
+  },
+  "172ce91d356c3a115c620549f3fc69abb877b75ec2dd3c8541939bbeb17e59f2": {
+   "edges": [
+    "3047352",
+    "4838625",
+    "6515200"
+   ],
+   "face_roots": [
+    "5718273",
+    "7192648",
+    "8115425"
+   ],
+   "body_N": "75146477142529",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "a17eb65c9cfedcef41157732b934a6353fd5dc61ea346c00f4bb3f490a0cb720"
+   ],
+   "cofactor_count": 3
+  },
+  "e6eca37e704bd9175b1639c58c25922116e0b690808094ec57ab6bd3a1b1e4a2": {
+   "edges": [
+    "39272008125",
+    "63052810128",
+    "222565998860"
+   ],
+   "face_roots": [
+    "74282888253",
+    "226004235515",
+    "231325054228"
+   ],
+   "body_N": "55053571335757206691609",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "033744e5faa0b19cff21ecc48efa13e2c916722067bcf65f2a82c26a184d5cfa"
+   ],
+   "cofactor_count": 1
+  },
+  "e326156aee75314a9194ac976a8bc9766d76a2eab73127a7ff5f5908b354ac7f": {
+   "edges": [
+    "23292192",
+    "33190460",
+    "44848125"
+   ],
+   "face_roots": [
+    "40547908",
+    "50535933",
+    "55793915"
+   ],
+   "body_N": "3655487159192089",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "033744e5faa0b19cff21ecc48efa13e2c916722067bcf65f2a82c26a184d5cfa"
+   ],
+   "cofactor_count": 1
+  },
+  "e70bf1d21dda049fc1c19e361f9c570bd83cab84e0cb7289ebf332974f7c6d9f": {
+   "edges": [
+    "214524",
+    "1645600",
+    "4216245"
+   ],
+   "face_roots": [
+    "1659524",
+    "4221699",
+    "4526005"
+   ],
+   "body_N": "20530741806601",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "8044f42c347fbf4df7f1c3e7c94eac2ab8b6662d442760d4827612009ba0d070"
+   ],
+   "cofactor_count": 2
+  },
+  "3e0421a4bc9cc7bfdc611d8d368da08751b65fa7c1a0e3c94a31f2ea681fe72f": {
+   "edges": [
+    "9971124",
+    "65911120",
+    "227127285"
+   ],
+   "face_roots": [
+    "66661076",
+    "227346051",
+    "236497525"
+   ],
+   "body_N": "56030502644949001",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "8044f42c347fbf4df7f1c3e7c94eac2ab8b6662d442760d4827612009ba0d070"
+   ],
+   "cofactor_count": 2
+  },
+  "98dd4c254b6300f3048796bd5af7d0658793b479f2ee722190f1870744e5962d": {
+   "edges": [
+    "53452249168",
+    "95411331075",
+    "102913848180"
+   ],
+   "face_roots": [
+    "109363911043",
+    "115967250068",
+    "140337387195"
+   ],
+   "body_N": "22551725185837306660249",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "1ad6ec63e135dfde0a455e6b511625c0a16f7af15b774f1f198d7c4a4df4df6b"
+   ],
+   "cofactor_count": 3
+  },
+  "13d808f2fb267d6cdebd5b09e736b762d30eccda00119e82d8fd50dd019fde78": {
+   "edges": [
+    "180180",
+    "269072",
+    "1110675"
+   ],
+   "face_roots": [
+    "323828",
+    "1125195",
+    "1142803"
+   ],
+   "body_N": "1338463529209",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "1ad6ec63e135dfde0a455e6b511625c0a16f7af15b774f1f198d7c4a4df4df6b"
+   ],
+   "cofactor_count": 3
+  },
+  "3e33b757954b481b9d550830f75878746929d750ac085739cef0a9187afc59fe": {
+   "edges": [
+    "1046122278264",
+    "1539632389295",
+    "3909779733600"
+   ],
+   "face_roots": [
+    "1861407992689",
+    "4047313848264",
+    "4202004933295"
+   ],
+   "body_N": "18751217280515779246410721",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "1ac7a8f1b564d0ea0da6e78e1b629b300cfc8dd3d27b0336ad5197762db8c85c"
+   ],
+   "cofactor_count": 1
+  },
+  "2ad9bd331a71b1c6ce8bc2868c67b09cbf42284b208c0e059316c2d4364ef9ac": {
+   "edges": [
+    "3051378720",
+    "53203735585",
+    "59985051336"
+   ],
+   "face_roots": [
+    "53291166175",
+    "60062611464",
+    "80180071489"
+   ],
+   "body_N": "6438154776074019515521",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "1ac7a8f1b564d0ea0da6e78e1b629b300cfc8dd3d27b0336ad5197762db8c85c"
+   ],
+   "cofactor_count": 1
+  },
+  "1af2cfbc80b19c667c2e6799b5c44764571c00059e7ece5f44a4b225ffd758e5": {
+   "edges": [
+    "30240",
+    "77805",
+    "141284"
+   ],
+   "face_roots": [
+    "83475",
+    "144484",
+    "161291"
+   ],
+   "body_N": "26929244281",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "9d37e6f5905c795193df9035e6a5f175a924066b9b2a069cbf208cbc775a762e"
+   ],
+   "cofactor_count": 1
+  },
+  "eaf2e77cda546114ce62fcd73f384d8f16be01ea14604f93ff7631a6ecac1525": {
+   "edges": [
+    "12030480",
+    "17506125",
+    "93744404"
+   ],
+   "face_roots": [
+    "21241395",
+    "94513204",
+    "95364971"
+   ],
+   "body_N": "9239210142861241",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "9d37e6f5905c795193df9035e6a5f175a924066b9b2a069cbf208cbc775a762e"
+   ],
+   "cofactor_count": 1
+  },
+  "d139c2ff55eaaff4e975d53abbc70fa6c8eaf5bf33e122580d8d7a5832a935f5": {
+   "edges": [
+    "19114095",
+    "20075104",
+    "53715960"
+   ],
+   "face_roots": [
+    "27719279",
+    "57015375",
+    "57344696"
+   ],
+   "body_N": "3653762787001441",
+   "roots": 9,
+   "records": 9,
+   "families": [
+    "0381e69097d245ec101e567f0adcd627cc02f87659d5f8968dcb3ae8e48f62ac"
+   ],
+   "cofactor_count": 5
+  },
+  "0884a3a516757dd786894690c8fb586f0f04afc43f411f4bfc9189b14e1d4cbc": {
+   "edges": [
+    "145376",
+    "192465",
+    "2796600"
+   ],
+   "face_roots": [
+    "241199",
+    "2800376",
+    "2803215"
+   ],
+   "body_N": "7879148517601",
+   "roots": 9,
+   "records": 9,
+   "families": [
+    "0381e69097d245ec101e567f0adcd627cc02f87659d5f8968dcb3ae8e48f62ac"
+   ],
+   "cofactor_count": 5
+  },
+  "67282cb751c24f877db7d0322acb000a8c779ca92f6427e27de9c418b91b3364": {
+   "edges": [
+    "17141520",
+    "58974300",
+    "118014403"
+   ],
+   "face_roots": [
+    "61414980",
+    "119252803",
+    "131929403"
+   ],
+   "body_N": "17699199083846809",
+   "roots": 6,
+   "records": 6,
+   "families": [
+    "9ece812cc00025f7fb5dc6e7956b583c86cb7055ee26291473a72fcd5d8476bc"
+   ],
+   "cofactor_count": 4
+  },
+  "d73af4c1781543ff7123d90d2d7fe8bfc4cd72f890a17a45afb2143de9fe81cc": {
+   "edges": [
+    "260107",
+    "774180",
+    "1475760"
+   ],
+   "face_roots": [
+    "816707",
+    "1498507",
+    "1666500"
+   ],
+   "body_N": "2844877901449",
+   "roots": 6,
+   "records": 6,
+   "families": [
+    "9ece812cc00025f7fb5dc6e7956b583c86cb7055ee26291473a72fcd5d8476bc"
+   ],
+   "cofactor_count": 4
+  },
+  "2d41898858032018a9cf115c3256758a5b501d36d47d3e2d63a02530c0c6f720": {
+   "edges": [
+    "1433835",
+    "2318732",
+    "21318000"
+   ],
+   "face_roots": [
+    "2726243",
+    "21366165",
+    "21443732"
+   ],
+   "body_N": "461889524895049",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "3f6fff8c91dfe5af1afe686bd2625c55abb8b5c0a45d632b189688c70b8b4798"
+   ],
+   "cofactor_count": 1
+  },
+  "cd0ea1c48092326279f4176f7eb19103d9deea896ed0673e71782106dcd114a5": {
+   "edges": [
+    "1243772205",
+    "3341292812",
+    "11697535440"
+   ],
+   "face_roots": [
+    "3565277963",
+    "11763473325",
+    "12165384212"
+   ],
+   "body_N": "149543542323509422969",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "3f6fff8c91dfe5af1afe686bd2625c55abb8b5c0a45d632b189688c70b8b4798"
+   ],
+   "cofactor_count": 1
+  },
+  "9a150af32a772490f5f4e358581c26bc6ecd11ce71dc1df97518a51dbda49bbf": {
+   "edges": [
+    "9098522400",
+    "43879967469",
+    "141440461580"
+   ],
+   "face_roots": [
+    "44813331219",
+    "141732802420",
+    "148090700981"
+   ],
+   "body_N": "22013638826907256122361",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "c7b4428e5255cf10c5d4fb623d6f4d16202d6c39ec80845f8edea6869082bf98"
+   ],
+   "cofactor_count": 2
+  },
+  "a1019ff5856e1fd9c5229fbeae304c511ebc4a284fde716e2d5e6db9bbbddd5b": {
+   "edges": [
+    "2553980",
+    "2678571",
+    "4263600"
+   ],
+   "face_roots": [
+    "3701021",
+    "4970020",
+    "5035179"
+   ],
+   "body_N": "31875841402441",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "c7b4428e5255cf10c5d4fb623d6f4d16202d6c39ec80845f8edea6869082bf98"
+   ],
+   "cofactor_count": 2
+  },
+  "761af85a0076f71562e98f5ae98cb7a8ccf08b58f3952d08464224c4ba99c9f5": {
+   "edges": [
+    "153076",
+    "570960",
+    "600357"
+   ],
+   "face_roots": [
+    "591124",
+    "619565",
+    "828507"
+   ],
+   "body_N": "709856110825",
+   "roots": 66,
+   "records": 66,
+   "families": [
+    "9b302374895326e282d40366b81bb14a04b4994b4e9180539ce7dfd052889a56"
+   ],
+   "cofactor_count": 25
+  },
+  "fe458aad53bb1f85c598baa87346ce82f99800604173ffc9ca405aae68b96180": {
+   "edges": [
+    "2276164",
+    "3542877",
+    "20148000"
+   ],
+   "face_roots": [
+    "4211045",
+    "20276164",
+    "20457123"
+   ],
+   "body_N": "423674803992025",
+   "roots": 63,
+   "records": 63,
+   "families": [
+    "23b85f465edebd4a6c16e7f4cd7c02477e05704a7d4698dcdd94808591a1506d"
+   ],
+   "cofactor_count": 23
+  },
+  "6e11e3bf2f953f28adddc87db19a7038226e35a34be4335bee60dc4b0d3d6cd5": {
+   "edges": [
+    "234960",
+    "570843",
+    "1128524"
+   ],
+   "face_roots": [
+    "617307",
+    "1152724",
+    "1264685"
+   ],
+   "body_N": "1654634350825",
+   "roots": 66,
+   "records": 66,
+   "families": [
+    "0374eccee79b7d2ac663852f6727696f8a2cdb9b7c14393246db89eb1a984377"
+   ],
+   "cofactor_count": 25
+  },
+  "cc51fdf1c1f78ba3a7d6f91486f5b748eca1a724885779cd31860082027cdd87": {
+   "edges": [
+    "66456",
+    "542400",
+    "970783"
+   ],
+   "face_roots": [
+    "546456",
+    "973055",
+    "1112033"
+   ],
+   "body_N": "1241033793025",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "dd7600a949efd8aed81cde7ee72e196d90ff4edaa8b241856077108e9640a984"
+   ],
+   "cofactor_count": 1
+  },
+  "3a8885315c776a6aa9ad859ccce1391bc80c88615f4f105e35a0f064d9fe73ff": {
+   "edges": [
+    "10197233",
+    "478722240",
+    "761962344"
+   ],
+   "face_roots": [
+    "478830833",
+    "762030575",
+    "899867544"
+   ],
+   "body_N": "809865580305448225",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "dd7600a949efd8aed81cde7ee72e196d90ff4edaa8b241856077108e9640a984"
+   ],
+   "cofactor_count": 1
+  },
+  "09324c112e3848ae74f0841e2b01c28d8c618acc4675440a1ed8933e330ab9e1": {
+   "edges": [
+    "4368",
+    "4901",
+    "13860"
+   ],
+   "face_roots": [
+    "6565",
+    "14532",
+    "14701"
+   ],
+   "body_N": "235198825",
+   "roots": 75,
+   "records": 75,
+   "families": [
+    "cfca7af541471c63e57cd9424ca148bd39bcb1523899e8094ea54d9945b956b1"
+   ],
+   "cofactor_count": 26
+  },
+  "28226b1730c6d02016083ae01ca273c369c82a0b5e48e21f054cf4c3dcf95630": {
+   "edges": [
+    "7579",
+    "8820",
+    "17472"
+   ],
+   "face_roots": [
+    "11629",
+    "19045",
+    "19572"
+   ],
+   "body_N": "440504425",
+   "roots": 75,
+   "records": 75,
+   "families": [
+    "cfca7af541471c63e57cd9424ca148bd39bcb1523899e8094ea54d9945b956b1"
+   ],
+   "cofactor_count": 26
+  },
+  "0826fd759e918952b1f978305b9d13f8aa24b89f3cf662b13c7428b8b000ee70": {
+   "edges": [
+    "434816",
+    "3180600",
+    "7567263"
+   ],
+   "face_roots": [
+    "3210184",
+    "7579745",
+    "8208513"
+   ],
+   "body_N": "67568750625025",
+   "roots": 11,
+   "records": 11,
+   "families": [
+    "b1bf39ce11dde26430f6e110a59e1c075db81434015ae7cd8d6d90ad80f2afb4"
+   ],
+   "cofactor_count": 6
+  },
+  "07eab2591e4e020c37210fb3a42b86c94acaaacfcc7ea071f319042202227257": {
+   "edges": [
+    "9856",
+    "61560",
+    "200583"
+   ],
+   "face_roots": [
+    "62344",
+    "200825",
+    "209817"
+   ],
+   "body_N": "44120314225",
+   "roots": 11,
+   "records": 11,
+   "families": [
+    "b1bf39ce11dde26430f6e110a59e1c075db81434015ae7cd8d6d90ad80f2afb4"
+   ],
+   "cofactor_count": 6
+  },
+  "3008a42056e63a0f7cf5f216b9fc921188e67eb59a75a522a7cda90903f0f3cb": {
+   "edges": [
+    "160",
+    "231",
+    "792"
+   ],
+   "face_roots": [
+    "281",
+    "808",
+    "825"
+   ],
+   "body_N": "706225",
+   "roots": 212,
+   "records": 212,
+   "families": [
+    "0449aa0fc954902026fca907ae6a4b4f6b84c309c7beb58fb3842c3ac50889a1",
+    "78a5c7e2019655a41d42149f4bdaa8740f7494a20b17b8988f33e395322c38e4",
+    "bb14bd9fbc3d922e12c4c55db69c6a9eb0b7f7767236dcdb6f79c80736a36470",
+    "ef475eb3b7ba9e36d60d1d96de0d51082dfcbcf56ee2221bfcc081d2c564cdf6"
+   ],
+   "cofactor_count": 70
+  },
+  "2a6b1e249d8e4728750c24992062812f36b13a8be27284e81b18b238ad9281f6": {
+   "edges": [
+    "58400",
+    "154671",
+    "165528"
+   ],
+   "face_roots": [
+    "165329",
+    "175528",
+    "226545"
+   ],
+   "body_N": "54733197025",
+   "roots": 63,
+   "records": 63,
+   "families": [
+    "ef475eb3b7ba9e36d60d1d96de0d51082dfcbcf56ee2221bfcc081d2c564cdf6"
+   ],
+   "cofactor_count": 23
+  },
+  "5f3587cd7ccfc0d055704192e6a9df30937fdeb59b61c190d8420aff125ddcf6": {
+   "edges": [
+    "25344",
+    "109140",
+    "179333"
+   ],
+   "face_roots": [
+    "112044",
+    "181115",
+    "209933"
+   ],
+   "body_N": "44714182825",
+   "roots": 63,
+   "records": 63,
+   "families": [
+    "6f1e84585bd23cbccbe8239505cb625efa8c5b69cd790e55047f3e985c75d006"
+   ],
+   "cofactor_count": 23
+  },
+  "755e475204a1c0cca928d214884080bb3e228b167e7a5e3077a1cc4b6f3dcb3d": {
+   "edges": [
+    "187",
+    "1020",
+    "1584"
+   ],
+   "face_roots": [
+    "1037",
+    "1595",
+    "1884"
+   ],
+   "body_N": "3584425",
+   "roots": 63,
+   "records": 63,
+   "families": [
+    "6f1e84585bd23cbccbe8239505cb625efa8c5b69cd790e55047f3e985c75d006"
+   ],
+   "cofactor_count": 23
+  },
+  "125189f9cd34da09d1d63bcb54ca428e41ce523238b9afed4a2d27daba8dfa2e": {
+   "edges": [
+    "52611",
+    "83952",
+    "109340"
+   ],
+   "face_roots": [
+    "99075",
+    "121339",
+    "137852"
+   ],
+   "body_N": "21771091225",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "6324dc743720c22bc87af705fcc2cfd5c021fd6a248e352266bc786a90e46439"
+   ],
+   "cofactor_count": 2
+  },
+  "c1d26067e84ca5c68c19a1db61758b6a123e204fe3967aa427de01b24dfc7a2d": {
+   "edges": [
+    "14917100",
+    "18887349",
+    "68511168"
+   ],
+   "face_roots": [
+    "24067651",
+    "70116332",
+    "71066955"
+   ],
+   "body_N": "5273031965382025",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "6324dc743720c22bc87af705fcc2cfd5c021fd6a248e352266bc786a90e46439"
+   ],
+   "cofactor_count": 2
+  },
+  "9f2c02c1630ebf2f95a225b34ccc9aafa22d007dc5310eb1e0b0788e41ed90b2": {
+   "edges": [
+    "4599",
+    "18368",
+    "23760"
+   ],
+   "face_roots": [
+    "18935",
+    "24201",
+    "30032"
+   ],
+   "body_N": "923071825",
+   "roots": 79,
+   "records": 79,
+   "families": [
+    "c830a1e5898cc017be0d0763e1ded7c4124eee34a66a2ba228cfc747973b9ea8"
+   ],
+   "cofactor_count": 27
+  },
+  "bb5095d68491286ad6c75b7891cbb292a01ff4a51322d4cc22bc6f8869eb4574": {
+   "edges": [
+    "7920",
+    "15232",
+    "26649"
+   ],
+   "face_roots": [
+    "17168",
+    "27801",
+    "30695"
+   ],
+   "body_N": "1004909425",
+   "roots": 79,
+   "records": 79,
+   "families": [
+    "c830a1e5898cc017be0d0763e1ded7c4124eee34a66a2ba228cfc747973b9ea8"
+   ],
+   "cofactor_count": 27
+  },
+  "079986650a52df642c83b544a041225330cb6e033a004b23ccbe63b82f47df3d": {
+   "edges": [
+    "400365",
+    "1245332",
+    "2406624"
+   ],
+   "face_roots": [
+    "1308107",
+    "2439699",
+    "2709740"
+   ],
+   "body_N": "7502983000825",
+   "roots": 7,
+   "records": 7,
+   "families": [
+    "bd8f447fd29c816a40accc8491c80e1ca7569a16d7ed48f8a6296e9e430190ef"
+   ],
+   "cofactor_count": 4
+  },
+  "0045b8f74848164d7567b9e8c311982207c794de1e197b2e92b9d45cbda24c74": {
+   "edges": [
+    "9504",
+    "31372",
+    "61845"
+   ],
+   "face_roots": [
+    "32780",
+    "62571",
+    "69347"
+   ],
+   "body_N": "4899332425",
+   "roots": 7,
+   "records": 7,
+   "families": [
+    "bd8f447fd29c816a40accc8491c80e1ca7569a16d7ed48f8a6296e9e430190ef"
+   ],
+   "cofactor_count": 4
+  },
+  "e146a210fe3bddac32751336197b823c4fb4b9a1285c7788b4abb6882743fcf7": {
+   "edges": [
+    "24035",
+    "30636",
+    "70752"
+   ],
+   "face_roots": [
+    "38939",
+    "74723",
+    "77100"
+   ],
+   "body_N": "6522091225",
+   "roots": 59,
+   "records": 59,
+   "families": [
+    "163be40dbad90db02c7d1e2c6feb45b8469a3b33d48abcb8908ccef35ef9f0dc"
+   ],
+   "cofactor_count": 22
+  },
+  "343cc8e714e0508fbfec6a1eda189ad8621ee5a8f75bd67d4fc9bdeee1126ff7": {
+   "edges": [
+    "528",
+    "5796",
+    "6325"
+   ],
+   "face_roots": [
+    "5820",
+    "6347",
+    "8579"
+   ],
+   "body_N": "73878025",
+   "roots": 59,
+   "records": 59,
+   "families": [
+    "163be40dbad90db02c7d1e2c6feb45b8469a3b33d48abcb8908ccef35ef9f0dc"
+   ],
+   "cofactor_count": 22
+  },
+  "e66724f354ce0244c7e54500268a0f2982168e176d9e1395e3744b3463adfa5d": {
+   "edges": [
+    "6072",
+    "16929",
+    "18560"
+   ],
+   "face_roots": [
+    "17985",
+    "19528",
+    "25121"
+   ],
+   "body_N": "667933825",
+   "roots": 68,
+   "records": 68,
+   "families": [
+    "78a5c7e2019655a41d42149f4bdaa8740f7494a20b17b8988f33e395322c38e4"
+   ],
+   "cofactor_count": 27
+  },
+  "9fbfaf12878df741f80563389a8e0058bb3284a44dc094d1c3c310a4c66e3e2d": {
+   "edges": [
+    "100776",
+    "166257",
+    "209440"
+   ],
+   "face_roots": [
+    "194415",
+    "232424",
+    "267407"
+   ],
+   "body_N": "81662305825",
+   "roots": 83,
+   "records": 83,
+   "families": [
+    "c92762675688fa6f7c6d76b3c1c6ce39e9658554351fc91021ecd1386d05f5d9"
+   ],
+   "cofactor_count": 28
+  },
+  "1ee59df4dbd900347f7eb23b77eb4bcdd49d93bc97416d82509fe1b44f6e31b9": {
+   "edges": [
+    "38080",
+    "47736",
+    "177177"
+   ],
+   "face_roots": [
+    "61064",
+    "181223",
+    "183495"
+   ],
+   "body_N": "35120501425",
+   "roots": 83,
+   "records": 83,
+   "families": [
+    "c92762675688fa6f7c6d76b3c1c6ce39e9658554351fc91021ecd1386d05f5d9"
+   ],
+   "cofactor_count": 28
+  },
+  "70401f40dff1015e76f43ea5350dde20c772478a60d86c89e286053b6cbbaf94": {
+   "edges": [
+    "5491",
+    "41580",
+    "46512"
+   ],
+   "face_roots": [
+    "41941",
+    "46835",
+    "62388"
+   ],
+   "body_N": "3922413625",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "cf7afaa39c07f4a130cc32ec2000009921eb4c37a5c763280f5a1742bf0b1eed"
+   ],
+   "cofactor_count": 1
+  },
+  "96a72b1020672b8982d5813fe3cb37e5f468b313bdb4ab2ff2c181211ea8408d": {
+   "edges": [
+    "25535088",
+    "34502580",
+    "74801309"
+   ],
+   "face_roots": [
+    "42923988",
+    "79039715",
+    "82375141"
+   ],
+   "body_N": "7437704573937625",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "cf7afaa39c07f4a130cc32ec2000009921eb4c37a5c763280f5a1742bf0b1eed"
+   ],
+   "cofactor_count": 1
+  },
+  "817122d2df45c8b66a904fcc5cb785b08d7ea0181f448db4e0173bd3b1ecc6be": {
+   "edges": [
+    "46431",
+    "269600",
+    "3629208"
+   ],
+   "face_roots": [
+    "273569",
+    "3629505",
+    "3639208"
+   ],
+   "body_N": "13245990705025",
+   "roots": 75,
+   "records": 75,
+   "families": [
+    "bb14bd9fbc3d922e12c4c55db69c6a9eb0b7f7767236dcdb6f79c80736a36470"
+   ],
+   "cofactor_count": 26
+  },
+  "329e1528a606098d419449150083077c977569050bc573afedb9c72010bf952b": {
+   "edges": [
+    "11392689",
+    "16141752",
+    "22815040"
+   ],
+   "face_roots": [
+    "19757265",
+    "25501361",
+    "27947848"
+   ],
+   "body_N": "910875570481825",
+   "roots": 6,
+   "records": 6,
+   "families": [
+    "0449aa0fc954902026fca907ae6a4b4f6b84c309c7beb58fb3842c3ac50889a1"
+   ],
+   "cofactor_count": 4
+  },
+  "76390e34b344d3de0cdfe5ad6b57defd4d05b8b3c03a63d13fca5fd5f881b6df": {
+   "edges": [
+    "34632",
+    "66976",
+    "299145"
+   ],
+   "face_roots": [
+    "75400",
+    "301143",
+    "306551"
+   ],
+   "body_N": "95172891025",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "71ab5293410526ff226511b0c8c62dd0c9059f874d1bbee91be3a8f8c47eb0d8"
+   ],
+   "cofactor_count": 3
+  },
+  "75fd94e5308b04f7950c0da8d28ec070a473d59d26de8977f6e5aa6ed9c7c300": {
+   "edges": [
+    "39742976",
+    "70453032",
+    "72435825"
+   ],
+   "face_roots": [
+    "80889640",
+    "82622351",
+    "101047407"
+   ],
+   "body_N": "11790082602760225",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "71ab5293410526ff226511b0c8c62dd0c9059f874d1bbee91be3a8f8c47eb0d8"
+   ],
+   "cofactor_count": 3
+  },
+  "2fb1a2c0d1ada650d2fa530e287d380097d6a83369b9f4d4a98ca34bc49cbd52": {
+   "edges": [
+    "195",
+    "748",
+    "6336"
+   ],
+   "face_roots": [
+    "773",
+    "6339",
+    "6380"
+   ],
+   "body_N": "40742425",
+   "roots": 67,
+   "records": 67,
+   "families": [
+    "cfed1da6c1db2e8229f6b62605dc2acf520deb4f27977c02002bece37d7a8e27"
+   ],
+   "cofactor_count": 24
+  },
+  "4ed22ddf6acf31677e8ef2dfc7aa3834ef5aed418b302826d65105a723a4204c": {
+   "edges": [
+    "59085",
+    "166012",
+    "2585616"
+   ],
+   "face_roots": [
+    "176213",
+    "2586291",
+    "2590940"
+   ],
+   "body_N": "6716461120825",
+   "roots": 67,
+   "records": 67,
+   "families": [
+    "cfed1da6c1db2e8229f6b62605dc2acf520deb4f27977c02002bece37d7a8e27"
+   ],
+   "cofactor_count": 24
+  },
+  "d1d2a2c7705b1e41e668b27b7bc1b97ef3be60e9ed74f2d3eb6aa755aaaaeeac": {
+   "edges": [
+    "26906880",
+    "48430548",
+    "334922861"
+   ],
+   "face_roots": [
+    "55403052",
+    "336001939",
+    "338406325"
+   ],
+   "body_N": "115242820991340025",
+   "roots": 7,
+   "records": 7,
+   "families": [
+    "c9684d63b260f265a224d7181d6014684c3dfede7cac4fa3e0cacd417c79136c"
+   ],
+   "cofactor_count": 4
+  },
+  "16b02a2fab8f31e3fcc833dc7bedcd2634c28ac31b8d8e63100882a686c1db46": {
+   "edges": [
+    "294492",
+    "327600",
+    "414869"
+   ],
+   "face_roots": [
+    "440508",
+    "508765",
+    "528619"
+   ],
+   "body_N": "366163585225",
+   "roots": 7,
+   "records": 7,
+   "families": [
+    "c9684d63b260f265a224d7181d6014684c3dfede7cac4fa3e0cacd417c79136c"
+   ],
+   "cofactor_count": 4
+  },
+  "5a008be2f16e6085c8f567b1db52a01f791fb8ab9ecbdeb0b729ed7263c8f88c": {
+   "edges": [
+    "5402124",
+    "111197405",
+    "146787168"
+   ],
+   "face_roots": [
+    "111328549",
+    "146886540",
+    "184150307"
+   ],
+   "body_N": "33940518511905625",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "1b2f8717a49f1bc117002367c2ffe91edf75afb399a21fc85a6c9fae1d21d301"
+   ],
+   "cofactor_count": 2
+  },
+  "62c1e285427643b1ac09bd2b72cf8b89915fe4f56fd0b463338b7187c688ef98": {
+   "edges": [
+    "28512",
+    "69355",
+    "138516"
+   ],
+   "face_roots": [
+    "74987",
+    "141420",
+    "154909"
+   ],
+   "body_N": "24809732425",
+   "roots": 3,
+   "records": 3,
+   "families": [
+    "1b2f8717a49f1bc117002367c2ffe91edf75afb399a21fc85a6c9fae1d21d301"
+   ],
+   "cofactor_count": 2
+  },
+  "d8de6583cdbc3614ad8e333d682d812706b476f9f33e9d2d3ee3f909ec4e4553": {
+   "edges": [
+    "6172640",
+    "11982399",
+    "23545368"
+   ],
+   "face_roots": [
+    "13478849",
+    "24341032",
+    "26418975"
+   ],
+   "body_N": "736063724620225",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "f838be37dcb3b9cb828cfd4be80e425ffc531f7d0d4bf3efe6eb0505bfbd2db1"
+   ],
+   "cofactor_count": 1
+  },
+  "61a6e6cbfded29e9c299b176c4eadd697ead6298e51697aec14bae4ee779d265": {
+   "edges": [
+    "47200",
+    "106392",
+    "156519"
+   ],
+   "face_roots": [
+    "116392",
+    "163481",
+    "189255"
+   ],
+   "body_N": "38045295025",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "f838be37dcb3b9cb828cfd4be80e425ffc531f7d0d4bf3efe6eb0505bfbd2db1"
+   ],
+   "cofactor_count": 1
+  },
+  "b02d9cfd4b16faaef9aa6f013f3d2a0696dca6a28225877546651da4e77968f6": {
+   "edges": [
+    "1153673312",
+    "3622814685",
+    "5153433516"
+   ],
+   "face_roots": [
+    "3802071587",
+    "5280988460",
+    "6299417691"
+   ],
+   "body_N": "41013625356504820825",
+   "roots": 7,
+   "records": 7,
+   "families": [
+    "22781a3d5a10e806d25e19f85387bb80c89e686240d90d2bf3b5ec75e07dcea0"
+   ],
+   "cofactor_count": 4
+  },
+  "dead608ce74ddd57f1e718e6409ab4ef70cd6e2aaf0b75d81d63693ba0bdd59b": {
+   "edges": [
+    "1932084",
+    "12741435",
+    "30775712"
+   ],
+   "face_roots": [
+    "12887091",
+    "30836300",
+    "33308987"
+   ],
+   "body_N": "1113221563549225",
+   "roots": 7,
+   "records": 7,
+   "families": [
+    "22781a3d5a10e806d25e19f85387bb80c89e686240d90d2bf3b5ec75e07dcea0"
+   ],
+   "cofactor_count": 4
+  },
+  "a41553c1d9fca2994fd50b64034ad4ab2022cf55aeac5c5a857a7c94f0063e26": {
+   "edges": [
+    "216382123980",
+    "332888382112",
+    "1286319652059"
+   ],
+   "face_roots": [
+    "397033875788",
+    "1304392376109",
+    "1328695947995"
+   ],
+   "body_N": "1812254145796427835560425",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "c3e58065ac7ae6a5d9b8d0d68110bbe0f10d3b756021f67f3f0e09a9b1ab3e86"
+   ],
+   "cofactor_count": 1
+  },
+  "49f4983b1378034a554bc741fc64ba3889e0a0ef719c0defaf83b4a858aba49f": {
+   "edges": [
+    "1129511460",
+    "3049604272",
+    "4010346171"
+   ],
+   "face_roots": [
+    "3252058172",
+    "4166374029",
+    "5038150715"
+   ],
+   "body_N": "26658758765326342825",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "c3e58065ac7ae6a5d9b8d0d68110bbe0f10d3b756021f67f3f0e09a9b1ab3e86"
+   ],
+   "cofactor_count": 1
+  },
+  "1fce0e28b7f9bc28a66c3c31b8ae40c2dbd6047a65e63e81a9c7b583d73786d6": {
+   "edges": [
+    "92400",
+    "732096",
+    "2519153"
+   ],
+   "face_roots": [
+    "737904",
+    "2520847",
+    "2623375"
+   ],
+   "body_N": "6890634150625",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "33d860f3d4162fc8929e9261e71395f16f41b10bde6e10e73c19db8f40042cbf"
+   ],
+   "cofactor_count": 1
+  },
+  "00b2d0719a57e3864bbe82deafb20453b839f3bc331de7c1a172b8d7b27badb9": {
+   "edges": [
+    "217217",
+    "279744",
+    "378000"
+   ],
+   "face_roots": [
+    "354175",
+    "435967",
+    "470256"
+   ],
+   "body_N": "268323930625",
+   "roots": 1,
+   "records": 1,
+   "families": [
+    "33d860f3d4162fc8929e9261e71395f16f41b10bde6e10e73c19db8f40042cbf"
+   ],
+   "cofactor_count": 1
+  },
+  "799662b356795638de8220df52e68c17993713855fd0c39153461a7e5c42c4ec": {
+   "edges": [
+    "25306596",
+    "25580555",
+    "142534128"
+   ],
+   "face_roots": [
+    "35983171",
+    "144763260",
+    "144811403"
+   ],
+   "body_N": "21610766239935625",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "deee1d9288d196045c025a3bdd63c38568b26b621a01c31220f62949853ecb87"
+   ],
+   "cofactor_count": 3
+  },
+  "2e3e34f03fc31b74c99b666b59c9cbbd5040daa93cf0386781c06f81b0bc568d": {
+   "edges": [
+    "36432",
+    "51205",
+    "51324"
+   ],
+   "face_roots": [
+    "62843",
+    "62940",
+    "72499"
+   ],
+   "body_N": "6583395625",
+   "roots": 5,
+   "records": 5,
+   "families": [
+    "deee1d9288d196045c025a3bdd63c38568b26b621a01c31220f62949853ecb87"
+   ],
+   "cofactor_count": 3
+  }
+ }
+}

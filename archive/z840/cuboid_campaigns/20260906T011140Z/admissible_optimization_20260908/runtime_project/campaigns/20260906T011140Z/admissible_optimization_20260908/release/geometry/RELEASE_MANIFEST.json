@@ -1,0 +1,207 @@
+{
+  "status": "REVIEWED_STAGED_SELECTOR",
+  "format": 1,
+  "source_bundle_sha256": "dbc870af29d8521f68f3777631fd2bfec9c790d3b503f3c9fc3d35903d06b150",
+  "files": [
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/geometry_driver.py",
+      "sha256": "078f0f9c2f5b77dacd6dbe2b29f5c5b618d42a98c92814c26abdb320308bf99b",
+      "bytes": 13247,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/geometry_tables.py",
+      "sha256": "fe593805480bef96c47f9f3195e9606d8ef646091d101a5dd539b8b82f5e19d1",
+      "bytes": 11608,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/prime_power_lift.py",
+      "sha256": "f8aa9cb4fd2dae1fbc14cc73acb79d88ae8f62223180d94d7a48f7df3ba42c8e",
+      "bytes": 7860,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/direct_height.py",
+      "sha256": "5f309e771f6aa88bcd00ace06decc5e37be401c16b5ed36c90264f44db52edc8",
+      "bytes": 3598,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/direct_tiny.py",
+      "sha256": "06baec1bd2fae777b434e7478ae11e424c1fd1e9ff2854a8873feb0ad5eaf2db",
+      "bytes": 8275,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/paired_models.py",
+      "sha256": "5ff29c6dc1aae2d117931b598d1c976b40cb82d8e18d05b80df33685913c9cdb",
+      "bytes": 8333,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/height_certificate.py",
+      "sha256": "30e2f4b5883c51aaa0c60b71c1da069980ac5d660b3423a01e144ab6ddc8baa0",
+      "bytes": 8006,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/gram_height_certificate.py",
+      "sha256": "a3b18c168003826e3f5e18afc119429f8d5002de79a408c82be85d91e326921b",
+      "bytes": 7416,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/geometry_job.sh",
+      "sha256": "bd0caf1a9d18e3d8004651e7451c16aa810523ef751b4fb601b0d1b06855581e",
+      "bytes": 348,
+      "mode": "0o755"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/native_geometry.cpp",
+      "sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+      "bytes": 19041,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/native_geometry",
+      "sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+      "bytes": 129648,
+      "mode": "0o755"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/build_manifest.json",
+      "sha256": "f2ae79688e3aad4b05e124357a10809e133c73caa0b545c74ccddc9065122870",
+      "bytes": 3069,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/build_direct_certificates.py",
+      "sha256": "cea68f48b2ccd7f688c755195d17a26adaaeca5eca69c4e15d34030f99c5e518",
+      "bytes": 2163,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/direct_height_original.json",
+      "sha256": "8ffd2a4677e73526e52145e6f732d166b053e1ed22b68a816e594d6f1a7d111d",
+      "bytes": 11933,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/direct_height_doubled.json",
+      "sha256": "d51a91bcc943881b60de64bbbf72fe6df79b2a8edb9ebe08576649cb91f3418b",
+      "bytes": 41610,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/certificate_manifest.json",
+      "sha256": "c721ebd191c9f1c19afb14c145be1a73235a9471e3d7008c5de6de93986b12bd",
+      "bytes": 2202,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/review_direct.py",
+      "sha256": "8d437a44729a75fc6cb6b683d9c7403c4c5b10d5e4a21289ad386612015a118e",
+      "bytes": 8012,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/DIRECT_REVIEW.json",
+      "sha256": "d9305823fcd6b70ed9929500dea3ecde787d66d32b40eb350bd90ed0f1cecfd9",
+      "bytes": 1880,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/README.md",
+      "sha256": "07d046080cb27301e49d76107dc0649f1be879371700a1f5c77ba48ce47c2721",
+      "bytes": 7441,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/geometry_direct/DIRECT_BUNDLE.json",
+      "sha256": "f90b65f543e8559faee27ed087057358e2058fa2074fce68caaace06bccbac57",
+      "bytes": 3614,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/launch.py",
+      "sha256": "31fb16d1c68c0841cdb810968efadbcebb89ec42815f79ff932c907b2b2c6d25",
+      "bytes": 9246,
+      "mode": "0o755"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/geometry_job.sh",
+      "sha256": "bfce969fc11e1776347dcd8bd825b30ccff788e19d3897884db3aa88d0d80656",
+      "bytes": 348,
+      "mode": "0o755"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/paired_transport.py",
+      "sha256": "255fe7ec19ee4c4c03be04b914031eb08df129af4a44dad8732c097ed5bba4ec",
+      "bytes": 17818,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/witness_adapter.py",
+      "sha256": "6d9b97f1070dc140a1b1a26735231fb2a8f78684a0377548656a93ad522c7890",
+      "bytes": 9150,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/VENDOR_PINS.json",
+      "sha256": "7971c48fdafade129025e458459bb8609df726b1d09fd82e32dfea0204369cdb",
+      "bytes": 234,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/review.py",
+      "sha256": "a15d1c332d581290023eb0efdc264ee0f8f588578327303b37a278408ea21ef4",
+      "bytes": 6376,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/RELEASE_REVIEW.json",
+      "sha256": "33cf998bd2eab3666e1edc466cc2e903a6e0365c5564e4c15eab69c2ab47ae5b",
+      "bytes": 1366,
+      "mode": "0o644"
+    },
+    {
+      "path": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/README.md",
+      "sha256": "4afb172b4ed80d9ab37eab8f21ddd2d540dbcb7e0a9d6ed87180696dd5e206c0",
+      "bytes": 5554,
+      "mode": "0o644"
+    }
+  ],
+  "launcher": "campaigns/20260906T011140Z/admissible_optimization_20260908/release/geometry/geometry_job.sh",
+  "runtime_source_bundle": "027ac004fb5d0424b67798d87cafe3e133776140c6a105947d08258a8404872d",
+  "runtime_manifest_sha256": "f90b65f543e8559faee27ed087057358e2058fa2074fce68caaace06bccbac57",
+  "default_profile": {
+    "positive_body_bound_default_config": "engineauto,heightauto,matchingprebuiltcert",
+    "without_body_bound": "native,heightoff",
+    "custom_config": "native,heightauto;unsupportedcertificatekeepsbox",
+    "explicit_driver_arguments_override": true
+  },
+  "GMP_dependencies": [
+    {
+      "path": "campaigns/20260906T011140Z/code/verify_cuboid_gmp",
+      "sha256": "16e597ae9c36454a5a93055b418af939ee1f4bb1ebc34356afe6cdfe0a132d10",
+      "bytes": 27112
+    },
+    {
+      "path": "campaigns/20260906T011140Z/code/verify_cuboid_gmp.cpp",
+      "sha256": "75245f0a873db9e6842ad6e501c2f71fdeac847f54dd5365b9b62e91d0c523a3",
+      "bytes": 3344
+    }
+  ],
+  "other_dependencies": [
+    "Python3.11+",
+    "code/kroute/capped.sh",
+    "data/trackB/live_fibers.txt",
+    "venv/bin/python",
+    "SymPy fornativefallback orcertificatebuilding"
+  ],
+  "GPU_required": false,
+  "services_changed": false,
+  "registries_changed": false,
+  "campaign_interval_credit": false
+}

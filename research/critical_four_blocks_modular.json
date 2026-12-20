@@ -1,0 +1,58 @@
+[
+  {
+    "modulus": 3,
+    "quotient_equations": 160,
+    "signed_leg_relation": 96,
+    "signed_leg_relation_with_prime_dividing_body": 0,
+    "example_with_all_imaginary_parts_nonzero": null
+  },
+  {
+    "modulus": 5,
+    "quotient_equations": 832,
+    "signed_leg_relation": 832,
+    "signed_leg_relation_with_prime_dividing_body": 768,
+    "example_with_all_imaginary_parts_nonzero": null
+  },
+  {
+    "modulus": 7,
+    "quotient_equations": 5184,
+    "signed_leg_relation": 4032,
+    "signed_leg_relation_with_prime_dividing_body": 0,
+    "example_with_all_imaginary_parts_nonzero": null
+  },
+  {
+    "modulus": 8,
+    "quotient_equations": 256,
+    "signed_leg_relation": 256,
+    "signed_leg_relation_with_prime_dividing_body": 0,
+    "example_with_all_imaginary_parts_nonzero": null
+  },
+  {
+    "modulus": 11,
+    "quotient_equations": 10464,
+    "signed_leg_relation": 2592,
+    "signed_leg_relation_with_prime_dividing_body": 0,
+    "example_with_all_imaginary_parts_nonzero": null
+  },
+  {
+    "modulus": 13,
+    "quotient_equations": 43200,
+    "signed_leg_relation": 29376,
+    "signed_leg_relation_with_prime_dividing_body": 20736,
+    "example_with_all_imaginary_parts_nonzero": null
+  },
+  {
+    "modulus": 16,
+    "quotient_equations": 4608,
+    "signed_leg_relation": 4608,
+    "signed_leg_relation_with_prime_dividing_body": 0,
+    "example_with_all_imaginary_parts_nonzero": null
+  },
+  {
+    "modulus": 17,
+    "quotient_equations": 33280,
+    "signed_leg_relation": 18944,
+    "signed_leg_relation_with_prime_dividing_body": 16384,
+    "example_with_all_imaginary_parts_nonzero": null
+  }
+]

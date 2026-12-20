@@ -1,0 +1,22 @@
+{
+  "base_library": "campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v6_1q_final/campaign_hypotenuse_library.hpp",
+  "base_sha256": "62614d8430f57d344f9dc4979c45452d80f0a08bdaa8104c6d646be243b2de73",
+  "library_sha256": "3f3091ef7d0b88faa915381078cacb279ab540b2b5a497e65aed106ef7d45fa4",
+  "changes": "only optional exact factor preseed; primality/product validated inside existing search timer",
+  "scope": "single CPU thread; no GPU/live changes",
+  "status": "correctness PASS; no timed window run/GPU/remote/live action by author",
+  "direct_oracle_cases": 252,
+  "positive_and_collision_controls": 2,
+  "segmented_factor_controls": 256,
+  "binary_sha256": "5c08a705e85f7b5e94a38b1c55918783b2a7039e52e5a9f09dfcd375005455f8",
+  "cpp_sha256": "93842b22e24583c6cd0277b9136d4d29d4a7858e9255b0d40e0f641ac05789ac",
+  "compile_argv": [
+    "g++",
+    "-O3",
+    "-std=c++17",
+    "-pthread",
+    "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/interval_reference/interval_reference.cpp",
+    "-o",
+    "/home/researcher/perfect_cuboid_1000/benchmarks/cpu_hardware_20260907/interval_reference/interval_reference"
+  ]
+}

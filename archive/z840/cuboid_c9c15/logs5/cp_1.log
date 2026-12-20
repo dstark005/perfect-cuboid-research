@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_c9c15/cpell_scan.py", line 96, in <module>
+    scan(int(sys.argv[1]),int(sys.argv[2]))
+  File "/home/researcher/cuboid_c9c15/cpell_scan.py", line 89, in scan
+    from sympy import factorint
+ModuleNotFoundError: No module named 'sympy'

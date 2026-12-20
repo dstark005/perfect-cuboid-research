@@ -1,0 +1,22 @@
+Thu Dec 17 14:34:47 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+737cdf61b9063711503e99d03ad9441d7860deb0ec063d1f776e6b955b61aee0  CuboidIndependentFloor.lean
+5f5caf04be98431a4f88ce5fe83dfb916a0a18397cea111d466dacbbcc407edd  CuboidConicCount.lean
+0564c79228b4e03a351f4e8e5d4cd4e855be3a3e00ba33b7ff21b395a7c2538f  cuboid_independent_floor.py
+50d717d470971faa0ee2ef2967c03edb34861180e32b0382431873675dc235bb  cuboid_independent_floor_run.sh
+info: CuboidIndependentFloor.lean:66:0: 'Cuboid.IndependentFloor.twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidIndependentFloor.lean:67:0: 'Cuboid.IndependentFloor.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidIndependentFloor.lean:68:0: 'Cuboid.IndependentFloor.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidIndependentFloor.lean:69:0: 'Cuboid.IndependentFloor.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidIndependentFloor.lean:70:0: 'Cuboid.IndependentFloor.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidIndependentFloor.lean:71:0: 'Cuboid.IndependentFloor.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidIndependentFloor.lean:72:0: 'Cuboid.IndependentFloor.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidIndependentFloor.lean:73:0: 'Cuboid.IndependentFloor.independent_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidIndependentFloor.lean:74:0: 'Cuboid.IndependentFloor.binary_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2072 jobs).
+SageMath version 10.6, Release Date: 2025-03-31
+distinct projections=2366 Sage full group comparisons=64
+all independent projection checks passed
+wall=1.16s user=11.60s sys=0.21s rss=200824 KiB

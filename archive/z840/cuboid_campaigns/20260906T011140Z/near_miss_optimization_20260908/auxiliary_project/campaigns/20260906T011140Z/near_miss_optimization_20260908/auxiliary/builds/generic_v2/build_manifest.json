@@ -1,0 +1,56 @@
+{
+  "status": "COMPILED",
+  "architecture": "generic",
+  "sanitized": false,
+  "source_sha256": {
+    "six_length.hpp": "251bb0c3f40a4945b3a4c2df8732e6728c90af47e63389fa06f0782f22708164",
+    "auxiliary_check.cpp": "1493af23561e7212f994290a958310ec5b17568e795a02a079f3ebe0f1dfa2ea",
+    "auxiliary_c.cpp": "383d4317a73778518c753635c893e4119445c0ae59442c06bb6d308154473581"
+  },
+  "bundle_sha256": "409277e916a10fb2e1b5661b7ea65f962066ace9066493eaed59b058f625e35e",
+  "builds": [
+    {
+      "binary": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/auxiliary_check",
+      "compile_argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pthread",
+        "-DAUXILIARY_SOURCE_SHA256=\"409277e916a10fb2e1b5661b7ea65f962066ace9066493eaed59b058f625e35e\"",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/source/auxiliary_check.cpp",
+        "-lgmpxx",
+        "-lgmp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/auxiliary_check"
+      ],
+      "returncode": 0,
+      "seconds": 2.1252213660045527,
+      "binary_sha256": "ff3654a775d01dec432ed425cdd3956fb79f53ca6a1003a27461d04f816b9ea7"
+    },
+    {
+      "binary": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/libcuboid_auxiliary.so",
+      "compile_argv": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-pthread",
+        "-fPIC",
+        "-shared",
+        "-DAUXILIARY_SOURCE_SHA256=\"409277e916a10fb2e1b5661b7ea65f962066ace9066493eaed59b058f625e35e\"",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/source/auxiliary_c.cpp",
+        "-lgmpxx",
+        "-lgmp",
+        "-o",
+        "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/auxiliary/builds/generic_v2/libcuboid_auxiliary.so"
+      ],
+      "returncode": 0,
+      "seconds": 1.0669509340077639,
+      "binary_sha256": "0e20147cfb5d41e8723db92830ebcbea3fcb9c3df9ec07a2e955514f8bdc8a50"
+    }
+  ],
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+}

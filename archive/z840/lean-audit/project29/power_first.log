@@ -1,0 +1,4 @@
+N=500000 workers=32 tables=128 first=173 last=1279
+block primes and periods 173/50 181/41 191/48 211/53 233/65 239/60 241/53 263/66 269/74 281/73 283/71 293/82 307/77 313/85 317/85 331/83
+pairs=124999750000 after_block=4199154 survivors=0
+wall=0.38s user=11.94s sys=0.03s rss=4288 KiB

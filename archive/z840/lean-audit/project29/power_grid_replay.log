@@ -1,0 +1,34 @@
+Thu Dec 17 04:15:14 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+f0ecf26f491733fd0c73b65300f6a9db09ab4752b64ab6c5d8e110f44d291e7e  CuboidPowerGrid.lean
+69172dd5abdadcb6beee5a4c36d6051c169e894f46487de00c6e0468bc12c8f1  CuboidGridCover.lean
+4811c2092c2d5e41b999bba9a1e30692747f78a154e350b701ec3c8b29260b66  cuboid_power_grid.py
+99469242d624dd716968946a5416bdea5728db2bc092cdcb8eeaeeecddec23c2  cuboid_power_grid_run.sh
+info: CuboidPowerGrid.lean:322:0: 'Cuboid.PowerGrid.small_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:323:0: 'Cuboid.PowerGrid.rough_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:325:0: 'Cuboid.PowerGrid.improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:326:0: 'Cuboid.PowerGrid.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:327:0: 'Cuboid.PowerGrid.local_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:328:0: 'Cuboid.PowerGrid.local_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:329:0: 'Cuboid.PowerGrid.ramsey_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:330:0: 'Cuboid.PowerGrid.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:331:0: 'Cuboid.PowerGrid.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:332:0: 'Cuboid.PowerGrid.graph_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:333:0: 'Cuboid.PowerGrid.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:334:0: 'Cuboid.PowerGrid.triangular_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:335:0: 'Cuboid.PowerGrid.shift_entry' depends on axioms: [propext, Quot.sound]
+info: CuboidPowerGrid.lean:336:0: 'Cuboid.PowerGrid.modulus_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:337:0: 'Cuboid.PowerGrid.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:338:0: 'Cuboid.PowerGrid.det_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:339:0: 'Cuboid.PowerGrid.terminal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidPowerGrid.lean:340:0: 'Cuboid.PowerGrid.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2068 jobs).
+profile 2852 47740 37820 134726 slope 3189/5627 old minus new 1903/2458999
+full exponent at ell=10^10 0.5667490286831349
+signed transformed determinants 40 entries 139400 including 32 rows of the full 2852-column profile
+nonzero implicit-branch determinants 36
+two-scale cell counts 120
+all higher-power checks passed
+wall=3.22s user=4.25s sys=0.18s rss=39020 KiB

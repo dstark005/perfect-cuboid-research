@@ -1,0 +1,73 @@
+Fri Dec 18 13:11:35 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+5096487d13959132ff3923867ae4c899000bdf9865bde8b0bd013bd8d70d9304  lakefile.toml
+8dac2ec55dbfa79a895bdded867ab5a461f37dcc602efd68e2828a33b224a89b  CuboidEnergy.lean
+44b1102c384cf6cfff7d3f9735f016ad37a20184cacf1e3b4e49c5d7e3714e32  cuboid_energy.py
+67b10ac81aa0b8760c6af41f6147787f56f99d252880a045b4547971a0ae4fae  cuboid_energy_run.sh
+ac1fd45ee9a8eca3746984760cb58a95185e0da1d1c8caaf7fb60970b3aabf6a  CuboidPrime.lean
+1f5792247915e35ad66d555faf1fcd7576721e49e3fab882bb27f8f3a2c8b80b  cuboid_prime.py
+505a868460083ee30a02e65f9c403e70eae62f325a7b1f55fbe366a7d9c329c9  CuboidWittBound.lean
+c98ca2b435e6c806de5ca0ccee7d78740edd9c5d2646841afaa1ce0a48714cb3  CuboidEleven.lean
+lakefile.toml: OK
+CuboidPrime.lean: OK
+cuboid_prime.py: OK
+CuboidWittBound.lean: OK
+CuboidEleven.lean: OK
+'Cuboid.PrimeStep.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.expand' depends on axioms: [propext, Quot.sound]
+'Cuboid.PrimeStep.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.root_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.dominant'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.PrimeStep.indices' does not depend on any axioms
+Prime wall=6.56s user=9.37s sys=1.04s peak=2899372 KiB
+'Cuboid.Energy.column_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Energy.energy_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Energy.tariff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Energy.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Energy.residue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Energy.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Energy.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Energy.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Energy.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cuboid.Energy.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+Energy wall=8.35s user=12.91s sys=1.05s peak=2897768 KiB
+readable source, checksums only https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/03-effective-mordell-skolem-ridout/src/
+2692b85e7b7c6d3750c3c27b27c64d5f16032fce8a812b9611e3be6fe074c883 GrpOver.lean
+2dcfe76ef6a8d27232506150c9fed9901a86f12aa59a6388cc4bab21a25f2f9b DepRestrictSupport.lean
+382d57c2f6c66372736186f8a96d967cd75048da2334d5a8a4c64532788e61fd RulesDep.lean
+fa5e5fcfc9639073823802192797442b669ad7978fda5abe046d9edba468588e WeightInr.lean
+6af42b648f33f7237f34c070dff20a0418fbed8a670e34b7b60c321734e54c43 Shift.lean
+36abe0948670dfd67701832e5b28b06b2c8c0e8460fb213488121e2d5358140c CardConditionConstantTuple.lean
+586e60131220223eeb898283e646de88f550a6372fe88cdb06f41a2e640e7262 ArithmeticCurveHeights.lean
+4eccd97fffdb6cc97930dcac93d04e6043464a4dec5906b742ec4b14369270d2 TripleLogb.lean
+311842057fd73c2ed356133ba637bf61387e5ff256e1d30777fe9b9574e1ec77 DisjointUnion.lean
+342789dfd7ee86a92eb67868caa1efc8f51b600c77826e489205563398b4cab4 PrimesErr.lean
+cddbfd55df9951e92454fef60e213bc18df8c305d42df00a740d794b9d9551ff AbcStatementTowerCondition.lean
+a3d74aafe227f18169d5f1dcd82b14208e8ed148f670d32e0ad5d16a8a4b7f16 DepthCondition.lean
+4dd7e7476177cee1d5e07f29936d23653fc97e20019847605f48ea4b12ba2a32 WeightedProjectiveModel.lean
+pinned sources 13
+section n A t 11 350000 352 floor(1e12*[volume,face1,face2,error,edge,vertex,dual,net]) [394713204, 54294590503, -72387275256, 43100518, 57142857, 11632653, 0, 282837176]
+contacts n,per-vector,all seven,gain floor 11 76 692 4
+top to base (j,weight bits,energy bits,top bits) [(10, 23, 20, 17), (9, 54, 50, 46), (8, 145, 139, 136), (7, 414, 406, 404), (6, 1219, 1210, 1207), (5, 3631, 3621, 3618), (4, 10866, 10854, 10852), (3, 32568, 32554, 32553), (2, 97671, 97656, 97655), (1, 292979, 292962, 292962)]
+n 11 b 880000 n0 2000030000 restored bits 878907 logk 1760028408830010 log2 log2 upper bits as offsets from 2b [77, 79, 80, 85, 110] seed 1760128
+n 11 b 880000 n0 28000 restored bits 878907 logk 24648828010 log2 log2 upper bits as offsets from 2b [61, 63, 64, 69, 94] seed 1760128
+section n A t 12 450000 410 floor(1e12*[volume,face1,face2,error,edge,vertex,dual,net]) [458811946, 44415297472, -52141194850, 34520060, 53777777, 10352222, 15984, 360145901]
+contacts n,per-vector,all seven,gain floor 12 89 803 8
+top to base (j,weight bits,energy bits,top bits) [(11, 23, 20, 17), (10, 55, 50, 47), (9, 147, 141, 138), (8, 420, 412, 409), (7, 1237, 1228, 1225), (6, 3684, 3674, 3671), (5, 11025, 11012, 11010), (4, 33042, 33029, 33027), (3, 99094, 99078, 99077), (2, 297245, 297228, 297227), (1, 891697, 891678, 891678)]
+n 12 b 2680000 n0 2000030000 restored bits 2675058 logk 5360082426830010 log2 log2 upper bits as offsets from 2b [79, 80, 82, 87, 112] seed 5360128
+n 12 b 2680000 n0 9000 restored bits 2675058 logk 24146809010 log2 log2 upper bits as offsets from 2b [61, 63, 64, 69, 94] seed 5360128
+all energy checks passed
+Sage wall=1.22s user=11.64s sys=0.24s peak=212636 KiB
+ 7477 CuboidEnergy.lean
+ 7062 cuboid_energy.py
+ 1327 cuboid_energy_run.sh
+15866 total

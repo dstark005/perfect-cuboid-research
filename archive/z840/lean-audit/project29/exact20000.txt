@@ -1,0 +1,14 @@
+m <= 20000 threads 40 groups 2072
+raw fractions 355180639939 pairs 63076643493561190641891
+wheel visits 483667330 local 22969993 kept 16775759 naive remaining pairs 140713036625161
+generation seconds 1.70448
+signed leg products 84984268
+divisible by 24 84984268
+residue matches 107796265
+exact hits 593376
+after 4 1821
+after 8 2
+after all 0
+join seconds 0.373746
+total seconds 2.07823
+wall 2.14, peak memory KiB 635812

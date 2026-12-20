@@ -1,0 +1,6 @@
+[shardz15] 4 fibers, skip 0, rp=30 thresh=1e-20 timeout=1800s
+[shardz15] (96,61) elim_rank0 L1=5.836243685536119445 t=19.9s (1/4)
+[shardz15] (96,65) elim_rank0 L1=5.919243250447644800 t=19.5s (2/4)
+[shardz15] (97,12) elim_rank0 L1=5.470811825448953464 t=24.2s (3/4)
+[shardz15] (97,52) elim_rank0 L1=5.589011880182649633 t=27.0s (4/4)
+[shardz15] DONE

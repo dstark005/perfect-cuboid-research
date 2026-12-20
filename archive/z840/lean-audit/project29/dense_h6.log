@@ -1,0 +1,13 @@
+h,p,power,dimension 6 23 2 248 jets seconds 1.124
+index bits 279339 triangular basis seconds 34.633 serialized bytes 14031486
+Input lattice of rank 248 and dimension 248
+Largest entry is 2244 bits in length.
+Lattice determinant is 2^(279339)
+Target reduction quality alpha = 0.18, rhf = 1.06437
+Reduction took 161170 milliseconds.
+Achieved reduction quality alpha = 0.144504, rhf = 1.05041
+reduction seconds 161.732
+exact vector, dimension 248 active entries 248 bits 1142 fourth-power margin bits 188
+six evaluations modulo Q^m passed
+cuboid_dense_h6.txt bytes 85531 SHA256 7239567f6c08fe11a876e2eea1f13aac79a5b083edeebfad7f524136ac8c0638
+wall=199.01s user=578.93s sys=2.58s rss=430048 KiB

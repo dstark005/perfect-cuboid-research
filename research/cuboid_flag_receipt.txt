@@ -1,0 +1,65 @@
+Thu Dec 17 08:46:58 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+07c03bff55710b8bc8f91922306d822ea16cfb9909eead157da5307d194b6d78  CuboidFlag.lean
+efe4c369b17e9ba3face9056ec52b4fb4508232b1feb13a0dd1189e8af291401  CuboidTangent.lean
+c98ca2b435e6c806de5ca0ccee7d78740edd9c5d2646841afaa1ce0a48714cb3  CuboidEleven.lean
+505a868460083ee30a02e65f9c403e70eae62f325a7b1f55fbe366a7d9c329c9  CuboidWittBound.lean
+2202b08f2ff12f4a51783619147b6ff856300f03496741003c45c1cd80a05b28  cuboid_flag.py
+dfc3f4d9d523b26349d6128ca3d2e145f5e925262899e08c02b3c9306f8353f0  cuboid_flag_run.sh
+b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a  ../vojta383.pdf
+info: CuboidFlag.lean:229:0: 'Cuboid.Flag.slot_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:230:0: 'Cuboid.Flag.half_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:231:0: 'Cuboid.Flag.direction_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:232:0: 'Cuboid.Flag.clear_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:233:0: 'Cuboid.Flag.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:234:0: 'Cuboid.Flag.adjusted_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:235:0: 'Cuboid.Flag.both_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:236:0: 'Cuboid.Flag.full_parameters' depends on axioms: [propext]
+info: CuboidFlag.lean:237:0: 'Cuboid.Flag.full_proposals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:238:0: 'Cuboid.Flag.vanishing_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:239:0: 'Cuboid.Flag.stable' depends on axioms: [propext, Quot.sound]
+info: CuboidFlag.lean:240:0: 'Cuboid.Flag.hasse_lift' depends on axioms: [propext, Quot.sound]
+info: CuboidFlag.lean:241:0: 'Cuboid.Flag.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:242:0: 'Cuboid.Flag.tags' depends on axioms: [propext]
+info: CuboidFlag.lean:243:0: 'Cuboid.Flag.quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:244:0: 'Cuboid.Flag.residue_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:245:0: 'Cuboid.Flag.order_split' depends on axioms: [propext, Quot.sound]
+info: CuboidFlag.lean:246:0: 'Cuboid.Flag.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidFlag.lean:247:0: 'Cuboid.Flag.indices' depends on axioms: [propext]
+info: CuboidFlag.lean:248:0: 'Cuboid.Flag.proposals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2044 jobs).
+length 11 k 78131 log2 restored degree allowance 130248132222 < b 135000000000
+  b 135000000000 n0 1200 indices including +9 231891660000000000010 3645000000000009 extra interval margin needed 0
+  b 1950000 n0 100000000 indices including +9 223303749909240000010 3510010530000009 extra interval margin needed 45000
+  auxiliary log degree 45000 candidate exponent 3/2^44995
+length 12 k 412231 log2 restored degree allowance 690930197022 < b 720000000000
+  b 720000000000 n0 1200 indices including +9 1574052480000000000010 19440000000000009 extra interval margin needed 0
+  b 10500000 n0 100000000 indices including +9 1530333390986400000010 18900056700000009 extra interval margin needed 250000
+  auxiliary log degree 250000 candidate exponent 3/2^249995
+  both orders combined bits 32815
+full length 11 direction upper bits 32815 k 32817 restored log allowance 23192558542 < b 24000000000
+  indices including +9 83824540800000000010 1317600000000009 extra margin needed 0
+  indices including +9 82622809509240000010 1298710530000009 extra margin needed 17500
+  both orders combined bits 118858
+full length 12 direction upper bits 118858 k 118860 restored log allowance 267442915918 < b 270000000000
+  indices including +9 466313047200000000010 5759100000000009 extra margin needed 0
+  indices including +9 459103230986400000010 5670056700000009 extra margin needed 75000
+p 5 two different basis/input powers, quotient lifts at q=p,p^2
+p 5 separable nonlinear y, pth tangent derivative, two prefix denominators
+p 5 jets at Q=1,p,p^2, stable rank 5 recovered Z degrees [2, 1, 0]
+p 5 four Hasse lifts, repeated roots, higher carry, simultaneous avoidance
+p 5 two consecutive normal Wronskians, two residue extractions, truncation control
+p 7 two different basis/input powers, quotient lifts at q=p,p^2
+p 7 separable nonlinear y, pth tangent derivative, two prefix denominators
+p 7 jets at Q=1,p,p^2, stable rank 5 recovered Z degrees [2, 1, 0]
+p 7 four Hasse lifts, repeated roots, higher carry, simultaneous avoidance
+p 7 two consecutive normal Wronskians, two residue extractions, truncation control
+p 11 two different basis/input powers, quotient lifts at q=p,p^2
+p 11 separable nonlinear y, pth tangent derivative, two prefix denominators
+p 11 jets at Q=1,p,p^2, stable rank 5 recovered Z degrees [2, 1, 0]
+p 11 four Hasse lifts, repeated roots, higher carry, simultaneous avoidance
+all flag controls passed
+wall=2.90s user=13.30s sys=0.25s rss=247380 KiB

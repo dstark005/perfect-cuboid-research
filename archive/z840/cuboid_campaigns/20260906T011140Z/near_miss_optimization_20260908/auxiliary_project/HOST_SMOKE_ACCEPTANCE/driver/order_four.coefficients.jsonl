@@ -1,0 +1,5 @@
+{"type":"scope","format":1,"bound":24,"one_block":false,"prime_tables":8}
+{"type":"coefficient","n":0,"m":0}
+{"type":"coefficient","n":6,"m":-16}
+{"type":"coefficient","n":-6,"m":16}
+{"type":"summary","status":"SIEVE_COMPLETE","coefficient_count":3,"coset_count":3,"kernel_dimension":0,"compatible_extensions":8607,"one_block_removed":0,"native_seconds":0.002279663,"pointwise_fallback":false,"fallback_stage":0,"basis":[1659840,778560,160],"stage_counts":[56,795,581,225,151,33,11,3]}

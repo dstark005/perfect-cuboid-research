@@ -1,0 +1,10 @@
+edges (44, 117, 240) faces (125, 244, 267) G 5 semiperimeters [2929, 1950, 550, 429] residuals [2929, 1, 1, 1]
+edges (140, 480, 693) faces (500, 707, 843) G 1 semiperimeters [957, 676, 149, 132] residuals [29, 169, 149, 1]
+edges (1008, 1100, 1155) faces (1492, 1533, 1595) G 1 semiperimeters [543, 195, 178, 170] residuals [181, 13, 89, 17]
+longest edge bound 100000 primitive bricks 65
+number of nonsquare residuals and frequency [(1, 7), (2, 5), (3, 39), (4, 14)]
+gcd-only failures (cross residue, modulo eight) [((False, False), 17), ((True, False), 26), ((True, True), 22)]
+gcd-only exclusions 48
+six signed descent tests through longest edge 10000, bricks 19
+rank upper bounds below two [((187, 1020, 1584), '2921/1595'), ((195, 748, 6336), '253/290'), ((2964, 9152, 9405), '442/185')]
+100 weighted examples checked; reciprocal edge squares modulo 11 are 6,6,9

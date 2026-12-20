@@ -1,0 +1,16 @@
+import Mathlib.RingTheory.Length
+import Mathlib.LinearAlgebra.Isomorphisms
+#check LinearMap.quotKerEquivRange
+#check LinearMap.quotKerEquivRange_apply_mk
+#check LinearMap.quotKerEquivRange_symm_apply_image
+#check Submodule.liftQ_apply
+#check LinearMap.exact_subtype_ker_map
+#check LinearMap.rangeRestrict
+#check LinearMap.codRestrict
+#check LinearMap.codRestrict_injective
+#check LinearMap.rangeRestrict_surjective
+#check Module.End.mul_apply
+#check Module.End.one_apply
+#check LinearMap.range_one
+#check ENat
+#check Module.length_le_of_injective

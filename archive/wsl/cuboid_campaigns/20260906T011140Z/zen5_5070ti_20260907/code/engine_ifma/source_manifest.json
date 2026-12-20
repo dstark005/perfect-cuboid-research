@@ -1,0 +1,12 @@
+{
+  "scope": "byte-identical canonical four-source copy",
+  "file_sha256": {
+    "campaign_cpu_pool.hpp": "faa56ca80d79a8031fd3010a0b300058507ed87e4d1a93885beb2c24171f0cd9",
+    "campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b",
+    "campaign_hypotenuse_library.hpp": "43891d1c4888f4d713376f11fbc83607ff3e18dd8026cd4399f1f69203880f56",
+    "campaign_cpu_hybrid.cu": "d2d4b351090dece9782b4ceda978b0a0811e0c8dd374544bd2be95af54b4fad0"
+  },
+  "bundle_sha256": "0e1e1e399aef6a00da1aeb7cb81ca350e7ded3b398f5813c0a35478d17646709",
+  "GPU_executed": false,
+  "source_modified": false
+}

@@ -1,0 +1,22 @@
+sample certificate 21 1 ('odd', 3041, (1, 1, 0), 774, 1096)
+sample certificate 21 1 ('split', 3529, (1, 1, 0), 808, 730)
+two-face controls passed 98
+reject A B m d 40077840 40580521 1598 1 certificates [('split', 40580521, (1, 1, 0), 343405, 17420702)]
+reject A B m d 41499960 46353169 478 1 certificates [('split', 17, (1, 1, 0), 4, 6)]
+reject A B m d 19579856 47807825 6617 6617 certificates [('split', 17, (1, 0, -1), 4, 1)]
+reject A B m d 8631351 49257449 170441 340882 certificates [('split', 17, (405, -170441, -397), 4, 3)]
+reject A B m d 3717780 50407669 174421 174421 certificates [('split', 17, (1, 0, -1), 4, 1)]
+reject A B m d 38642829 51003221 1850801 60682 certificates [('split', 41, (411, 30341, -71), 9, 16)]
+reject A B m d 56489745 57847697 200337 3106 certificates [('split', 193, (-29, -1553, -1), 81, 57)]
+reject A B m d 62309760 62615569 46 1 certificates [('split', 193, (1, 1, 0), 81, 25)]
+reject A B m d 11256720 62995969 34 1 certificates [('split', mpz(7937), (1, 1, 0), 1962, 488)]
+reject A B m d 64320844 66942005 2465 2465 certificates [('split', 2089, (1, 0, 1), 789, 1)]
+reject A B m d 25833072 67966153 470354 235177 certificates [('split', 17, (675, -235177, 332), 4, 6)]
+reject A B m d 67986240 72839449 1062285 1 certificates [('split', 60649, (1, 1, 0), 19717, 21260)]
+reject A B m d 31802280 76545001 3 1 certificates [('split', 673, (1, 1, 0), 58, 26)]
+reject A B m d 57889524 77065165 341 1 certificates [('odd', 17, (1, 1, 0), 4, 1)]
+reject A B m d 78839124 79341805 1679 1 certificates [('split', 933433, (1, 1, 0), 452875, 145002)]
+reject A B m d 45538920 97191889 14 1 certificates [('split', 1289, (1, 1, 0), 479, 447)]
+reject A B m d 61695440 99924929 816687482 345761 certificates [('split', 17, (-2031, 345761, -40), 4, 4)]
+archived linear tuples 16891 common-content tuples 8
+rejections {'union': 17, 'd1': 9, 'split': 16, 'd_other': 8, 'odd': 1} among last eight 0

@@ -1,0 +1,4 @@
+# GPU 3 = Tesla PG500-216  primes near 2^20, QR bitmaps 8.0 MB  k<=1024  shard 2/3
+# [1309s] seeds 67108864  pairs 6.865e+10  (5.24e+07 pairs/s)  control 67108864/67108864 OK  survivors 0
+# [2618s] seeds 134217728  pairs 1.373e+11  (5.24e+07 pairs/s)  control 134217728/134217728 OK  survivors 0
+Terminated

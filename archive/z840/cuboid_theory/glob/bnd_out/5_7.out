@@ -1,0 +1,10 @@
+
+##### JOINT (M,h) layer at t = 5/7, u = 420/1369, a0 = -23/37, S = [2, 3, 5, 7, 23, 37, 47], shadows: [(1, 1), (1, -1), (2, 210), (2, -210)]
+  JOINT RESULT t=5/7 shadow (1, 1): survivors (w_M, w_h) = [(1, 555), (1, 518)]  (bad chain [(2, 16384, 4096), (3, 4096, 2048), (5, 2048, 512), (7, 512, 256), (23, 256, 64), (37, 64, 16), (47, 16, 4)]; good killers [(17, 4, 2)])
+  JOINT RESULT t=5/7 shadow (1, -1): survivors (w_M, w_h) = [(1, 370), (1, 777)]  (bad chain [(2, 16384, 4096), (3, 4096, 2048), (5, 2048, 512), (7, 512, 256), (23, 256, 64), (37, 64, 16), (47, 16, 4)]; good killers [(17, 4, 2)])
+  JOINT RESULT t=5/7 shadow (2, 210): survivors (w_M, w_h) = [(37, 37), (7770, 3885)]  (bad chain [(2, 16384, 2048), (3, 2048, 1024), (5, 1024, 256), (7, 256, 128), (23, 128, 32), (37, 32, 16), (47, 16, 4)]; good killers [(73, 4, 2)])
+  JOINT RESULT t=5/7 shadow (2, -210): survivors (w_M, w_h) = [(37, 37), (7770, 3885)]  (bad chain [(2, 16384, 2048), (3, 2048, 1024), (5, 1024, 256), (7, 256, 128), (23, 128, 32), (37, 32, 16), (47, 16, 4)]; good killers [(73, 4, 2)])
+  BOUNDARY t=5/7 shadow (1, 1): 2 joint survivors [(1, 555), (1, 518)] ok
+  BOUNDARY t=5/7 shadow (1, -1): 2 joint survivors [(1, 370), (1, 777)] ok
+  BOUNDARY t=5/7 shadow (2, 210): 2 joint survivors [(37, 37), (7770, 3885)] ok
+  BOUNDARY t=5/7 shadow (2, -210): 2 joint survivors [(37, 37), (7770, 3885)] ok

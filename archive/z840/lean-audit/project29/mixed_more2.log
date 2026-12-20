@@ -1,0 +1,20 @@
+options 32186 elapsed 0.13650092098396271
+True 0 open 26 queries 0 elapsed 0.2
+False 0 open 26 queries 8 elapsed 0.2
+False 1 open 26 queries 8 elapsed 1.76
+False 2 open 26 queries 6 elapsed 2.85
+False 3 open 26 queries 6 elapsed 3.98
+False 4 open 26 queries 5 elapsed 4.84
+False 5 open 26 queries 3 elapsed 5.86
+False 6 open 26 queries 3 elapsed 6.8
+False 7 open 26 queries 3 elapsed 7.47
+False 8 open 26 queries 3 elapsed 7.96
+False 9 open 26 queries 3 elapsed 8.51
+False 10 open 26 queries 2 elapsed 9.08
+False 11 open 26 queries 2 elapsed 9.46
+False 12 open 26 queries 2 elapsed 9.82
+False 13 open 26 queries 1 elapsed 10.3
+False 14 open 26 queries 1 elapsed 10.46
+False 15 open 26 queries 1 elapsed 10.86
+False 16 open 26 queries 0 elapsed 11.24
+remaining Counter({3: 24, None: 2}) [(1023, 1025), (15481, 15769), (256, 16385), (256, 16385), (256, 16385), (7967, 33505), (30360, 35689), (51040, 52001), (10199, 54601), (13243, 53005), (26287, 41425), (13817, 57625), (36248, 47273), (32689, 61489), (55255, 56137), (53671, 57721), (55919, 59281), (43279, 79729), (65535, 65537), (34207, 96865), (65025, 67073), (65471, 73921), (64599, 79049), (58225, 99697), (75719, 90169), (70175, 95713)]

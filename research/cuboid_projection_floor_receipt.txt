@@ -1,0 +1,25 @@
+Thu Dec 17 14:30:41 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+76bfc7f1a42174de7e6e7e3ba0787de3fe8d86db756e32125fdd39425ebce07a  CuboidProjectionFloor.lean
+5f5caf04be98431a4f88ce5fe83dfb916a0a18397cea111d466dacbbcc407edd  CuboidConicCount.lean
+7fe77e1f9825fd3a54482cdd786493f8a8c803e24368125e0670506d1b8b4006  cuboid_projection_floor.py
+9b5025eec6e37677acac87c3b67582107eb1a4cc10b18e9b5eaaaaf8f3cb9f1c  cuboid_projection_floor_run.sh
+info: CuboidProjectionFloor.lean:69:0: 'Cuboid.ProjectionFloor.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionFloor.lean:70:0: 'Cuboid.ProjectionFloor.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionFloor.lean:71:0: 'Cuboid.ProjectionFloor.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionFloor.lean:72:0: 'Cuboid.ProjectionFloor.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionFloor.lean:73:0: 'Cuboid.ProjectionFloor.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionFloor.lean:74:0: 'Cuboid.ProjectionFloor.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionFloor.lean:75:0: 'Cuboid.ProjectionFloor.square_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionFloor.lean:76:0: 'Cuboid.ProjectionFloor.missing_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionFloor.lean:77:0: 'Cuboid.ProjectionFloor.mismatch_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidProjectionFloor.lean:78:0: 'Cuboid.ProjectionFloor.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2072 jobs).
+raw slopes=3120 distinct ratios=3120 largest fibre=1
+primes=[] modulus=68 distinct two-face controls=94
+primes=[2, 3, 5, 7, 11, 13, 17] modulus=34714680 distinct two-face controls=105
+primes=[19, 23, 29, 31, 37, 41, 43, 47, 53] modulus=4340880250041964 distinct two-face controls=94
+all projection lower-bound controls passed
+wall=0.50s user=0.50s sys=0.00s rss=12296 KiB

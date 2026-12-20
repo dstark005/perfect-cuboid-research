@@ -1,0 +1,11 @@
+Tue Dec 15 23:47:16 UTC 2026
+c2bf02c5379e21ef3ce5d5fba49ed785d61e0a4331bde68c2d5edbf1027002a4  cuboid_lcm.cpp
+integral l X C K ratio 481 360 223236 181764 53
+integral l X C K ratio 3145 336 169065 125847 13
+integral l X C K ratio 157441 73920 6185163600 2898126000 22313
+inclusive 5 100000000 threads 40
+groups 7618315 row legs 87049030 cosine legs 412757300
+cartesian pairs 23682504360 root trials 347524213 inner squares 505253 integral ratios 3 square ratios 0
+setup seconds 0.956041 total seconds 6.74162
+peak KiB 102208 elapsed 6.75
+Tue Dec 15 23:47:22 UTC 2026

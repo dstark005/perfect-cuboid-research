@@ -1,0 +1,45 @@
+Wed Dec 16 18:11:57 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+2.17.3
+3182cbd7ec15864136f387b2a77bb3e9841f125384db2b400b6c7a934a1edb8e  CuboidSevenCover.lean
+81a2c5df495c13284f1e41fb4ab87bcec4872aba89337261a41affe4a43ff1e3  CuboidPowerCover.lean
+90392cd1a929f0a1787c223a22fd5c5bc651e7fbea1a00ddead464a51d7c6a21  cuboid_seven_checks.py
+db06ebc144bb89a5d4756ea79c725d06a5c9ca6ded2a253ef709e9ee03be04f8  cuboid_seven_run.sh
+259daaf9760ae1e6e2c460dd5836f2e956ac5aeafa3d5faf7f3fbf4081b895d1  cuboid_cyclic_checks.py
+15ba3a0f5eeb98ec628e8063d80eb88b27a84d52f3ca6235a11b737988eebfb3  cuboid_cyclic_descent.gp
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+info: CuboidSevenCover.lean:198:0: 'Cuboid.SevenCover.common_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSevenCover.lean:199:0: 'Cuboid.SevenCover.rule_out_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSevenCover.lean:200:0: 'Cuboid.SevenCover.triple_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSevenCover.lean:201:0: 'Cuboid.SevenCover.cutoff_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSevenCover.lean:202:0: 'Cuboid.SevenCover.bits21' depends on axioms: [propext, Quot.sound]
+info: CuboidSevenCover.lean:203:0: 'Cuboid.SevenCover.count_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSevenCover.lean:204:0: 'Cuboid.SevenCover.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSevenCover.lean:205:0: 'Cuboid.SevenCover.linked_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSevenCover.lean:206:0: 'Cuboid.SevenCover.recover_rows' depends on axioms: [propext, Quot.sound]
+Build completed successfully (1944 jobs).
+cuboid_seven_checks.py
+admissible odd-prime valuation patterns 1981
+two-face checks {'orders': 196, 'smaller first': 96, 'smaller second': 100, 'lambda two': 127, 'shared points': 196, 'projected identities': 588}
+four-form controls 900 {'pairs': 6920, 'extra 2': 1663, 'full': 6810, 'det comparisons': 1994, 'two': 109, 'three': 1}
+conic witness (42025, 24336, 66361, 17689) square roots [205, 156, 1, 133] H 32462582920
+targeted conics {'indefinite': 185}
+wall=1.17s user=1.12s sys=0.04s rss=52616 KiB
+cuboid_cyclic_checks.py
+identities 2:1 3:1 3:2 5:1 passed, resultants [262144*I, 524288 + 524288*I, -262144] and all parity classes passed
+cyclic checks on twists 5,6,7,13,21,23 {'base points': 10, 'both odd': 190, 'pairs': 516, 'nontrivial cancellation': 326}
+wall=0.98s user=0.93s sys=0.05s rss=65984 KiB
+cuboid_cyclic_descent.gp
+absolute discriminant -10816 class number 1 roots of unity 4
+e,f at 2 [[2, 3]] at 13 [[3, 1], [1, 3]]
+norm-square unit mask 0 local hit 1 tests 2
+norm-square unit mask 2 local hit 0 tests 1792
+norm-square unit mask 4 local hit 0 tests 1792
+norm-square unit mask 6 local hit 1 tests 246
+surviving unit classes [0, 6]
+45G normalized direction at 7 = 4+4i, norm valuation of X = -4
+norm residues for 0,1,2,4 = [6, 1, 5, 3]
+Gaussian descent checks passed
+wall=2.00s user=2.00s sys=0.02s rss=16512 KiB

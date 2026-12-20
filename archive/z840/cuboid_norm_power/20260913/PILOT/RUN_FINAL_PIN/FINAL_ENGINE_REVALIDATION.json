@@ -1,0 +1,50 @@
+{
+  "status": "PASS_FINAL_ENGINE_AGAINST_INDEPENDENT_BIGINT_BYTES",
+  "parameters": {
+    "format_version": 1,
+    "shifts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "E": 8,
+    "D": 16,
+    "target": {
+      "kind": "quadratic",
+      "coefficients": [
+        -2,
+        0,
+        1
+      ]
+    },
+    "target_exponent": 16,
+    "target_discriminant": 8,
+    "lambdas": [
+      "1/3",
+      "1/2",
+      "2/3",
+      "1",
+      "3/2",
+      "2",
+      "3"
+    ],
+    "common_L": 6
+  },
+  "N": 22963,
+  "pairs_expected": 263638203,
+  "fingerprint_modulus": 2305843009213693951,
+  "evaluation_points": [
+    1,
+    2
+  ],
+  "fingerprint_sha256": "a7a092215366e783ebcf33c72a2923ba2bb92cadab71f3a51b7c435d95009f87",
+  "engine_sha256": "05f53c92cd4afe43471e4a52493245779cfd562e4ba1c06a437b1b72ecd13954",
+  "elapsed_seconds": 0.09341628098627552,
+  "scope": "Necessary projection for same-label pure target-power polynomial identities; no odd-edge interval coverage",
+  "earlier_engine_sha256": "30a09c7996eff9d36d823f048e7ed343d3a73f5fd0eaebb73bb38bf65b0d197e"
+}

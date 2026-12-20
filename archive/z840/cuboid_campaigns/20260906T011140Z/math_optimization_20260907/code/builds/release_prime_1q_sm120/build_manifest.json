@@ -1,0 +1,52 @@
+{
+  "status": "COMPILE_PASS_CONTROLS_PENDING",
+  "compile_argv": [
+    "/usr/local/cuda-12.9/bin/nvcc",
+    "-O3",
+    "-std=c++17",
+    "-arch=sm_120",
+    "-Xcompiler",
+    "-pthread",
+    "-DBATCH_LOG2_DEFAULT=22u",
+    "-DCPU_HYBRID_THREADS=8u",
+    "-DCPU_HYBRID_CUTOFF=8192u",
+    "-DEARLY_CPU_DEFAULT=1u",
+    "-DLOOKAHEAD_DEFAULT=0u",
+    "-DOVERLAP_METRICS_DEFAULT=0u",
+    "-DRETAINED_GSPLIT=4u",
+    "-DMAXS_L=128",
+    "-DNT=128",
+    "-DCAPM_D=4096u",
+    "-DNTH=256",
+    "-DGSPLIT=16u",
+    "-DNB2D=128u",
+    "-DDIRECT_M=512u",
+    "-DMATH_PRIME_GATE=1",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/math_optimization_20260907/code/builds/release_prime_1q_sm120/source/campaign_cpu_hybrid.cu",
+    "-o",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/math_optimization_20260907/code/builds/release_prime_1q_sm120/campaign_release_prime_1q_sm120"
+  ],
+  "returncode": 0,
+  "compile_seconds": 10.04443618300138,
+  "binary": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/math_optimization_20260907/code/builds/release_prime_1q_sm120/campaign_release_prime_1q_sm120",
+  "binary_sha256": "fafa3039a9527654039e17b5db6855e942aad08389d18297887127d1bc6090af",
+  "file_sha256": {
+    "campaign_cpu_pool.hpp": "faa56ca80d79a8031fd3010a0b300058507ed87e4d1a93885beb2c24171f0cd9",
+    "factor_label_lookup.hpp": "eaa44301302f417430286180a3fe1e0dfe6552eeca4cb36f2d2757f160c74373",
+    "factor_label_host.hpp": "92c1a73b7580c18c1a7902f83ae30c07ad2e4b48a5600f8a4a98726de17a28da",
+    "factor_label_constants.hpp": "08607afe1fc63f1dcefcacf737c107a9f193020afb3ce8ac3a841fb4a2e43a3d",
+    "campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b",
+    "factor_label_tables.bin": "ab9e2d591a00b566e504069679f4be0938bec2fca8e852d7a7035d768882509a",
+    "campaign_hypotenuse_library.hpp": "c805f9532fac98f647629dbb72f9e32e19bbe2f365010428c02f19c55dde3fb6",
+    "factor_label_tables.o": "f01fc7f2d516865dff73d6fb8ad71cb2580fa18b413633578de1104750120294",
+    "campaign_cpu_hybrid.cu": "50fd013f32fad497533b83e9acbeec1d42e8f67e88e285c6ac81e5f6685f4b89"
+  },
+  "bundle_sha256": "43028de01bf8799e4a5cea70f12e002d4019428e0014c30e0802a6be9d876405",
+  "defines": [
+    "MATH_PRIME_GATE=1"
+  ],
+  "arch": "sm_120",
+  "default_cpu_threads": 8,
+  "default_cpu_cutoff": 8192,
+  "GPU_executed": false
+}

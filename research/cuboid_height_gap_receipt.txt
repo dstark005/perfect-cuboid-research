@@ -1,0 +1,58 @@
+Wed Dec 16 03:03:00 UTC 2026
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+d3996c858a0bc013881ab93b62fab7107233c42ed2a4494e40e4bf8d20874b5b  CuboidHeightGap.lean
+1d5abe12f1d9b39802154d6af787be3a8df6508d59ac0e2982b659328f66e6a3  lakefile.toml
+4bde112aa731c24cc7af42f63cffeeae7eb8f6fcc3e75c6b12e64d0500b35a20  cuboid_height_gap.py
+7c77b13ca3f625741ec1df6ca38465e5c07d1482daa5cf85d1c206b5c1f10fe4  cuboid_height_plus.py
+f246886e3cc8b17d27b5eaa421c0b6c24c2fe26ce68602ee15bdb318304accd3  cuboid_height_depth.gp
+78766658473cf97dd2ca025511679aed2c847db2e2f750bb8a002bd4d36e985d  cuboid_height_node.gp
+69b478140918660cd7cfb654731514c6af93aa550c3db794a9efd17d061225c7  cuboid_height_gap_1000000.txt
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+info: CuboidHeightGap.lean:142:0: 'Cuboid.HeightGap.close_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:143:0: 'Cuboid.HeightGap.large_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:144:0: 'Cuboid.HeightGap.chords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:145:0: 'Cuboid.HeightGap.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:146:0: 'Cuboid.HeightGap.product' depends on axioms: [propext, Quot.sound]
+info: CuboidHeightGap.lean:147:0: 'Cuboid.HeightGap.complementary' depends on axioms: [propext, Quot.sound]
+info: CuboidHeightGap.lean:148:0: 'Cuboid.HeightGap.arch_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:149:0: 'Cuboid.HeightGap.arch_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:150:0: 'Cuboid.HeightGap.arch_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:151:0: 'Cuboid.HeightGap.shift' depends on axioms: [propext, Quot.sound]
+info: CuboidHeightGap.lean:152:0: 'Cuboid.HeightGap.loss_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:153:0: 'Cuboid.HeightGap.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:154:0: 'Cuboid.HeightGap.bound_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:155:0: 'Cuboid.HeightGap.worst_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:156:0: 'Cuboid.HeightGap.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:227:0: 'Cuboid.HeightGap.gap_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:228:0: 'Cuboid.HeightGap.far_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:229:0: 'Cuboid.HeightGap.near_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:230:0: 'Cuboid.HeightGap.pairing_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:231:0: 'Cuboid.HeightGap.rank_one_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:232:0: 'Cuboid.HeightGap.absorb' depends on axioms: [propext, Quot.sound]
+info: CuboidHeightGap.lean:233:0: 'Cuboid.HeightGap.plus_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:257:0: 'Cuboid.HeightGap.endpoint' depends on axioms: [propext]
+info: CuboidHeightGap.lean:258:0: 'Cuboid.HeightGap.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:259:0: 'Cuboid.HeightGap.gap_forces_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:260:0: 'Cuboid.HeightGap.coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:302:0: 'Cuboid.HeightGap.plus_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:303:0: 'Cuboid.HeightGap.plus_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:304:0: 'Cuboid.HeightGap.small_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:305:0: 'Cuboid.HeightGap.second_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:349:0: 'Cuboid.HeightGap.restricted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:350:0: 'Cuboid.HeightGap.coprime_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:371:0: 'Cuboid.HeightGap.node_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:372:0: 'Cuboid.HeightGap.node_dup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:373:0: 'Cuboid.HeightGap.node_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidHeightGap.lean:374:0: 'Cuboid.HeightGap.node_parity' depends on axioms: [propext, Quot.sound]
+Build completed successfully (2313 jobs).
+missing-edge controls 122 max height-entry discrepancy 8.340550472496489e-15
+coprime y to xD 10 nontrivial face gcd 5 both edges even 44
+small/large t Counter({False: 106, True: 6})
+minimum numerical determinant for coprime y 58.43232031765024
+conditional rank-one gcd inequality tested 112
+second-curve oriented tests 48 distinct odd rows 24 max height-entry discrepancy 7.105427357601002e-15
+first-curve depth pairs 660 second-curve depth pairs 396 total multiple checks 8448
+nodal model, J up to 40 local tests 2109 orders odd / twice odd / divisible by four [681, 681, 747]

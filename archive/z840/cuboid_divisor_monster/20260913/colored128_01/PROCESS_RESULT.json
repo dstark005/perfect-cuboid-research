@@ -1,0 +1,156 @@
+{
+  "candidate": false,
+  "command": [
+    "taskset",
+    "-c",
+    "8-13,22-27,36-43",
+    "/home/researcher/cuboid_divisor_monster/20260913/colored_bin/colored_hunt",
+    "3:3,5:3,7:1,11:1,13:1,17:1,19:1,23:1,29:1,31:1,37:1,41:1,43:1,47:1,53:1,59:1,61:1,67:1,71:1,73:1,79:1,83:1,89:1,97:1",
+    "65536",
+    "3",
+    "20",
+    "600",
+    "/home/researcher/cuboid_divisor_monster/20260913/colored128_01/colored"
+  ],
+  "elapsed_seconds": 28.174522399902344,
+  "pins": {
+    "colored_hunt": "ce9fd3c4b0fbbe1ea146bc730b38ad21672c1f50b310c3c7cb9ab2a7e92a8419",
+    "colored_hunt.cpp": "81154c759b318c960cbbb309b43f500d0ee3b7d7bae31219f9ca3268a3ca7482"
+  },
+  "result": {
+    "best": {
+      "bits_display": 50.4403,
+      "c": "642786799677361240617414447265388426276",
+      "d_c": "50358917046255091155120202017979640625",
+      "d_y": "56433112077933025469385917482782674739",
+      "d_z": "96290488411294046775555761784751910975",
+      "delta": "270459493447124202785830115226588408169763056892484861598712448",
+      "round": 1,
+      "target_square": "413174869839464128705091482718909491603591887747944990449224635545251887228176",
+      "y": "567852952585018712604541313893969373568",
+      "z": "301194113621001711911344897613450566700"
+    },
+    "coverage": "sampled cross-color balanced divisor products only; NOT whole edge",
+    "elapsed_seconds": 28.1187,
+    "labels_per_color": 65536,
+    "partitions_completed": 3,
+    "partitions_requested": 3,
+    "rounds": [
+      {
+        "attempts": [
+          4092646,
+          2136801,
+          2096789
+        ],
+        "owners": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0
+        ],
+        "round": 0,
+        "targets_completed": 65536,
+        "walk_steps": 4103890253
+      },
+      {
+        "attempts": [
+          4240941,
+          2074106,
+          2098511
+        ],
+        "owners": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0
+        ],
+        "round": 1,
+        "targets_completed": 65536,
+        "walk_steps": 4083276512
+      },
+      {
+        "attempts": [
+          4206695,
+          2112381,
+          2249240
+        ],
+        "owners": [
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0
+        ],
+        "round": 2,
+        "targets_completed": 65536,
+        "walk_steps": 4098660886
+      }
+    ],
+    "status": "COMPLETE_SUBSET",
+    "targets_completed": 196608,
+    "threads": 20,
+    "walk_steps": 12285827651,
+    "x": "259376395943870822784723991574822557875"
+  },
+  "returncode": 0,
+  "timed_out": false
+}

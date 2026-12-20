@@ -1,0 +1,7 @@
+	linux-vdso.so.1 (0x0000719cd7b4c000)
+	libgmp.so.10 => /lib/x86_64-linux-gnu/libgmp.so.10 (0x0000719cd7a9a000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x0000719cd7800000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x0000719cd77d2000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x0000719cd7400000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x0000719cd76e9000)
+	/lib64/ld-linux-x86-64.so.2 (0x0000719cd7b4e000)

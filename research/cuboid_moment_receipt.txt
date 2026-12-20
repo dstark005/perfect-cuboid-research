@@ -1,0 +1,38 @@
+Wed Dec 16 20:15:49 UTC 2026
+localhost.localdomain
+Python 3.12.14
+2.17.3
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+0a7256edaa29525f03ebf1d481d69bb66ec7c414702073bdf4515163703736a7  CuboidMomentCover.lean
+dee9d189dc4fb123592ad99c643c0a707f3b78b0538416edacd5269917b61d80  CuboidShiftDet.lean
+3182cbd7ec15864136f387b2a77bb3e9841f125384db2b400b6c7a934a1edb8e  CuboidSevenCover.lean
+f575496b98af1a3d1d830f91861e21e3bcd0d091bd132ad905b30c2909a45f23  cuboid_moment_checks.py
+88608710df4352be47a54dcf57f2a84550f6966182685024ed0848839115e36d  cuboid_moment_run.sh
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+info: CuboidMomentCover.lean:342:0: 'Cuboid.MomentCover.no_cluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMomentCover.lean:343:0: 'Cuboid.MomentCover.shift_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMomentCover.lean:344:0: 'Cuboid.MomentCover.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMomentCover.lean:345:0: 'Cuboid.MomentCover.hard_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMomentCover.lean:346:0: 'Cuboid.MomentCover.triple_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidMomentCover.lean:347:0: 'Cuboid.MomentCover.either_label' depends on axioms: [propext]
+info: CuboidMomentCover.lean:348:0: 'Cuboid.MomentCover.shared_height' depends on axioms: [propext]
+info: CuboidMomentCover.lean:349:0: 'Cuboid.MomentCover.all_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidShiftDet.lean:142:0: 'Cuboid.ShiftDet.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidShiftDet.lean:143:0: 'Cuboid.ShiftDet.divisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidShiftDet.lean:144:0: 'Cuboid.ShiftDet.det_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidShiftDet.lean:145:0: 'Cuboid.ShiftDet.det_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidShiftDet.lean:146:0: 'Cuboid.ShiftDet.content_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidShiftDet.lean:147:0: 'Cuboid.ShiftDet.leading_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidShiftDet.lean:148:0: 'Cuboid.ShiftDet.scale_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidShiftDet.lean:149:0: 'Cuboid.ShiftDet.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidShiftDet.lean:150:0: 'Cuboid.ShiftDet.tower_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1988 jobs).
+exponent and constant checks passed
+prior quartic field norm by absolute resultant and inert-prime prerequisites passed
+archived two-face rows {'short edge parameter': 79, 'short shared parameter': 19, 'also small shared label': 10}
+rescaled shift test 187 tuples 1492 keys, maximum fiber 2
+manufactured modular tests {'moments': 2880, 'nonzero determinants': 48}
+singular determinants, resultant 3154176 gcd groups 12 large groups 4
+degree-14 fixed divisor stress passed for four 210-point sets
+all moment-cover checks passed
+wall=3.23s user=3.30s sys=0.13s rss=68404 KiB

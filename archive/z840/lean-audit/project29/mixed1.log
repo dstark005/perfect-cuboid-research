@@ -1,0 +1,37 @@
+allocations {4: 2374, 3: 2374, None: 238} rows 2374 target curves 65925
+descent seconds 4.776
+pure histogram {0: 2807, 1: 9715, 2: 16671, 3: 16867, 4: 12305, 5: 5626, 6: 1571, 7: 316, 8: 42, 9: 4, 10: 1}
+at start 0 allocations open 2312 labels open 1110
+stage 1 tried 1156 GP entries 1156 allocations open 1378 labels open 661 elapsed 5.77
+Traceback (most recent call last):
+  File "/home/researcher/.cache/cuboid-lean-audit/project29/cuboid_mixed_run.py", line 107, in <module>
+    if __name__=='__main__':classify()
+                            ^^^^^^^^^^
+  File "/home/researcher/.cache/cuboid-lean-audit/project29/cuboid_mixed_run.py", line 96, in classify
+    for sub in pool.map(gp_call,[todo[j:j+8] for j in range(0,len(todo),8)]):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/miniforge3/envs/sage106/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/miniforge3/envs/sage106/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/miniforge3/envs/sage106/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/miniforge3/envs/sage106/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/researcher/miniforge3/envs/sage106/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/researcher/.cache/cuboid-lean-audit/project29/cuboid_mixed_run.py", line 51, in gp_call
+    if any('Warning: new' not in l for l in p.stderr.splitlines() if l.strip()):raise ValueError(p.stderr[:800])
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError:   ***   Warning: new maximum stack size = 536870912 (512.000 Mbytes).
+  ***   Warning: new stack size = 33554432 (32.000 Mbytes).
+  ***   at top-level: test(1188384631638586305,9639958539736634505)
+  ***                 ^---------------------------------------------
+  ***   in function test: ...it([0,-a-b,0,a*b,0])),R);setrand(1+a+2*b);R=el
+  ***                                                 ^---------------------
+  *** setrand: domain error in setrand: n != getrand()
+

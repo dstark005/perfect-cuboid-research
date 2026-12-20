@@ -1,0 +1,36 @@
+0023 structural fact — E0 (lift V4 diagonal) IS isomorphic to E_PQ (third
+quotient of H per C12).  VERIFIED by four mutually independent exact checks.
+
+Curves (all genus 1):
+  E0   : W^2 = (X^2+a)(X-e)(X-ep),  a=353085440000, e=4737440, ep=644960.
+         = the "diagonal" V4 subfield Q(X, sqrt(f*R)) of the lift curve C''.
+  E_PQ : v^2 = 336400v^4+843524v^3+751848v^2+843524v+336400 (C12/0013 third
+         elliptic quotient of the bielliptic genus-3 curve H).
+
+1. a_p agreement (quartic F_p point counts, model-independent):
+   a_p(E0) == a_p(E_PQ) at ALL good primes (p = 11,13,17,19,23,31,37,41,43,47,
+   53,59,61,67,71,73,79,83,89,97 — 20/20).  Disagreement ONLY at bad primes
+   {2,3,5,7,29}.  By Hasse-Weil this is an isogeny certificate.
+2. j-invariant (valid PARI ellfromeqn Weierstrass models, transcribed verbatim):
+   j(E_PQ) = j(E0) = 313309705912559/38768430845025  (exact, equal).
+   => E0 ~ E_PQ over Qbar (isomorphic).
+3. conductor (valid ellfromeqn models): conductor(E_PQ) = conductor(E0) = 68880.
+   => consistent with Q-isomorphism.
+4. torsion + rank: tors(E_PQ) = tors(E0) = Z/2;  rank(E_PQ) = rank(E0) = 2
+   (rank 2 proven by PARI ellrank on E0 in the original 0023; Sage rank_bound
+   = 2 on the valid E_PQ model).
+VERDICT: E0 is Q-isomorphic to E_PQ.  The lift-curve V4 diagonal IS the third
+bielliptic quotient — a strong cross-verification of the whole Track-F
+structure (C12) from an independent construction.
+
+--- ERROR LOG (kept per charter: a false retraction that was itself retracted) ---
+Mid-session I "retracted" the E0~E_PQ claim, citing conductor(E0) !=
+conductor(E_PQ) (33 digits vs 22 digits).  That check was WRONG: it used an
+invalid quartic->Weierstrass transform (the recipe EllipticCurve([0,c2,0,c1,c0])
+applied to NON-MONIC quartics WITH an x^3 term), producing garbage 33/22-digit
+conductors.  A second invalid variant (a manual cubic-removing shift) gave 80/91
+digits — also garbage.  The valid method is PARI ellfromeqn (or Sage
+EllipticCurve_from_quartic), which gives conductor 68880 for BOTH.  The false
+retraction is RETRACTED; the original claim stands, now VERIFIED.  This is the
+same error class as the 0021 a2/a4 sign-flip: an invalid model that looks like
+a real computation.

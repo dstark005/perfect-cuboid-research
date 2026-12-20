@@ -1,0 +1,1 @@
+f=fileopen("/home/researcher/nmsearch/frank/f_10.txt","w");forstep(s=53,57,2,forstep(r=1,s-1,2,if(gcd(r,s)==1,A=s^2+r^2;C=s^2-r^2;B=r*s;E=ellfromeqn(y^2-(A^2*B^2*x^4+C^4*x^2-4*C^4));E=ellinit(E);E=ellminimalmodel(E);v=ellrank(E);t=elltors(E)[1];filewrite(f,Str(r," ",s," ",v[1]," ",v[2]," ",t)))));fileclose(f);quit

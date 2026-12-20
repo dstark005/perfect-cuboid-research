@@ -1,0 +1,86 @@
+{"m": 15, "n": 8, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.8}
+{"m": 15, "n": 8, "curve": "Q", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.7}
+{"m": 17, "n": 16, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 17, "n": 16, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 22, "n": 1, "curve": "P", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.7}
+{"m": 22, "n": 1, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 22, "n": 13, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 22, "n": 13, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 23, "n": 22, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 23, "n": 22, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 24, "n": 17, "curve": "P", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.6}
+{"m": 24, "n": 17, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 25, "n": 4, "curve": "P", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.8}
+{"m": 25, "n": 4, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 25, "n": 14, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 25, "n": 14, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 26, "n": 25, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 26, "n": 25, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 27, "n": 22, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+Unable to compute the rank with certainty (lower bound=0).
+This could be because Sha(E/Q)[2] is nontrivial.
+Try calling something like two_descent(second_limit=13) on the
+curve then trying this command again.  You could also try rank
+with only_use_mwrank=False.
+{"m": 27, "n": 22, "curve": "Q", "status": "error", "secs": 0.3}
+{"m": 28, "n": 27, "curve": "P", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.7}
+{"m": 28, "n": 27, "curve": "Q", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.7}
+{"m": 29, "n": 18, "curve": "P", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.7}
+{"m": 29, "n": 18, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 29, "n": 24, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.6}
+{"m": 29, "n": 24, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 32, "n": 15, "curve": "P", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.7}
+{"m": 32, "n": 15, "curve": "Q", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.6}
+{"m": 32, "n": 25, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 32, "n": 25, "curve": "Q", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.6}
+{"m": 34, "n": 11, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 34, "n": 11, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.6}
+{"m": 34, "n": 15, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 34, "n": 15, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 34, "n": 21, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 34, "n": 21, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 35, "n": 2, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+Unable to compute the rank with certainty (lower bound=0).
+This could be because Sha(E/Q)[2] is nontrivial.
+Try calling something like two_descent(second_limit=13) on the
+curve then trying this command again.  You could also try rank
+with only_use_mwrank=False.
+{"m": 35, "n": 2, "curve": "Q", "status": "error", "secs": 0.2}
+{"m": 35, "n": 4, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.7}
+{"m": 35, "n": 4, "curve": "Q", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.6}
+{"m": 35, "n": 22, "curve": "P", "status": "certified", "rank": 3, "index_of_input": 1, "secs": 1.0}
+{"m": 35, "n": 22, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.6}
+{"m": 36, "n": 17, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 36, "n": 17, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 37, "n": 28, "curve": "P", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.7}
+{"m": 37, "n": 28, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 38, "n": 23, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.6}
+{"m": 38, "n": 23, "curve": "Q", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 1.1}
+{"m": 38, "n": 27, "curve": "P", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.7}
+{"m": 38, "n": 27, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 39, "n": 20, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.7}
+{"m": 39, "n": 20, "curve": "Q", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.6}
+{"m": 39, "n": 28, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.6}
+{"m": 39, "n": 28, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.4}
+{"m": 40, "n": 1, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+Unable to compute the rank with certainty (lower bound=1).
+This could be because Sha(E/Q)[2] is nontrivial.
+Try calling something like two_descent(second_limit=13) on the
+curve then trying this command again.  You could also try rank
+with only_use_mwrank=False.
+{"m": 40, "n": 1, "curve": "Q", "status": "error", "secs": 0.9}
+{"m": 40, "n": 11, "curve": "P", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.8}
+{"m": 40, "n": 11, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.6}
+{"m": 41, "n": 18, "curve": "P", "status": "certified", "rank": 3, "index_of_input": 1, "secs": 1.2}
+{"m": 41, "n": 18, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 4.3}
+{"m": 42, "n": 13, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 42, "n": 13, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.6}
+{"m": 42, "n": 29, "curve": "P", "status": "certified", "rank": 2, "index_of_input": 1, "secs": 0.9}
+Unable to compute the rank with certainty (lower bound=1).
+This could be because Sha(E/Q)[2] is nontrivial.
+Try calling something like two_descent(second_limit=13) on the
+curve then trying this command again.  You could also try rank
+with only_use_mwrank=False.
+{"m": 42, "n": 29, "curve": "Q", "status": "error", "secs": 0.9}
+{"m": 43, "n": 8, "curve": "P", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}
+{"m": 43, "n": 8, "curve": "Q", "status": "certified", "rank": 1, "index_of_input": 1, "secs": 0.5}

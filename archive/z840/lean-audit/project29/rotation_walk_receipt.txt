@@ -1,0 +1,34 @@
+Z840 four-coordinate rotation checks
+Tue Dec 15 21:17:37 UTC 2026
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+8fd792f129d0c8d6d6803f15e0b66c5ffbfcf215b2bb4ee99f4e8a26edb30fa9  CuboidRotationWalk.lean
+6b1a12ea59c5a8701206b9d24d1c38c98cac582ea53cb398ceaca65ebd0a77f7  cuboid_rotation_walk.py
+3334f439fcba127741608a33361611fd887cc30f5e2db3aa1af90f931a3bf458  lakefile.toml
+info: CuboidRotationWalk.lean:172:0: 'Cuboid.RotationWalk.distance_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:173:0: 'Cuboid.RotationWalk.unchosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:174:0: 'Cuboid.RotationWalk.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:175:0: 'Cuboid.RotationWalk.overlap_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:176:0: 'Cuboid.RotationWalk.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:177:0: 'Cuboid.RotationWalk.square_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:178:0: 'Cuboid.RotationWalk.disjoint_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:179:0: 'Cuboid.RotationWalk.must_revisit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:180:0: 'Cuboid.RotationWalk.no_two_step_bypass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:228:0: 'Cuboid.RotationWalk.three_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:229:0: 'Cuboid.RotationWalk.four_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:273:0: 'Cuboid.RotationWalk.dot_pair' depends on axioms: [propext, Quot.sound]
+info: CuboidRotationWalk.lean:274:0: 'Cuboid.RotationWalk.pair_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:275:0: 'Cuboid.RotationWalk.elliptic_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:276:0: 'Cuboid.RotationWalk.exchange_sextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:277:0: 'Cuboid.RotationWalk.disjoint_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:310:0: 'Cuboid.RotationWalk.denominator_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:311:0: 'Cuboid.RotationWalk.paired_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidRotationWalk.lean:312:0: 'Cuboid.RotationWalk.next_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2286 jobs).
+python cuboid_rotation_walk.py 100000 4
+longest initial edge 100000 reduced depth 4
+edges (44, 117, 240) N 73225 B [2929, 5, 5, 1] Q [2929, 1, 1, 1] D lower bound 271
+edges (140, 480, 693) N 730249 B [29, 169, 149, 1] Q [29, 169, 149, 1] D lower bound 26406191184
+edges (1008, 1100, 1155) N 3560089 B [181, 13, 89, 17] Q [181, 13, 89, 17] D lower bound 524712294437448160463553273539522990355480997868193496115510950589738291117029176855498547443816074
+initial primitive bricks 65 number of nonsquare factors [(1, 7), (2, 5), (3, 39), (4, 14)]
+[('degenerate endpoints', 7), ('increasing steps', 10106), ('quartic checks', 30381), ('reciprocal agreement', 10185), ('steps', 10127)] unchanged class 0

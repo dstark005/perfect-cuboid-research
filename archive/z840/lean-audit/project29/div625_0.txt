@@ -1,0 +1,4 @@
+root limit 625 cutoff 0 groups 79 threads 40
+leg products 58151 CRT visits 0 factorizations 116302 eligible divisors 9767358
+cosine squares 1355 reduced 704 with square complement 0
+seconds 0.0802249

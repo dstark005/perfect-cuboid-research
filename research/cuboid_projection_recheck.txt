@@ -1,0 +1,20 @@
+Simon descent base 1 alternative coefficient -194*w + 336 rank (1, 1)
+Simon descent base -3 alternative coefficient -42*w - 72 rank (1, 1)
+disc -1043677052928 norm kernel dim 5
+place 0 image basis ['x + 2'] remaining dimension 4
+place 2 image basis [4, 7, 12] remaining dimension 2
+Jacobian rank at most one
+disc -146767085568 norm kernel dim 8
+place 0 image basis [-1] remaining dimension 7
+place 2 image basis [1, 4, 7, 9] remaining dimension 3
+Jacobian rank at most one
+disc -329463749350954893312 norm kernel dim 7
+place 0 image basis [4] remaining dimension 6
+place 2 image basis [1, 4, 'x^2 - 24*x + 72'] remaining dimension 3
+place 3 image basis ['x^2 - 24*x + 72'] remaining dimension 3
+place 11 image basis [3, 5] remaining dimension 2
+Jacobian rank at most one
+tangent p 7 order 30 additional multiples [4, 5, 7] direction (0, 3)
+tangent p 11 order 34 additional multiples [4, 5, 7] direction (5, 6)
+tangent p 7 order 24 additional multiples [5, 7, 8] direction (5, 1)
+tangent p 5 order 38 additional multiples [3, 4, 5] direction (2, 4)

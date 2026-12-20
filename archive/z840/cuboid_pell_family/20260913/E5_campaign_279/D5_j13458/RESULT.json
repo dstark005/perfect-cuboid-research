@@ -1,0 +1,72 @@
+{
+  "status": "COMPLETE_BOUNDED_FAMILY_SEARCH",
+  "error": null,
+  "parameters": {
+    "D": 5,
+    "E": 5,
+    "indices": [
+      1,
+      3,
+      4,
+      5,
+      8
+    ],
+    "unit": [
+      9,
+      4
+    ],
+    "lambdas": [
+      "1/3",
+      "1/2",
+      "2/3",
+      "1",
+      "3/2",
+      "2",
+      "3"
+    ],
+    "common_L": 6,
+    "even_K_only": true,
+    "formal_primitive_only": false
+  },
+  "stats": {
+    "partner_polynomials": 103337,
+    "all_pair_slots": 5339216116,
+    "pairs_joined": 5339216116,
+    "constant_identities": 0,
+    "modular_collisions": 0
+  },
+  "matches": [],
+  "fingerprint_modulus": "2305843009213693951",
+  "fingerprint_exponents": [
+    9,
+    10
+  ],
+  "fingerprint_sha256": "c05e44201a9b3d73d3951caccee5e9cf5729bff7cda9ec4353719b73b2726d02",
+  "native_result": {
+    "status": "COMPLETE_MODULAR_NECESSITY_SCAN",
+    "complete": true,
+    "modulus": 2305843009213693951,
+    "N": 103337,
+    "threads": 11,
+    "capacity": 100000,
+    "pairs_expected": 5339216116,
+    "pairs_visited": 5339216116,
+    "lookup_hit_pairs": 0,
+    "collisions_seen": 0,
+    "candidates_stored": 0,
+    "overflow": false,
+    "counts_complete": true,
+    "read_seconds": 0.00871339,
+    "setup_seconds": 0.00330018,
+    "scan_seconds": 10.4708,
+    "seconds": 10.4865,
+    "scope": "fingerprint necessity only; every collision requires full polynomial verification; incomplete counts confer no coverage",
+    "candidates": []
+  },
+  "native_sha256": "dd9d7adcfbe8414b2166e14a2ce7cee55c020d9609d4028c6209d3114946725c",
+  "source_sha256": "27d97a4b6b7b72e05b18d7bdeeab8d43f226eecfdbf64f64bc9efa291792b9a8",
+  "exact_verifier_sha256": "0f98dca042826ffd91c5bb8147ff8335d744ba43abe9a502213867e9cabb02d5",
+  "elapsed_seconds": 10.983785392250866,
+  "scope": "All distinct three-label constant-defect identities in the stated even-allocation/rational-multiplier chart; not isolated zeros or all Pell families",
+  "zero_fingerprint_collisions_proves_no_constant_identity": true
+}

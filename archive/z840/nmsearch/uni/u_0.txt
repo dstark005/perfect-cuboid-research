@@ -1,0 +1,10 @@
+moduli scanned: 3 (s in [3,6]), |k|<=3
+point pairs generated: 21
+
+(LINK* holds?, ord(P_b+P_c))  ->  count      [ord 0 = infinite order]
+   (False, 0): 18
+   (False, 1): 3
+
+pairs satisfying (LINK*): 0
+   of those with ord(P_b+P_c)=4: 0
+   VIOLATIONS of (U) (LINK* holds but ord != 4): 0

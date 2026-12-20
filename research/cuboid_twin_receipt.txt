@@ -1,0 +1,60 @@
+Wed Dec 16 00:43:13 UTC 2026
+                  GP/PARI CALCULATOR Version 2.17.3 (released)
+             amd64 running linux (x86-64/GMP kernel) 64-bit version
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+31eaabea5e11a650cd8e443361f9cfbcfdb5d2682ea9eef3ef90b3e8b87cbabb  CuboidTwinRanks.lean
+2e63c8a141f423deb698b556a34bda8fe62a48584b489a44b7dc9404c218f500  lakefile.toml
+af913f0213b1f43e708422ca7974f660717ada464a4e1b35f5fa377fea821791  cuboid_twin_ranks.py
+a20b3b57df88687cea9c5e54ae25e41bfdbab0f4c1b3370872e348c9d0433697  cuboid_twin_controls.py
+cb87b0df94bdbfd0221c2295eb24bb2a8b56c91c702de9e7b6fb276b11c3b886  cuboid_twin_join.py
+c442e060503bbd12674b7efa6d3a28744f0b5875e6294a42a075a4e8bd5bd418  cuboid_twin_ranks_100000.txt
+69c99dfc089ac114b8ee29e1a4513064b251f1c7779a7f8a5a36792b8816ea3d  cuboid_twin_controls_500000.txt
+4f01c42f3004842bf714692256ade8593dbad9023fe67b64d3983a210cb59848  cuboid_joint_ranks_100000.txt
+e6e79351eaf72769e1bc0d542bd30a6bb650f8a7a3c79c3b7da4e5ab64a48c59  cuboid_row_ranks_10000.txt
+9001ebc8a69f03ce9586a4728f986b509b7e2a62c591c987c41e5cc83e839164  cuboid_joint_join.py
+info: CuboidTwinRanks.lean:218:0: 'Cuboid.TwinRanks.flat_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:219:0: 'Cuboid.TwinRanks.flip_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:220:0: 'Cuboid.TwinRanks.cube_needed' depends on axioms: [propext, Quot.sound]
+info: CuboidTwinRanks.lean:234:0: 'Cuboid.TwinRanks.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:235:0: 'Cuboid.TwinRanks.fourth_power_needed' depends on axioms: [propext, Quot.sound]
+info: CuboidTwinRanks.lean:236:0: 'Cuboid.TwinRanks.crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:237:0: 'Cuboid.TwinRanks.half_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:238:0: 'Cuboid.TwinRanks.odd_body' depends on axioms: [propext, Quot.sound]
+info: CuboidTwinRanks.lean:239:0: 'Cuboid.TwinRanks.forced_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:240:0: 'Cuboid.TwinRanks.class_sum' depends on axioms: [propext]
+info: CuboidTwinRanks.lean:241:0: 'Cuboid.TwinRanks.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:242:0: 'Cuboid.TwinRanks.paired_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:243:0: 'Cuboid.TwinRanks.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:244:0: 'Cuboid.TwinRanks.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:245:0: 'Cuboid.TwinRanks.swapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:246:0: 'Cuboid.TwinRanks.area_triangle' depends on axioms: [propext]
+info: CuboidTwinRanks.lean:247:0: 'Cuboid.TwinRanks.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:248:0: 'Cuboid.TwinRanks.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:249:0: 'Cuboid.TwinRanks.shifted_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:250:0: 'Cuboid.TwinRanks.half_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:251:0: 'Cuboid.TwinRanks.half_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:252:0: 'Cuboid.TwinRanks.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidTwinRanks.lean:253:0: 'Cuboid.TwinRanks.nonsingular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2309 jobs).
+new curves 4497 workers 24 rank seconds 15.1462
+B <= 10000 previously remaining 388 E1 upper [(1, 115), (2, 174), (3, 92), (4, 6), (5, 1)]
+excluded extra 115 remaining 273 proven lower ranks >=2,2,1 70 first [(84, 205, 2, 2, 2, 2, 2, 2), (161, 289, 2, 2, 2, 2, 1, 1), (217, 505, 3, 3, 2, 2, 1, 3), (165, 557, 3, 3, 2, 2, 1, 1), (240, 601, 3, 3, 2, 2, 2, 2)]
+raw 3353896 patterns / compatible / first face / hits (13, 35, 0, [])
+B <= 100000 previously remaining 4885 E1 upper [(1, 1317), (2, 2332), (3, 1091), (4, 141), (5, 4)]
+excluded extra 1317 remaining 3568 proven lower ranks >=2,2,1 391 first [(84, 205, 2, 2, 2, 2, 2, 2), (161, 289, 2, 2, 2, 2, 1, 1), (217, 505, 3, 3, 2, 2, 1, 3), (165, 557, 3, 3, 2, 2, 1, 1), (240, 601, 3, 3, 2, 2, 2, 2)]
+raw 7564113616 patterns / compatible / first face / hits (1940, 4570, 0, [])
+total seconds 15.2224
+first-curve opposite pairs 98 half points 196 minimum numerical determinant 12.108405664716807
+upper rank >= 2 98 lower rank >= 2 87
+independent pair-lcm count 4570 first rejected stage counts [(0, 1545), (1, 645), (2, 1749), (3, 580), (5, 13), (7, 38)]
+parity alone 1177 three nonsquare scales 4132 of which all upper ranks below 3 1189
+all three detected by full powers or nonsquare scales 4527 of which all upper ranks below 3 1293
+after scale primes 3025
+after body primes 2380
+after parity 631
+after three exact classes 51
+after cosine nonsquare 51
+after body reduction subgroups 38
+after all reduction subgroups 38
+square denominators 100 surviving labels 19 distinct B 15
+remaining square-denominator rows [(161, 289), (1320, 3721), (5280, 5329), (6240, 7921), (12319, 12769), (4896, 21025), (19873, 21025), (17160, 29929), (19199, 37249), (31920, 37249), (43680, 54289), (50160, 58081), (64001, 66049), (62839, 72361), (73920, 78961), (31679, 83521), (77280, 83521), (56033, 93025), (74256, 93025)]

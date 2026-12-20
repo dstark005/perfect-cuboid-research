@@ -1,0 +1,7 @@
+unshared 41 3 (5, 2, 5, 2, 1, 4) delta 50 linear coefficient 0 norm bits 2896
+unshared 73 7 (3, 2, 1, 0, 0, 3) delta 6 linear coefficient 0 norm bits 367
+unshared resultant controls {'checked': 11, 'zero entry': 3, 'needed third polynomial': 0}
+two-row resultants with a local root, one per prime 31 including primes 5 mod 8 18
+shared resultant controls {'checked': 270, 'zero coefficient': 90, 'nonreal quotient': 180}
+prior individual labels by first rank upper bound [(2, 2332), (3, 1091), (4, 141), (5, 4)]
+saved three-nonunit-scale join {'input': 4570, 'unequal test alone': 1578, 'previous survivors': 38, 'new eliminations': 0, 'still open before body': 38}

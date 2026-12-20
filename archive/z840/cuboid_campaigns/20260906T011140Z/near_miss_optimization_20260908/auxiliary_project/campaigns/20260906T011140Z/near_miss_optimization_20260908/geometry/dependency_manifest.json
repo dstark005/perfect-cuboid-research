@@ -1,0 +1,28 @@
+{
+  "runtime": [
+    "Python3.11+",
+    "SymPy",
+    "Linux x86-64 C++17 runtime compatible with supplied g++13.3 binary, or rebuild"
+  ],
+  "CUDA_required": false,
+  "GMP_required": false,
+  "project_files": [
+    "data/trackB/live_fibers.txt",
+    "code/kroute/capped.sh",
+    "venv/bin/python"
+  ],
+  "build_only": [
+    "g++ with C++17",
+    "code/radical_lattice_native.cpp",
+    "code/gpu_lattice_port.cu (CPU comparator extracted; no CUDA execution)"
+  ],
+  "review_only": [
+    "research/orders_20260907/geometry/full_image_lattice.py",
+    "code/existence_character_sieve.py",
+    "code/speedup_syndrome.py",
+    "code/radical_lattice_matched.py"
+  ],
+  "coordination_lock": "/tmp/cuboid-nearmiss-impl-20260908-cpu.lock",
+  "default_prime_power_lift": "off",
+  "automatically_starts_jobs": false
+}

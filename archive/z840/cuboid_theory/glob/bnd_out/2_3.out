@@ -1,0 +1,10 @@
+
+##### JOINT (M,h) layer at t = 2/3, u = 60/169, a0 = -7/13, S = [2, 3, 5, 7, 13, 17], shadows: [(1, 1), (1, -1), (2, 30), (2, -30)]
+  JOINT RESULT t=2/3 shadow (1, 1): survivors (w_M, w_h) = [(1, 78), (1, 65)]  (bad chain [(2, 4096, 1024), (3, 1024, 512), (5, 512, 128), (7, 128, 32), (13, 32, 4), (17, 4, 2)]; good killers [])
+  JOINT RESULT t=2/3 shadow (1, -1): survivors (w_M, w_h) = [(1, 13), (1, 390)]  (bad chain [(2, 4096, 1024), (3, 1024, 512), (5, 512, 128), (7, 128, 32), (13, 32, 4), (17, 4, 2)]; good killers [])
+  JOINT RESULT t=2/3 shadow (2, 30): survivors (w_M, w_h) = [(13, 13), (390, 195)]  (bad chain [(2, 4096, 512), (3, 512, 256), (5, 256, 64), (7, 64, 16), (13, 16, 8), (17, 8, 2)]; good killers [])
+  JOINT RESULT t=2/3 shadow (2, -30): survivors (w_M, w_h) = [(13, 13), (390, 195)]  (bad chain [(2, 4096, 512), (3, 512, 256), (5, 256, 64), (7, 64, 16), (13, 16, 8), (17, 8, 2)]; good killers [])
+  BOUNDARY t=2/3 shadow (1, 1): 2 joint survivors [(1, 78), (1, 65)] ok
+  BOUNDARY t=2/3 shadow (1, -1): 2 joint survivors [(1, 13), (1, 390)] ok
+  BOUNDARY t=2/3 shadow (2, 30): 2 joint survivors [(13, 13), (390, 195)] ok
+  BOUNDARY t=2/3 shadow (2, -30): 2 joint survivors [(13, 13), (390, 195)] ok

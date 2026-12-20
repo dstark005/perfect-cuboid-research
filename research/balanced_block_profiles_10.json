@@ -1,0 +1,516 @@
+{
+  "counts": {
+    "1": {
+      "profiles": 1,
+      "size_cutoff_found": 1,
+      "excluded_by_size_when_T_is_1": 1,
+      "excluded_using_coordinate_sizes_when_T_is_1": 1
+    },
+    "2": {
+      "profiles": 3,
+      "size_cutoff_found": 3,
+      "excluded_by_size_when_T_is_1": 3,
+      "excluded_using_coordinate_sizes_when_T_is_1": 3
+    },
+    "3": {
+      "profiles": 5,
+      "size_cutoff_found": 5,
+      "excluded_by_size_when_T_is_1": 5,
+      "excluded_using_coordinate_sizes_when_T_is_1": 5
+    },
+    "4": {
+      "profiles": 10,
+      "size_cutoff_absent": 2,
+      "additionally_excluded_by_directions_when_T_is_1": 1,
+      "size_cutoff_found": 8,
+      "excluded_by_size_when_T_is_1": 6,
+      "excluded_using_coordinate_sizes_when_T_is_1": 8
+    },
+    "5": {
+      "profiles": 15,
+      "size_cutoff_absent": 9,
+      "additionally_excluded_by_directions_when_T_is_1": 2,
+      "size_cutoff_found": 6,
+      "excluded_by_size_when_T_is_1": 5,
+      "excluded_using_coordinate_sizes_when_T_is_1": 6
+    },
+    "6": {
+      "profiles": 27,
+      "size_cutoff_absent": 21,
+      "additionally_excluded_by_directions_when_T_is_1": 5,
+      "size_cutoff_found": 6,
+      "excluded_by_size_when_T_is_1": 5,
+      "excluded_using_coordinate_sizes_when_T_is_1": 6
+    },
+    "7": {
+      "profiles": 38,
+      "size_cutoff_absent": 33,
+      "additionally_excluded_by_directions_when_T_is_1": 7,
+      "size_cutoff_found": 5,
+      "excluded_by_size_when_T_is_1": 4,
+      "excluded_using_coordinate_sizes_when_T_is_1": 5
+    },
+    "8": {
+      "profiles": 60,
+      "size_cutoff_absent": 56,
+      "additionally_excluded_by_directions_when_T_is_1": 11,
+      "size_cutoff_found": 4,
+      "excluded_by_size_when_T_is_1": 3,
+      "excluded_using_coordinate_sizes_when_T_is_1": 4
+    },
+    "9": {
+      "profiles": 84,
+      "size_cutoff_absent": 81,
+      "additionally_excluded_by_directions_when_T_is_1": 14,
+      "size_cutoff_found": 3,
+      "excluded_by_size_when_T_is_1": 2,
+      "excluded_using_coordinate_sizes_when_T_is_1": 3
+    },
+    "10": {
+      "profiles": 122,
+      "size_cutoff_absent": 120,
+      "additionally_excluded_by_directions_when_T_is_1": 17,
+      "size_cutoff_found": 2,
+      "excluded_by_size_when_T_is_1": 2,
+      "excluded_using_coordinate_sizes_when_T_is_1": 2
+    }
+  },
+  "first_profile_without_cutoff": {
+    "4": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "5": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "6": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "7": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "8": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "9": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "10": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        5
+      ]
+    ]
+  },
+  "remaining_size_cutoffs_when_T_is_1": {
+    "4": [
+      {
+        "bound": 2642245,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "bound": 262144,
+        "profile": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    "5": [
+      {
+        "bound": 67108864,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "coordinate_cutoffs_for_profiles_above_basic_prime_product": {
+    "4": [
+      {
+        "bound": 322,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "bound": 32,
+        "profile": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    "5": [
+      {
+        "bound": 128,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    ],
+    "9": [
+      {
+        "bound": 2097152,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            7
+          ]
+        ]
+      }
+    ],
+    "8": [
+      {
+        "bound": 34359738368,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    ],
+    "7": [
+      {
+        "bound": 5792,
+        "profile": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    ],
+    "6": [
+      {
+        "bound": 2435,
+        "profile": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "remaining_unbounded_profile_counts_when_T_is_1": {
+    "5": 7,
+    "6": 17,
+    "7": 27,
+    "8": 46,
+    "9": 68,
+    "10": 103,
+    "4": 1
+  },
+  "four_and_five_block_profiles_without_size_cutoff_when_T_is_1": {
+    "5": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    ],
+    "4": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ]
+  },
+  "bounded_searches": {
+    "4": [
+      {
+        "bound": 262144,
+        "bodies_checked": 65,
+        "witnesses": []
+      },
+      {
+        "bound": 2642245,
+        "bodies_checked": 1951,
+        "witnesses": []
+      }
+    ],
+    "5": [
+      {
+        "bound": 67108864,
+        "bodies_checked": 3051,
+        "witnesses": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+Wed Dec 16 00:11:24 UTC 2026
+888e9c1d751e221c7eba4cf9f5319fbf679d7425c591fcb26ab879df8bfc9e69  cuboid_joint_ranks.py
+e6e79351eaf72769e1bc0d542bd30a6bb650f8a7a3c79c3b7da4e5ab64a48c59  cuboid_row_ranks_10000.txt
+reuse previous ranks
+rows 3186 Bmax 9997 E2 upper bound counts [(0, 1129), (1, 1550), (2, 490), (3, 17)]
+E2 upper below 2 2679 E3 extra zeros 119
+remaining 388 positive lower bounds at required ranks 162 unique denominators 329
+first remaining [(105, 137, 2, 2, 1, 1), (84, 205, 2, 2, 2, 2), (255, 257, 0, 2, 1, 1), (160, 281, 2, 2, 1, 1), (161, 289, 2, 2, 1, 1)]
+additional exclusions over rank zero tests 1071
+full-denominator cases 31838 candidate other leg pairs 72888 witnesses 0
+new rows 28652 workers 32
+new processed 4800 seconds 12.669
+new processed 9600 seconds 23.675
+new processed 14400 seconds 35.008
+new processed 19200 seconds 48.058
+new processed 24000 seconds 60.637
+new rank seconds 72.7283 total seconds 72.8973
+rows 31838 Bmax 99989 E2 upper bound counts [(0, 10184), (1, 15386), (2, 5778), (3, 479), (4, 11)]
+E2 upper below 2 25570 E3 extra zeros 1383
+remaining 4885 positive lower bounds at required ranks 1220 unique denominators 3896
+first remaining [(105, 137, 2, 2, 1, 1), (84, 205, 2, 2, 2, 2), (255, 257, 0, 2, 1, 1), (160, 281, 2, 2, 1, 1), (161, 289, 2, 2, 1, 1)]
+elapsed 73.03 peak KiB 50084
+Wed Dec 16 00:12:37 UTC 2026

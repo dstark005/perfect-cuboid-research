@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "default",
+      "returncode": 0,
+      "status": "COMPLETE_STATED_COEFFICIENT_SEARCH"
+    },
+    {
+      "name": "original_capacity_fallback",
+      "returncode": 0,
+      "status": "COMPLETE_STATED_COEFFICIENT_SEARCH"
+    },
+    {
+      "name": "expanded",
+      "returncode": 0,
+      "status": "COMPLETE_STATED_COEFFICIENT_SEARCH"
+    },
+    {
+      "name": "pending",
+      "returncode": 0,
+      "status": "SIEVE_COMPLETE_RECONSTRUCTION_PARTIAL"
+    },
+    {
+      "name": "state_cap",
+      "returncode": 3,
+      "status": "INCOMPLETE"
+    },
+    {
+      "name": "bit_cap",
+      "returncode": 0,
+      "status": "SIEVE_COMPLETE_RECONSTRUCTION_PARTIAL"
+    },
+    {
+      "name": "existing_directory_unchanged",
+      "returncode": 3
+    },
+    {
+      "name": "wrong_binary",
+      "returncode": 3,
+      "status": "INCOMPLETE"
+    },
+    {
+      "name": "eliminated_face",
+      "returncode": 3,
+      "status": "INCOMPLETE"
+    }
+  ],
+  "artifacts": "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/near_miss_optimization_20260908/geometry/TEST_ONLY_DRIVER_REVIEW_q2iatdee",
+  "perfect_cuboid_fixture_used": false,
+  "driver_sha256": "6aa0fa233e4b9a349a7eb1f9722e250f1c22a62c17900b71d70103178fad5fdc"
+}

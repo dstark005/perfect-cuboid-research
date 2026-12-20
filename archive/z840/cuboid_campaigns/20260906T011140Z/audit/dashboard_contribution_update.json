@@ -1,0 +1,9 @@
+{
+  "updated_at": "2026-09-06T02:07:52.431962+00:00",
+  "scope": "Read-only dashboard utilization bars and per-GPU throughput/completion/plan shares; running search services and engine unchanged.",
+  "original_deployment_dashboard_sha256": "14e73ae3263d549827dadb77f06df7d59159f9c549008071ec467c7e10fff59b",
+  "updated_dashboard_sha256": "8fa67074e20d6e27f166d11df256dd9444b40f14f118804c24c6f88ca28a79c5",
+  "live_snapshot_time": "2026-09-06T02:07:39Z",
+  "share_accounting_checks": "PASS; completed shares sum to100%; plan contributions sum to overall completed percentage; stale rates and utilization are unknown.",
+  "performance_estimate": "audit/gpu_contribution_estimate.json"
+}

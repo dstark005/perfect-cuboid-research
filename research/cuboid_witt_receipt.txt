@@ -1,0 +1,29 @@
+Wed Dec 16 22:10:47 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+505a868460083ee30a02e65f9c403e70eae62f325a7b1f55fbe366a7d9c329c9  CuboidWittBound.lean
+f005c62f9469f2a92471724722054588994c2caa4d1f35ce9db8a1179f3f9662  CuboidExplicitCutoff.lean
+d627b0ca4cd6e19e920cd0334cf301d9d272959453ec49bddd333c10c8fd45af  CuboidFiniteness.lean
+fc682912f70445b7412072d4e30fb5cd80d1cc78fce6908a1e3f120c931c7e30  cuboid_witt_bound.py
+3251e3c6b01799b33fb497b710518aa6d9dd3783416a3903d83522875c71c088  cuboid_witt_run.sh
+b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a  ../vojta383.pdf
+info: CuboidWittBound.lean:284:0: 'Cuboid.WittBound.full_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittBound.lean:285:0: 'Cuboid.WittBound.full_adapted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittBound.lean:286:0: 'Cuboid.WittBound.elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittBound.lean:287:0: 'Cuboid.WittBound.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittBound.lean:288:0: 'Cuboid.WittBound.obstruction_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittBound.lean:289:0: 'Cuboid.WittBound.conditional_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittBound.lean:290:0: 'Cuboid.WittBound.standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittBound.lean:291:0: 'Cuboid.WittBound.adapted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidWittBound.lean:292:0: 'Cuboid.WittBound.published_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1994 jobs).
+gmpy2 2.2.1
+floors times 10^12 (8Q,48J,error,h2,remaining lower bound) -73145401163 73418835744 21780 119209289 154203512
+unimodular pairs=21 contact triples=6 test vectors= 82135
+a= 447968000000000000 degree bit lengths= [59, 175, 524, 1571, 4710, 14128, 42382, 127145, 381432, 1144295, 3432884, 10298650] restored= 10298657
+published lemma j= 7651656625212600000000 u= 30606626500850400000001 N= 31000000000000000000000 T5 input= 75
+modified proof j= 336000554400000000 u= 378000623700000000 N= 400000000000000000 T5 input= 59
+published proof R bits exponent= 7644012612600000000 modified proof R bits exponent= 21000034650000000
+all Witt numerical checks passed
+wall=0.43s user=0.42s sys=0.01s rss=19128 KiB

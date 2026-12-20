@@ -1,0 +1,182 @@
+{
+  "format": 1,
+  "status": "FROZEN_FOR_TRUSTED_HOST_ACCEPTANCE",
+  "date": "2026-09-07",
+  "revision": "exact-finite-point-fallback",
+  "cpu_only": true,
+  "source_bundle_sha256": "f23c68dab752ec2d1bad2e478c0edc56e643806881baa6bfe14b264fabc9a09f",
+  "source_hash_definition": "SHA256 of canonical JSON mapping runtime source relative paths to SHA256, sorted keys, separators comma/colon",
+  "runtime_source_pins": {
+    "native_geometry.cpp": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+    "geometry_tables.py": "585da9321c41fb2ff188e3019fc07b20ce6e119602bb8d4c2aa04a51497c48ff",
+    "geometry_driver.py": "078b083d57b9dbe4c597574101a113252bad686311c8ebdb008cfe7178042e1f",
+    "geometry_job.sh": "a25b183146a797fe2978423403ed03bcea23c5230c5d48654742168a4e0f148a"
+  },
+  "files": [
+    {
+      "path": "native_geometry.cpp",
+      "role": "source",
+      "sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+      "bytes": 19041
+    },
+    {
+      "path": "geometry_tables.py",
+      "role": "source",
+      "sha256": "585da9321c41fb2ff188e3019fc07b20ce6e119602bb8d4c2aa04a51497c48ff",
+      "bytes": 11072
+    },
+    {
+      "path": "geometry_driver.py",
+      "role": "source",
+      "sha256": "078b083d57b9dbe4c597574101a113252bad686311c8ebdb008cfe7178042e1f",
+      "bytes": 10042
+    },
+    {
+      "path": "geometry_job.sh",
+      "role": "source",
+      "sha256": "a25b183146a797fe2978423403ed03bcea23c5230c5d48654742168a4e0f148a",
+      "bytes": 342
+    },
+    {
+      "path": "native_geometry",
+      "role": "executable",
+      "sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+      "bytes": 129648
+    },
+    {
+      "path": "build.py",
+      "role": "build",
+      "sha256": "2e3ca50101834309e3f6d2e16b81c9d53403999f3e7b08a661c1a17b40a7b361",
+      "bytes": 4137
+    },
+    {
+      "path": "build_manifest.json",
+      "role": "build",
+      "sha256": "9914b9a0727bcbcc3aa0f3cf8ba64ac07a71c6baed7ed42f2222410e74b767a5",
+      "bytes": 2196
+    },
+    {
+      "path": "build_sanitized.json",
+      "role": "build",
+      "sha256": "d09503f2b5bbd5ecb587fe073b5034896251d13ab313ba3537c65c88d5718427",
+      "bytes": 985
+    },
+    {
+      "path": "legacy_affine_cpu.cpp",
+      "role": "comparison",
+      "sha256": "baa0f687532b21cd35f270c77259686bbadde2b0f068cd134d83cf74ed8d2484",
+      "bytes": 6633
+    },
+    {
+      "path": "legacy_row_wheel.cpp",
+      "role": "comparison",
+      "sha256": "ea21a15bc5f755e14499cffeef4f72156f9fad1490622b36c7f68da85ab5414f",
+      "bytes": 4086
+    },
+    {
+      "path": "benchmark.py",
+      "role": "comparison",
+      "sha256": "46d93dd03a0898225e269cd4de3baecffb891a15f9b89b7dd5b4f8bc3e3cb486",
+      "bytes": 9257
+    },
+    {
+      "path": "review.py",
+      "role": "control",
+      "sha256": "5c1b1840fa45014d949c3cb957bbaf0423afae3918f1893fc9deacc93f83af1c",
+      "bytes": 9457
+    },
+    {
+      "path": "driver_review.py",
+      "role": "control",
+      "sha256": "e9c0a8682c29ece23a905fcccfbd6604aaafabbba21773b345898edf8497ab08",
+      "bytes": 3939
+    },
+    {
+      "path": "fallback_review.py",
+      "role": "control",
+      "sha256": "cc0c9aed9c444da9fb7b15a8f32830a7505f16cafb69aa1078072ff441dccf73",
+      "bytes": 3837
+    },
+    {
+      "path": "review.json",
+      "role": "control",
+      "sha256": "811974cb225d504a8f1b542e084560641c0d0301125a1ed5397d270f7089268d",
+      "bytes": 9725
+    },
+    {
+      "path": "review_quick.json",
+      "role": "control",
+      "sha256": "78a5ddeae471db02a84359585e05bcf4911816fdfb68e637c2fa1bdca478f05e",
+      "bytes": 6885
+    },
+    {
+      "path": "driver_review.json",
+      "role": "control",
+      "sha256": "38ccd1697c8f44bc1256a36c575eccac94675dc906e0bb4a4a2497e1376ab06c",
+      "bytes": 1276
+    },
+    {
+      "path": "fallback_review.json",
+      "role": "control",
+      "sha256": "a47e18d06bcd6bdb66f190f7e426f9851e5995328e56cbf23398c6cd37ba4efa",
+      "bytes": 992
+    },
+    {
+      "path": "fallback_sanitized_review.json",
+      "role": "control",
+      "sha256": "466ef053adf7db064f2a6729cda4d79cfc56bef044b432c7b92ff251dfff81f3",
+      "bytes": 992
+    },
+    {
+      "path": "README.md",
+      "role": "documentation",
+      "sha256": "a8ae2201b3469c7ec194e4e77ca83438c248c94c79aaf2b0fe924c0e1ec22abd",
+      "bytes": 13869
+    },
+    {
+      "path": "NATIVE_GEOMETRY_REVIEW.md",
+      "role": "documentation",
+      "sha256": "7e3af39cd394b5230cad545537579552869528ee928e8ad1275611ed53ca4333",
+      "bytes": 5522
+    },
+    {
+      "path": "fixtures/default_identity.input.txt",
+      "role": "fixture",
+      "sha256": "88368a1b5927e7dd237939ddc217fcf7ed5642c30bdb19f214fa6f3b33656437",
+      "bytes": 6397
+    },
+    {
+      "path": "fixtures/expanded_identity.input.txt",
+      "role": "fixture",
+      "sha256": "dd3f4c65f8de11b7eaaae6ee70515a459f67ccc6a7fa0804185e906e1e2595bf",
+      "bytes": 12715
+    },
+    {
+      "path": "fixtures/expanded_order_four.input.txt",
+      "role": "fixture",
+      "sha256": "fcaa789238f5df54caecea65fce1eebc48312119e84639512a110605997cfdef",
+      "bytes": 12739
+    },
+    {
+      "path": "fixtures/manifest.json",
+      "role": "fixture",
+      "sha256": "793c2a8d47199969faae3d540846f7b1c5dff59b8857034293825239ac1fa5c2",
+      "bytes": 7165
+    },
+    {
+      "path": "fixtures/original_capacity_fallback_identity.input.txt",
+      "role": "fixture",
+      "sha256": "8a84f699811f549f654ce88349e751f04323c90ab5184386cee15ee0ee43743d",
+      "bytes": 12114
+    }
+  ],
+  "runtime_prerequisites": [
+    "preserve repository-relative location",
+    "Python3.11+ and SymPy",
+    "current canonical data/trackB/live_fibers.txt",
+    "resource wrapper code/kroute/capped.sh and shared benchmark lock"
+  ],
+  "scope": "explicit supplied coefficient domains, not a physical odd-edge interval or full Mordell-Weil basis",
+  "benchmark_state": "real million-bound fallback matches arbitrary-precision oracle; parent owns exclusive clean benchmark",
+  "previous_revision": "prior_coordinate_limited_v1/source_bundle_manifest.json"
+}

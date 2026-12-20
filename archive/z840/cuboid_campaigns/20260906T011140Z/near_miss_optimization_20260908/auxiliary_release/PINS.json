@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "55a3d56f6be06c7733fc1d8db896d9ea3278a75a44c2bd36bfc8ef96f872e55f",
+  "installer_sha256": "53835175e1c0136b82f51089aabf36360c80fd067fbb469d1e99826542e1c7f4",
+  "manifest_sha256": "57d69ddc6f16edcd29cfde8b9ae743b7454bfc760af8900fc1523bdf039ac784",
+  "files": 66,
+  "compressed_bytes": 7037020,
+  "uncompressed_bytes": 7756214,
+  "geometry_bundle_sha256": "74c2292cd378ee189fc7e1ee97c13b40b8225c9f4e759d0a19c849a8c02cf2d1",
+  "auxiliary_bundle_sha256": "409277e916a10fb2e1b5661b7ea65f962066ace9066493eaed59b058f625e35e"
+}

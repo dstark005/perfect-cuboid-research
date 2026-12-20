@@ -1,0 +1,10 @@
+integer hypotenuse shifts on two-face controls 392
+p 17 (W square, number of square t) {(False, 3): 8}
+p 23 (W square, number of square t) {(False, 0): 2, (False, 2): 6, (False, 3): 2, (False, 1): 6}
+p 43 (W square, number of square t) {(False, 3): 2, (False, 1): 6, (False, 2): 12, (False, 0): 4}
+p 53 (W square, number of square t) {(True, 1): 8, (False, 1): 8, (False, 2): 24, (True, 0): 8}
+odd primes through 159, no unit core [3, 5, 7, 11, 13, 19]
+only nonsquare W on unit cores [17, 23, 43]
+no unit core with W square and two square parameters, extra [29, 37, 53, 61]
+prime products 4796496705 16639090238115345
+exact field comparisons {'signed group sums': 21600, 'intermediate infinity': 304, 'signed unit triples': 5400, 'sum at two-torsion': 528}

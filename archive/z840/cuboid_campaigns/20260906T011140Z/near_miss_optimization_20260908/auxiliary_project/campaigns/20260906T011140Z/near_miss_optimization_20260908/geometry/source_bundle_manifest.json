@@ -1,0 +1,147 @@
+{
+  "status": "REVIEWED_OPTIONAL_AUXILIARY_DEFAULT_OFF",
+  "source_bundle_sha256": "74c2292cd378ee189fc7e1ee97c13b40b8225c9f4e759d0a19c849a8c02cf2d1",
+  "source_pins": {
+    "native_geometry.cpp": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+    "geometry_tables.py": "585da9321c41fb2ff188e3019fc07b20ce6e119602bb8d4c2aa04a51497c48ff",
+    "geometry_driver.py": "6aa0fa233e4b9a349a7eb1f9722e250f1c22a62c17900b71d70103178fad5fdc",
+    "prime_power_lift.py": "f8aa9cb4fd2dae1fbc14cc73acb79d88ae8f62223180d94d7a48f7df3ba42c8e",
+    "geometry_job.sh": "87ca2cfc2ba26c8de0ab9a30cfc684dc03030c02d51785038d9550da6a81d31a"
+  },
+  "hash_definition": "SHA256 of canonical sorted JSON runtime source filename:SHA256 mapping, separators comma/colon",
+  "files": [
+    {
+      "path": "native_geometry.cpp",
+      "role": "source",
+      "sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+      "bytes": 19041
+    },
+    {
+      "path": "geometry_tables.py",
+      "role": "source",
+      "sha256": "585da9321c41fb2ff188e3019fc07b20ce6e119602bb8d4c2aa04a51497c48ff",
+      "bytes": 11072
+    },
+    {
+      "path": "geometry_driver.py",
+      "role": "source",
+      "sha256": "6aa0fa233e4b9a349a7eb1f9722e250f1c22a62c17900b71d70103178fad5fdc",
+      "bytes": 10810
+    },
+    {
+      "path": "prime_power_lift.py",
+      "role": "source",
+      "sha256": "f8aa9cb4fd2dae1fbc14cc73acb79d88ae8f62223180d94d7a48f7df3ba42c8e",
+      "bytes": 7860
+    },
+    {
+      "path": "geometry_job.sh",
+      "role": "source",
+      "sha256": "87ca2cfc2ba26c8de0ab9a30cfc684dc03030c02d51785038d9550da6a81d31a",
+      "bytes": 351
+    },
+    {
+      "path": "native_geometry",
+      "role": "binary",
+      "sha256": "77637b11a52206b74fc9ab4d0af4fc43dfff07fe9f9ab8568ef9ebed448fbe79",
+      "bytes": 129648
+    },
+    {
+      "path": "build.py",
+      "role": "build",
+      "sha256": "52f68722d5dc6ce36ac1a1dc647ca8d629bb45ce017c5d693351163378f54964",
+      "bytes": 4252
+    },
+    {
+      "path": "build_manifest.json",
+      "role": "build",
+      "sha256": "3197ecb2afa5b7efac6d55437d09ba0b490813625b0e536c6c8615a8cd81998e",
+      "bytes": 2323
+    },
+    {
+      "path": "dependency_manifest.json",
+      "role": "dependency",
+      "sha256": "b3268cdfac80369d06951647bc5c5b55d2aa876f5185c4e409a0244780cc9c13",
+      "bytes": 807
+    },
+    {
+      "path": "lift_review.py",
+      "role": "review",
+      "sha256": "d5934bb8f0f0ad2e9dcc5d7b6c5440961d553f0ca3e411639ad8020afe9b1a26",
+      "bytes": 7380
+    },
+    {
+      "path": "lift_review.json",
+      "role": "review",
+      "sha256": "d70c2b99784854e1c0645f6539d0220cae323c0e7228f4efe2020bba5423d78d",
+      "bytes": 1702
+    },
+    {
+      "path": "driver_review.py",
+      "role": "review",
+      "sha256": "e9c0a8682c29ece23a905fcccfbd6604aaafabbba21773b345898edf8497ab08",
+      "bytes": 3939
+    },
+    {
+      "path": "driver_review.json",
+      "role": "review",
+      "sha256": "532c075543ca1f4ef0e2fb9dd9a75962732190760547adbf8277c65b3a7482ec",
+      "bytes": 1281
+    },
+    {
+      "path": "PRIME_POWER_LIFT_INDEPENDENT_REVIEW.md",
+      "role": "review",
+      "sha256": "989ab72e3d45dc0b170dfbb0f7dffd10227dd050758e9b39c1f7e2e964ba4c6c",
+      "bytes": 2195
+    },
+    {
+      "path": "PRIME_POWER_LIFT_INDEPENDENT_REVIEW.json",
+      "role": "review",
+      "sha256": "45671544a6914f761227192969547cd4127f4a5acd39325811e8f9e370d0285e",
+      "bytes": 720
+    },
+    {
+      "path": "benchmark_lift.py",
+      "role": "measurement",
+      "sha256": "2900353446129eba87642e76de3536e1159838048f8fbb9f04d95cb89a897216",
+      "bytes": 5210
+    },
+    {
+      "path": "benchmark_lift_clean.json",
+      "role": "measurement",
+      "sha256": "f2ff7f4299d97a3189753a6d193e304a8fd3d93af75bbe919c3094e994526bc6",
+      "bytes": 21033
+    },
+    {
+      "path": "README.md",
+      "role": "documentation",
+      "sha256": "8b442223325591d652a5166a50195868d05ad95223fa0d370955a9c1805995c6",
+      "bytes": 10774
+    },
+    {
+      "path": "fixtures/identity.input.txt",
+      "role": "fixture",
+      "sha256": "e2f1e3735d4eb59fc9c4f98cb551c6afeabdae5b6a9e02258fdcd0ba75dd8bea",
+      "bytes": 2678
+    },
+    {
+      "path": "fixtures/manifest.json",
+      "role": "fixture",
+      "sha256": "e5e4570943c72b144a7bdcd9382285c8a706dd2f1d5cfff8c3f9a811d9fb6622",
+      "bytes": 2402
+    },
+    {
+      "path": "fixtures/order_four.input.txt",
+      "role": "fixture",
+      "sha256": "d7b03fc32c5259477b96a4b8cee6befdfa0e3a444852c0c44f9737060625fa52",
+      "bytes": 2678
+    }
+  ],
+  "upstream_source": "campaigns/20260906T011140Z/math_optimization_20260907/geometry",
+  "unchanged_native_source_sha256": "883042a4b312967bb69507d2c0eec08efad09be6f5aa765e344753530d0b76b0",
+  "default_lift": "off",
+  "selection_reason": "1.61x complete cold-job gain on moderate coefficient case; measured losses on short and already-closed cases",
+  "no_coverage_credit": true,
+  "no_GPU_jobs": true,
+  "no_services_started": true
+}

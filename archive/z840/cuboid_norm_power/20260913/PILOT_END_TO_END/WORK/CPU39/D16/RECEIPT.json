@@ -1,0 +1,19 @@
+{
+  "D": 16,
+  "N": 22963,
+  "collisions": 0,
+  "cpu": 39,
+  "distinct_search_credit": 0,
+  "engine_sha256": "7be4b1358a809d9edc35e6a84f66090cb8fc05283df0055f99c6ba6723f6e815",
+  "findings": [],
+  "generation_seconds": 0.30933496030047536,
+  "input_sha256": "6ae5177294db7a127ebf0106cd67f95c12852b783e254b79ccdc0ae58a7786c9",
+  "native_candidate_ids": [],
+  "native_internal_seconds": 4.79029,
+  "native_seconds": 4.823165546171367,
+  "native_sha256": "dd9d7adcfbe8414b2166e14a2ce7cee55c020d9609d4028c6209d3114946725c",
+  "pairs": 263638203,
+  "status": "COMPLETE_PIPELINE_COPY",
+  "storage_seconds_before_receipt": 0.009049218147993088,
+  "verification_seconds": 1.9418075680732727e-06
+}

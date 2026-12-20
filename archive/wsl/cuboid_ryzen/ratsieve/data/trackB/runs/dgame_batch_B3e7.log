@@ -1,0 +1,87 @@
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+Traceback (most recent call last):
+  File "/home/researcher/cuboid_ryzen/ratsieve/code/gpu/ratsieve/lift_verify.py", line 5, in <module>
+    m, n, a, b = map(int, sys.argv[1:5])
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+trackB_tsearch.sh: line 12: syntax error near unexpected token `done'
+trackB_tsearch.sh: line 12: `done'

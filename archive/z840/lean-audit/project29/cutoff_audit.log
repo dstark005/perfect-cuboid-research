@@ -1,0 +1,14 @@
+local affine truth table 256 comparisons
+normalized norm identities 98 face prime characters 284
+independent cumulative reduced ratio counts [(40000000, 12732370), (40500000, 12891454), (100000000, 31830984)]
+15353160 44848921 44848921 projective 3
+15782720 45824081 1695490997 projective 5
+49017540 50762581 1979740659 difference 1321
+57402648 57408577 172225731 sum 4049
+29911035 62732237 313661185 projective 3
+25194345 63703433 37139101439 difference 1097
+53704469 80349469 7311801679 difference 2729
+before 5 (1, 1, 1, 763099779865, -1, 1, 8585, -88887569) contents [11026427089200161]
+before 5 (88887569, 8585, 2, 2, -763099779865, 1, 2, -2) contents [1]
+55905520 88887569 763099779865 first block 5
+terminal exclusions {'projective': 3, 'difference': 3, 'sum': 1, 'first block': 1} unresolved 0

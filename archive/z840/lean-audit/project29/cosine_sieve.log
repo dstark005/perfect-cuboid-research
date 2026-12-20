@@ -1,0 +1,19 @@
+nonflat controls missing opposite face {'tested': 98, 'dyadic': 98, 'rank two required': 11}
+rejected by dyadic / A / B / special / small / kept [(0, 85727), (1, 29364), (2, 11764), (3, 21271), (4, 5566), (5, 3797)]
+classes 3797 distinct m including controls 3860 local seconds 1.621
+local 10000 prior 273 survive 273 off-flat 7 odd difference 7 classes 280 by role [('o', 129), ('l', 144), ('h', 37)]
+local 100000 prior 3568 survive 3568 off-flat 213 odd difference 213 classes 3797 by role [('o', 1673), ('l', 1895), ('h', 392)]
+by old E1 upper [(2, 2332), (3, 1091), (4, 141), (5, 4)] kept [(2, 2332), (3, 1091), (4, 141), (5, 4)]
+old E1 lower >=3 prior 400 kept 400
+prior three-nonunit join [('prior', 38), ('after linked', 38), ('labels', 38), ('exact classes', 0)]
+monsky 10000 prior 273 survive 212 off-flat 4 odd difference 4 classes 215 by role [('o', 90), ('l', 122), ('h', 34)]
+monsky 100000 prior 3568 survive 2899 off-flat 165 odd difference 165 classes 3051 by role [('o', 1257), ('l', 1640), ('h', 374)]
+by old E1 upper [(2, 2332), (3, 1091), (4, 141), (5, 4)] kept [(2, 1877), (3, 903), (4, 117), (5, 2)]
+old E1 lower >=3 prior 400 kept 324
+prior three-nonunit join [('prior', 38), ('after linked', 38), ('labels', 19), ('exact classes', 0)]
+pari 10000 prior 273 survive 177 off-flat 2 odd difference 2 classes 179 by role [('o', 78), ('l', 99), ('h', 26)]
+pari 100000 prior 3568 survive 2403 off-flat 82 odd difference 82 classes 2461 by role [('o', 1086), ('l', 1313), ('h', 296)]
+by old E1 upper [(2, 2332), (3, 1091), (4, 141), (5, 4)] kept [(2, 1556), (3, 741), (4, 104), (5, 2)]
+old E1 lower >=3 prior 400 kept 263
+prior three-nonunit join [('prior', 38), ('after linked', 38), ('labels', 13), ('exact classes', 0)]
+total seconds 23.639

@@ -1,0 +1,12 @@
+P, N, K, L bits [4231, 16924, 26, 4254]
+C bit length 84726 C sha256 in big endian 05fc0f2084656bb536110a1c249d25aec26eafeb1031a5095ca64649ed91dcdf
+sample i,j 1 2 bits A,B 67823 84717
+sample i,j 2 1 bits A,B 67825 84721
+sample i,j 10 12 bits A,B 67836 84730
+sample i,j 123 124 bits A,B 67850 84744
+distinct full-size samples 4 local places on first 430
+moving-prime root checks through 3000 {'B': 212, 'face': 212, 'M': 192}
+X 4 coprime pairs 12 safe floor 8
+X 64 coprime pairs 4032 safe floor 2048
+X 3000 coprime pairs 8997000 safe floor 4500000
+X 10000 coprime pairs 99988528 safe floor 50000000

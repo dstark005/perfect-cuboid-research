@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+D=/home/researcher/cuboid_hunt_dgame
+cd $D && ulimit -v 4000000 && mkdir -p $D/hunt_far_dgame_filler && exec chrt -i 0 nice -n 19 python3 -B hunt_loop.py --base $D/hunt_far_dgame_filler --band far_dgame_filler --lo 9007199254740992 --hi 1000000000000000000 --cpus 2,3,4,5,6,7,10,11,12,13,14,15 --mode 4 --binary $D/hunt256 --seeds $D/data/hunt_seeds.json --rathbun-keys $D/data/rathbun_keys.json --hours 24 --W 3 --budget 300000000 --champion $D/CHAMPION.json --arms random:0.05,smooth:0.10,seedpattern:0.15,mutate:0.25,evolved:0.45 --seed 391 >> $D/hunt_far_dgame_filler/hunt.log 2>&1

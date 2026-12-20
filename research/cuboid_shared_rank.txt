@@ -1,0 +1,12 @@
+98 two-face controls, L*M and t, by (epsilon, W>1) {(1, True): 91, (2, True): 7}
+2-adic translated sign patterns {(1, 1, 1): 392, (0, 0, 1): 392, (0, 1, 0): 392, (1, 0, 0): 392} total 1568
+odd body prime with excess, by (also shared, poles) {(True, 1): 960, (True, 3): 320, (False, 1): 450, (False, 3): 150}
+odd edge prime with excess, by (also shared, pole) {(True, False): 552, (True, True): 552, (False, False): 336, (False, True): 336}
+CM triples (p, tested, character, odd multiple T/U) [(5, 2, 0, 0), (13, 10, 4, 4), (17, 14, 6, 4), (29, 26, 12, 8), (37, 34, 16, 12), (41, 38, 18, 12), (53, 50, 24, 20), (61, 58, 28, 20), (73, 70, 34, 20), (89, 86, 42, 28), (97, 94, 46, 32), (101, 98, 48, 36), (109, 106, 52, 40), (113, 110, 54, 24), (137, 134, 66, 32), (149, 146, 72, 56), (157, 154, 76, 60), (173, 170, 84, 60), (181, 178, 88, 64), (193, 190, 94, 56), (197, 194, 96, 72), (229, 226, 112, 88), (233, 230, 114, 76), (241, 238, 118, 68)]
+CM totals {'tested': 2656, 'square': 1304, 'torsion': 892, 'direct positives': 160}
+primitive face 5 {}
+primitive face 13 {}
+primitive face 17 {'4S': 8}
+primitive face 29 {'O/S': 16, 'TU': 16}
+primitive face 41 {'4S': 8, 'other': 16}
+face reduction totals by (p mod 8, type) {(1, '4S'): 824, (5, 'O/S'): 2016, (5, 'TU'): 2016, (1, 'other'): 688, (1, 'TU'): 352, (1, 'O/S'): 352, (1, '8S'): 384}

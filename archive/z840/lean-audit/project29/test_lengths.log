@@ -1,0 +1,22 @@
+s,b,n 11 1950000 11283 index pair 25865195756400010 406563300009
+s,b,n 12 10500000 2096 index pair 36666678048000010 452844000009
+degree, dim, gap, trial power per 10000 5 168 44 604
+degree, dim, gap, trial power per 10000 6 248 1540 494
+degree, dim, gap, trial power per 10000 7 344 544 414
+degree, dim, gap, trial power per 10000 8 456 6656 364
+smooth lift comparisons with both choices of partial 1336
+norm degree 32 nonzero terms 489 sign orbits 25
+norm degree 64 nonzero terms 2135 sign orbits 25
+norm degree 96 nonzero terms 4733 sign orbits 25
+norm degree 128 nonzero terms 8375 sign orbits 25
+norm degree 160 nonzero terms 13031 sign orbits 25
+index bits 1441 construction seconds 0.011 basis max bits 153
+LLL plus verification seconds 0.078 coefficient bits 19 active entries 3
+two-face recovery 697 prime 19 power 2 norm degree 32 substitution degree 1056 third face rejected
+index bits 1445 construction seconds 0.004 basis max bits 153
+LLL plus verification seconds 0.008 coefficient bits 20 active entries 3
+two-face recovery 925 prime 19 power 2 norm degree 32 substitution degree 1056 third face rejected
+index bits 1441 construction seconds 0.004 basis max bits 153
+LLL plus verification seconds 0.008 coefficient bits 21 active entries 3
+two-face recovery 1073 prime 19 power 2 norm degree 32 substitution degree 1056 third face rejected
+all seven length controls passed

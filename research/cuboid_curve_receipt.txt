@@ -1,0 +1,38 @@
+Wed Dec 16 21:05:11 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+8fea30af65e63fd4b66a376e8ef00ca7ab7a22083ad037683a0f2f0d9df3b8d4  CuboidCurveCover.lean
+f005c62f9469f2a92471724722054588994c2caa4d1f35ce9db8a1179f3f9662  CuboidExplicitCutoff.lean
+d627b0ca4cd6e19e920cd0334cf301d9d272959453ec49bddd333c10c8fd45af  CuboidFiniteness.lean
+7993e0ec93772c0cd793b20d7c14c0505ec28d86945053ed2b4b51374df3ab16  cuboid_curve_cover.py
+35d3f1118e13d42764a650897ae5c97e05c97c184f368cbbcdc0a2d5de36647b  cuboid_curve_run.sh
+24c2ea9fa39e93d2399c436328c3c96cd9145298977a6e6e758076d4ac3df32b  cuboid_joint_controls_500000.txt
+info: CuboidCurveCover.lean:222:0: 'Cuboid.CurveCover.exact_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:223:0: 'Cuboid.CurveCover.good_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:224:0: 'Cuboid.CurveCover.all_rows' depends on axioms: [propext, Quot.sound]
+info: CuboidCurveCover.lean:225:0: 'Cuboid.CurveCover.compare' depends on axioms: [propext]
+info: CuboidCurveCover.lean:302:0: 'Cuboid.CurveCover.body_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:303:0: 'Cuboid.CurveCover.curve_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:304:0: 'Cuboid.CurveCover.chart_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:306:0: 'Cuboid.CurveCover.scaled_budget' depends on axioms: [propext]
+info: CuboidCurveCover.lean:307:0: 'Cuboid.CurveCover.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:308:0: 'Cuboid.CurveCover.stage_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:309:0: 'Cuboid.CurveCover.exact_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:310:0: 'Cuboid.CurveCover.jet_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:311:0: 'Cuboid.CurveCover.same_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:312:0: 'Cuboid.CurveCover.clear_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidCurveCover.lean:313:0: 'Cuboid.CurveCover.size_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1942 jobs).
+symbolic size and count inequalities passed
+full affine test x^2 + y^2 - 1 p 101 height 7 smooth disks 100 singular 0 recovered 12
+full affine test -x^3 + y^2 p 53 height 9 smooth disks 52 singular 1 recovered 7
+full affine test -x^3 - x^2 + y^2 p 59 height 10 smooth disks 57 singular 1 recovered 6
+full affine test -x^4 + y p 47 height 16 smooth disks 47 singular 0 recovered 7
+full affine test -x^3 + y^2 + 25*x p 101 height 12 smooth disks 103 singular 0 recovered 5
+singularity, repeated component, denominator, gradient and degree-drop checks passed
+two-face decodes rejected 98 planted recoveries 12 prime 4194319
+check totals {'coordinate_trials': 374, 'lattices': 373, 'swapped': 12, 'max_dimension': 21, 'recovered': 37, 'discarded': 1, 'bad_prime_recoveries': 2, 'planted': 12}
+all curve cover checks passed
+wall=4.45s user=14.88s sys=0.23s rss=210388 KiB

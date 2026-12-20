@@ -1,0 +1,11 @@
+[start] 9 fibers to search (of 9), B=50000, 8 workers -> data/witness_search_b50000
+[done] m=22 n=1 checked=759924263 near=8 hits=0 max_edge=2414855101932 t=1703.3s
+[done] m=14 n=13 checked=759924263 near=8 hits=0 max_edge=909999996724 t=2048.3s
+[done] m=19 n=16 checked=759924263 near=10 hits=0 max_edge=1519999994528 t=2226.4s
+[done] m=63 n=38 checked=759924263 near=14 hits=0 max_edge=12624747500000 t=2346.0s
+[done] m=35 n=22 checked=759924263 near=20 hits=0 max_edge=3849999986140 t=2461.6s
+[done] m=99 n=70 checked=759924263 near=10 hits=0 max_edge=34649999986140 t=2633.9s
+[done] m=99 n=28 checked=759924263 near=14 hits=0 max_edge=45084098300000 t=2732.1s
+[done] m=40 n=29 checked=759924263 near=18 hits=0 max_edge=5799999979120 t=2754.6s
+[done] m=86 n=31 checked=759924263 near=10 hits=0 max_edge=32173069525740 t=1815.9s
+[finish] 9 fibers in 3519.2s wall (1,943,442 pairs/s aggregate); total_hits=0

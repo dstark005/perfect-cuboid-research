@@ -1,0 +1,87 @@
+{
+  "status": "compilation PASS; device execution and adoption reserved to parent",
+  "scope": "current x<2^47; v4 retry plus target-only body minimum; full physical pool preserved",
+  "input_sha256": {
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v4/campaign_cpu_hybrid.cu": "567870a0b2c6603af085b457aa42f843921174f48b19e797124b100db28475c3",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v4/campaign_cpu_pool.hpp": "db5f5031375d0dd152d51e99927d4ed501ad2e641843b610f863ac9a9e12a353",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v4/campaign_hypotenuse_library.hpp": "1fc7e0ebdc86921beab7c6abcf72a5bc0842cee35d9bd1075b3ec96a0d841e2b",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v4/campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_body_gate/campaign_hypotenuse_library.hpp": "b9b02084a03c948176e240b494db1c412f08de51d05033af5171934e6fa51647",
+    "/home/researcher/perfect_cuboid_1000/campaigns/20260906T011140Z/optimization_20260906/code/cpu_body_gate/campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+  },
+  "file_sha256": {
+    "campaign_cpu_hybrid.cu": "99f363bef60c64d9aad8ddcac5f757a6f80b02f9a8c68454d269607a6f4966f8",
+    "campaign_cpu_pool.hpp": "1b94d200a2b03d642f91e8f61343c7a48222b35865cc638f1dc78d2f9ae622e3",
+    "campaign_hypotenuse_library.hpp": "b9b02084a03c948176e240b494db1c412f08de51d05033af5171934e6fa51647",
+    "campaign_hypotenuse_uint256.hpp": "57c8afcacc6b047d11c2c568251b5982311933c47c55e5f9d8b84291c3859d8b"
+  },
+  "bundle_sha256": "751d3dedcf8c7989a62641dac94ca91fa64fba54408ab20d920010760cce9893",
+  "bundle_hash_definition": "SHA256 of compact sorted-key JSON mapping the four filenames to file SHA256 values",
+  "pool_API": "Pool(unsigned threads,U body_min=0)",
+  "body_min_values": [
+    0,
+    9007199254740992
+  ],
+  "builds": [
+    {
+      "binary": "campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v5/campaign_cpu_hybrid_laptop8_sm86",
+      "sha256": "8710cad634a65395996793b1a40dbbca2e79e1c411d310871553e42e23f2c412",
+      "default_cpu_threads": 8,
+      "default_cpu_min_legs": 8192,
+      "compile_argv": [
+        "/usr/local/cuda/bin/nvcc",
+        "-O3",
+        "-std=c++17",
+        "-arch=sm_86",
+        "-Xcompiler",
+        "-pthread",
+        "-DCPU_HYBRID_THREADS=8u",
+        "-DCPU_HYBRID_CUTOFF=8192u",
+        "-DMAXS_L=128",
+        "-DNT=128",
+        "-DCAPM_D=4096u",
+        "-DNTH=256",
+        "-DGSPLIT=16u",
+        "-DNB2D=128u",
+        "-DDIRECT_M=512u",
+        "campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v5/campaign_cpu_hybrid.cu",
+        "-o",
+        "campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v5/campaign_cpu_hybrid_laptop8_sm86"
+      ]
+    },
+    {
+      "binary": "campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v5/campaign_cpu_hybrid_home8_sm61_sm70",
+      "sha256": "cf370b52238944995a6984823898a6d19691e4067c6984409f1a662d029c8acc",
+      "default_cpu_threads": 8,
+      "default_cpu_min_legs": 16384,
+      "compile_argv": [
+        "/usr/local/cuda/bin/nvcc",
+        "-O3",
+        "-std=c++17",
+        "-gencode",
+        "arch=compute_61,code=sm_61",
+        "-gencode",
+        "arch=compute_70,code=sm_70",
+        "-Xcompiler",
+        "-pthread",
+        "-DCPU_HYBRID_THREADS=8u",
+        "-DCPU_HYBRID_CUTOFF=16384u",
+        "-DMAXS_L=128",
+        "-DNT=128",
+        "-DCAPM_D=4096u",
+        "-DNTH=256",
+        "-DGSPLIT=16u",
+        "-DNB2D=128u",
+        "-DDIRECT_M=512u",
+        "campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v5/campaign_cpu_hybrid.cu",
+        "-o",
+        "campaigns/20260906T011140Z/optimization_20260906/code/cpu_hybrid_v5/campaign_cpu_hybrid_home8_sm61_sm70"
+      ]
+    }
+  ],
+  "home_native_sections": {
+    "sm61": true,
+    "sm70": true,
+    "PTX": false
+  }
+}

@@ -1,0 +1,14 @@
+2 local dimension 5 witnesses [('torsion', 0), ('torsion', 1), ('torsion', 2), ('point', -119), ('point', -100)]
+3 local dimension 3 witnesses [('torsion', 0), ('torsion', 1), ('torsion', 2)]
+5 local dimension 4 witnesses [('torsion', 0), ('torsion', 1), ('torsion', 2), ('torsion', 3)]
+global dimension before the real condition 5
+candidate basis [
+(1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 1, 0, 1, 1, 1),
+(0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1, 0, 0, 1),
+(0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0),
+(0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1, 1),
+(0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 1, 1)
+]
+rank upper bound 2
+Jacobian order at 13: 144
+Jacobian order at 29: 784

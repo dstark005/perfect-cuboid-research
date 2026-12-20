@@ -1,0 +1,27 @@
+ℹ [947/1034] Replayed Cuboid
+info: Cuboid.lean:185:0: 'Cuboid.perfect_at_odd_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cuboid.lean:186:0: 'Cuboid.fixed_modulus_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cuboid.lean:187:0: 'Cuboid.body_le_edge_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1847/1855] Replayed GaussianCutoff
+info: GaussianCutoff.lean:379:0: 'Cuboid.gaussian_endpoint_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:380:0: 'Cuboid.gaussian_mixed_block_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:381:0: 'Cuboid.gaussian_mixed_prime_power_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:382:0: 'Cuboid.gaussian_mixed_leading_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:383:0: 'Cuboid.body_cutoff_of_bounded_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:384:0: 'Cuboid.finite_search_of_bounded_primitive_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianCutoff.lean:385:0: 'Cuboid.unbounded_products_with_small_prime_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1853/1855] Replayed GaussianHeight
+info: GaussianHeight.lean:343:0: 'Cuboid.gaussian_hermitian_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianHeight.lean:344:0: 'Cuboid.exact_gaussian_body_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianHeight.lean:345:0: 'Cuboid.gaussian_body_and_face_norms' depends on axioms: [propext, Quot.sound]
+info: GaussianHeight.lean:346:0: 'Cuboid.perfect_gaussian_height_at_odd_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianHeight.lean:347:0: 'Cuboid.core_gcd_body_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianHeight.lean:348:0: 'Cuboid.core_squareclass_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianHeight.lean:349:0: 'Cuboid.bound_congruent_parameter_of_twist_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianHeight.lean:350:0: 'Cuboid.body_gap_from_two_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianHeight.lean:351:0: 'Cuboid.body_lt_face_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaussianHeight.lean:352:0: 'Cuboid.exists_perfect_iff_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1854/1855] Built QuarticCoverCutoff (3.6s)
+info: QuarticCoverCutoff.lean:58:0: 'Cuboid.quartic_cover_discriminant_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuarticCoverCutoff.lean:59:0: 'Cuboid.quartic_cover_height_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1855 jobs).

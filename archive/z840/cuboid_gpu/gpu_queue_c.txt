@@ -1,0 +1,4 @@
+100 59 euv xcheck
+82 47 euv xcheck
+69 22 euv xcheck
+58 37 euv xcheck

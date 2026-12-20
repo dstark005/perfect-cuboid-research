@@ -1,0 +1,64 @@
+Thu Dec 17 12:23:03 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+SageMath version 10.6, Release Date: 2025-03-31
+1b5b0ff41a2a6cd1a84ef3b7acbcde4342f2d324f4d5d0e299e05c22ac3bee07  lakefile.toml
+7b291793e3d62678e01b32cd10943a8293f9ae5883be7e98688dcac1e575995d  CuboidSharedABC.lean
+3b3795d6cf94ce6fa1af85d8eb1478944a142bf3a19c574234fe1d40d81c6619  CuboidMixedSpan.lean
+40f2ba9d013515cb8d73c307c6564e7428f7d9f4924ecb48bb9f2dd23a8aa20f  cuboid_shared_abc.py
+913ff43192535fd0301ac12d2770bd7d2647b829dc6af5ba86448d3c562f54aa  cuboid_shared_abc_run.sh
+4e854d5bf20a6fb32cc1dc1cc044e0b4f3663d7c350891ffee6a1eb6db8de661  cuboid_gaussian_abc_receipt.txt
+CuboidGaussianABC.lean: OK
+GaussianTwists.lean: OK
+CuboidShortLattice.lean: OK
+CuboidNormDescent.lean: OK
+CuboidDependence.lean: OK
+cuboid_gaussian_abc.py: OK
+cuboid_gaussian_abc_run.sh: OK
+replay_gaussian_abc.py: OK
+gaussian_abc_replay.txt: OK
+cuboid_joint_controls_500000.txt: OK
+../cuboid383/aac/AbcInequalityRelative.lean: OK
+../cuboid383/aac/AbcInequalityRelativeProvedB.solution.ndjson: OK
+info: CuboidGaussianABC.lean:276:0: 'Cuboid.GaussianABC.no_cyclic_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:193:0: 'Cuboid.SharedABC.base_product' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedABC.lean:194:0: 'Cuboid.SharedABC.sign_products' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedABC.lean:195:0: 'Cuboid.SharedABC.differences' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedABC.lean:196:0: 'Cuboid.SharedABC.twist_square' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedABC.lean:197:0: 'Cuboid.SharedABC.normalized_signs' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedABC.lean:198:0: 'Cuboid.SharedABC.together' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedABC.lean:199:0: 'Cuboid.SharedABC.gain_at_other_sign' depends on axioms: [propext, Quot.sound]
+info: CuboidSharedABC.lean:200:0: 'Cuboid.SharedABC.avoid_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:201:0: 'Cuboid.SharedABC.fourth_power_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:202:0: 'Cuboid.SharedABC.height_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:203:0: 'Cuboid.SharedABC.pair_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:204:0: 'Cuboid.SharedABC.rad_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:205:0: 'Cuboid.SharedABC.pair_abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:206:0: 'Cuboid.SharedABC.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:207:0: 'Cuboid.SharedABC.sum_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:208:0: 'Cuboid.SharedABC.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:209:0: 'Cuboid.SharedABC.lower_38' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:210:0: 'Cuboid.SharedABC.bounds_144' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:211:0: 'Cuboid.SharedABC.lower_1024' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:212:0: 'Cuboid.SharedABC.short_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:213:0: 'Cuboid.SharedABC.small_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:214:0: 'Cuboid.SharedABC.triangle_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:215:0: 'Cuboid.SharedABC.triangle_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidSharedABC.lean:216:0: 'Cuboid.SharedABC.heights_for_relation' depends on axioms: [propext]
+Build completed successfully (1967 jobs).
+coprime Gaussian charts by scale {1: 6192, 2: 2944}
+two-face controls only 98 {'single face radicals': 196, 'two face radicals': 98, 'nontrivial (y,z)': 35, 'mixed': 1763, 'odd-odd': 585, 'nontrivial (x,D)': 16, 'zero': 4}
+parameter 3 tower index 327682 lower coefficient 99971/500000 > 19/100
+parameter 4 tower index 393218 lower coefficient 49991/150000 > 8/25
+parameter 9 tower index 720898 lower coefficient 699929/1100000 > 31/50
+parameter 54 tower index 3670018 lower coefficient 371401/400000 > 463/500
+all Gaussian abc controls passed
+wall=3.05s user=13.52s sys=0.18s rss=207600 KiB
+modified twists on archived incomplete boxes {'fourth powers at Gaussian places': 74, 'cancellations at Gaussian places': 74, 'real': 98, 'strict gain': 17, 'complex': 98}
+local signed configurations {'ramified class': 3264, 'even class': 1424, 'extra face order': 16}
+q 38 tower index 2490370 lower log N / log D 24147/18050000 > 1/1000
+q 144 tower index 9437186 lower log N / log D 24191609/194400000 > 31/250
+q 1024 tower index 67108866 lower log N / log D 3160576643/19660800000 > 4/25
+all shared abc controls passed
+wall=7.04s user=17.34s sys=0.26s rss=209420 KiB

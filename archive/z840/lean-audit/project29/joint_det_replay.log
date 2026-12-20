@@ -1,0 +1,31 @@
+Thu Dec 17 05:21:15 UTC 2026
+localhost.localdomain
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Python 3.12.14
+ce4a3222a5592368d49beb883820828df1738a60916fe0349841865268c30a04  CuboidJointDet.lean
+f0ecf26f491733fd0c73b65300f6a9db09ab4752b64ab6c5d8e110f44d291e7e  CuboidPowerGrid.lean
+69172dd5abdadcb6beee5a4c36d6051c169e894f46487de00c6e0468bc12c8f1  CuboidGridCover.lean
+c653df4f1620958ee6fe86ad87aeb48ea07866c39e408cfb43b95e61ecff0565  cuboid_joint_det.py
+51b560ccb278ae9c01f9fb3a10d3c934d10c8f453a263ad49569a72b4407302b  cuboid_joint_det_run.sh
+info: CuboidJointDet.lean:119:0: 'Cuboid.JointDet.det_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:120:0: 'Cuboid.JointDet.local_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:121:0: 'Cuboid.JointDet.joint_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:122:0: 'Cuboid.JointDet.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:123:0: 'Cuboid.JointDet.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:124:0: 'Cuboid.JointDet.power_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:125:0: 'Cuboid.JointDet.mixed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:126:0: 'Cuboid.JointDet.terminal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:127:0: 'Cuboid.JointDet.minor_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:128:0: 'Cuboid.JointDet.grid_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:129:0: 'Cuboid.JointDet.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CuboidJointDet.lean:130:0: 'Cuboid.JointDet.improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2069 jobs).
+exact leading saving 1949/1125400
+columns 2852 weights 47740 37820 134726 signed power 37820 local power 0 min endpoint margin 6550463/1000000
+columns 16 weights 9 7 57 signed power 7 local power 120 min endpoint margin 4593/1000000
+conditional exponent at loglog=10^10 1412543/2500000
+nonzero joint determinants 81 with exact local valuation 45
+overlapping prime control rejects multiplying the two divisors
+unequal-scale cells 300
+all joint determinant checks passed
+wall=6.38s user=6.91s sys=0.19s rss=30216 KiB
