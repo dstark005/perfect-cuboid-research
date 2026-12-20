@@ -23,6 +23,8 @@ The publication export checked both SQLite databases, matched accepted jobs to t
 
 At export, 25,764 first-campaign logs and 12,164 successor logs matched their recorded SHA-256 hashes on the two available systems. A zero in the raw_hash_rechecked column means that the exporter did not match a local raw log. The [original September audit](archive/z840/cuboid_campaigns/20260906T011140Z/archive_20260909/raw_log_audit.json) records all 29,573 matches for the first campaign across the then participating hosts. See also the [original ledger review](archive/z840/cuboid_campaigns/20260906T011140Z/archive_20260909/ledger_audit.json), [GPU kernel](archive/z840/cuboid_campaigns/20260906T011140Z/code/campaign_sieve.cu) and [independent GMP verifier](archive/z840/cuboid_campaigns/20260906T011140Z/code/verify_cuboid_gmp.cpp).
 
+The [final campaign and sampling status records](evidence/campaign-status.json) preserve the last reported counts. The separate near-miss recorder sampled 8,752 inputs, recorded 608 incomplete samples and had no pending candidates. These samples add no interval coverage.
+
 ## 2. Six integral lengths and the limits of prediction
 
 The [larger catalogue](archive/z840/cuboid_atlas/20260914/RUN_01/catalog_final/catalog.jsonl) contains **1,471 distinct keys**. All 1,313 keys in the [earlier snapshot](archive/z840/cuboid_atlas/20260914/RUN_01/catalog/catalog.jsonl) also occur in it. Summing the two counts would double-count the earlier results.

@@ -1,0 +1,253 @@
+{
+  "scope": "Final retained status files on the Z840. Status labels are historical. Sampling and training count for zero additional odd-edge coverage.",
+  "records": [
+    {
+      "source": "cuboid_campaigns/20260906T011140Z/work/status.json",
+      "original_sha256": "8448a703edf25e6bd15c763def935d3bbaa238aaf9cb35a2c5e0965e5a59c3df",
+      "metrics": {
+        "campaign_end_exclusive_odd": 50000000000001,
+        "campaign_start_odd": 25000000000001,
+        "completed_odd_inputs": 12500000000000,
+        "contiguous_odd_frontier": 50000000000000,
+        "jobs_allocated": 29573,
+        "jobs_complete": 29573,
+        "modular_probes": 2,
+        "pending_alert_records": 0,
+        "percent_planned_completed": 100,
+        "status": "completed",
+        "updated_at": "2026-09-09T01:30:22Z",
+        "verified_cuboids": 0
+      }
+    },
+    {
+      "source": "cuboid_campaigns/20260909T012433Z/work/status.json",
+      "original_sha256": "af09e0f9e8c5660acdc0352679ef60fd31348e91cfc0cc95ce5c5ffcc6ce8a86",
+      "metrics": {
+        "campaign_end_exclusive_odd": 75000000000001,
+        "campaign_start_odd": 50000000000001,
+        "completed_odd_inputs": 7654969743196,
+        "contiguous_odd_frontier": 65309939486392,
+        "jobs_allocated": 14269,
+        "jobs_complete": 14269,
+        "modular_probes": 0,
+        "pending_alert_records": 0,
+        "percent_planned_completed": 61.239757945568,
+        "status": "paused",
+        "updated_at": "2026-12-20T17:52:40Z",
+        "verified_cuboids": 0
+      }
+    },
+    {
+      "source": "cuboid_campaigns/20260909T012433Z/near_miss_telemetry_20260909/work/z840/summary.json",
+      "original_sha256": "f99175da8a1e5c00c6bc849cc702d4a51407190f499e5c2a4391ba08dd48f3b5",
+      "metrics": {
+        "candidate_pending_count": 0,
+        "completed_sample_jobs": 9360,
+        "coverage_credit": false,
+        "incomplete_samples": 608,
+        "near_miss_records": 0,
+        "pending_samples": 0,
+        "receipts_seen": 9360,
+        "sampled_odd_inputs": 8752,
+        "status": "sampling",
+        "updated_at": "2026-12-20T17:52:37Z"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_fleet_20260910/work/workers/broadwell12/status.json",
+      "original_sha256": "43012e4f8d5d87845745964e72d00ab81eda4a780a340fefcbca87f83fbbe40b",
+      "metrics": {
+        "assigned_cohorts": 4681,
+        "at": "2026-09-10T19:55:22.001990+00:00",
+        "completed_cohorts": 3591,
+        "completed_inputs": 3677184,
+        "coverage_credit": false,
+        "exported_cohorts": 3591,
+        "phase": "STOPPED_AT_DEADLINE",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_fleet_20260910/work/workers/p600/status.json",
+      "original_sha256": "b9615ee0c7a36fddef8fd2ef0f33a775e9f464551f94e797ab19ba677f702a8e",
+      "metrics": {
+        "assigned_cohorts": 4681,
+        "at": "2026-09-10T19:55:21.492668+00:00",
+        "completed_cohorts": 3461,
+        "completed_inputs": 3544064,
+        "coverage_credit": false,
+        "exported_cohorts": 3461,
+        "phase": "STOPPED_AT_DEADLINE",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_fleet_20260910/work/workers/v100-1/status.json",
+      "original_sha256": "de00ce7f1a1cb426d3ad17f64efa0fee96330d8a6cac751091d75c5d3bfc3306",
+      "metrics": {
+        "assigned_cohorts": 4681,
+        "at": "2026-09-10T18:14:20.446471+00:00",
+        "completed_cohorts": 4681,
+        "completed_inputs": 4793344,
+        "coverage_credit": false,
+        "exported_cohorts": 4681,
+        "phase": "ASSIGNED_POOL_COMPLETE",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_fleet_20260910/work/workers/v100-2/status.json",
+      "original_sha256": "1911d28c86c026bb14d14bee7a417baa101258ca4cf58863fe98583e02d37e7f",
+      "metrics": {
+        "assigned_cohorts": 4681,
+        "at": "2026-09-10T18:08:11.647830+00:00",
+        "completed_cohorts": 4681,
+        "completed_inputs": 4793344,
+        "coverage_credit": false,
+        "exported_cohorts": 4681,
+        "phase": "ASSIGNED_POOL_COMPLETE",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_fleet_20260910/work/workers/v100-3/status.json",
+      "original_sha256": "137d63f0cce4a7c033bd64b37f7e3f8115ffd6ee6c0dd52a1a4bd0e5617eee36",
+      "metrics": {
+        "assigned_cohorts": 4681,
+        "at": "2026-09-10T18:12:55.516598+00:00",
+        "completed_cohorts": 4681,
+        "completed_inputs": 4793344,
+        "coverage_credit": false,
+        "exported_cohorts": 4681,
+        "phase": "ASSIGNED_POOL_COMPLETE",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_ladder_20260911/work/workers/p600/status.json",
+      "original_sha256": "16d4236e59f83f564126baf3c4f7efc56d436a6e099a2d66cd635a20eab1f005",
+      "metrics": {
+        "assigned_cohorts": 7,
+        "at": "2026-09-11T03:52:42.951107+00:00",
+        "completed_cohorts": 7,
+        "completed_inputs": 7168,
+        "coverage_credit": false,
+        "exported_cohorts": 7,
+        "phase": "RUNNING",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_ladder_20260911/work/workers/v100-1/status.json",
+      "original_sha256": "100b75882dce9a9b53c4c8ef6ffa466e82509edc3ba7cf442dfb272e6b96ab96",
+      "metrics": {
+        "assigned_cohorts": 2526,
+        "at": "2026-09-11T21:39:11.893061+00:00",
+        "completed_cohorts": 2522,
+        "completed_inputs": 2582528,
+        "coverage_credit": false,
+        "exported_cohorts": 2522,
+        "phase": "RUNNING",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_ladder_20260911/work/workers/v100-2/status.json",
+      "original_sha256": "fc04121bfc7eaeb51655e91435d750a03f8b8234acea664ba386e8c55f41a556",
+      "metrics": {
+        "assigned_cohorts": 339,
+        "at": "2026-09-11T05:33:01.370810+00:00",
+        "completed_cohorts": 334,
+        "completed_inputs": 342016,
+        "coverage_credit": false,
+        "exported_cohorts": 334,
+        "phase": "RUNNING",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_ladder_20260911/work/workers/v100-3/status.json",
+      "original_sha256": "28c9955b18e9a83c032b5c49eba661b83acfe5872bd2921fb71689df433785fc",
+      "metrics": {
+        "assigned_cohorts": 470,
+        "at": "2026-09-11T06:01:15.599528+00:00",
+        "completed_cohorts": 465,
+        "completed_inputs": 476160,
+        "coverage_credit": false,
+        "exported_cohorts": 465,
+        "phase": "RUNNING",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_sextillion_20260911/work/workers/broadwell12/status.json",
+      "original_sha256": "a29268c600a9eb201972c54be165491c39779c5ddd18b7d442f3cce8edffca55",
+      "metrics": {
+        "assigned_cohorts": 4681,
+        "at": "2026-09-11T02:34:20.985686+00:00",
+        "completed_cohorts": 82,
+        "completed_inputs": 83968,
+        "coverage_credit": false,
+        "exported_cohorts": 82,
+        "phase": "RUNNING",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_sextillion_20260911/work/workers/p600/status.json",
+      "original_sha256": "d5e674eab4261da5fc83d3cb4559e7573df743ec57a03ba732adb6e5e58a3cfa",
+      "metrics": {
+        "assigned_cohorts": 4681,
+        "at": "2026-09-11T02:34:08.831295+00:00",
+        "completed_cohorts": 126,
+        "completed_inputs": 129024,
+        "coverage_credit": false,
+        "exported_cohorts": 126,
+        "phase": "RUNNING",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_sextillion_20260911/work/workers/v100-1/status.json",
+      "original_sha256": "e9060e2cc2b729fc95c6b360d2b0d8f067c23a5fb1488dfa716f4ff8cca035c3",
+      "metrics": {
+        "assigned_cohorts": 4681,
+        "at": "2026-09-11T02:34:45.805398+00:00",
+        "completed_cohorts": 1102,
+        "completed_inputs": 1128448,
+        "coverage_credit": false,
+        "exported_cohorts": 1102,
+        "phase": "RUNNING",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_sextillion_20260911/work/workers/v100-2/status.json",
+      "original_sha256": "8e1065dfce15ee1c9b272d4c638270f4692da21bc5df3552f479297c4e114b48",
+      "metrics": {
+        "assigned_cohorts": 4681,
+        "at": "2026-09-11T02:34:16.546933+00:00",
+        "completed_cohorts": 635,
+        "completed_inputs": 650240,
+        "coverage_credit": false,
+        "exported_cohorts": 635,
+        "phase": "RUNNING",
+        "status": "READY"
+      }
+    },
+    {
+      "source": "cuboid_training/near_miss_sextillion_20260911/work/workers/v100-3/status.json",
+      "original_sha256": "604ed86f09c72ec10e9b26f08855c33705d3942b93466c8f296ee951f3dd50f2",
+      "metrics": {
+        "assigned_cohorts": 4681,
+        "at": "2026-09-11T02:34:45.240556+00:00",
+        "completed_cohorts": 756,
+        "completed_inputs": 774144,
+        "coverage_credit": false,
+        "exported_cohorts": 756,
+        "phase": "RUNNING",
+        "status": "READY"
+      }
+    }
+  ]
+}
