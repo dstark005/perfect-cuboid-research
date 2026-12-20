@@ -1,10 +1,10 @@
 # One gcd triangle for all three dependence tests
 
-**Joint test.** In a positive perfect box [at most one of the three initial fractions](cuboid_row_collision.md) can itself occur in its indicated row. This tests the case of an index equal to one. It does not exclude dependence at larger indices.
+**Joint test.** In a positive perfect box [at most one of the three initial fractions](../../../../research/cuboid_row_collision.md) can itself occur in its indicated row. This tests the case of an index equal to one. It does not exclude dependence at larger indices.
 
-**Follow-up.** The [index-norm descent](cuboid_norm_descent.md) replaces the count in §5 by \(48H^{1/29}\), excludes four further ratios, and reduces existence in the dependent branch to an odd index norm equal to a prime or its square. The common triangle is still only a necessary condition for dependence.
+**Follow-up.** The [index-norm descent](../../../../research/cuboid_norm_descent.md) replaces the count in §5 by \(48H^{1/29}\), excludes four further ratios, and reduces existence in the dependent branch to an odd index norm equal to a prime or its square. The common triangle is still only a necessary condition for dependence.
 
-16 December 2026 · [Lean](../CuboidDependence.lean) · [Z840 receipt](cuboid_dependence_receipt.txt) · [Independent pairs with matching gcds](cuboid_dependence_controls.md) · [Prior index argument](cuboid_cyclic_pairs.md)
+16 December 2026 · [Lean](../../../../CuboidDependence.lean) · [Z840 receipt](../../../../research/cuboid_dependence_receipt.txt) · [Independent pairs with matching gcds](../../../../research/cuboid_dependence_controls.md) · [Prior index argument](../../../../research/cuboid_cyclic_pairs.md)
 
 **Result for review.** I did not establish that every perfect cuboid has a dependent pair. The following argument gives a necessary condition common to all three choices, and identifies the only possible generators for an exact test.
 
@@ -39,7 +39,7 @@ Temporarily write \(x\) for the chosen edge, \(y,z\) for the other two, and \(g^
 \[
         c=(gk+yz)/D^2,\qquad v=(gk-yz)/D^2,\qquad m=\operatorname{sf}(c).
 \]
-The two [cosine points](cuboid_cyclic_pairs.md) have abscissas \(m/c,m/v\) on \(E_m:Y^2=X^3-m^2X\). The first descent class of each is trivial. This kernel has no nonidentity rational torsion, since the three nonidentity torsion classes are \([-1],[m],[-m]\) and \(m>1\). See [split descent](https://math.mit.edu/~poonen/f01/weakmw.pdf#page=9) and [congruent-number torsion](https://kconrad.math.uconn.edu/blurbs/ugradnumthy/congnumber.pdf). Dependence therefore gives \(aW,bW\), where \(W\) generates their subgroup, the nonzero signed indices are relatively prime and \(|a|\ne|b|\). Its abscissa is square. Write
+The two [cosine points](../../../../research/cuboid_cyclic_pairs.md) have abscissas \(m/c,m/v\) on \(E_m:Y^2=X^3-m^2X\). The first descent class of each is trivial. This kernel has no nonidentity rational torsion, since the three nonidentity torsion classes are \([-1],[m],[-m]\) and \(m>1\). See [split descent](https://math.mit.edu/~poonen/f01/weakmw.pdf#page=9) and [congruent-number torsion](https://kconrad.math.uconn.edu/blurbs/ugradnumthy/congnumber.pdf). Dependence therefore gives \(aW,bW\), where \(W\) generates their subgroup, the nonzero signed indices are relatively prime and \(|a|\ne|b|\). Its abscissa is square. Write
 \[
              s=m/X(W)=P/Q,\qquad P^2+R^2=Q^2
 \]
@@ -91,7 +91,7 @@ Use \(y=h\) and \(z\) the other lower edge. The [rotation points](cuboid_cosine_
 \]
 in lowest terms, both greater than one. For the second use translation by \(S\) on the point with normalized abscissa \(-1/w\). The points \(A+L,A-L\) are exactly the two cosine points up to order and signs. In fact, before translating, the chord abscissas for \(u,-r\), \(r=1/w\), have product \((1-ur)^2/(u+r)^2=x^2/D^2\) and sum \(-2(u-r)(1+ur)/(u+r)^2=-2gk/D^2\). The roots are \(-c,-v\). Translating both by \(S\) gives \(1/c,1/v\).
 
-As in the [short rotation calculation](cuboid_seven_cover.md), for a positive integer \(\lambda\) dividing 2,
+As in the [short rotation calculation](../../../../research/cuboid_seven_cover.md), for a positive integer \(\lambda\) dividing 2,
 \[
 \begin{aligned}
  (D+k,D-k,x+g,g-x)&=\lambda(s_1q_1,t_1p_1,t_1q_1,s_1p_1),\\
@@ -130,12 +130,12 @@ This completes the common necessary condition.
 
 ## 5. Counting the dependent cases without a logarithmic loss
 
-Let \(H\ge2,\ D\le H,\ L=\log_2 H,\ u=\log_2 U\), and let \(\widehat h\) denote the canonical height of \(W\) in bits. By the [cancellation and index arguments](cuboid_cyclic_pairs.md), for \(S_2=a^2+b^2\),
+Let \(H\ge2,\ D\le H,\ L=\log_2 H,\ u=\log_2 U\), and let \(\widehat h\) denote the canonical height of \(W\) in bits. By the [cancellation and index arguments](../../../../research/cuboid_cyclic_pairs.md), for \(S_2=a^2+b^2\),
 \[
   S_2\widehat h\le L+1\quad\hbox{on the lower rows},\qquad
   (S_2-1)\widehat h\le L+1\quad\hbox{on the high row}.
 \]
-For actual boxes, the four forbidden ratios give \(S_2\ge34\) on lower rows and \(S_2-1\ge16\) on the high row. This invokes the earlier Gaussian calculation as well as Fermat's theorem. The [normalized height comparison](cuboid_seven_cover.md) gives \(2\widehat h\ge u-2/3\) on the lower rows and \(2\widehat h\ge2u-2/3\) on the high row. Consequently
+For actual boxes, the four forbidden ratios give \(S_2\ge34\) on lower rows and \(S_2-1\ge16\) on the high row. This invokes the earlier Gaussian calculation as well as Fermat's theorem. The [normalized height comparison](../../../../research/cuboid_seven_cover.md) gives \(2\widehat h\ge u-2/3\) on the lower rows and \(2\widehat h\ge2u-2/3\) on the high row. Consequently
 \[
                           U\le2H^{1/16}.
 \]
@@ -149,16 +149,16 @@ The converse test for a specific pair needs just its proposed generator and the 
 
 ## 6. What survives without a dependence assumption
 
-There is a separate saving for every box satisfying (1), even with three independent pairs. The [edge class formulas](cuboid_cosine_sieve.md) give twists \(\operatorname{sf}(BU),\operatorname{sf}(CU),\operatorname{sf}(2BC)\), so just the first label suffices for the [two-abscissa search](cuboid_seven_cover.md). Also \(BCU\mid h\) by pairwise coprimality. With \(B=r^2-s^2,\ C=2rs,\ U=r^2+s^2\) for \(r>s>0\),
+There is a separate saving for every box satisfying (1), even with three independent pairs. The [edge class formulas](cuboid_cosine_sieve.md) give twists \(\operatorname{sf}(BU),\operatorname{sf}(CU),\operatorname{sf}(2BC)\), so just the first label suffices for the [two-abscissa search](../../../../research/cuboid_seven_cover.md). Also \(BCU\mid h\) by pairwise coprimality. With \(B=r^2-s^2,\ C=2rs,\ U=r^2+s^2\) for \(r>s>0\),
 \[
                r^5\min(s,r-s)\le BCU\le H.
 \]
 There are at most \(H^{1/3}\) pairs with \(r\le H^{1/6}\). For larger \(r\) the count is at most \(2H\sum_{r>H^{1/6}}r^{-5}\), at most \(8H^{1/3}\) by integrating from \(\lfloor H^{1/6}\rfloor\ge H^{1/6}/2\). Thus **at most \(9H^{1/3}\) labels** suffice in this entire branch. The two-point packing factor from the complete cover still applies. Proving (1) alone would give this weaker gain. The extra height restriction \(U\le2H^{1/16}\), if established by another method, would reduce the label count to \(2H^{1/16}\) even before deciding dependence. Label counts omit the rational point work.
 
-Outside (1) the existing general four-sevenths estimate remains. A route to the requested conclusion must eliminate that entire region and then force one of the three specific multiple tests inside (1). The [matched controls](cuboid_dependence_controls.md) explain why matching the local data and ranks alone is insufficient.
+Outside (1) the existing general four-sevenths estimate remains. A route to the requested conclusion must eliminate that entire region and then force one of the three specific multiple tests inside (1). The [matched controls](../../../../research/cuboid_dependence_controls.md) explain why matching the local data and ranks alone is insufficient.
 
 ## 7. Verification boundary
 
-[Lean](../CuboidDependence.lean) checks the abstract group identities at each depth, both common torsion shifts, the chord substitutions, valuation identities (2), the unequal depth and pole inequalities, (5), the final triangle implications, and the indicated height and count inequalities given their inputs. The elliptic interpretation, local field arguments, prime assignment, real component reasoning and passage from Euclid parameters to a complete enumeration remain written proofs. The [receipt](cuboid_dependence_receipt.txt) records the build and source hashes.
+[Lean](../../../../CuboidDependence.lean) checks the abstract group identities at each depth, both common torsion shifts, the chord substitutions, valuation identities (2), the unequal depth and pole inequalities, (5), the final triangle implications, and the indicated height and count inequalities given their inputs. The elliptic interpretation, local field arguments, prime assignment, real component reasoning and passage from Euclid parameters to a complete enumeration remain written proofs. The [receipt](../../../../research/cuboid_dependence_receipt.txt) records the build and source hashes.
 
-The [Z840 checks](cuboid_dependence.py) reconstructed the predicted fraction for **885** cyclic pairs built independently from primitive triangles through hypotenuse 400 and coprime indices through ten, subject to the stated parity and reconstruction conditions. For 98 archived two-face controls, 18 fell outside the parity assumptions, 77 failed (1), one passed (1) but failed the exact multiple test, and two passed both. The last two have index ratios \(2:1,3:1\). They lack the opposite face, as the Fermat exclusions require. These are algebraic controls, with no inference about a fraction of global survivors.
+The [Z840 checks](../../../../research/cuboid_dependence.py) reconstructed the predicted fraction for **885** cyclic pairs built independently from primitive triangles through hypotenuse 400 and coprime indices through ten, subject to the stated parity and reconstruction conditions. For 98 archived two-face controls, 18 fell outside the parity assumptions, 77 failed (1), one passed (1) but failed the exact multiple test, and two passed both. The last two have index ratios \(2:1,3:1\). They lack the opposite face, as the Fermat exclusions require. These are algebraic controls, with no inference about a fraction of global survivors.

@@ -1,14 +1,14 @@
 # A second pair of rotations cuts the simultaneous search
 
-**Further bound.** The [determinant modulo a quadratic relation](cuboid_quotient_grid.md) gives an unrestricted \(H^{.558+180/\ell}\) estimate. It counts both configurations of the shared class, leaving open whether either can actually occur.
+**Further bound.** The [determinant modulo a quadratic relation](../../../../research/cuboid_quotient_grid.md) gives an unrestricted \(H^{.558+180/\ell}\) estimate. It counts both configurations of the shared class, leaving open whether either can actually occur.
 
-17 December 2026 (Central time) · [Lean](../CuboidComplement.lean) · [Exact checks](cuboid_complement.py) · [Runner](cuboid_complement_run.sh) · [Z840 receipt](cuboid_complement_receipt.txt)
+17 December 2026 (Central time) · [Lean](../../../../CuboidComplement.lean) · [Exact checks](../../../../research/cuboid_complement.py) · [Runner](../../../../research/cuboid_complement_run.sh) · [Z840 receipt](../../../../research/cuboid_complement_receipt.txt)
 
 **Results for review.** Take an integer cap \(H\) on the primitive body diagonal \(D\), and put \(L=\ln H,\ \ell=\ln L,\ Z=H^{1/\ell}\). The new arithmetic observation works at every height. In each row it produces two primitive pairs with label given by a **sum** of squares in the last factor. Both square divisors carry the entire common scale \(\gcd(x,D)\). In the earlier rotations both carried the opposite gcd \(\gcd(y,z)\).
 
-For \(\ell\ge10^7\), the following are bounds on records for the [two decoders](cuboid_moment_cover.md#1-one-list-suffices-for-both-decoding-rules). They include cases with all three cosine pairs independent.
+For \(\ell\ge10^7\), the following are bounds on records for the [two decoders](../../../../research/cuboid_moment_cover.md#1-one-list-suffices-for-both-decoding-rules). They include cases with all three cosine pairs independent.
 
-* **Every box** is covered by at most \(H^{0.5604+57/\ell}\) projected records. This improves the [previous unrestricted estimate](cuboid_conic_count.md) by a factor \(H^{1/10000}\) at fixed \(H\). The change here is a determinant calculation.
+* **Every box** is covered by at most \(H^{0.5604+57/\ell}\) projected records. This improves the [previous unrestricted estimate](../../../../research/cuboid_conic_count.md) by a factor \(H^{1/10000}\) at fixed \(H\). The change here is a determinant calculation.
 * A smaller list of at most \(H^{0.5603+60/\ell}\) records covers every box **except possibly** the configuration in §§6–7. In particular it covers the entire region where all three cosine labels are at most \(H^{1.1206}\). The second pair of rotations is needed to establish this conclusion. It removes the case with six large edge-gcd primes from the list of exceptions.
 
 The remaining configuration needs at least four distinct primes exceeding \(H^{0.1434}\) in the body, and four more exceeding \(H^{0.1455}\) in pairwise edge gcds. Section 7 shows that the shared squarefree class has **exactly seven or eight** primes above \(H^{.1434}\). Two specific edge labels must be small relative to the other edge label and the shared label. The proof restricts what could lie outside the smaller list. It does not exclude such boxes or put a lower bound on their number.
@@ -70,12 +70,12 @@ suffices by (3) and (4). This all-height test does not require knowing \(e\) in 
 
 ## 3. The unrestricted estimate and the parameters of the smaller count
 
-Use the [conic and determinant proof](cuboid_conic_count.md) with the changes below. Denote the old four forms by \(r,w,r+w,r-w\), their square roots after removing squarefree parts by \(d_i\), their product by \(J\), and the product of the largest three by \(J_3\). Set
+Use the [conic and determinant proof](../../../../research/cuboid_conic_count.md) with the changes below. Denote the old four forms by \(r,w,r+w,r-w\), their square roots after removing squarefree parts by \(d_i\), their product by \(J\), and the product of the largest three by \(J_3\). Set
 \[
  B=H^\beta,\quad A=H^{2\sigma-\beta},\quad
  \theta=2\beta-2\sigma,\quad X_0=\sigma-2\theta .
 \]
-We apply the estimates on \(r\le2H^\sigma\), to labels at most \(B^2\). The elementary arguments cost \(O(B(1+L)^5)\) when \(J\le4B\) or **any divisor** of \(J\) is in \([A,B]\). For the latter, allocate the divisor to the four factors and use the same determinant gap as in (2) of the [opposite-gcd count](cuboid_opposite.md#2-covering-all-large-products-of-gcds). Also count \(A\le J_3\le H^\sigma\) this way. For \(J_3\ge H^\sigma\) use the [three-coordinate conic count](cuboid_conic_count.md#2-all-triples-past-the-square-root) with \(H^{2\sigma}\) in place of \(H\). Its cost \(O(H^\sigma(1+L)^5)\) fits. This leaves \(J>4B,\ J_3<A\).
+We apply the estimates on \(r\le2H^\sigma\), to labels at most \(B^2\). The elementary arguments cost \(O(B(1+L)^5)\) when \(J\le4B\) or **any divisor** of \(J\) is in \([A,B]\). For the latter, allocate the divisor to the four factors and use the same determinant gap as in (2) of the [opposite-gcd count](cuboid_opposite.md#2-covering-all-large-products-of-gcds). Also count \(A\le J_3\le H^\sigma\) this way. For \(J_3\ge H^\sigma\) use the [three-coordinate conic count](../../../../research/cuboid_conic_count.md#2-all-triples-past-the-square-root) with \(H^{2\sigma}\) in place of \(H\). Its cost \(O(H^\sigma(1+L)^5)\) fits. This leaves \(J>4B,\ J_3<A\).
 
 Use dyadic \(RB\le J<2RB\). For the first line below the range of \(R\) covers everything by \(J\le J_3^{4/3}\). For the second, keep \(J\le H^{0.5854}\) for this step. The largest root is in the modulus pair. Intervals have length \(RI\), with \(I=\lceil H^\iota\rceil\).
 
@@ -84,7 +84,7 @@ Use dyadic \(RB\le J<2RB\). For the first line below the range of \(R\) covers e
 | Full | .5604 | .5000 | .1208 | .2584 | .025734 | .010016 |
 | Smaller list | .5603 | .5001 | .1204 | .2593 | .025100 | .009840 |
 
-As in [§§3–4 of the previous proof](cuboid_conic_count.md#3-the-remaining-four-roots), write \(d,e\) for the squares of the two roots used as moduli, \(D'= \log_2(de)\), \(x_0,y_0\) for the binary logs of the two coefficient bounds, \(U=\log_2 H,\ v=\log_2 R,\ w_0=U/\ell,\ T=1+v+\iota U\). Every root exceeds \(RH^\theta\) by \(J/J_3\). Thus \(x_0\le4+X_0U-2v,\ x_0+y_0-D'\le8-\theta U-2v\). In the first determinant use the columns
+As in [§§3–4 of the previous proof](../../../../research/cuboid_conic_count.md#3-the-remaining-four-roots), write \(d,e\) for the squares of the two roots used as moduli, \(D'= \log_2(de)\), \(x_0,y_0\) for the binary logs of the two coefficient bounds, \(U=\log_2 H,\ v=\log_2 R,\ w_0=U/\ell,\ T=1+v+\iota U\). Every root exceeds \(RH^\theta\) by \(J/J_3\). Thus \(x_0\le4+X_0U-2v,\ x_0+y_0-D'\le8-\theta U-2v\). In the first determinant use the columns
 \[
    x^j y^{2000-j}t^i,\qquad 0\le j\le2000,\quad 0\le i<2860+2j.
 \]
@@ -97,7 +97,7 @@ Here \(x,y\) stand only for coefficients on this grid. The triangular substituti
 \]
 The first factorial is covered by \(24\cdot9724860\). The second line is the earlier locally lifted 12-column determinant. It applies also to irreducible factors linear in the ratio with offset degree above six. For either table row the first relation has bidegrees at most \(6859,2000\), and the full rectangle has fewer than 14 million entries per row. Entries after clearing denominators are below \(H^{1000}\). Thus the coefficient bound by minors is below \(H^{20000000000}\). The nonzero derivative integer in the local argument is below \(H^{20000002000}\), so the same prime-product bound through \(L^2\) suffices. The change in fixed counts of factors, groups and resultant degrees fits in \(IZ\) per discarded factor and \(IZ^{43}\) total exceptions per long interval.
 
-The surviving graph degrees are still at most six. The coefficient bound \(13! H^{13\cdot0.26} R^{42}<H^{9/2}\) and the divisor loss \(Z^{40}\) remain valid. Use the [two coefficients and harmonic count](cuboid_conic_count.md#5-small-graphs-shorter-divisor-estimate) without change. In the zero-quotient second direction the bounds now satisfy
+The surviving graph degrees are still at most six. The coefficient bound \(13! H^{13\cdot0.26} R^{42}<H^{9/2}\) and the divisor loss \(Z^{40}\) remain valid. Use the [two coefficients and harmonic count](../../../../research/cuboid_conic_count.md#5-small-graphs-shorter-divisor-estimate) without change. In the zero-quotient second direction the bounds now satisfy
 \[
  x_2\le4+X_0 U-2v+128w_0,\qquad x_2+y_2-D'\le8-2\theta U+256w_0 .
 \]
@@ -107,9 +107,9 @@ Use **ten** columns, \(yt^i\) for \(0\le i<4\) and \(xt^i\) for \(0\le i<6\). Th
 \]
 There is no prime-power lifting in this second direction. The terminal bounds still hold since \(d\ge H^{\beta/2},\ e>H^{2\theta}\) and
 \(32H^{X_0}Z^{256}<d,\ 32H^{X_0-\theta}Z^{256}<e\).
-The [final position summation](cuboid_conic_count.md#6-counting-positions) costs at most \(BZ^{44}\) generating pairs in either specified range.
+The [final position summation](../../../../research/cuboid_conic_count.md#6-counting-positions) costs at most \(BZ^{44}\) generating pairs in either specified range.
 
-For the first line take just labels \(\le H\) with the earlier coverage by the shorter ordinary rotation or the shared parameter. The [packing estimate](cuboid_conic_count.md#7-packing-and-verification) gives at most \(Z^6\) normalized abscissas per label. Thus \(6BZ^{44+12}\le BZ^{57}\) as asserted.
+For the first line take just labels \(\le H\) with the earlier coverage by the shorter ordinary rotation or the shared parameter. The [packing estimate](../../../../research/cuboid_conic_count.md#7-packing-and-verification) gives at most \(Z^6\) normalized abscissas per label. Thus \(6BZ^{44+12}\le BZ^{57}\) as asserted.
 
 ## 4. Consequences of missing the smaller list
 
@@ -122,7 +122,7 @@ For the rest take \(b=.5603,\ B=H^b,\ \sigma=.5001,\ A=H^{.4399}\). Call an edge
 Use both decoders and project the labels from the smaller table line, the positive-form count in §2, and the following preliminary covers. Drop labels above \(B^2\) after converting to the decoder label. For all the labels retained, the previous packing proof gives \(Z^7\) abscissas. In its notation \(\rho=\ln m/L\le1.13\), so one can use \(\ln16+\frac12\ln(1/\rho)\) for the log of the ball ratio and \(\rho\ln(1/\rho)\le1-\rho\). Class 1 has no eligible points. All the covers together use at most \(BZ^{45}\) labels and \(6BZ^{45+14}\le BZ^{60}\) projections, including the following costs.
 
 1. Include \(P\ge H^{2-b}\) by the [shared-root count](cuboid_opposite.md#2-covering-all-large-products-of-gcds) at \(\gamma=b\). If \(A_i\le B\), the denominator squared is at most \(A_iB\) and \(A_i\) divides the shared root product, so the divisor count applies. Otherwise the squared denominators are at most \(H^{2-2b}\) and \(N\le H^{4-6b}/2\). Use the full count of §3 on the cap \(\lceil H^{2-2b}\rceil\) for generating slopes. The leading cost exponent is \(.5604(2-2b)<b\). In the first case \(2NP^2\le H^4\) gives \(N\le B^2\).
-2. A low row has two [ordinary rotations](cuboid_seven_cover.md#2-a-short-pair-with-the-right-square-class) whose larger coordinates multiply to at most \(\sqrt8 H\). If either is at most \(2H^{.4999}\), include that label by the full slope count scaled to \(H^{.9998}\). The leading exponent is \(.5604\cdot.9998=.56028792<b\). This uses the slope count before packing. For labels above \(H^{.9998}\) through \(B^2\), the product of roots is at most \(16H^{.4999}<4B\), covered directly. The scaled estimates only require the logarithm of the logarithm to exceed \(10^6\) in the determinant and packing inequalities, and their \(Z^{44}\) loss at the smaller cap is at most the original \(Z^{44}\).
+2. A low row has two [ordinary rotations](../../../../research/cuboid_seven_cover.md#2-a-short-pair-with-the-right-square-class) whose larger coordinates multiply to at most \(\sqrt8 H\). If either is at most \(2H^{.4999}\), include that label by the full slope count scaled to \(H^{.9998}\). The leading exponent is \(.5604\cdot.9998=.56028792<b\). This uses the slope count before packing. For labels above \(H^{.9998}\) through \(B^2\), the product of roots is at most \(16H^{.4999}<4B\), covered directly. The scaled estimates only require the logarithm of the logarithm to exceed \(10^6\) in the determinant and packing inequalities, and their \(Z^{44}\) loss at the smaller cap is at most the original \(Z^{44}\).
 3. If row \(i\) is high then \(t_i=iD/(f_j f_k+jk)\) in lowest terms has denominator \(\le H/\sqrt{m_i}<H^{1-b}\). Its four forms give the shared class \(N=\operatorname{sf}(2xyzD)\). When \(N\le B^2\) include this label by the elementary and conic estimates with \(\sigma'=1-b\). Indeed \(J>4B\) implies \(J_3\ge J^{3/4}>H^{2\sigma'-b}\). Thus a high row outside the list requires \(N>B^2\).
 
 Outside these covers both larger coordinates on every low row are between \(2H^{.4999}\) and \(2H^{.5001}\). For both rotations, \(J>H^{.5854}\), \(J_3<A\), with no divisor in \([A,B]\). Also include any such rotation with \(\min(w,r-w)\le H^{.499}\). Its slope is within \(H^{-.0009}\) of an endpoint, and \(J_3>H^{.43905}\). The cost for prescribed triple is \(\le1+4H^{1.0002-.0009}/J_3^2\le5B/J_3\), so the summed cost is \(O(B(1+L)^3)\). All four forms now exceed \(H^{.499}\).
@@ -236,6 +236,6 @@ For example, in the seven-prime case put \(F_x\) equal to the product of the two
 
 ## 8. Checks and limits
 
-[Lean](../CuboidComplement.lean) checks the slots and label identity, valuation implication at the common scale, the ratio and divisor gap, the three-low contradiction from its inequalities, the residual numerical bounds, norm valuation parity, conditional prime allocations, the determinant profiles, ten-column divisibility and the strict logarithmic margins. It imports the earlier determinant and opposite-gcd modules. The translation from the seven lengths to the hypotheses, analytic counts, congruence allocations, height packing and full implication are written proof steps. These results have not been checked end to end in Lean.
+[Lean](../../../../CuboidComplement.lean) checks the slots and label identity, valuation implication at the common scale, the ratio and divisor gap, the three-low contradiction from its inequalities, the residual numerical bounds, norm valuation parity, conditional prime allocations, the determinant profiles, ten-column divisibility and the strict logarithmic margins. It imports the earlier determinant and opposite-gcd modules. The translation from the seven lengths to the hypotheses, analytic counts, congruence allocations, height packing and full implication are written proof steps. These results have not been checked end to end in Lean.
 
-The [Z840 replay](cuboid_complement_receipt.txt) built 33 declarations with the listed axioms, checked 392 orientations of the new pairs from 98 archived two-face controls, 6,698 nonzero direction determinants and 24 nonzero ten-column determinants. The controls check the common-scale divisibility in reduced fractions and the five possible ordered count patterns in §7. The 9,724,860 columns were summed by degree without building the large matrix. The arithmetic checks took 1.79 seconds wall, 1.77 user, 0.02 system and 27,944 KiB peak RSS excluding Lean. They include no new cuboid search or rank run. The controls each lack a face and do not measure the prevalence of the remaining configuration.
+The [Z840 replay](../../../../research/cuboid_complement_receipt.txt) built 33 declarations with the listed axioms, checked 392 orientations of the new pairs from 98 archived two-face controls, 6,698 nonzero direction determinants and 24 nonzero ten-column determinants. The controls check the common-scale divisibility in reduced fractions and the five possible ordered count patterns in §7. The 9,724,860 columns were summed by degree without building the large matrix. The arithmetic checks took 1.79 seconds wall, 1.77 user, 0.02 system and 27,944 KiB peak RSS excluding Lean. They include no new cuboid search or rank run. The controls each lack a face and do not measure the prevalence of the remaining configuration.

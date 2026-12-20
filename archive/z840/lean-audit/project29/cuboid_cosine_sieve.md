@@ -1,10 +1,10 @@
 # A compulsory square-class mismatch and an integer sieve for all scales
 
-16 December 2026 · [Lean identities](../CuboidCosineSieve.lean) · [Z840 record](cuboid_cosine_receipt.txt) · [Direct integer code](cuboid_cosine_direct.cpp) · [Final checks](cuboid_cosine_audit.py) · [Auxiliary rank argument](cuboid_cosine_ranks.md)
+16 December 2026 · [Lean identities](../../../../CuboidCosineSieve.lean) · [Z840 record](../../../../research/cuboid_cosine_receipt.txt) · [Direct integer code](../../../../research/cuboid_cosine_direct.cpp) · [Final checks](../../../../research/cuboid_cosine_audit.py) · [Auxiliary rank argument](../../../../research/cuboid_cosine_ranks.md)
 
 **Result for review.** For every primitive perfect cuboid there must be an edge whose reduced ratio \(A/B=x/D\) has a square class different from the one supplied by the degenerate configuration. At least one such difference has an odd prime in it. The direct computation below eliminates **every different class for every \(B\le 40,000,000\)**, with no bound on the common scale \(\gcd(x,D)\). This applies even if all three of the earlier first-curve triples are independent. It uses no height conjecture and no rank calculation.
 
-This does **not** eliminate every edge ratio in the interval. A row can still have the same square class as a flat configuration without being flat. At least one other row must then carry the mismatch. The previous [denominator comparison](cuboid_joint_ranks.md#4-joining-all-three-denominators) gave \(B_{\max}>38,167,789\). The lower limit now rises to \(B_{\max}>40,000,000\). The result also specifies which classes a small row can realize even when the other denominators are arbitrarily large. It gives no upper limit on the mismatched denominator.
+This does **not** eliminate every edge ratio in the interval. A row can still have the same square class as a flat configuration without being flat. At least one other row must then carry the mismatch. The previous [denominator comparison](../../../../research/cuboid_joint_ranks.md#4-joining-all-three-denominators) gave \(B_{\max}>38,167,789\). The lower limit now rises to \(B_{\max}>40,000,000\). The result also specifies which classes a small row can realize even when the other denominators are arbitrarily large. It gives no upper limit on the mismatched denominator.
 
 An additional rank calculation reduces the previously remaining **3,568** ratios through \(B=100,000\) to **2,374** at every scale. Among 400 rows with a certified lower bound of three on the first ambient rank, 261 remain. These figures include separate elliptic-curve and computational inputs detailed in the companion note.
 
@@ -22,7 +22,7 @@ Then \(0<v<R<c<1\). The product is \(cv=R^2\). The identities
 \]
 give a common square class \(m=[c]=[v]\) and a common class \(d=[1+c]=[1-c]=[1+v]=[1-v]\). Here brackets denote square classes, represented by positive squarefree integers for positive arguments. Equality of two edges is impossible by the face equation. The triangle with legs \(2c,1-c^2\) and hypotenuse \(1+c^2\) has area class \(m\). Consequently \(m\ne1,2\), since neither 1 nor 2 is a congruent number. One can also check those two ranks using the empty Monsky matrices and the rational torsion theorem in the companion note.
 
-The [prior class identity](cuboid_twin_ranks.md#2-three-square-classes-on-the-first-curve) gives
+The [prior class identity](../../../../research/cuboid_twin_ranks.md#2-three-square-classes-on-the-first-curve) gives
 \[
  m=[\gcd(xD,y)\gcd(xD,z)\epsilon_x],
 \]
@@ -85,7 +85,7 @@ Here \(\lambda=2/\gcd(x+g,D+k,D-k,g-x)\). The proof uses the gcd of the *four* l
 
 ## 4. How the direct program covers all possibilities
 
-The [integer program](cuboid_cosine_direct.cpp) enumerates coprime opposite-parity Euclid parameters and both orders of the legs, since \(B^2-A^2=(f/w)^2\) is a square. It tries every squarefree \(m\mid AB\) except \(1,2,m_0\). No cutoff is imposed on \(w\), \(s,t\), \(S,T\), or any unknown edge.
+The [integer program](../../../../research/cuboid_cosine_direct.cpp) enumerates coprime opposite-parity Euclid parameters and both orders of the legs, since \(B^2-A^2=(f/w)^2\) is a square. It tries every squarefree \(m\mid AB\) except \(1,2,m_0\). No cutoff is imposed on \(w\), \(s,t\), \(S,T\), or any unknown edge.
 
 * At an odd prime of \(A\) at least one cosine vanishes, forcing \(d\) locally square. At a prime of \(B\) a pole forces \(m/d\) locally square. The latter test uses \((1+(A\bmod2))\gcd(m,A)\) as a unit representative.
 * Away from \(2AB\), reduce \(c,v\) and check the two common characters on those numbers and on their four shifts, allowing zeros of shifts. If one has a pole, the other vanishes. The shifts then force \(d,m,-1\) all to be squares locally. The program includes this case. It uses odd primes through 101 here.
@@ -93,7 +93,7 @@ The [integer program](cuboid_cosine_direct.cpp) enumerates coprime opposite-pari
 * At 2, if \(m\) is odd the odd-valuation positions are either empty or both final forms. If \(m\) is even exactly one position has odd valuation. This follows by considering opposite parity or two odd coordinates, in which case one sum or difference has valuation one. For odd \(A\), \(M\) has valuation one. In that case \(e\) is even precisely when \(s,t\) are both odd, and the reduced second pair has the other parity pattern. For even \(A\) the program allows all pairs of the listed patterns.
 * For every squarefree representative of \(e\mid M\), check the resulting eight signs at every odd prime through 997 away from \(BmM\). Enumerate all \(p+1\) projective pairs including infinity. A zero form allows either character. A change of projective representative changes all eight characters together. The normalized rotation uses \(A/B\), so the second block also receives the character of \(B\). The two negative signs contribute only when \(-1\) is a nonsquare. Every row actually realized by a box passes these necessary tests.
 
-This proof of coverage does not need the previous elliptic-curve rank calculations. The [separate Python route](cuboid_cosine_halves.py) followed by [the common scale test](cuboid_cosine_eight.py) uses the two elliptic points and their descent classes. It gave the same zero for the first million. All 98 archived two-face controls, where the opposite face is deliberately missing, passed both methods. [Direct substitution](cuboid_cosine_audit.py) verified the norm equations on all 196 orderings, including 32 with \(w>1\). These controls exercise the steps that do not need the missing face.
+This proof of coverage does not need the previous elliptic-curve rank calculations. The [separate Python route](../../../../research/cuboid_cosine_halves.py) followed by [the common scale test](../../../../research/cuboid_cosine_eight.py) uses the two elliptic points and their descent classes. It gave the same zero for the first million. All 98 archived two-face controls, where the opposite face is deliberately missing, passed both methods. [Direct substitution](../../../../research/cuboid_cosine_audit.py) verified the norm equations on all 196 orderings, including 32 with \(w>1\). These controls exercise the steps that do not need the missing face.
 
 ## 5. Z840 results
 
@@ -104,7 +104,7 @@ This proof of coverage does not need the previous elliptic-curve rank calculatio
 | \(10^7<B\le4\cdot10^7\) | 9,549,212 | 1,170,391,314 | 3,740,493 | 3 | 0 |
 | **Total** | **12,732,370** | **1,473,014,919** | **4,767,760** | **5** | **0** |
 
-The two [earlier exceptions](cuboid_cosine_direct_10000000.txt) and one of the [three larger exceptions](cuboid_cosine_direct_40000000.txt) have short independent certificates. At an odd prime \(p\mid A^2+B^2\), one has \(cv=-1\bmod p\) when both are units. Then \((1+c)(1-v)=(1+c)^2/c\). Its class is trivial. If \(c=-1\), it too is square as \(p\equiv1\bmod4\). The pole case already forces \(m\) square. Thus \(m\) must be a square modulo \(p\).
+The two [earlier exceptions](../../../../research/cuboid_cosine_direct_10000000.txt) and one of the [three larger exceptions](../../../../research/cuboid_cosine_direct_40000000.txt) have short independent certificates. At an odd prime \(p\mid A^2+B^2\), one has \(cv=-1\bmod p\) when both are units. Then \((1+c)(1-v)=(1+c)^2/c\). Its class is trivial. If \(c=-1\), it too is square as \(p\equiv1\bmod4\). The pole case already forces \(m\) square. Thus \(m\) must be a square modulo \(p\).
 
 | \(A\) | \(B\) | \(m\) | Prime divisor \(p\) of \(M\) | \(m^{(p-1)/2}\bmod p\) |
 |---:|---:|---:|---:|---:|
@@ -112,13 +112,13 @@ The two [earlier exceptions](cuboid_cosine_direct_10000000.txt) and one of the [
 | 6,074,068 | 9,253,157 | 2,655,656,059 | 5,801 | 5,800 |
 | 18,370,200 | 32,082,409 | 962,472,270 | 7,121 | 7,120 |
 
-The [audit](cuboid_cosine_audit.py) checks the first two certificates including a loop over every nonsquare unit. The [exception verifier](cuboid_cosine_exception.py) checks the final interval independently with raw integer forms. For \((15,452,472,15,494,497,650,768,874)\) the last possible allocations disappear at 1,049. For \((1,615,068,27,880,693,2,425,620,291)\) they disappear by 13 using the following prime-power refinement. These are cumulative tests with fixed global allocations, not separate assertions of insolubility at that last prime alone.
+The [audit](../../../../research/cuboid_cosine_audit.py) checks the first two certificates including a loop over every nonsquare unit. The [exception verifier](../../../../research/cuboid_cosine_exception.py) checks the final interval independently with raw integer forms. For \((15,452,472,15,494,497,650,768,874)\) the last possible allocations disappear at 1,049. For \((1,615,068,27,880,693,2,425,620,291)\) they disappear by 13 using the following prime-power refinement. These are cumulative tests with fixed global allocations, not separate assertions of insolubility at that last prime alone.
 
 **Simple prime factors.** If an odd \(p\) divides \(AB\) exactly once and does not divide \(m\), no one of the eight forms can vanish modulo \(p\). The rotation is invertible and permutes the four lines modulo \(p\). If a form vanishes, its paired form therefore vanishes too. Both valuations are even since \(p\nmid me\), so both vanish modulo \(p^2\). In the rotation of the coordinate pair, or of the sum and difference pair, this forces the coefficient divisible by \(p\) to be divisible by \(p^2\). The complementary form is a unit because the pair is primitive and \(p\) is odd. See the Lean lemmas pair_rotation and simple_coefficient.
 
-The three runs took 11.39, 115.27 and 837.60 seconds with 24, 32 and 32 CPU workers. An [independent Möbius count](cuboid_cosine_counts.py) confirmed all three ratio totals. Overall, the reduction before the final tests was about \(2.95\cdot10^8\) in **class assignments**, or \(2.55\cdot10^6\) in **distinct rows capable of carrying a mismatch**. These are measurements in this interval only.
+The three runs took 11.39, 115.27 and 837.60 seconds with 24, 32 and 32 CPU workers. An [independent Möbius count](../../../../research/cuboid_cosine_counts.py) confirmed all three ratio totals. Overall, the reduction before the final tests was about \(2.95\cdot10^8\) in **class assignments**, or \(2.55\cdot10^6\) in **distinct rows capable of carrying a mismatch**. These are measurements in this interval only.
 
-The largest interval ran at about 11,400 reduced rows per second, down from about 24,850 in the preceding interval. A 30-day budget at the last rate corresponds to about \(3.0\cdot10^{10}\) comparable rows. Arithmetic size, numbers of prime factors and the implementation's explicit limits prevent interpreting this as a demonstrated upper range. The prior [global ceiling](cuboid_explicit_cutoff.md) remains conditional and has six nested powers of two. A [Chinese remainder construction](cuboid_cosine_crt.md) explains why checking a fixed list of primes alone cannot finish. The [individual characters and common scales](cuboid_cosine_characters.md) give restrictions at primes that vary with the input.
+The largest interval ran at about 11,400 reduced rows per second, down from about 24,850 in the preceding interval. A 30-day budget at the last rate corresponds to about \(3.0\cdot10^{10}\) comparable rows. Arithmetic size, numbers of prime factors and the implementation's explicit limits prevent interpreting this as a demonstrated upper range. The prior [global ceiling](../../../../research/cuboid_explicit_cutoff.md) remains conditional and has six nested powers of two. A [Chinese remainder construction](../../../../research/cuboid_cosine_crt.md) explains why checking a fixed list of primes alone cannot finish. The [individual characters and common scales](../../../../research/cuboid_cosine_characters.md) give restrictions at primes that vary with the input.
 
 ## 6. Reproduction and scope
 

@@ -1,10 +1,10 @@
 # A third independent point when the body has a residual factor
 
-**Further restrictions.** The [fourth-division test](cuboid_quartic_line.md#4-stronger-restrictions-when-the-fourth-root-is-generated-by-the-three-points) gives new prime and size conditions on a relation with all three coefficients odd, including an obstruction at primes of even excess.
+**Further restrictions.** The [fourth-division test](../../../../research/cuboid_quartic_line.md#4-stronger-restrictions-when-the-fourth-root-is-generated-by-the-three-points) gives new prime and size conditions on a relation with all three coefficients odd, including an obstruction at primes of even excess.
 
 **Extension.** Outside a [short-point test](cuboid_short_lattice.md#3-a-small-relation-on-the-shared-curve), any dependence of the three shared points forces a relation with even coefficients of absolute value at most 74.
 
-16 December 2026 · [Lean](../CuboidSharedRank.lean) · [Local checks](cuboid_shared_rank.py) · [Z840 receipt](cuboid_shared_rank_receipt.txt) · [The two joined norms](cuboid_projection_ranks.md#what-survives-after-matching-a-body-and-a-third-edge)
+16 December 2026 · [Lean](../../../../CuboidSharedRank.lean) · [Local checks](../../../../research/cuboid_shared_rank.py) · [Z840 receipt](../../../../research/cuboid_shared_rank_receipt.txt) · [The two joined norms](../../../../research/cuboid_projection_ranks.md#what-survives-after-matching-a-body-and-a-third-edge)
 
 **Result for review.** On the single Paulsen–West congruent-number curve of a primitive perfect cuboid, the three points must be independent if
 \[
@@ -12,7 +12,7 @@
 \]
 The labels \(o,l,h\) are the odd, less even and more even edges, respectively. This includes every prime at which the body has a strictly larger exponent than all three edges, even when the leftover factor is itself a square. In particular **a proven upper rank of two on this curve forces \(W=1\)**. There are further tests at each prime of the three remaining gcds in §§4–5. For instance, if \(5^e\Vert D,\ e>0\), rank at most two forces \(5^{e+1}\) to divide one edge.
 
-This is a condition on one curve **shared by the three edges**. The [70 projections per edge](cuboid_projection_ranks.md) generally have other twists. The argument works whatever the ranks on those curves or the older three-point row groups. It neither forces rank zero on a projection nor rules out rank three on the shared curve. It gives no global upper cutoff, and uses no conditional height estimate. The [earlier per-edge lower bounds](cuboid_mixed_quartics.md) remain as before.
+This is a condition on one curve **shared by the three edges**. The [70 projections per edge](../../../../research/cuboid_projection_ranks.md) generally have other twists. The argument works whatever the ranks on those curves or the older three-point row groups. It neither forces rank zero on a projection nor rules out rank three on the shared curve. It gives no global upper cutoff, and uses no conditional height estimate. The [earlier per-edge lower bounds](../../../../research/cuboid_mixed_quartics.md) remain as before.
 
 [Asiryan, *On the Rank Condition for Perfect Cuboids*](https://arxiv.org/abs/2610.10643) establishes generated rank at least two for every positive configuration, repairing the rank-one argument. The proof below for \(W>1\) starts directly with three local tests and does not require the rank-one result. The rank-two restrictions below apply to any dependence among the three points, even if their ambient curve has high rank.
 
@@ -29,14 +29,14 @@ No prime divides three of the four core lengths. The three gcds in each denomina
  N=\operatorname{sf}(olhD/2)=\operatorname{sf}(W r_o r_l r_h/2),\qquad
  t_i=\frac{i D}{f_j f_k+j k}\in(0,1).
 \]
-Here sf means positive squarefree representative. The [existing Lean proof](../CuboidCongruent.lean) gives rational points \(P_i\) of abscissa \(-N t_i\) on \(E_N:Y^2=X^3-N^2X\), together with
+Here sf means positive squarefree representative. The [existing Lean proof](../../../../CuboidCongruent.lean) gives rational points \(P_i\) of abscissa \(-N t_i\) on \(E_N:Y^2=X^3-N^2X\), together with
 \[
              t_o t_l+t_l t_h+t_h t_o=1,\qquad
              1/t_i-t_i=2jk/(iD).                                      \tag{1}
 \]
 The second identity also follows by subtracting the two expressions for \(iD/t_i\) and \(iD t_i\). The signs of the point ordinates do not affect independence.
 
-Use the two half-angle parameters \(a/b=i/(j+f_k),\ c/d=i/(k+f_j)\) of the [shared norm calculation](cuboid_projection_ranks.md#what-survives-after-matching-a-body-and-a-third-edge). In lowest terms,
+Use the two half-angle parameters \(a/b=i/(j+f_k),\ c/d=i/(k+f_j)\) of the [shared norm calculation](../../../../research/cuboid_projection_ranks.md#what-survives-after-matching-a-body-and-a-third-edge). In lowest terms,
 \[
  H=(ac)^2+(bd)^2=\delta_i u_j u_k L_i^2,\qquad
  J=(ad)^2+(bc)^2=\delta_i u_j u_k M_i^2,\quad
@@ -86,7 +86,7 @@ Indeed at most one edge has positive valuation here, and its entire valuation ha
 
 There are **one or three poles**. Three zeros violate (1) and two poles give a unique term of least valuation in the sum in (1). In particular the sum of the three reductions is \(O\). Equation (3) implies \(Z_T=0\) since the four two-torsion points stay distinct. By (5) and primitivity all three coefficients are odd. Reducing (3) at \(p\) now gives \(Z=O\). But at the real place all three points lie on the nonidentity component since \(-N<X<0\). An odd sum cannot be \(O\). This proves independence.
 
-Equivalently, on the generated group modulo torsion the first row is the difference of the \(T\) coordinates at 2 and \(p\), with values \((1,1,0)\). The second row \((0,1,1)\) is the leading formal residue in (4) after subtracting the unique translating torsion, composed with a binary linear functional nonzero on both shallow residues. Such a functional exists whether the two residues are equal or linearly independent. The third row is the difference of the real component and the \(S\) coordinate at \(p\), and has odd weight. Each row kills torsion. The [Lean argument](../CuboidSharedRank.lean) proves independence abstractly from these three tests by descent on the sum of the absolute coefficients.
+Equivalently, on the generated group modulo torsion the first row is the difference of the \(T\) coordinates at 2 and \(p\), with values \((1,1,0)\). The second row \((0,1,1)\) is the leading formal residue in (4) after subtracting the unique translating torsion, composed with a binary linear functional nonzero on both shallow residues. Such a functional exists whether the two residues are equal or linearly independent. The third row is the difference of the real component and the \(S\) coordinate at \(p\), and has odd weight. Each row kills torsion. The [Lean argument](../../../../CuboidSharedRank.lean) proves independence abstractly from these three tests by descent on the sum of the absolute coefficients.
 
 ## 4. Consequences even when every body prime is covered
 
@@ -167,14 +167,14 @@ Here \(t_i\) is square modulo \(p\), because \(t_i=D(f_j f_k-jk)\) and
 So every multiple of \(P_i\) with nonzero finite abscissa has square abscissa by the first descent character. If \(p\equiv5\bmod8\), (9) would give a half of \(S\) with abscissa \(\pm\zeta\), a nonsquare. This congruence alone is also consistent with (6). In fact for 100 or 011, (2) gives
 \(F_l F_h=(A^4+B^4)/2\), so every odd prime of this product is already \(1\bmod8\). The order and distinguished-root requirements in (9) keep more information.
 
-The [finite-field script](cuboid_shared_rank.py) enumerates all normalized \(j\), both signs of \(D\) and of \(f_jf_k\) for split primes through 400. Reversing \(\zeta\) only changes the choices by an overall sign and sign of \(f_jf_k\), already included. At 17 and 41 none of the tested abscissas has an odd multiple at \(T\) or \(U\). Thus an unshared face prime 17 or 41 excludes 111. In particular, if one of these occurs on a face **and** (6) is impossible, the three points are independent. This test applies to arbitrarily large boxes.
+The [finite-field script](../../../../research/cuboid_shared_rank.py) enumerates all normalized \(j\), both signs of \(D\) and of \(f_jf_k\) for split primes through 400. Reversing \(\zeta\) only changes the choices by an overall sign and sign of \(f_jf_k\), already included. At 17 and 41 none of the tested abscissas has an odd multiple at \(T\) or \(U\). Thus an unshared face prime 17 or 41 excludes 111. In particular, if one of these occurs on a face **and** (6) is impossible, the three points are independent. This test applies to arbitrarily large boxes.
 
 ## 7. Checks and scope
 
-The [local program](cuboid_shared_rank.py) verifies (2) on 98 two-face controls. It uses the two available faces only and does not treat a missing face as square. It also checks 1,568 signed 2-adic configurations, 1,880 with odd body excess, and 1,776 with odd edge excess. These are local solutions generated separately at each prime. The proof uses the symbolic valuations, independently of these checks.
+The [local program](../../../../research/cuboid_shared_rank.py) verifies (2) on 98 two-face controls. It uses the two available faces only and does not treat a missing face as square. It also checks 1,568 signed 2-adic configurations, 1,880 with odd body excess, and 1,776 with odd edge excess. These are local solutions generated separately at each prime. The proof uses the symbolic valuations, independently of these checks.
 
 For the 24 primes \(p\equiv1\bmod4\) up to 251 the program enumerates all \(t\in\mathbb F_p^\times\setminus\{1,-1\}\). Among 2,656 local inputs, 1,304 pass the square condition and 892 pass the stronger group test. On the first four primes it also evaluates (8) directly for coefficient pairs from 0 to 7. The figures describe this local test only. They give no global density estimate.
 
-The [Lean module](../CuboidSharedRank.lean) verifies the two norm roots' ratio, half-angle identity, valuation inequalities, pole parity, the abstract independence proof, the two group calculations, and the algebra of the character and Pell tests. The construction of the reduction homomorphisms, standard local group theory, the geometric and valuation arguments, the use of descent characters, and assembly into a cuboid statement remain mathematical inputs outside Lean. The source and the [receipt](cuboid_shared_rank_receipt.txt) are saved for review. This proof does not require the proposed all-height torsion exclusion on the 70 projections.
+The [Lean module](../../../../CuboidSharedRank.lean) verifies the two norm roots' ratio, half-angle identity, valuation inequalities, pole parity, the abstract independence proof, the two group calculations, and the algebra of the character and Pell tests. The construction of the reduction homomorphisms, standard local group theory, the geometric and valuation arguments, the use of descent characters, and assembly into a cuboid statement remain mathematical inputs outside Lean. The source and the [receipt](../../../../research/cuboid_shared_rank_receipt.txt) are saved for review. This proof does not require the proposed all-height torsion exclusion on the 70 projections.
 
-For the unresolved search the distinction is now sharp. A body with \(W>1\) needs a shared twist of rank at least three, even if the excess has even exponent at every prime. If the shared points are dependent, all body factors are allocated to edges, the [balanced Gaussian constraints](gaussian_block_coupling.md) apply, and (6) or the full 111 test applies. The shared twist \(N\) still varies. An independent upper bound or a contradiction for high-rank triples is needed.
+For the unresolved search the distinction is now sharp. A body with \(W>1\) needs a shared twist of rank at least three, even if the excess has even exponent at every prime. If the shared points are dependent, all body factors are allocated to edges, the [balanced Gaussian constraints](../../../../research/gaussian_block_coupling.md) apply, and (6) or the full 111 test applies. The shared twist \(N\) still varies. An independent upper bound or a contradiction for high-rank triples is needed.

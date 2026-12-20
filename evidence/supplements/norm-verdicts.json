@@ -1,0 +1,593 @@
+[
+  {
+    "file": "cuboid_norm_power/20260913/CAMPAIGN_V1/run/anchors/A0000/RECEIPTS.jsonl",
+    "index": 0,
+    "verdict": {
+      "anchor": [
+        12
+      ],
+      "canonical_nonzero_family_batch": true,
+      "classification": "CONSTANT_PROJECTIVE_CASE",
+      "common_integer_content": 1,
+      "coordinate_order": [
+        "x",
+        "y1",
+        "y2",
+        "y3",
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "homogeneous_degree": 0,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "infinity_basepoint": false,
+      "joint_shared_root_mask": 0,
+      "normalized_coefficient": 312,
+      "normalized_polynomial_coordinates": [
+        [
+          12
+        ],
+        [
+          16
+        ],
+        [
+          9
+        ],
+        [
+          5
+        ],
+        [
+          20
+        ],
+        [
+          15
+        ],
+        [
+          13
+        ]
+      ],
+      "parameters": {
+        "D": 0,
+        "E": 0,
+        "common_L": 6,
+        "format_version": 1,
+        "lambdas": [
+          "1/3",
+          "1/2",
+          "2/3",
+          "1",
+          "3/2",
+          "2",
+          "3"
+        ],
+        "shifts": [],
+        "target": {
+          "coefficients": [
+            1,
+            0
+          ],
+          "kind": "linear"
+        },
+        "target_discriminant": null,
+        "target_exponent": 0
+      },
+      "partners": [
+        {
+          "H": [
+            20
+          ],
+          "Y": [
+            16
+          ],
+          "allocation": [],
+          "d": [
+            1
+          ],
+          "degree": 0,
+          "e": [
+            1
+          ],
+          "id": 0,
+          "lambda": "1/3",
+          "lambda_index": 0,
+          "shared_root_mask": 0
+        },
+        {
+          "H": [
+            15
+          ],
+          "Y": [
+            9
+          ],
+          "allocation": [],
+          "d": [
+            1
+          ],
+          "degree": 0,
+          "e": [
+            1
+          ],
+          "id": 1,
+          "lambda": "1/2",
+          "lambda_index": 1,
+          "shared_root_mask": 0
+        },
+        {
+          "H": [
+            13
+          ],
+          "Y": [
+            5
+          ],
+          "allocation": [],
+          "d": [
+            1
+          ],
+          "degree": 0,
+          "e": [
+            1
+          ],
+          "id": 2,
+          "lambda": "2/3",
+          "lambda_index": 2,
+          "shared_root_mask": 0
+        }
+      ],
+      "polynomial_gcd": [
+        1
+      ],
+      "raw_coefficient": "312",
+      "raw_defect": [
+        312
+      ],
+      "raw_homogeneous_degree": 0,
+      "reason": "CONSTANT_MAP_NOT_A_NEW_FAMILY",
+      "scope": "One exact same-point polynomial identity; no unrestricted cuboid coverage or claimed nonzero-defect cuboid",
+      "source_sha256": "7be4b1358a809d9edc35e6a84f66090cb8fc05283df0055f99c6ba6723f6e815",
+      "specializations": [],
+      "status": "REJECTED",
+      "target_power": [
+        1
+      ]
+    }
+  },
+  {
+    "file": "cuboid_norm_power/20260913/CAMPAIGN_V1/run/anchors/A0000/RECEIPTS.jsonl",
+    "index": 0,
+    "verdict": {
+      "anchor": [
+        12
+      ],
+      "canonical_nonzero_family_batch": true,
+      "classification": "CONSTANT_PROJECTIVE_CASE",
+      "common_integer_content": 1,
+      "coordinate_order": [
+        "x",
+        "y1",
+        "y2",
+        "y3",
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "homogeneous_degree": 0,
+      "ids": [
+        0,
+        2,
+        1
+      ],
+      "infinity_basepoint": false,
+      "joint_shared_root_mask": 0,
+      "normalized_coefficient": 200,
+      "normalized_polynomial_coordinates": [
+        [
+          12
+        ],
+        [
+          16
+        ],
+        [
+          5
+        ],
+        [
+          9
+        ],
+        [
+          20
+        ],
+        [
+          13
+        ],
+        [
+          15
+        ]
+      ],
+      "parameters": {
+        "D": 0,
+        "E": 0,
+        "common_L": 6,
+        "format_version": 1,
+        "lambdas": [
+          "1/3",
+          "1/2",
+          "2/3",
+          "1",
+          "3/2",
+          "2",
+          "3"
+        ],
+        "shifts": [],
+        "target": {
+          "coefficients": [
+            1,
+            0
+          ],
+          "kind": "linear"
+        },
+        "target_discriminant": null,
+        "target_exponent": 0
+      },
+      "partners": [
+        {
+          "H": [
+            20
+          ],
+          "Y": [
+            16
+          ],
+          "allocation": [],
+          "d": [
+            1
+          ],
+          "degree": 0,
+          "e": [
+            1
+          ],
+          "id": 0,
+          "lambda": "1/3",
+          "lambda_index": 0,
+          "shared_root_mask": 0
+        },
+        {
+          "H": [
+            13
+          ],
+          "Y": [
+            5
+          ],
+          "allocation": [],
+          "d": [
+            1
+          ],
+          "degree": 0,
+          "e": [
+            1
+          ],
+          "id": 2,
+          "lambda": "2/3",
+          "lambda_index": 2,
+          "shared_root_mask": 0
+        },
+        {
+          "H": [
+            15
+          ],
+          "Y": [
+            9
+          ],
+          "allocation": [],
+          "d": [
+            1
+          ],
+          "degree": 0,
+          "e": [
+            1
+          ],
+          "id": 1,
+          "lambda": "1/2",
+          "lambda_index": 1,
+          "shared_root_mask": 0
+        }
+      ],
+      "polynomial_gcd": [
+        1
+      ],
+      "raw_coefficient": "200",
+      "raw_defect": [
+        200
+      ],
+      "raw_homogeneous_degree": 0,
+      "reason": "CONSTANT_MAP_NOT_A_NEW_FAMILY",
+      "scope": "One exact same-point polynomial identity; no unrestricted cuboid coverage or claimed nonzero-defect cuboid",
+      "source_sha256": "7be4b1358a809d9edc35e6a84f66090cb8fc05283df0055f99c6ba6723f6e815",
+      "specializations": [],
+      "status": "REJECTED",
+      "target_power": [
+        1
+      ]
+    }
+  },
+  {
+    "file": "cuboid_norm_power/20260913/CAMPAIGN_V1/run/anchors/A0000/RECEIPTS.jsonl",
+    "index": 0,
+    "verdict": {
+      "anchor": [
+        12
+      ],
+      "canonical_nonzero_family_batch": true,
+      "classification": "CONSTANT_PROJECTIVE_CASE",
+      "common_integer_content": 1,
+      "coordinate_order": [
+        "x",
+        "y1",
+        "y2",
+        "y3",
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "homogeneous_degree": 0,
+      "ids": [
+        1,
+        2,
+        0
+      ],
+      "infinity_basepoint": false,
+      "joint_shared_root_mask": 0,
+      "normalized_coefficient": -150,
+      "normalized_polynomial_coordinates": [
+        [
+          12
+        ],
+        [
+          9
+        ],
+        [
+          5
+        ],
+        [
+          16
+        ],
+        [
+          15
+        ],
+        [
+          13
+        ],
+        [
+          20
+        ]
+      ],
+      "parameters": {
+        "D": 0,
+        "E": 0,
+        "common_L": 6,
+        "format_version": 1,
+        "lambdas": [
+          "1/3",
+          "1/2",
+          "2/3",
+          "1",
+          "3/2",
+          "2",
+          "3"
+        ],
+        "shifts": [],
+        "target": {
+          "coefficients": [
+            1,
+            0
+          ],
+          "kind": "linear"
+        },
+        "target_discriminant": null,
+        "target_exponent": 0
+      },
+      "partners": [
+        {
+          "H": [
+            15
+          ],
+          "Y": [
+            9
+          ],
+          "allocation": [],
+          "d": [
+            1
+          ],
+          "degree": 0,
+          "e": [
+            1
+          ],
+          "id": 1,
+          "lambda": "1/2",
+          "lambda_index": 1,
+          "shared_root_mask": 0
+        },
+        {
+          "H": [
+            13
+          ],
+          "Y": [
+            5
+          ],
+          "allocation": [],
+          "d": [
+            1
+          ],
+          "degree": 0,
+          "e": [
+            1
+          ],
+          "id": 2,
+          "lambda": "2/3",
+          "lambda_index": 2,
+          "shared_root_mask": 0
+        },
+        {
+          "H": [
+            20
+          ],
+          "Y": [
+            16
+          ],
+          "allocation": [],
+          "d": [
+            1
+          ],
+          "degree": 0,
+          "e": [
+            1
+          ],
+          "id": 0,
+          "lambda": "1/3",
+          "lambda_index": 0,
+          "shared_root_mask": 0
+        }
+      ],
+      "polynomial_gcd": [
+        1
+      ],
+      "raw_coefficient": "-150",
+      "raw_defect": [
+        -150
+      ],
+      "raw_homogeneous_degree": 0,
+      "reason": "CONSTANT_MAP_NOT_A_NEW_FAMILY",
+      "scope": "One exact same-point polynomial identity; no unrestricted cuboid coverage or claimed nonzero-defect cuboid",
+      "source_sha256": "7be4b1358a809d9edc35e6a84f66090cb8fc05283df0055f99c6ba6723f6e815",
+      "specializations": [],
+      "status": "REJECTED",
+      "target_power": [
+        1
+      ]
+    }
+  },
+  {
+    "file": "cuboid_norm_power/20260913/CAMPAIGN_V1/run/anchors/A0001/RECEIPTS.jsonl",
+    "index": 12,
+    "verdict": {
+      "ids": [
+        7,
+        8,
+        9
+      ],
+      "joint_shared_root_mask": 1,
+      "parameters": {
+        "D": 1,
+        "E": 1,
+        "common_L": 6,
+        "format_version": 1,
+        "lambdas": [
+          "1/3",
+          "1/2",
+          "2/3",
+          "1",
+          "3/2",
+          "2",
+          "3"
+        ],
+        "shifts": [
+          0
+        ],
+        "target": {
+          "coefficients": [
+            0,
+            1
+          ],
+          "kind": "linear"
+        },
+        "target_discriminant": null,
+        "target_exponent": 2
+      },
+      "reason": "JOINT_POLYNOMIAL_COMMON_FACTOR",
+      "status": "REJECTED"
+    }
+  },
+  {
+    "file": "cuboid_norm_power/20260913/CAMPAIGN_V1/run/anchors/A0001/RECEIPTS.jsonl",
+    "index": 12,
+    "verdict": {
+      "ids": [
+        7,
+        9,
+        8
+      ],
+      "joint_shared_root_mask": 1,
+      "parameters": {
+        "D": 1,
+        "E": 1,
+        "common_L": 6,
+        "format_version": 1,
+        "lambdas": [
+          "1/3",
+          "1/2",
+          "2/3",
+          "1",
+          "3/2",
+          "2",
+          "3"
+        ],
+        "shifts": [
+          0
+        ],
+        "target": {
+          "coefficients": [
+            0,
+            1
+          ],
+          "kind": "linear"
+        },
+        "target_discriminant": null,
+        "target_exponent": 2
+      },
+      "reason": "JOINT_POLYNOMIAL_COMMON_FACTOR",
+      "status": "REJECTED"
+    }
+  },
+  {
+    "file": "cuboid_norm_power/20260913/CAMPAIGN_V1/run/anchors/A0001/RECEIPTS.jsonl",
+    "index": 12,
+    "verdict": {
+      "ids": [
+        8,
+        9,
+        7
+      ],
+      "joint_shared_root_mask": 1,
+      "parameters": {
+        "D": 1,
+        "E": 1,
+        "common_L": 6,
+        "format_version": 1,
+        "lambdas": [
+          "1/3",
+          "1/2",
+          "2/3",
+          "1",
+          "3/2",
+          "2",
+          "3"
+        ],
+        "shifts": [
+          0
+        ],
+        "target": {
+          "coefficients": [
+            0,
+            1
+          ],
+          "kind": "linear"
+        },
+        "target_discriminant": null,
+        "target_exponent": 2
+      },
+      "reason": "JOINT_POLYNOMIAL_COMMON_FACTOR",
+      "status": "REJECTED"
+    }
+  }
+]

@@ -1,10 +1,10 @@
 # A height obstruction to dependent cosine pairs
 
-17 December 2026 · [Lean](../CuboidGaussianABC.lean) · [exact tests](cuboid_gaussian_abc.py) · [runner](cuboid_gaussian_abc_run.sh) · [Z840 receipt](cuboid_gaussian_abc_receipt.txt) · [external theorem replay](gaussian_abc_replay.txt)
+17 December 2026 · [Lean](../../../../CuboidGaussianABC.lean) · [exact tests](../../../../research/cuboid_gaussian_abc.py) · [runner](../../../../research/cuboid_gaussian_abc_run.sh) · [Z840 receipt](../../../../research/cuboid_gaussian_abc_receipt.txt) · [external theorem replay](../../../../research/gaussian_abc_replay.txt)
 
 **Proposed result for independent review.** At sufficiently large primitive body \(D\), the argument points the other way from universal dependence. Every hypothetical perfect cuboid there has **three independent cosine pairs**. This gives a separate upper bound on the dependent branch. It says nothing about existence above or below that bound. In particular it supplies no counterexample to universal dependence.
 
-Write \(T_0(a)=a,\ T_{j+1}(a)=2^{T_j(a)}\). The results below use the explicit number field inequality in §2 and the arithmetic arguments here. They do not need the [conditional global height proposal](cuboid_local_product.md), a plane height result, a rank estimate or a classification of curves on the surface.
+Write \(T_0(a)=a,\ T_{j+1}(a)=2^{T_j(a)}\). The results below use the explicit number field inequality in §2 and the arithmetic arguments here. They do not need the [conditional global height proposal](../../../../research/cuboid_local_product.md), a plane height result, a rank estimate or a classification of curves on the surface.
 
 | Starting at \(D\) | Consequence | Extra input |
 |---|---|---|
@@ -36,7 +36,7 @@ has a positive **integer** multiplier by primitivity. We need only \(\delta\ge1\
 \]
 The three factor norms are \(\delta^2 f^2,\delta^2 g^2,\delta^2 k^2\) respectively. For example the middle norm is \((n(U)+n(V))^2-4\Re(U\bar V)^2\).
 
-The [three stereographic identities](gaussian_twist_cutoff.md#the-three-characters-and-the-global-finiteness-criterion) in [GaussianTwists.lean](../GaussianTwists.lean) give squares after multiplying \(2t,1-t^2,1+t^2\) by
+The [three stereographic identities](../../../../research/gaussian_twist_cutoff.md#the-three-characters-and-the-global-finiteness-criterion) in [GaussianTwists.lean](../../../../GaussianTwists.lean) give squares after multiplying \(2t,1-t^2,1+t^2\) by
 \[
  (D+x)(f+y),\quad (D+g)(x+g),\quad (D+k)(x+k).
 \]
@@ -60,7 +60,7 @@ Indeed \(\xi\ne0,1\), both complex moduli are less than one, and \(n(V)=\delta(D
 
 ## 2. The explicit input and its cost
 
-Use the second conjunct of **AbcInequalityRelative.AllDegrees**, called **SlopeOneExplicit** in the [published statement](https://math.mit.edu/~drew/alpoge-anon-claude/projects/02-sharp-mordell-faltings-bmy/logs/AbcInequalityRelative.lean). The [MIT comparison and verification](https://math.mit.edu/~drew/alpoge-anon-claude/projects/02-sharp-mordell-faltings-bmy/index.html) identifies **AbcInequalityRelativeProofB.theoremProved** as the solution. The [local replay](replay_gaussian_abc.py) checks the solution export separately. The field here is \(\mathbb Q(i)\), degree 2 and absolute discriminant 4.
+Use the second conjunct of **AbcInequalityRelative.AllDegrees**, called **SlopeOneExplicit** in the [published statement](https://math.mit.edu/~drew/alpoge-anon-claude/projects/02-sharp-mordell-faltings-bmy/logs/AbcInequalityRelative.lean). The [MIT comparison and verification](https://math.mit.edu/~drew/alpoge-anon-claude/projects/02-sharp-mordell-faltings-bmy/index.html) identifies **AbcInequalityRelativeProofB.theoremProved** as the solution. The [local replay](../../../../research/replay_gaussian_abc.py) checks the solution export separately. The field here is \(\mathbb Q(i)\), degree 2 and absolute discriminant 4.
 
 At integer parameter \(j\ge3\), set \(p=j+1,\ a=65536(j+2),\ B=2^{8192(j+2)},\ C=2^{2^a}\). The statement in natural logarithms allows slope \(1+1/p\) and additive cost
 \[
@@ -94,7 +94,7 @@ Relabel \(x\) to be any chosen edge. On its [cosine curve](cuboid_cosine_sieve.m
  c=(gk+yz)/D^2,\quad v=(gk-yz)/D^2,\quad m=\operatorname{sf}(c),\quad
  E_m:Y^2=X^3-m^2X,\quad X(P)/m=1/c,\quad X(Q)/m=1/v.
 \]
-Both points lie in the first split descent kernel. This kernel has no nonzero rational torsion for the labels here. Every nonzero combination \(R\) has square \(X\), hence \(s=m/X(R)=r_0/q_0\in(0,1)\) reduced with \(r_0^2+w_0^2=q_0^2\) for an integer \(w_0>0\). Use the [height comparison](cuboid_seven_cover.md#4-uniform-point-count-on-every-label) and [exact row scale](cuboid_norm_descent.md#1-the-exact-height-on-all-three-rows)
+Both points lie in the first split descent kernel. This kernel has no nonzero rational torsion for the labels here. Every nonzero combination \(R\) has square \(X\), hence \(s=m/X(R)=r_0/q_0\in(0,1)\) reduced with \(r_0^2+w_0^2=q_0^2\) for an integer \(w_0>0\). Use the [height comparison](../../../../research/cuboid_seven_cover.md#4-uniform-point-count-on-every-label) and [exact row scale](../../../../research/cuboid_norm_descent.md#1-the-exact-height-on-all-three-rows)
 \[
  \log_2 q_0\le2\widehat h(R)+2/3,\quad
  \widehat h(P)+\widehat h(Q)\le L+1=:T,\quad
@@ -146,7 +146,7 @@ In either case (4) implies
 \]
 No common triangle or rotation argument is needed. Equation (3) at \(j=9\) already contradicts (6) beyond the first threshold since \(G>0.62L\) and \(L\ge100000\).
 
-Using the [two Fermat exclusions](cuboid_cyclic_pairs.md#2-four-forbidden-index-ratios) removes \(2:1,3:1\). Now the lower norms are 13 for mixed and 26 for both odd. Using also the prior Gaussian elliptic calculation removes \(3:2,5:1\), raising them to 17 and 34. Thus one can replace 5 in (6) by 13 or 17 respectively and use \(j=4\) or 3 in (3). These improvements are stated separately because the old exclusions have their own proof obligations.
+Using the [two Fermat exclusions](../../../../research/cuboid_cyclic_pairs.md#2-four-forbidden-index-ratios) removes \(2:1,3:1\). Now the lower norms are 13 for mixed and 26 for both odd. Using also the prior Gaussian elliptic calculation removes \(3:2,5:1\), raising them to 17 and 34. Thus one can replace 5 in (6) by 13 or 17 respectively and use \(j=4\) or 3 in (3). These improvements are stated separately because the old exclusions have their own proof obligations.
 
 An alternate derivation from the [common triangle](cuboid_dependence.md) gives the same inequalities. If its hypotenuse is \(U\), then \(G_0\le U^3\) and the generator fraction has denominator \(U\) or \(U^2\). This gives the same lower heights by (4).
 
@@ -180,9 +180,9 @@ Here \(I_{\rm largest}\) refers to the row with the largest label. In particular
 
 ## 6. Scope of verification
 
-* The Z840 [Nanoda run](gaussian_abc_replay.txt) checked 155,501 declarations of the **external** Lean export with the three standard axioms allowed and printed the target type. It used 165.26 seconds elapsed including download and 2,853,596 KiB peak resident memory as measured by GNU time. The comparison of definitions against the published statement relies on MIT's verification. The external export uses a different Lean version and was not imported into the cuboid build.
-* [CuboidGaussianABC.lean](../CuboidGaussianABC.lean) checks 29 results. In particular **no_cyclic_row** proves the single implication from the Gaussian numerical inequalities at parameter 9, the two local height bounds for combinations, the trace bound, quadratic scaling and a normalized pair of coprime indices to a contradiction. The other lemmas include the combined square identity, the radical divisibility and norm implication in a factorization monoid, norm expansions, the slope and threshold inequalities, parity identities in additive quotients, height and coefficient bounds, the exclusion of \((2,1)\) and numerical index restrictions. It **does not** formalize the bridge from number field places to (2), the whole local elliptic argument, or the complete implication starting with a cuboid.
-* [Exact checks](cuboid_gaussian_abc_receipt.txt) cover 9,136 Gaussian charts and the 98 archived two-face controls. The tests verify individual and paired face radicals and 2,348 nonzero point combinations in both parities. Four zero combinations were skipped. No archived sample has all three faces. The tests took 3.12 seconds elapsed and 206,392 KiB peak resident memory. They provide neither a new brute-force search limit nor evidence of how often an actual cuboid occurs.
+* The Z840 [Nanoda run](../../../../research/gaussian_abc_replay.txt) checked 155,501 declarations of the **external** Lean export with the three standard axioms allowed and printed the target type. It used 165.26 seconds elapsed including download and 2,853,596 KiB peak resident memory as measured by GNU time. The comparison of definitions against the published statement relies on MIT's verification. The external export uses a different Lean version and was not imported into the cuboid build.
+* [CuboidGaussianABC.lean](../../../../CuboidGaussianABC.lean) checks 29 results. In particular **no_cyclic_row** proves the single implication from the Gaussian numerical inequalities at parameter 9, the two local height bounds for combinations, the trace bound, quadratic scaling and a normalized pair of coprime indices to a contradiction. The other lemmas include the combined square identity, the radical divisibility and norm implication in a factorization monoid, norm expansions, the slope and threshold inequalities, parity identities in additive quotients, height and coefficient bounds, the exclusion of \((2,1)\) and numerical index restrictions. It **does not** formalize the bridge from number field places to (2), the whole local elliptic argument, or the complete implication starting with a cuboid.
+* [Exact checks](../../../../research/cuboid_gaussian_abc_receipt.txt) cover 9,136 Gaussian charts and the 98 archived two-face controls. The tests verify individual and paired face radicals and 2,348 nonzero point combinations in both parities. Four zero combinations were skipped. No archived sample has all three faces. The tests took 3.12 seconds elapsed and 206,392 KiB peak resident memory. They provide neither a new brute-force search limit nor evidence of how often an actual cuboid occurs.
 
 To reproduce in the Z840 project directory with the Sage Python environment, Lean 4.29.1 and the existing Lake dependencies, first run the external replay with the Lean 4.36.0 checker on PATH, then the project checks.
 

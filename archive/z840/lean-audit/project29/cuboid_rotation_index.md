@@ -1,6 +1,6 @@
 # Exact division tests for a large cosine label
 
-17 December 2026 · [Lean](../CuboidRotationIndex.lean) · [Sage](cuboid_rotation_index.py) · [Z840 runner](cuboid_rotation_index_run.sh) · [receipt](cuboid_rotation_index_receipt.txt)
+17 December 2026 · [Lean](../../../../CuboidRotationIndex.lean) · [Sage](../../../../research/cuboid_rotation_index.py) · [Z840 runner](../../../../research/cuboid_rotation_index_run.sh) · [receipt](../../../../research/cuboid_rotation_index_receipt.txt)
 
 **Result for review.** A single inequality in the body \(D\) and the squarefree label \(m\) of a cosine pair gives a finite test of its entire rational saturation. Saturation means all rational points in the rational span of the pair, working modulo the four torsion points. The index counts how many cosets of the generated group are in that lattice.
 
@@ -8,7 +8,7 @@ If \(m^{15}>2^{46}D^6\), the pair is independent and **three yes/no square tests
 
 With the [Gaussian abc estimate](cuboid_gaussian_abc.md), at least two rows pass that inequality for every possible primitive box above \(T_3(1376258)\). A second result explains an impediment to forcing dependence by reductions. A point can have a half up to rational two-torsion **at every place** even when no such rational half exists. The missing requirement in that test is a single torsion shift that works everywhere. Section 4 gives a bounded set of primes for testing this simultaneously.
 
-Neither result proves a global \(H^{1/16}\) count without the separate assumptions in the [Witt argument](cuboid_witt_cover.md). Neither implies existence of any perfect box.
+Neither result proves a global \(H^{1/16}\) count without the separate assumptions in the [Witt argument](../../../../research/cuboid_witt_cover.md). Neither implies existence of any perfect box.
 
 ## 1. Row test and inputs
 
@@ -45,7 +45,7 @@ Use canonical heights in bits, modulo torsion. Set
  L=\log_2 D,\qquad T=L+1,\qquad M=\log_2 m,\qquad
  \alpha=(M-8/3)/8 .
 \]
-By the [uniform comparison](cuboid_seven_cover.md#4-uniform-point-count-on-every-label), every nonzero lattice point costs at least \(\alpha\) in height. In the subgroup \(K\) of classes having a representative with square \(X\), it costs at least \(2\alpha\). In fact \(m\) is at most the fourth power of the height of a reduced normalized abscissa, or the second power for square \(X\), and the bit height differs from twice the canonical height by at most \(2/3\). The subgroup \(K\) contains all doubles and \(P,Q\), by the first descent class. The [exact cosine trace](cuboid_norm_descent.md#1-the-exact-height-on-all-three-rows) and parallelogram identity give
+By the [uniform comparison](../../../../research/cuboid_seven_cover.md#4-uniform-point-count-on-every-label), every nonzero lattice point costs at least \(\alpha\) in height. In the subgroup \(K\) of classes having a representative with square \(X\), it costs at least \(2\alpha\). In fact \(m\) is at most the fourth power of the height of a reduced normalized abscissa, or the second power for square \(X\), and the bit height differs from twice the canonical height by at most \(2/3\). The subgroup \(K\) contains all doubles and \(P,Q\), by the first descent class. The [exact cosine trace](../../../../research/cuboid_norm_descent.md#1-the-exact-height-on-all-three-rows) and parallelogram identity give
 \[
  \widehat h(A)+\widehat h(B)
  =(\widehat h(P)+\widehat h(Q))/2\le T/2 <10\alpha .                \tag{2}
@@ -70,7 +70,7 @@ Put \(p=a^2+c^2,\ q=b^2+d^2,\ e=|ab+cd|\). Write \(x_0,y_0\) for the two bits of
 
 Indeed the trace is at least \(pt+qu_0-e|w_0|\). For \(t\ge2\) use \(2v_0\). For \(t\le2\le u_0\) take the minimum at the endpoints of \(1\le t\le2\) with \(u_0=2,\ |w_0|=t\). In case 11 with \(u_0\le2\), replace \(|w_0|\) by \(t+u_0-2\) and minimize the linear expression at the three vertices of \(1\le t\le u_0\le2\). The unrestricted minimum is \(v_0\).
 
-The [Lean calculation](../CuboidRotationIndex.lean) checks the strict test over \(4^3\cdot7\) possible signed matrices, including singular matrices in the enumeration. For nonzero determinant it gives
+The [Lean calculation](../../../../CuboidRotationIndex.lean) checks the strict test over \(4^3\cdot7\) possible signed matrices, including singular matrices in the enumeration. For nonzero determinant it gives
 \[
  |ad-bc|=1+\#\{\text{even columns among } A,B,A+B\}\ \in\{1,2,4\}.
 \]
@@ -84,7 +84,7 @@ If one rotation halves modulo torsion it costs at least \(4\alpha\). Both rotati
 * \(M>2T/3+8/3\) leaves \(I=2\) if \(d\ne1\), and \(I=4\) if \(d=1\).
 * \(M>T+8/3\) forces \(I=2\).
 
-There is an arithmetic restriction even below those thresholds. The [two separate characters](cuboid_cosine_characters.md) are
+There is an arithmetic restriction even below those thresholds. The [two separate characters](../../../../research/cuboid_cosine_characters.md) are
 \[
  a_y=\operatorname{sf}((D+g)(x+k)),\qquad
  a_z=\operatorname{sf}((D+k)(x+g)),\qquad a_ya_z=m .
@@ -106,7 +106,7 @@ Use the [Gaussian estimate (3)](cuboid_gaussian_abc.md#2-the-explicit-input-and-
 | \(T_3(2686978)\), \(q=41\) | \(W>0.902 L\) | Either all three indices are computable by (1), or the larger two are computable and at most 4. |
 | \(T_3(9437186)\), \(q=144\) | \(W>0.972 L\) | If one label has \(M_x\le0.124L\), both other indices are determined by \(d\) alone. |
 
-For the second line, failure of (1)'s size test on the smallest gives \(M_1\le(6L+46)/15\) and \(M_2\ge W-M_1>T/2+8/3\). In the first line, if the middle index is eight, \(\mu_z=1\) in the preceding description of that row. Thus \(M_z\ge W\) and \(M_1>0.308L\) using \(M_2\le T/2+8/3\). In the last line \(M_y,M_z>0.848L\). By the [shared label calculation](cuboid_shared_abc.md#5-what-remains-of-the-short-point-route), a point passing either fixed short test at the body's own scale would require this last small-label case. If **both** of the large indices are four there, the small row must be the odd edge and all three \(u_i\) must be squares. Then
+For the second line, failure of (1)'s size test on the smallest gives \(M_1\le(6L+46)/15\) and \(M_2\ge W-M_1>T/2+8/3\). In the first line, if the middle index is eight, \(\mu_z=1\) in the preceding description of that row. Thus \(M_z\ge W\) and \(M_1>0.308L\) using \(M_2\le T/2+8/3\). In the last line \(M_y,M_z>0.848L\). By the [shared label calculation](../../../../research/cuboid_shared_abc.md#5-what-remains-of-the-short-point-route), a point passing either fixed short test at the body's own scale would require this last small-label case. If **both** of the large indices are four there, the small row must be the odd edge and all three \(u_i\) must be squares. Then
 \[
  \operatorname{sf}_{\rm odd}\gcd(y,z)=\mu_x>D^{0.848}.
 \]
@@ -144,8 +144,8 @@ This particular point has \(\kappa(R)=(1,2)\), independently verified directly. 
 
 I rechecked the earlier numerical inputs against the cached degree-normalized statement. The choice \(j=q-2\) gives the two exponents \(8192q,65536q\) and the slope \(q/(q-1)\). The Gaussian height of the fourth power in that argument is twice the log norm of the reduced denominator. At the shared fractions, the sign with unit denominator gains at least \(4b\) in the difference from 1 after squaring, while the other sign loses \(2b\) in both coordinates before reduction. Multiplying both signs at each place avoids fixing a sign at conjugate primes. The odd-odd row in the earlier parity table uses the class \(S\) at \(\gcd(x,D)\) and infinity at \(\gcd(y,z)\), with the latter two points of the original pair reducing to the same signed root. I found no correction to the quoted implications. The lattice test itself uses none of these local depths.
 
-The [Z840 receipt](cuboid_rotation_index_receipt.txt) records 20 Lean results, including **matrix_index**, which connects the real Gram inequalities for the signed columns to the exact integer test. **finite_cases**, **all_local_classes** and **two_places** are kernel computations. The module takes the elliptic height bounds, the geometric interpretation of the lattice and parity conditions, and the earlier Gaussian inequality as inputs. It does not prove elliptic descent, the complete implication from the seven lengths, the analytic number field estimate or Dirichlet's theorem.
+The [Z840 receipt](../../../../research/cuboid_rotation_index_receipt.txt) records 20 Lean results, including **matrix_index**, which connects the real Gram inequalities for the signed columns to the exact integer test. **finite_cases**, **all_local_classes** and **two_places** are kernel computations. The module takes the elliptic height bounds, the geometric interpretation of the lattice and parity conditions, and the earlier Gaussian inequality as inputs. It does not prove elliptic descent, the complete implication from the seven lengths, the analytic number field estimate or Dirichlet's theorem.
 
-The [independent Sage calculation](cuboid_rotation_index.py) used all 98 archived controls in both orientations. It reconstructed the points and checked the halving tests by rational division. Of the 73 above the integer trigger, 62 had predicted cosine index 2 and 11 had index 4. For the corresponding proposed saturated bases the script found finite-field obstructions to division on all 949 projective directions modulo 2, 3 and 5. At odd \(\ell\) the multiplier \(\#E(\mathbf F_p)/(2\ell)\) used when \(4\ell\) divides the order kills both \(\ell E\) and the torsion shifts, since the two-torsion is full. At 2 it tracked all four shifts separately. The largest prime used for these obstructions was 83. The bounded character bases for the 98 examples required no prime above 71. These measured prime sizes are sample figures only. An independent signed-matrix enumeration checked 320 nonsingular cases of cost below ten, including 40 cases of rotation index four.
+The [independent Sage calculation](../../../../research/cuboid_rotation_index.py) used all 98 archived controls in both orientations. It reconstructed the points and checked the halving tests by rational division. Of the 73 above the integer trigger, 62 had predicted cosine index 2 and 11 had index 4. For the corresponding proposed saturated bases the script found finite-field obstructions to division on all 949 projective directions modulo 2, 3 and 5. At odd \(\ell\) the multiplier \(\#E(\mathbf F_p)/(2\ell)\) used when \(4\ell\) divides the order kills both \(\ell E\) and the torsion shifts, since the two-torsion is full. At 2 it tracked all four shifts separately. The largest prime used for these obstructions was 83. The bounded character bases for the 98 examples required no prime above 71. These measured prime sizes are sample figures only. An independent signed-matrix enumeration checked 320 nonsingular cases of cost below ten, including 40 cases of rotation index four.
 
 The new Sage controls alone took 3.54 seconds elapsed, 13.97 user CPU seconds and 224,664 KiB peak resident memory. The earlier Gaussian and shared scripts also passed again. These are costs of verifying identities and controls. There was no new cuboid interval, ambient rank replay or GPU search. To reproduce, use **bash cuboid_rotation_index_run.sh** in the staged Lean 4.29.1 project with the Sage 10.6 Python environment and the cached external replay. The runner checks previous source digests except the Lake configuration, whose hash changed when adding this module.

@@ -1,0 +1,172 @@
+--- qc_g2_bielliptic.sage
++++ qc_g2_bielliptic_dump.sage
+@@ -897,8 +897,8 @@
+     delta2 = E2.discriminant()/E2min.discriminant()
+     psi1 = E1min.isomorphism_to(E1)
+     psi2 = E2min.isomorphism_to(E2)
+-    P1min = E1min.gens()[0]
+-    P2min = E2min.gens()[0]
++    P1min = QC_GENS['E1'] if QC_GENS is not None else E1min.gens()[0]     # generator override (PARI fallback when mwrank fails)
++    P2min = QC_GENS['E2'] if QC_GENS is not None else E2min.gens()[0]
+     try:
+         h1 = E1min.padic_height(p, n)
+     except NotImplementedError:
+@@ -1132,6 +1132,7 @@
+         epsilon = min([alpha1.valuation(),-2*m1.valuation(p), alpha2.valuation(), -2*m2.valuation(p)])
+         N = M - RR(log(M)/log(p)).floor() - RR(log(M-1)/log(p)).floor() + epsilon
+ 
++        _qc_dump_disc(D.index(P), P, rho, M, N, epsilon, xx, p)
+         for l in range(size_Omega):
+             omega = Omega[l]
+             rhoomega = rho - omega
+@@ -1159,6 +1160,7 @@
+                     assert rhoomega_val == 2, "A root of multiplicity > 2."
+                     assert Q[0] == 0 or Q[1] == 0 or Q[2] == 0, "A double root at a point not fixed by automorphisms."
+                     points[l].append(Q)
++                    QC_DUMP_ROOTS.append([int(D.index(P)), int(l), 'double root at t=0'])
+                 else:
+                     #val_rho = rhoomega(O(p^(N - k))).valuation()
+                     val_rho = N - k
+@@ -1169,6 +1171,7 @@
+             roots = list(gp.polrootspadic(rhoomega/(rhoomega.parent().0^rhoomega_val), p, 1))
+ 
+             roots = [p*r + O(p^(N-k+1)) for r in roots if r.valuation(p) >= 0]
++            QC_DUMP_ROOTS.append([int(D.index(P)), int(l), [str(r) for r in roots], int(N-k)])
+             for r in roots:
+                 val_rho = min([rhoomega(K(sage_eval('%s'%r))/p).valuation(), N-k])
+                 val_der = (rhoomega.derivative()(K(sage_eval('%s'%r))/p)).valuation()
+@@ -1178,6 +1181,10 @@
+             new_points = [HK(xx(K(sage_eval('%s'%t0))), yy(K(sage_eval('%s'%t0)))) for t0 in roots]
+             points[l].extend(new_points)
+ 
++    if QC_DUMP_PATH is not None:
++        import json as _json
++        _json.dump({"p": int(p), "n": int(n), "f": [str(c) for c in f.list()], "discs": QC_DUMP_DISCS, "Omega": [str(o) for o in Omega],
++                    "roots": QC_DUMP_ROOTS, "partial": True}, open(QC_DUMP_PATH, "w"))
+     rational_points = [[] for i in range(size_Omega)]
+     other_points = [[] for i in range(size_Omega)]
+     for l in range(size_Omega):
+@@ -1241,9 +1248,123 @@
+     other_points_new = list(set().union(*other_points))
+     assert len(rational_points_new) == sum([len(rational_points[j]) for j in range(size_Omega)]), "Probably different omegas gave the same point because the precision is too low."
+     assert len(other_points_new) == sum([len(other_points[j]) for j in range(size_Omega)]), "Probably different omegas gave the same point because the precision is too low."
++    if QC_DUMP_PATH is not None:
++        import json as _json
++        _json.dump({"p": int(p), "n": int(n), "f": [str(c) for c in f.list()], "discs": QC_DUMP_DISCS, "Omega": [str(o) for o in Omega],
++                    "roots": QC_DUMP_ROOTS, "rational_points": [[str(P) for P in l] for l in rational_points],
++                    "other_points": [[str(P) for P in l] for l in other_points]}, open(QC_DUMP_PATH, "w"))
+     if omega_info == True:
+         return rational_points, other_points
+     else:
+         rational_points_new.sort()
+         other_points_new.sort()
+         return rational_points_new, other_points_new
++
++def Omega_factors(f, p, n,  Es = None, Emins = None, potential_good_primes = True):
++    r"""
++    Compute a finite set containing Omega
++    INPUT:
++    - ``f`` -- a polynomial over `\QQ` of the form `a_6*x^6 + a_4*x^4 + a_2*x^2 + a_0`,
++      `a_i \in \ZZ`.
++    - ``p`` -- an odd prime such that `E_1: y^2 = x^3 + a_4*x^2 + a_2*a_6*x + a_0*a_6^2`
++      and `E_2: y^2 = x^3 + a_2*x^2 + a0*a4*x + a_0^2*a_6` have good reduction at `p`.
++    - ``n`` -- working `p`-adic precision.
++    - ``Es`` -- `[E_1, E_2]` or `None`. If `None`, `E_1` and `E_2` are computed.
++    - ``Emins`` -- `[E_1,min, E_2,min]` where `E_i,min` is a global minimal model for `E_i`,
++      or `None`. If `None`, `E_1,min` and `E_2,min` are computed.
++    - ``potential_good_primes`` -- True/False (default True): if True, and ``Omega`
++      is not provided, it uses the fact that there is only one contribution
++      at the primes of potential good reduction for `y^2 = f(x)`.
++    OUTPUT: A list of `p`-adic numbers.
++    """
++    a0 = f[0]
++    a6 = f[6]
++    H = HyperellipticCurve(f)
++    if Es == None:
++        a4 = f[4]
++        a2 = f[2]
++        E1 = EllipticCurve([0, a4, 0, a2*a6, a0*a6^2])
++        E2 = EllipticCurve([0, a2, 0, a0*a4, a0^2*a6])
++    else:
++        E1 = Es[0]
++        E2 = Es[1]
++    if Emins == None:
++        E1min = E1.minimal_model()
++        E2min = E2.minimal_model()
++    else:
++        E1min = Emins[0]
++        E2min = Emins[1]
++    K = Qp(p,n)
++    bad_primes_1, W1 = local_heights_at_bad_primes_new(E1min, E1, K)
++    bad_primes_2, W2 = local_heights_at_bad_primes_new(E2min, E2, K)
++    bad_primes_3 = f7(ZZ(a0).prime_factors() + ZZ(a6).prime_factors())
++    bad_primes = f7(bad_primes_1 + bad_primes_2 + bad_primes_3)
++    Wqprimelist = []
++    for q in bad_primes:
++        if potential_good_primes == True:
++            if has_potential_good_reduction(H, q) == True:
++                print("using potential good reduction at", q)
++                phi1 = E1.isomorphism_to(E1min)
++                phi2 = E2.isomorphism_to(E2min)
++                Hq = H.change_ring(Qp(q,10))
++                for xq in [1,..,q, q^(-1),q^(-2),q^(-3),q^(-4)]:
++                    try:
++                        Pq = Hq.lift_x(xq)
++                        f1Pq = X_to_E1map(Pq, E1.change_ring(Qp(q,10)), a6)
++                        f2Pq = X_to_E2map(Pq, E2.change_ring(Qp(q,10)), a0, a6)
++                        break
++                    except ValueError:
++                        pass
++                lambdaqf1P_min = non_archimedean_local_height(phi1(f1Pq), q, p, n,is_minimal=True)
++                lambdaqf2P_min = non_archimedean_local_height(phi2(f2Pq), q, p, n,is_minimal=True)
++                Wqprime = [-lambdaqf1P_min + lambdaqf2P_min - 2*(Pq[0].valuation(q))*log(K(q))]
++                Wqprimelist.append(Wqprime)
++                continue
++
++        if q in bad_primes_1:
++            WE1q = W1[bad_primes_1.index(q)]
++        else:
++            if q == 2 and E1.Np(2) == 1:
++                WE1q = []
++            elif q == 3 and E1.Np(3) == 1:
++                WE1q = []
++            elif q == 2 and E1.has_split_multiplicative_reduction(2) == True and E1.kodaira_symbol(2) == KodairaSymbol(5):
++                WE1q = []
++            else:
++                WE1q = [0]
++        if q in bad_primes_2:
++            WE2q = W2[bad_primes_2.index(q)]
++        else:
++            if q == 2 and E2.Np(2) == 1:
++                WE2q = []
++            elif q == 3 and E2.Np(3) == 1:
++                WE2q = []
++            elif q == 2 and E2.has_split_multiplicative_reduction(2) == True and E2.kodaira_symbol(2) == KodairaSymbol(5):
++                WE2q = []
++            else:
++                WE2q = [0]
++
++        evenq = [2*i for i in range(((-(a6).valuation(q))/2).ceil(), ((a0).valuation(q)/2).floor()+1)]
++        W1W2evenq = [WE1q, WE2q, evenq]
++        Wqprime = f7([-w1 - a0.valuation(q)*log(K(q)) + O(p^n) for w1 in WE1q] +
++                             [-w1w2n[0] + w1w2n[1] - w1w2n[2]*log(K(q)) + O(p^n) for w1w2n in itertools.product(*W1W2evenq)] +
++                             [w2 + a6.valuation(q)*log(K(q)) + O(p^n) for w2 in WE2q])
++        Wqprimelist.append(Wqprime)
++
++    return bad_primes, Wqprimelist
++
++QC_DUMP_PATH = None
++QC_GENS = None
++QC_DUMP_DISCS = []
++QC_DUMP_ROOTS = []
++def _qc_dump_padic(c):
++    """(lift, absolute precision) of a p-adic number with valuation >= 0; exact zero -> precision 10^6."""
++    e = c.precision_absolute()
++    return [int(c.lift()) if c != 0 else int(0), int(e) if e != Infinity else int(1000000)]
++def _qc_dump_disc(idx, P, rho, M, N, epsilon, xx, p):
++    cs = [rho[jj] for jj in range(M)]
++    vals = [c.valuation() for c in cs if c != 0]
++    vmin = min(vals) if vals else 0
++    QC_DUMP_DISCS.append({"idx": int(idx), "P": str(P), "M": int(M), "N": int(N), "epsilon": int(epsilon), "vmin": int(vmin),
++                          "coeffs": [_qc_dump_padic(c * p**(-vmin)) for c in cs],
++                          "xx0": str(xx[0]) if P[2] != 0 else "inf"})
